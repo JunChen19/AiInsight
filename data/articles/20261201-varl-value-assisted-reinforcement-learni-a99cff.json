@@ -1,0 +1,26 @@
+{
+  "id": "20261201-varl-value-assisted-reinforcement-learni-a99cff",
+  "url": "https://arxiv.org/abs/2611.40610v1",
+  "title_en": "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
+  "title_zh": "VaRL：价值辅助的强化学习用于扩散模型后训练",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2611.40610v1",
+  "published": "2026-11-30T07:40:03Z",
+  "fetched_at": "2026-12-01T09:46:14Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "diffusion",
+    "reinforcement-learning",
+    "post-training",
+    "reward-model",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "VaRL is an on-policy endpoint-distillation framework for diffusion post-training that learns a differentiable approximation of the remaining denoising trajectory. A frozen policy snapshot generates full trajectories, and a student velocity model learns scheduler-consistent endpoint predictions at intermediate states. The policy is updated via a single local denoising step composed with the student endpoint map and a differentiable reward model, keeping the backward path short while anchoring to full rollouts. The method bounds the discrepancy between the student-induced adjoint and the full-rollout reward gradient under local endpoint-accuracy and smoothness conditions. On FLUX.1-dev, VaRL achieves 0.4229 on HPSv2.1 and 78.58 on GenEval with stable reward growth over 10,000 updates, and is also evaluated on Wanx-T2V-14B.",
+  "summary_zh": "VaRL 是一种用于扩散模型后训练的在线端点蒸馏框架，它学习当前策略剩余去噪轨迹的可微近似。每轮中，冻结的策略快照生成完整轨迹，学生速度模型学习中间状态下的调度器一致端点预测。策略通过结合学生端点映射和可微奖励模型的单步局部去噪进行更新，保持反向路径简短并锚定到完整轨迹。在局部端点精度和平滑条件下，该方法界定了学生诱导伴随与完整轨迹奖励梯度之间的差异。在 FLUX.1-dev 上，VaRL 在 HPSv2.1 上达到 0.4229，在 GenEval 上达到 78.58，并在超过 10,000 次更新中保持稳定的奖励增长；在 Wanx-T2V-14B 上也进行了评估。",
+  "content_en": "Group-wise post-training is widely used to align diffusion models, yet treating rewards purely as scalar weights without differentiating through the sampler makes optimization indirect and sample-inefficient. Direct reward-gradient methods such as ReFL, DRaFT-LV, DRTune, and LeapAlign improve efficiency by backpropagating differentiable rewards, but rely on truncated or partially detached surrogate paths that deviate from multi-step inference; consequently, increasing reward along the surrogate path does not guarantee higher quality on full inference rollouts. We propose Value-assisted Reinforcement Learning (VaRL), an on-policy endpoint-distillation framework that learns a differentiable approximation to the current policy's remaining denoising trajectory. In each round, a frozen snapshot of the current policy generates complete trajectories, from which a student velocity model learns scheduler-consistent endpoint predictions at intermediate states. The policy is then updated through a single local denoising step composed with the student endpoint map and a differentiable reward model, keeping the backward path short while anchoring supervision to recent full rollouts. Under local endpoint-accuracy and smoothness conditions, we bound the discrepancy between the student-induced adjoint and the full-rollout reward gradient. On FLUX.1-dev, VaRL achieves 0.4229 on HPSv2.1 and 78.58 on GenEval while maintaining stable reward growth over more than 10,000 updates. On Wanx-T2V-14B,",
+  "content_zh": "组式后训练被广泛用于对齐扩散模型，但仅将奖励视为标量权重而不通过采样器进行微分，会使优化变得间接且样本效率低下。ReFL、DRaFT-LV、DRTune 和 LeapAlign 等直接奖励梯度方法通过反向传播可微奖励来提高效率，但依赖截断或部分分离的代理路径，这些路径偏离了多步推理；因此，沿代理路径提高奖励并不能保证完整推理 rollout 上的质量更高。我们提出 Value-assisted Reinforcement Learning（VaRL），一种 on-policy 端点蒸馏框架，学习对当前策略剩余去噪轨迹的可微近似。在每一轮中，当前策略的冻结快照生成完整轨迹，学生速度模型从中学习中间状态下与调度器一致的端点预测。随后，策略通过一个局部去噪步骤进行更新，该步骤由学生端点映射和可微奖励模型组合而成，从而保持反向路径较短，同时将监督锚定到最近的全量 rollout 上。在局部端点精度和平滑性条件下，我们界定了学生诱导伴随与全量 rollout 奖励梯度之间的差异。在 FLUX.1-dev 上，VaRL 在 HPSv2.1 上达到 0.4229，在 GenEval 上达到 78.58，同时在超过 10,000 次更新中保持稳定的奖励增长。在 Wanx-T2V-14B 上，",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

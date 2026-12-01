@@ -1,0 +1,26 @@
+{
+  "id": "20261201-suffice-densifying-supervision-for-conte-222ddf",
+  "url": "https://arxiv.org/abs/2611.41420v1",
+  "title_en": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+  "title_zh": "SuffiCE：通过后缀兼容性估计为智能体强化学习中的上下文压缩稠密化监督",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2611.41420v1",
+  "published": "2026-11-30T15:37:05Z",
+  "fetched_at": "2026-12-01T09:46:35Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "context-compaction",
+    "credit-assignment",
+    "llm-agent",
+    "reward-design"
+  ],
+  "image": null,
+  "summary_en": "The paper addresses the cold-start problem in context compaction-integrated agentic reinforcement learning (RL), where sparse outcome rewards make it difficult to assign credit to summary quality. It proposes Suffix-Compatibility Estimation (SuffiCE), which uses deferred summarization to obtain reference actions under the original context, then compares the likelihoods of these actions under original and compacted contexts via compatibility scoring to provide a local reward for the summary without additional supervision. Experiments across various benchmarks and backbones show that SuffiCE outperforms all baselines, overcoming the cold-start problem and learning a distinct summarization pattern.",
+  "summary_zh": "本文针对集成上下文压缩的智能体强化学习（RL）中的冷启动问题，即稀疏的结果奖励难以对摘要质量进行信用分配。提出后缀兼容性估计（SuffiCE），通过延迟摘要获取原始上下文下的参考动作，然后使用兼容性评分比较这些动作在原始和压缩上下文下的似然，从而无需额外监督为摘要提供局部奖励。在不同基准和骨干模型上的实验表明，SuffiCE 优于所有基线，克服了冷启动问题并学习到独特的摘要模式。",
+  "content_en": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only with sparse outcome rewards, which cannot tell whether a failed task results from errors or omissions in a summary or from incorrect decisions. This difficulty in credit assignment leads to a cold-start problem, making it hard for the model to learn to produce good summaries from scratch. In this work, we propose Suffix-Compatibility Estimation (SuffiCE). SuffiCE uses deferred summarization to postpone the application of a summary and obtain reference actions under the original context, and then uses compatibility scoring to compare the likelihoods of these actions under the original and compacted contexts, which provides a local reward for the summary without additional supervision. Experiments across various benchmarks and backbones show that SuffiCE outperforms all baselines, overcoming the cold-start problem to learn a distinct summarization pattern.",
+  "content_zh": "将上下文压缩技术集成到智能体强化学习（RL）中，使基于大语言模型（LLM）的智能体能够突破上下文窗口的限制，并在长时程任务中更充分地探索和学习。然而，当前集成压缩的智能体 RL 仅以稀疏的结果奖励来监督轨迹，无法判断任务失败是源于摘要中的错误或遗漏，还是源于错误的决策。这种信用分配的困难导致了冷启动问题，使模型难以从零开始学会生成良好的摘要。在本工作中，我们提出后缀兼容性估计（SuffiCE）。SuffiCE 采用延迟摘要来推迟摘要的应用，并在原始上下文下获得参考动作，然后使用兼容性评分来比较这些动作在原始上下文和压缩上下文下的似然，从而为摘要提供局部奖励，而无需额外监督。在各种基准和骨干模型上的实验表明，SuffiCE 优于所有基线，克服了冷启动问题，学习到一种独特的摘要模式。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261201-visual-evidence-prototype-guided-policy-74e871",
+  "url": "https://arxiv.org/abs/2611.40402v1",
+  "title_en": "Visual Evidence Prototype-Guided Policy Optimization for Visual Reasoning",
+  "title_zh": "视觉证据原型引导的策略优化用于视觉推理",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2611.40402v1",
+  "published": "2026-11-30T04:20:21Z",
+  "fetched_at": "2026-12-01T09:46:48Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "visual-reasoning",
+    "vision-language-models",
+    "policy-optimization",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Visual Evidence Prototypes (VEPs) to derive fine-grained visual supervision from on-policy rollout outcomes without region annotations. For each question, VEPs aggregate attention distributions of correct and incorrect rollouts over visual tokens into Success and Failure prototypes, and contrast them to capture key differences. Intervening on only the top 10% visual tokens selected by VEPs reduces answer accuracy by 20.15–28.45 percentage points. Based on this, they propose VEP-RL, which uses VEP to reweight trajectory-level updates and redistribute token-level credit to selected tokens. Across fourteen visual reasoning and perception benchmarks, VEP-RL improves average accuracy over the strongest baseline for each backbone by 2.44, 1.93, and 3.24 absolute percentage points on three models, respectively, with effectiveness validated in out-of-distribution benchmarks.",
+  "summary_zh": "本文提出视觉证据原型（VEPs），从在线策略的 rollout 结果中提取细粒度视觉监督，无需区域标注。对于每个问题，VEPs 将正确和错误 rollout 在视觉 token 上的注意力分布分别聚合为成功和失败原型，并通过对比捕获关键差异。干预仅由 VEPs 选出的前 10% 视觉 token 会使答案准确率下降 20.15–28.45 个百分点。基于此，作者提出 VEP-RL，利用 VEP 重新加权轨迹级更新，并将 token 级信用重新分配给选中的 token。在十四个视觉推理和感知基准上，VEP-RL 在三个模型上分别比各自最强基线平均准确率提升 2.44、1.93 和 3.24 个百分点，并在分布外基准上持续验证有效性。",
+  "content_en": "Reinforcement learning with verifiable rewards has improved visual reasoning in large vision-language models. Existing methods either rely on visual dependence, while strong visual dependence does not imply correct use of visual information, or require external supervision over task-relevant image regions. To address these issues, we introduce Visual Evidence Prototypes (VEPs), which derive fine-grained visual supervision from on-policy rollout outcomes without region annotations. Specifically, for each question, VEPs aggregate the attention distributions of correct and incorrect rollouts over visual tokens into Success and Failure prototypes, and contrast them to capture the key differences. Empirical analyses show that VEPs identify key visual and response tokens for visual reasoning. Intervening on only the top 10\\% visual tokens selected by VEPs reduces answer accuracy by 20.15--28.45 percentage points. Based on these findings, we propose VEP-RL, which uses VEP to reweight trajectory-level updates and redistribute token-level credit to selected tokens. Across fourteen visual reasoning and perception benchmarks, VEP-RL improves average accuracy over the strongest baseline for each backbone by 2.44, 1.93, and 3.24 absolute percentage points on three models, respectively, with its effectiveness consistently validated in out-of-distribution benchmarks.",
+  "content_zh": "基于可验证奖励的强化学习提升了大视觉语言模型的视觉推理能力。现有方法要么依赖视觉依赖性，而强视觉依赖性并不意味着正确使用视觉信息，要么需要对任务相关的图像区域进行外部监督。为解决这些问题，我们引入了视觉证据原型（Visual Evidence Prototypes, VEPs），它从在线策略 rollout 结果中推导细粒度视觉监督，无需区域标注。具体而言，对于每个问题，VEPs 将正确和错误 rollout 在视觉 token 上的注意力分布分别聚合为 Success 和 Failure 原型，并对二者进行对比以捕捉关键差异。实证分析表明，VEPs 能够识别用于视觉推理的关键视觉 token 和响应 token。仅对 VEPs 选出的前 10\\% 视觉 token 进行干预，就会使答案准确率下降 20.15--28.45 个百分点。基于这些发现，我们提出了 VEP-RL，它利用 VEP 对轨迹级更新进行重加权，并将 token 级信用重新分配给选定的 token。在十四个视觉推理和感知基准上，VEP-RL 在三个模型上分别将平均准确率较各骨干网络的最强基线提升了 2.44、1.93 和 3.24 个绝对百分点，其有效性在分布外基准上也得到了持续验证。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

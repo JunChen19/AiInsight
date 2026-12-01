@@ -1,0 +1,26 @@
+{
+  "id": "20261201-venture-long-term-exploration-with-a-nov-16c7e1",
+  "url": "https://arxiv.org/abs/2611.41235v1",
+  "title_en": "Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies",
+  "title_zh": "Venture：面向视觉-语言-动作策略的新颖性奖励长期探索方法",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2611.41235v1",
+  "published": "2026-11-30T14:06:23Z",
+  "fetched_at": "2026-12-01T09:46:30Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "vision-language-action",
+    "exploration",
+    "novelty-reward",
+    "robot-learning"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Venture, a method that adds a novelty term to the reward for online reinforcement learning of vision-language-action (VLA) policies. The policy computes novelty of observations, competence, and action entropy to scale injected noise and form the novelty reward. Experiments with GR00T N1.7 in simulation show that four fine-tuned policies solve 74-95 out of 100 episodes on their own task groups but only 0-2 on others. The novelty signal scores failed episodes as more novel than successful ones with probability 0.82-0.84 for GR00T N1.7 and 0.95-0.97 for pi0.5, compared to chance 0.5. The main hypothesis is that the novelty reward improves success on tasks with zero initial success.",
+  "summary_zh": "本文提出Venture方法，在在线强化学习（RL）的奖励中加入新颖性项，用于视觉-语言-动作（VLA）策略的长期探索。策略计算观测的新颖性、自身能力和动作熵三个信号，用于调节注入噪声的尺度并形成新颖性奖励。在仿真中使用GR00T N1.7进行实验，四个微调策略在各自任务组上解决74-95/100个回合，但在其他组上仅解决0-2/100个回合。新颖性信号将失败回合判定为比成功回合更新颖的概率在GR00T N1.7上为0.82-0.84，在pi0.5上为0.95-0.97（随机概率为0.5）。主要假设是新颖性奖励能提升初始成功率为零的任务的成功率。",
+  "content_en": "A robot may work in the same environment for years and will meet tasks that its pretraining never covered. Online reinforcement learning (RL) can teach such tasks from the robot's own experience. The usual way to explore injects noise into the sampling of the actions. This noise only varies what the policy already does and rarely finds a solution that needs many new steps. We add a second kind of exploration: a small novelty term in the reward. The policy, a vision-language-action (VLA) model, computes three signals about itself: the novelty of what it sees, its competence and the entropy of its sampled actions. The signals set the scale of the injected noise, and the novelty signal also forms the novelty term in the reward. We call the method Venture. The noise explores in the short term, the novelty reward in the long term, toward states the policy has not visited. We study this with GR00T N1.7 in simulation. Four released policies, each fine-tuned on one group of ten tasks, solve 74 to 95 of 100 episodes of their own group and 0 to 2 of 100 on each other group. For one of these policies, the network behind the novelty signal scores an episode of a task with zero success as more novel than an episode of a solved task with probability 0.82 to 0.84. For a second VLA policy, pi0.5, the probability is 0.95 to 0.97 within a pool of 90 further tasks. Chance is 0.5. Our main hypothesis is that the novelty reward raises success on tasks with zero success at the start. A first pair",
+  "content_zh": "机器人可能在同一环境中工作多年，并会遇到其预训练从未覆盖的任务。在线强化学习（RL）可以让机器人从自身经验中学习这些任务。通常的探索方式是在动作采样中注入噪声。这种噪声只会改变策略已有的行为，很少能找到需要许多新步骤的解决方案。我们添加了第二种探索：奖励中的一个小新颖性项。策略是一个视觉-语言-动作（VLA）模型，它计算关于自身的三个信号：其所见内容的新颖性、自身能力以及采样动作的熵。这些信号设定注入噪声的尺度，而新颖性信号还构成奖励中的新颖性项。我们称该方法为 Venture。噪声在短期内进行探索，新颖性奖励在长期内进行探索，朝向策略尚未访问的状态。我们使用 GR00T N1.7 在仿真中研究这一点。四个已发布的策略，每个在一组十个任务上微调，在其自身组别的 100 个回合中解决 74 到 95 个，而在其他每组 100 个回合中解决 0 到 2 个。对于其中一个策略，新颖性信号背后的网络将一个零成功率任务的回合评分高于一个已解决任务的回合，概率为 0.82 到 0.84。对于第二个 VLA 策略 pi0.5，在另外 90 个任务的池中，该概率为 0.95 到 0.97。随机概率为 0.5。我们的主要假设是，新颖性奖励提高了初始成功率为零的任务的成功率。第一对",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261201-abstractions-for-scaling-reinforcement-l-06e850",
+  "url": "https://arxiv.org/abs/2611.41000v1",
+  "title_en": "Abstractions for Scaling Reinforcement Learning in JAX",
+  "title_zh": "JAX 中扩展强化学习的抽象",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2611.41000v1",
+  "published": "2026-11-30T12:07:59Z",
+  "fetched_at": "2026-12-01T09:46:41Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "jax",
+    "distributed-training",
+    "library",
+    "llm"
+  ],
+  "image": null,
+  "summary_en": "The article presents boonta, a distributed reinforcement learning (RL) library in JAX that unifies diverse RL settings under a single set of abstractions, separating scaling techniques from algorithms and environments. Its training loops, networks, and data sources support multi-GPU training, asynchronous collection, reduced precision, and custom kernels, enabling the same algorithm implementation to run from CartPole to language model post-training. Demonstrated applications include PPO on Craftax-Classic scaling across a node's GPUs, recurrent behavior cloning pretraining GPT-2, and recurrent GRPO post-training Qwen3 for a number-guessing game via tool calls, all without algorithm changes. With identical settings, boonta matches Stoix throughput on most benchmarks and is faster with large batches due to its scaling techniques. The code is released under the Apache 2.0 license.",
+  "summary_zh": "本文介绍了 boonta，一个基于 JAX 的分布式强化学习（RL）库，它通过一套统一的抽象将不同的 RL 设置统一起来，并将扩展技术与算法和环境分离。其训练循环、网络和数据源支持多 GPU 训练、异步收集、降低精度和自定义内核，使得相同的算法实现可以从 CartPole 运行到语言模型的后训练。演示的应用包括：在 Craftax-Classic 上跨节点 GPU 扩展的 PPO、预训练 GPT-2 的循环行为克隆，以及通过工具调用后训练 Qwen3 玩猜数字游戏的循环 GRPO，所有这些都无需更改算法。在相同设置下，boonta 在大多数基准测试中与 Stoix 的吞吐量相当，并且由于其扩展技术，在大批量时更快。代码以 Apache 2.0 许可证发布。",
+  "content_en": "Reinforcement learning (RL) is no longer confined to games and simulated control but has become central to the post-training of large language and vision-language-action models. We present boonta, a distributed RL library in JAX that unifies these settings under one set of abstractions, which keep the techniques for scaling out of algorithms and environments. Its training loops, networks and data sources provide multi-GPU training, asynchronous collection, reduced precision and custom kernels, so the same algorithm implementation runs from CartPole to the post-training of a language model. PPO on Craftax-Classic scales across the GPUs of a node, the recurrent behavior cloning implementation pretrains GPT-2, and recurrent GRPO post-trains Qwen3 to play a number-guessing game through tool calls, all without changing the algorithms. With the same settings, boonta matches the throughput of Stoix on most benchmarks, and its scaling techniques make it faster with large batches. The code is released under the Apache 2.0 license at https://github.com/noahfarr/boonta.",
+  "content_zh": "强化学习（RL）不再局限于游戏和模拟控制，已成为大型语言模型与视觉-语言-动作模型后训练的核心环节。我们提出 boonta，一个基于 JAX 的分布式 RL 库，它将这些场景统一在一套抽象之下，使扩展技术得以与算法和环境解耦。其训练循环、网络与数据源提供多 GPU 训练、异步采集、降低精度和自定义内核，因此同一份算法实现可以从 CartPole 一直运行到语言模型的后训练。Craftax-Classic 上的 PPO 可跨单节点多 GPU 扩展，循环行为克隆实现用于预训练 GPT-2，循环 GRPO 通过工具调用对 Qwen3 进行后训练以玩猜数字游戏，全程无需更改算法。在相同设置下，boonta 在大多数基准上达到与 Stoix 相当的吞吐量，而其扩展技术在大批量下使其更快。代码以 Apache 2.0 许可证发布于 https://github.com/noahfarr/boonta。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

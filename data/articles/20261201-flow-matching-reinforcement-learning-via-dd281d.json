@@ -1,0 +1,26 @@
+{
+  "id": "20261201-flow-matching-reinforcement-learning-via-dd281d",
+  "url": "https://arxiv.org/abs/2611.40316v1",
+  "title_en": "Flow Matching Reinforcement Learning via SDE Inference",
+  "title_zh": "基于SDE推理的流匹配强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2611.40316v1",
+  "published": "2026-11-30T02:55:59Z",
+  "fetched_at": "2026-12-01T09:46:24Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "flow-matching",
+    "reinforcement-learning",
+    "sde",
+    "ode",
+    "continuous-control"
+  ],
+  "image": null,
+  "summary_en": "This paper develops a unified framework for flow-based reinforcement learning (RL) grounded in diffusion-flow duality. It introduces diffusion stochastic inference dynamics to enable exploration during training while allowing deterministic deployment via ODE inference. The framework subsumes several existing flow-based RL methods as special cases and inspires new algorithms. Theoretical guarantees show that policies optimized under stochastic dynamics converge to deterministic dynamics at deployment when the pretrained model is well-trained, and that policy improvement under training-time SDE inference transfers to deployment-time ODE inference. Experiments on synthetic and continuous-control tasks validate the theory and demonstrate effectiveness.",
+  "summary_zh": "本文提出了一个基于扩散-流对偶性的流匹配强化学习统一框架，并建立了其理论基础。该框架通过引入扩散随机推理动力学，在训练时支持探索，同时允许在部署时采用确定性ODE推理。该框架将若干现有的基于流的强化学习方法作为特例纳入，并启发了新的有效方法。理论分析表明，当预训练模型训练良好时，在随机动力学下优化的策略在部署时会收敛到确定性动力学，且训练时SDE推理带来的策略改进可迁移到部署时的ODE推理。在合成和连续控制任务上的实验验证了理论并展示了所提算法的有效性。",
+  "content_en": "We develop a unified framework for flow-based reinforcement learning (RL) grounded in diffusion-flow duality and establish its theoretical foundations. The framework enables RL for deterministic flow matching inference by introducing diffusion stochastic inference dynamics that supports exploration while admitting deterministic deployment. We show that our framework subsumes several existing flow-based RL methods as special cases and inspire effective new methods. Then we provide theoretical foundations for the frameworks by establishing the correctness and performance transfer guarantee. Specifically, we prove that the policies optimized under stochastic dynamics close to deterministic dynamics at deployment when the pretrained model is well-trained. Moreover, we show that the policy improvement achieved under training-time SDE inference transfers to deployment-time ODE inference. Experiments on synthetic and continuous-control tasks validate the theory and demonstrate the proposed algorithms' effectiveness.",
+  "content_zh": "我们基于扩散-流对偶性，为基于流的强化学习（RL）开发了一个统一框架，并建立了其理论基础。该框架通过引入扩散随机推理动力学，使确定性流匹配推理能够用于强化学习，这种动力学既支持探索，又允许确定性部署。我们证明，我们的框架将若干现有的基于流的强化学习方法作为特例纳入其中，并启发了有效的新方法。随后，我们通过建立正确性和性能迁移保证，为该框架提供了理论基础。具体而言，我们证明，当预训练模型训练良好时，在接近部署时确定性动力学的随机动力学下优化的策略会收敛。此外，我们表明，在训练时 SDE 推理下获得的策略改进会迁移到部署时 ODE 推理。在合成任务和连续控制任务上的实验验证了该理论，并证明了所提出算法的有效性。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

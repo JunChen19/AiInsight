@@ -1,0 +1,26 @@
+{
+  "id": "20261201-sampler-replay-train-the-sampler-not-the-1d2e2a",
+  "url": "https://arxiv.org/abs/2611.41862v1",
+  "title_en": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+  "title_zh": "Sampler Replay：在可验证奖励强化学习中训练采样器而非训练器",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2611.41862v1",
+  "published": "2026-11-30T18:45:22Z",
+  "fetched_at": "2026-12-01T09:46:19Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rlvr",
+    "train-inference-mismatch",
+    "sampler-replay",
+    "quantization",
+    "reinforcement-learning"
+  ],
+  "image": null,
+  "summary_en": "The paper addresses train-inference mismatch (TIM) in reinforcement learning with verifiable rewards (RLVR), which degrades performance. It reframes the problem from training the trainer to training the sampler, since test-time performance depends on the sampler. The proposed algorithm, Sampler Replay, replays the sampler's hidden states, logits, and routing decisions during the trainer's forward pass to better approximate the sampler's gradient. Experiments show that Sampler Replay stabilizes training under severe TIM induced by quantization (weights, activations, KV cache), weight perturbation, and staleness, outperforming strong baselines. Theoretically, it generalizes existing techniques like Score Centering, which is proven to be a special case where only logits are replayed.",
+  "summary_zh": "本文针对可验证奖励强化学习（RLVR）中的训练-推理不匹配（TIM）问题，提出应从训练训练器转向训练采样器，因为测试时性能取决于采样器。为此，作者提出 Sampler Replay 算法，在训练器前向传播中重放采样器的隐藏状态、logits 和路由决策，以更好地近似采样器梯度。实验表明，在量化（权重、激活、KV 缓存）、权重扰动和 staleness 导致的严重 TIM 下，Sampler Replay 能稳定训练并优于强基线。理论上，它推广了现有技术，并数学证明 Score Centering 是仅重放 logits 的特例。",
+  "content_en": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to \\emph{train the sampler}, since it is the sampler's performance at test time that we ultimately care about. Therefore, we view the trainer merely as a mechanism to get an approximation of the sampler's true gradient. We propose \\emph{Sampler Replay}, an algorithm that replays the sampler's hidden states, logits, and routing decisions in the trainer's forward pass to better approximate the sampler's gradient. Across tasks and model scales, we show that Sampler Replay stabilizes training under severe train-inference mismatch induced by quantization (weights, activations, KV cache), weight perturbation, and staleness, outperforming strong baselines. Furthermore, we show that Sampler Replay is a generalization of techniques that have been widely used in the literature to address TIM but that, so far, have been treated independently. Notably, we mathematically prove that Score Centering is a special case of Sampler Replay, where only the logits are replayed.",
+  "content_zh": "训练-推理不匹配是一个众所周知的问题，它会降低带可验证奖励的强化学习（RLVR）的性能。目前，这个问题被表述为用来自自身不完美版本的样本训练训练器：一个为满足某些效率标准而优化的采样器。因此，当前的 RLVR 算法被设计用来处理由于采样器的离策略 rollout 而导致的训练器梯度差异。在本文中，我们重新审视了这个问题：我们认为 RLVR 应该致力于\\emph{训练采样器}，因为我们最终关心的是采样器在测试时的性能。因此，我们仅将训练器视为一种获取采样器真实梯度近似值的机制。我们提出了\\emph{采样器重放}（Sampler Replay），一种在训练器的前向传播中重放采样器的隐藏状态、logits 和路由决策的算法，以更好地近似采样器的梯度。跨任务和模型规模，我们表明采样器重放在由量化（权重、激活、KV 缓存）、权重扰动和陈旧性引起的严重训练-推理不匹配下稳定了训练，优于强基线。此外，我们表明采样器重放是文献中广泛用于解决 TIM 但迄今为止被独立对待的技术的推广。值得注意的是，我们从数学上证明了 Score Centering 是采样器重放的一个特例，其中仅重放 logits。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
