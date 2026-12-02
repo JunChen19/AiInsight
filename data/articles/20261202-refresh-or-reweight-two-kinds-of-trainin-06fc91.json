@@ -1,0 +1,26 @@
+{
+  "id": "20261202-refresh-or-reweight-two-kinds-of-trainin-06fc91",
+  "url": "https://arxiv.org/abs/2612.02058v1",
+  "title_en": "Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning",
+  "title_zh": "刷新还是重加权？LLM强化学习中两类训练-推理不匹配",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.02058v1",
+  "published": "2026-12-01T15:37:03Z",
+  "fetched_at": "2026-12-02T16:38:10Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "llm",
+    "training-inference-misma",
+    "importance-sampling",
+    "quantization"
+  ],
+  "image": null,
+  "summary_en": "The article analyzes training-inference mismatch in RL for LLMs, where rollouts come from an inference engine using older, lower-precision weights, making updates off-policy. It shows existing corrections (truncated importance sampling, score centering, lag trust regions) each fix one failure but expose another, and that these are uncontrolled terms of a single bias decomposition. The mismatch has two kinds: a lag removable by weight refresh, and an engine discrepancy that survives every refresh. The authors prove any estimator with bounded importance weights has a bias floor set by the leak (trainer probability mass above the weight cap), and that leak at refresh plus its growth separates the two kinds online from top-K log-probabilities. Their method GRACE centers every update, refreshes the sampler when lag leak exceeds a budget, and enables truncation when engine discrepancy grows; across nine settings (stale, quantized, asynchronous FP8/NVFP4 rollouts, Qwen3 up to 8B), it is the only correction attaining highest accuracy in every one, matching on-policy training with 7-9x fewer refreshes under a stale sampler.",
+  "summary_zh": "文章分析了大语言模型强化学习中训练与推理的不匹配问题：rollout由使用较旧权重、较低精度的推理引擎生成，因此每次更新都是离策略的。作者指出，现有修正方法（截断重要性采样、分数中心化、滞后信赖域）各自修复一种失效却暴露另一种，而这些失效其实是同一偏差分解中未受控的项。不匹配分为两类：可通过权重刷新消除的滞后（lag），以及每次刷新后仍存在的引擎差异（engine discrepancy）。作者证明，任何具有有界重要性权重的估计器都存在由泄漏（训练器在权重上限之上的概率质量）决定的偏差下限，并可从引擎已返回的top-K对数概率在线区分两类不匹配。据此提出的方法GRACE对每次更新做中心化，在滞后泄漏超出预算时刷新采样器，在引擎差异增大时启用截断。在覆盖陈旧、量化、异步FP8与NVFP4 rollout及最高8B参数Qwen3模型的九种设置中，GRACE是唯一在每种设置下都取得最高准确率的修正方法；在陈旧采样器下，它以少7-9倍的刷新次数达到与同策略训练相当的效果。",
+  "content_en": "Reinforcement learning for large language models draws its rollouts from an inference engine that runs older weights at lower precision than the trainer, so every update is off-policy. Existing corrections each repair one failure and expose another: truncated importance sampling slows learning under quantized rollouts, score centering over-sharpens the policy late in training, and trust regions on the lag need a second forward pass. We show that these failures are the uncontrolled terms of a single bias decomposition, and that the mismatch behind them has two kinds that call for different tools: a lag, which a weight refresh removes, and an engine discrepancy, which survives every refresh. We prove that every estimator with bounded importance weights has a bias floor set by the leak, the trainer's probability mass above the weight cap, and that the leak at a refresh and its growth afterwards separate the two kinds online, from the top-K log-probabilities the engine already returns. The resulting method, GRACE, centers every update, refreshes the sampler when the lag part of the leak exceeds a budget, and switches on truncation when the engine discrepancy grows. Across nine settings that span stale, quantized and asynchronous FP8 and NVFP4 rollouts with Qwen3 models up to 8B parameters, GRACE is the only correction that attains the highest accuracy in every one. It matches on-policy training with 7-9 times fewer refreshes under a stale sampler, improves on centered truncated i",
+  "content_zh": "面向大语言模型的强化学习从推理引擎中获取 rollout，而该引擎以低于训练器的精度运行较旧的权重，因此每次更新都是离策略的。现有的修正方法各自修复一种失效，却又暴露另一种失效：截断重要性采样在量化 rollout 下会减慢学习，分数中心化会在训练后期使策略过度锐化，而对滞后施加信任域则需要第二次前向传播。我们表明，这些失效是同一个偏差分解中未受控制的项，并且它们背后的失配有两种类型，需要不同的工具：滞后，可通过权重刷新消除；以及引擎差异，它在每次刷新后依然存在。我们证明，任何具有有界重要性权重的估计器都有一个由泄漏设定的偏差下限，即训练器在权重上限之上的概率质量；并且刷新时的泄漏及其随后的增长，可以从引擎已经返回的 top-K 对数概率中在线区分这两种类型。由此得到的方法 GRACE 对每次更新进行中心化，当泄漏中的滞后部分超过预算时刷新采样器，并在引擎差异增大时启用截断。在涵盖陈旧、量化和异步 FP8 与 NVFP4 rollout 以及最高 8B 参数的 Qwen3 模型的九种设置中，GRACE 是唯一在每一种设置中都达到最高准确率的修正方法。在陈旧采样器下，它以少 7-9 倍的刷新次数匹配在策略训练，并改进了中心化截断 i",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

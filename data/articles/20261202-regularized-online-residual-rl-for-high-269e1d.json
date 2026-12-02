@@ -1,0 +1,26 @@
+{
+  "id": "20261202-regularized-online-residual-rl-for-high-269e1d",
+  "url": "https://arxiv.org/abs/2612.01035v1",
+  "title_en": "Regularized Online Residual RL for High-Dimensional Action Chunks",
+  "title_zh": "面向高维动作块的正则化在线残差强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.01035v1",
+  "published": "2026-12-01T05:49:55Z",
+  "fetched_at": "2026-12-02T16:38:55Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "vision-language-action",
+    "residual-learning",
+    "high-dimensional-action",
+    "asynchronous-training"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Regularized Residual Learning for Action Chunks (RRL-AC), a method that combines regularized residual learning with asynchronous infrastructure to improve pretrained vision-language-action (VLA) policies. It uses in-sample bootstrapping and conservative critic regularization to mitigate unreliable value propagation and overestimation, while prior-supported ensemble pessimism and adaptive anchoring regulate policy updates. Asynchronous execution boosts experience throughput by 3.1x, and offloading VLA computation with caching compact outputs increases update throughput by 87x. Under matched three-hour budgets, RRL-AC outperforms the base policy on six DexJoCo tasks with 264- and 528-dimensional action chunks, while baselines show limited gains or degradation. Real-world validation with 580D action chunks raises bimanual kettle assembly success from 33.3% to 80.0%.",
+  "summary_zh": "本文提出了面向动作块的正则化残差学习（RRL-AC），将正则化残差学习与异步基础设施相结合，以改进预训练的视觉-语言-动作（VLA）策略。该方法采用样本内自举和保守评论家正则化来缓解不可靠的价值传播和过高估计，同时通过先验支持的集成悲观主义和自适应锚定来规范策略更新。异步执行将经验吞吐量提升3.1倍，而卸载VLA计算并缓存紧凑输出则将更新吞吐量提升87倍。在匹配的三小时预算下，RRL-AC在六个DexJoCo任务上使用264维和528维动作块优于基础策略，而基线方法则表现出有限增益或显著退化。使用580维动作块的真实世界验证将双手水壶组装成功率从33.3%提升至80.0%。",
+  "content_en": "Reinforcement learning improves pretrained vision-language-action (VLA) policies beyond behavioral cloning, with residual learning facilitating efficient adaptation of frozen policies. However, sparse coverage of high-dimensional action-chunk spaces makes policy optimization vulnerable to exploiting overestimated Q-values, while costly VLA computation and experience collection also constrain improvement within wall-clock budgets. We introduce Regularized Residual Learning for Action Chunks (RRL-AC), combining regularized residual learning with asynchronous infrastructure. In-sample bootstrapping and conservative critic regularization mitigate unreliable value propagation and overestimation, while prior-supported ensemble pessimism and adaptive anchoring regulate policy updates. Asynchronous execution boosts experience throughput by 3.1x, while offloading VLA computation and caching compact outputs increase update throughput by 87x. Under matched three-hour budgets, we outperform the base policy across six DexJoCo tasks with 264- and 528-dimensional (D) action chunks, whereas baselines show limited gains or substantial degradation. We analyze the effects of regularization, chunk dimensionality, and experience supply, and validate real-world applicability with 580D action chunks, raising bimanual kettle assembly success from 33.3% to 80.0%.",
+  "content_zh": "强化学习能够提升预训练视觉-语言-动作（VLA）策略，使其超越行为克隆，而残差学习有助于对冻结策略进行高效适配。然而，高维动作块空间的稀疏覆盖使策略优化容易利用被高估的 Q 值，同时昂贵的 VLA 计算和经验收集也在实际时间预算内制约了改进。我们提出面向动作块的正则化残差学习（RRL-AC），将正则化残差学习与异步基础设施相结合。样本内自举和保守评论家正则化缓解了不可靠的价值传播与高估问题，而先验支持的集成悲观主义和自适应锚定则规范了策略更新。异步执行将经验吞吐量提升 3.1 倍，而卸载 VLA 计算并缓存紧凑输出将更新吞吐量提升 87 倍。在匹配的三小时预算下，我们在六个 DexJoCo 任务上以 264 维和 528 维（D）动作块优于基础策略，而基线方法则表现出有限增益或显著退化。我们分析了正则化、动作块维度和经验供给的影响，并以 580D 动作块验证了真实世界适用性，将双臂水壶装配成功率从 33.3% 提升至 80.0%。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

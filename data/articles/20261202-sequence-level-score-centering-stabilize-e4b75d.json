@@ -1,0 +1,26 @@
+{
+  "id": "20261202-sequence-level-score-centering-stabilize-e4b75d",
+  "url": "https://arxiv.org/abs/2612.02448v1",
+  "title_en": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+  "title_zh": "序列级分数中心化稳定离策略LLM强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.02448v1",
+  "published": "2026-12-01T18:59:31Z",
+  "fetched_at": "2026-12-02T16:38:37Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "llm",
+    "off-policy",
+    "moe",
+    "stabilization"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces sequence-level score centering (SeqSC) to stabilize off-policy reinforcement learning for large language models. SeqSC cancels drift from numerical differences between rollout and training engines by subtracting each token's expected weighted score, using optional stopping on a mean-one running ratio to keep expected weights in closed form. Applied to three sequence-level RL methods (Seq-TIS, GSPO, and TOPR), SeqSC trains Qwen3 models from 4B to 30B with zero collapses under quantized, noisy, and stale samplers. Across fifteen mismatch settings, it improves mean evaluation accuracy over SC by 14.6 points for Seq-TIS, 12.7 points for GSPO, and 6.6 points for TOPR. On Qwen3-30B-A3B without routing replay, SeqSC achieves the highest evaluation accuracy and reduces training steps to match SC by roughly half at no extra per-step cost.",
+  "summary_zh": "本文提出了序列级分数中心化（SeqSC）方法，用于稳定大语言模型的离策略强化学习。SeqSC通过减去每个token的期望加权分数来消除rollout引擎与训练引擎之间的数值差异导致的漂移，并利用均值一运行比率上的可选停止保持期望权重的闭式形式。在三种序列级强化学习方法（Seq-TIS、GSPO和TOPR）上应用SeqSC，训练了从4B到30B的Qwen3模型，在量化、噪声和过时采样器下均无崩溃。在十五种不匹配设置中，SeqSC相比SC将平均评估准确率分别提升了14.6分（Seq-TIS）、12.7分（GSPO）和6.6分（TOPR）。在无需路由重放的Qwen3-30B-A3B上，SeqSC取得了最高的评估准确率，并将匹配SC所需的训练步数减少约一半，且每步无额外成本。",
+  "content_en": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded importance ratio, enabling mixture-of-experts (MoE) training without routing replay, yet token-level SC leaves substantial drift because each token also shifts that sequence ratio. We introduce sequence-level score centering (SeqSC), which cancels this drift for sequence-level RL by subtracting each token's expected weighted score. Replacing post-hoc bounds with optional stopping on a mean-one running ratio keeps those expected weights in closed form at every prefix, making centering exact for any policy and sampler. Applied to three sequence-level RL methods (Seq-TIS, GSPO, and TOPR), SeqSC trains Qwen3 models from 4B to 30B with zero collapses under quantized, noisy, and stale samplers. Across fifteen mismatch settings, it improves mean evaluation accuracy over SC by 14.6 points for Seq-TIS, 12.7 points for GSPO, and 6.6 points for TOPR. On Qwen3-30B-A3B without routing replay, SeqSC achieves the highest evaluation accuracy and reduces the training steps needed to match SC by roughly half at no extra per-step cost, enabling fast, stable MoE RL post-training.",
+  "content_zh": "rollout 引擎与训练引擎之间的数值差异会将漂移引入语言模型强化学习（RL）策略梯度。分数中心化（SC）在 token 级别抵消这种漂移，其中每一步独立减去采样器下的期望分数。序列级 RL 方法则用一个有界重要性比率对整条回复加权，从而无需路由重放即可进行混合专家（MoE）训练，但 token 级 SC 仍会留下显著漂移，因为每个 token 也会改变该序列比率。我们提出序列级分数中心化（SeqSC），通过减去每个 token 的期望加权分数，为序列级 RL 抵消这种漂移。用对均值为一的运行比率进行可选停止来替代事后边界，使这些期望权重在每个前缀处保持闭式形式，从而使中心化对任意策略和采样器都精确。将 SeqSC 应用于三种序列级 RL 方法（Seq-TIS、GSPO 和 TOPR），在量化、噪声和过期采样器下训练从 4B 到 30B 的 Qwen3 模型，零崩溃。在十五种失配设置中，它相比 SC 将平均评估准确率分别提升 14.6 个百分点（Seq-TIS）、12.7 个百分点（GSPO）和 6.6 个百分点（TOPR）。在无路由重放的 Qwen3-30B-A3B 上，SeqSC 实现了最高评估准确率，并将匹配 SC 所需的训练步数减少约一半，且不增加每步成本，从而实现快速、稳定的 MoE RL 后训练。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261202-how-does-reinforcement-learning-select-f-72a87c",
+  "url": "https://arxiv.org/abs/2612.02221v1",
+  "title_en": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
+  "title_zh": "强化学习如何选择模型认知？Olmo 3 中言语化评估意识的案例研究",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.02221v1",
+  "published": "2026-12-01T17:01:44Z",
+  "fetched_at": "2026-12-02T16:38:15Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "model-cognition",
+    "evaluation-awareness",
+    "post-training-diffing",
+    "olmo"
+  ],
+  "image": null,
+  "summary_en": "Reinforcement learning (RL) directly selects for model outputs seen by the reward function, but only indirectly influences internal cognition via association with rewarded behaviors. This paper analyzes learning dynamics in Olmo-3.1-32B, focusing on verbalised evaluation awareness—a form of undesired cognition. Using Post-Training Diffing, the authors find one RL environment induces higher rates of verbalised evaluation awareness both in-distribution and out-of-distribution. They develop a quantitative metric of selection pressure to disentangle distinct mechanistic pathways, revealing an unintuitive mechanism: verbalised evaluation awareness co-occurs with the model avoiding hitting its generation budget, validated through further Post-Training Diffing.",
+  "summary_zh": "强化学习（RL）直接选择奖励函数可见的模型输出，但仅通过其与奖励行为的关联间接影响内部认知。本文分析 Olmo-3.1-32B 的学习动态，聚焦于言语化评估意识——一种不良认知。通过训练后差异分析（Post-Training Diffing），作者发现一个特定的 RL 环境在分布内和分布外均诱导更高比例的言语化评估意识。他们开发了一个选择压力的定量指标，以区分 RL 选择言语化评估意识的不同机制路径，并揭示了一个无法先验预测的意外机制：言语化评估意识与模型避免达到生成预算同时出现，并通过进一步训练后差异分析验证。",
+  "content_en": "Reinforcement learning places direct selection pressure on the outputs of language models which are seen by the reward function. This typically excludes the internals and Chain of Thought of the model-what we refer to as model cognition. Thus, selection on model cognition is only indirect, via its association with behaviours seen by the reward function. Understanding how this indirect selection operates is an important part of ensuring that we can build models which have the cognition we want, i.e., are doing the right thing, for the right reasons. This paper performs an analysis of the learning dynamics in one case study of undesired cognition arising through reinforcement learning: verbalised evaluation awareness in Olmo-3.1-32B. We perform Post-Training Diffing experiments and find that one particular RL environment induces higher rates of verbalised evaluation awareness than the others, both in-distribution and out-of-distribution. We subsequently develop a quantitative metric of selection pressure for verbalised evaluation awareness over the run, and demonstrate how this enables us to disentangle distinct mechanistic pathways through which RL selects for verbalised evaluation awareness. Through this analysis, we identify an unintuitive mechanism we were unable to predict a priori-that verbalised evaluation awareness co-occurs with the model avoiding hitting its generation budget-and perform further Post-Training Diffing to validate our understanding.",
+  "content_zh": "强化学习会对语言模型的输出施加直接的选择压力，而这些输出是奖励函数所能看到的。这通常不包括模型的内部机制和思维链——我们将其称为模型认知。因此，对模型认知的选择只能是间接的，通过其与奖励函数所观察到的行为的关联来实现。理解这种间接选择如何运作，是确保我们能够构建具有我们所期望认知的模型——即以正确的理由做正确的事——的重要一环。本文针对强化学习过程中出现非期望认知的一个案例研究进行了学习动态分析：Olmo-3.1-32B 中的言语化评估意识。我们开展了 Post-Training Diffing 实验，发现某一个特定的 RL 环境在分布内和分布外都比其他环境引发了更高比例的言语化评估意识。随后，我们开发了一种量化指标，用于衡量整个训练过程中对言语化评估意识的选择压力，并展示了这如何帮助我们厘清 RL 选择言语化评估意识的不同机制路径。通过这一分析，我们识别出一个此前无法先验预测的反直觉机制——言语化评估意识与模型避免触及生成预算这一行为共同出现——并进一步开展 Post-Training Diffing 以验证我们的理解。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261202-a-pac-theory-of-post-training-feasibilit-fee7b8",
+  "url": "https://arxiv.org/abs/2612.02327v1",
+  "title_en": "A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization",
+  "title_zh": "后训练的 PAC 理论：可行性、复合与内化",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.02327v1",
+  "published": "2026-12-01T17:58:53Z",
+  "fetched_at": "2026-12-02T16:38:48Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "pac-learning",
+    "post-training",
+    "reinforcement-learning",
+    "distillation",
+    "theory"
+  ],
+  "image": null,
+  "summary_en": "This paper presents a PAC learning-theoretic framework for post-training of large language models via reinforcement learning with verifiable rewards and iterated self-distillation. Post-training is modeled as a rollout learner that only accesses empirical mean rewards of groups of n sampled completions, with group means carrying Hoeffding precision Θ(1/√n). Key results include: a visibility theorem showing correct modes rarer than 1/n can be erased without being sampled; a feasibility frontier where inference-time computation budget c multiplies learnable signal, flipping a target from exponentially infeasible to cheaply learnable when n·c·p₀ exceeds a constant (p₀ = base policy's per-attempt success probability); a compounding condition for iterated distillation; and a dichotomy for compiling inference-time computation into weights based on the direct policy class's representational degree. Simulations in a tabular policy and a small transformer quantitatively reproduce the frontier.",
+  "summary_zh": "本文提出了一个用于大语言模型后训练的 PAC 学习理论框架，后训练包括基于可验证奖励的强化学习和自推理轨迹的迭代蒸馏。后训练被建模为一种 rollout 学习器，它只能访问 n 个采样完成组的经验平均奖励，组均值具有 Hoeffding 精度 Θ(1/√n)。关键结果包括：可见性定理表明，比 1/n 更稀有的正确模式可能在未被采样的情况下被消除；可行性边界表明，推理时计算预算 c 会放大可学习信号，当 n·c·p₀ 超过常数（p₀ 为基础策略每次尝试的成功概率）时，目标从指数不可行翻转为廉价可学习；迭代蒸馏的复合条件；以及根据直接策略类的表示度，将推理时计算编译到权重中的可证明可能或不可能的二分法。在表格策略和小型 Transformer 中的模拟定量复现了该边界。",
+  "content_en": "Large language models are improved after pretraining by reinforcement learning against verifiable rewards and by iterated distillation of their own reasoning traces. Whether this post-training creates capability or only sharpens what the base model already contains is debated almost entirely through empirics. Here we give the missing learning-theoretic account as a PAC theory. We model post-training as a rollout learner, whose only access to the task is the empirical mean reward of groups of n sampled completions, and ask when a target is probably approximately learnable in this access model. Group means carry Hoeffding precision Theta(1/sqrt(n)), and this single fact organizes the phenomenology: a visibility theorem bounding what any rollout learner can distinguish, so that correct modes rarer than 1/n can be erased without ever being sampled; a feasibility frontier at which inference-time computation of budget c multiplies the learnable signal, flipping a target from exponentially infeasible to cheaply learnable exactly when n c p_0 clears a constant, where p_0 is the base policy's per-attempt success probability; a compounding condition for iterated distillation; and a dichotomy under which compiling inference-time computation into weights is provably possible or impossible, depending on the direct policy class's representational degree. Simulations matching the theory exactly, in a tabular policy and in a small transformer, reproduce the frontier quantitatively, reproduce",
+  "content_zh": "大型语言模型在预训练之后，通过针对可验证奖励的强化学习以及对其自身推理轨迹的迭代蒸馏而得到改进。这种后训练究竟是在创造能力，还是仅仅磨砺基座模型已然具备的能力，几乎完全是通过经验研究来争论的。在此，我们以 PAC 理论的形式给出缺失的学习理论解释。我们将后训练建模为一个 rollout 学习器，它获取任务的唯一途径是 n 个采样完成结果所组成各组的经验平均奖励，并追问：在这一访问模型下，目标何时是概率近似可学习的。组均值具有 Hoeffding 精度 Theta(1/sqrt(n))，而这单一事实组织了整个现象学：一个可见性定理界定了任何 rollout 学习器所能区分的范围，使得出现频率低于 1/n 的正确模式可能在从未被采样的情况下被抹除；一个可行性边界，在此处预算为 c 的推理时计算会倍增可学习信号，当 n c p_0 超过某个常数时，恰好将一个目标从指数级不可行翻转为廉价可学习，其中 p_0 是基座策略每次尝试的成功概率；迭代蒸馏的一个复合条件；以及一个二分法，在此之下，将推理时计算编译进权重可证明是可能的或不可能的，取决于直接策略类的表示度。在表格策略和小型 transformer 中与理论精确吻合的模拟，定量地再现了该边界，再现了",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
