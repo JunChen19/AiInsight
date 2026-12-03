@@ -1,5 +1,137 @@
 [
   {
+    "id": "20261203-introducing-medgemma-2-our-most-capable-1eeac8",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "title_en": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "title_zh": "MedGemma 2 发布：面向健康 AI 开发者的最强开放模型",
+    "source_name": "Google Research",
+    "published": "2026-12-03T17:11:00Z",
+    "fetched_at": "2026-12-03T20:56:52Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "health-ai",
+      "tool-calling",
+      "grounding",
+      "benchmark"
+    ],
+    "image": "images/20261203-introducing-medgemma-2-our-most-capable-1eeac8.jpg",
+    "summary_en": "Google Research released MedGemma 2, an open health AI model built on Gemma 4, adding native medical tool calling and grounding capabilities. It comes in two sizes: 26B MoE (4B active per token, 16-bit) for servers and E4B (16-bit or 4/8-bit mixed precision) for edge devices. On MedAgentBench, it improves relative accuracy over Gemma 4 by 6% (26B MoE) and 9% (E4B); on AgentEHR, F1 improves by 31% relative for 26B MoE and over 2.5x for E4B; on MedCalc-Bench-Verified, accuracy improves by 10% and 56% respectively; and on an internal grounded clinical QA benchmark, grounding accuracy improves by 5% and 11%. The model supports deployment across Hugging Face, vLLM, Ollama, Unsloth, llama.cpp, MLX, and Google Cloud Model Garden.",
+    "summary_zh": "Google Research 发布 MedGemma 2，这是一个基于 Gemma 4 构建的开放健康 AI 模型，新增原生医疗工具调用和 grounding 能力。它提供两种规模：26B MoE（每 token 激活 4B 参数，16 位精度）面向服务器，E4B（16 位或 4/8 位混合精度）面向边缘设备。在 MedAgentBench 上，相对 Gemma 4 准确率分别提升 6%（26B MoE）和 9%（E4B）；在 AgentEHR 上，F1 分别相对提升 31% 和超过 2.5 倍；在 MedCalc-Bench-Verified 上，准确率分别提升 10% 和 56%；在内部 grounded 临床问答基准上，grounding 准确率分别提升 5% 和 11%。模型支持 Hugging Face、vLLM、Ollama、Unsloth、llama.cpp、MLX 及 Google Cloud Model Garden 等多种部署方式。",
+    "norm_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
+  },
+  {
+    "id": "20261203-nvidia-releases-codonfm-5b-an-open-codon-d4c024",
+    "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+    "title_en": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+    "title_zh": "NVIDIA 发布 CodonFM 5B：开放密码子级 RNA 基础模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-03T16:11:33Z",
+    "fetched_at": "2026-12-03T20:56:23Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "rna-foundation-model",
+      "codon",
+      "model-release",
+      "benchmark",
+      "nvidia"
+    ],
+    "image": null,
+    "summary_en": "NVIDIA released CodonFM 5B and CodonFM 5B-CDWT, two open RNA foundation models with 4.85B parameters each that tokenize coding sequences by codon rather than amino acid, enabling scoring of synonymous variants. Trained on over 130 million coding sequences from 22,000+ species with a masked-codon objective, the models achieve roughly 0.67 AUROC on ClinVar synonymous variants (vs. ~0.61 for the strongest published baseline) and show strong performance on translation efficiency (~0.72 Spearman) and protein expression (~0.73 Spearman) using frozen embeddings without fine-tuning. The models require a 40 GB GPU and support a context window of 2,046 codons, with weights on Hugging Face under a commercial-friendly license.",
+    "summary_zh": "NVIDIA 发布了 CodonFM 5B 和 CodonFM 5B-CDWT 两个开放 RNA 基础模型，每个模型拥有 48.5 亿参数，按密码子（而非氨基酸）对编码序列进行 token 化，从而能够评估同义变异。模型在超过 22000 个物种的 1.3 亿多条编码序列上以掩码密码子目标训练，在 ClinVar 同义变异上达到约 0.67 AUROC（最强已发表基线约 0.61），并在翻译效率（约 0.72 Spearman）和蛋白质表达（约 0.73 Spearman）上使用冻结嵌入无需微调即表现优异。模型需要 40 GB GPU，支持 2046 个密码子的上下文窗口，权重已在 Hugging Face 上以商业友好许可证发布。",
+    "norm_url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model"
+  },
+  {
+    "id": "20261203-molmo-3-bringing-3d-understanding-and-gr-d88b69",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "title_zh": "Molmo 3：为开放视觉语言模型带来3D理解与定位能力",
+    "source_name": "Hugging Face",
+    "published": "2026-12-03T15:55:32Z",
+    "fetched_at": "2026-12-03T20:54:59Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "vision-language-model",
+      "3d-understanding",
+      "model-release",
+      "spatial-reasoning",
+      "benchmark"
+    ],
+    "image": "images/20261203-molmo-3-bringing-3d-understanding-and-gr-d88b69.jpg",
+    "summary_en": "Molmo 3 is an open-weight vision-language model family (4B and 8B) that integrates 3D scene geometry understanding, 3D grounding, and spatial/embodied reasoning while retaining general image and video capabilities. It extends the attention-based pointing architecture with native segmentation via a mask token and lightweight refinement, and supports depth map inputs. Trained on 22.32M examples across 11 new datasets, it outperforms closed models like Gemini 4 Argon and GPT-6 Astra on point-to-depth (83.0 vs 62.0 on Depth-Eval) and point-to-normal prediction, and leads open-weight models on 2D/3D multi-view pointing and spatial QA. On RefDepth-Eval, Molmo 3 4B scores 79.9 F1 vs Gemini's 64.1, and as a VLA backbone it matches Qwen on LIBERO (98.2% success) and LIBERO-Plus (86.2%).",
+    "summary_zh": "Molmo 3 是一个开放权重、数据和代码的视觉语言模型系列（4B 和 8B），集成了3D场景几何理解、3D定位以及空间与具身推理能力，同时保留 Molmo 2 的通用图像和视频理解能力。它扩展了基于注意力的指向架构，通过特殊 mask token 和轻量级细化步骤实现原生分割，并支持深度图输入。模型分两阶段在2232万个独特训练样本上训练，在点深度预测（Depth-Eval 83.0 vs Gemini 4 Argon 62.0）和点法向预测上超越 Gemini 4 Argon 和 GPT-6 Astra 等闭源模型，在2D/3D多视角指向和空间问答上领先开源模型。在 RefDepth-Eval 上，Molmo 3 4B 得分为79.9 F1（Gemini 4 Argon 为64.1）；作为视觉-语言-动作策略骨干，在 LIBERO 和 LIBERO-Plus 上分别达到98.2%和86.2%的成功率，与同等规模 Qwen 模型相当。",
+    "norm_url": "https://huggingface.co/blog/allenai/molmo3"
+  },
+  {
+    "id": "20261203-ai2-releases-molmoweb-2-open-visual-web-46dd09",
+    "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+    "title_en": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+    "title_zh": "Ai2 发布 MolmoWeb 2：基于强化学习训练的开源视觉网页智能体",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-03T06:50:44Z",
+    "fetched_at": "2026-12-03T20:54:10Z",
+    "type": "blog",
+    "category": "rl",
+    "tags": [
+      "web-agent",
+      "reinforcement-learning",
+      "model-release",
+      "vision-language",
+      "benchmark"
+    ],
+    "image": "images/20261203-ai2-releases-molmoweb-2-open-visual-web-46dd09.jpg",
+    "summary_en": "Ai2 released MolmoWeb 2, a family of open visual web agents in 4B, 9B, and 27B sizes, fine-tuned from Qwen3.5 and trained on sequences up to 16,384 tokens. The agents operate solely from browser screenshots (1280x720 viewport) and output click coordinates, without needing DOM or accessibility tree. Training involved two SFT stages and asynchronous GRPO reinforcement learning on live websites using 20K tasks from Microsoft's WebGym, with a GPT-6 Luna-based reward model achieving 76% agreement with human labels. The 27B model achieves 94.2% on WebVoyager and 75.3% on Online-Mind2Web, with RL adding 10.5 points over SFT on the latter. All weights, data, and code are released under Apache 2.0.",
+    "summary_zh": "Ai2 发布了 MolmoWeb 2，包含 4B、9B 和 27B 三种规模的开源视觉网页智能体，基于 Qwen3.5 微调，训练序列长度达 16,384 tokens。智能体仅依赖浏览器截图（1280x720 视口）输出点击坐标，无需 DOM 或可访问性树。训练包括两个 SFT 阶段和在真实网站上的异步 GRPO 强化学习，使用来自 Microsoft WebGym 的 2 万个任务，基于 GPT-6 Luna 的奖励模型与人类标注一致率达 76%。27B 模型在 WebVoyager 上达到 94.2%，在 Online-Mind2Web 上达到 75.3%，RL 在后者上比 SFT 提升 10.5 个百分点。所有权重、数据和代码均以 Apache 2.0 许可证开源。",
+    "norm_url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent"
+  },
+  {
+    "id": "20261203-the-generative-ai-recommender-report-202-16ad85",
+    "url": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
+    "title_en": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
+    "title_zh": "2026生成式AI推荐系统报告：语义ID、强化学习与单模型服务",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-02T20:27:53Z",
+    "fetched_at": "2026-12-03T20:56:05Z",
+    "type": "blog",
+    "category": "rl",
+    "tags": [
+      "generative-recommender",
+      "semantic-id",
+      "reinforcement-learning",
+      "model-release",
+      "benchmark"
+    ],
+    "image": "images/20261203-the-generative-ai-recommender-report-202-16ad85.jpg",
+    "summary_en": "The 2026 Generative AI Recommender Report maps 24 systems from 12 companies, showing a shift from multi-stage cascades to single generative models. Key findings include production deployments at Kuaishou (OneRec), Tencent (GPR), Pinterest (UniPinRec), and Yandex (SONA), with SONA lifting Active Users by +4.53% in a 7-day A/B test. Semantic IDs built from LLM encoders are the default item vocabulary, and RL post-training is reported by five systems, all from Kuaishou or Tencent. The business case centers on compute efficiency: OneRec raised training MFU from 4.6% to 23.7% and inference MFU from 11.2% to 28.8%, with operating cost at 10.6% of the replaced cascade. The feature-free vs. feature-rich debate remains unresolved, as both camps report gains without head-to-head comparisons.",
+    "summary_zh": "《2026生成式AI推荐系统报告》梳理了12家公司共24个系统，显示推荐系统正从多阶段级联转向单一生成模型。关键发现包括：快手OneRec、腾讯GPR、Pinterest UniPinRec和Yandex SONA已投入生产，其中SONA在7天A/B测试中将活跃用户数提升4.53%。基于LLM编码器构建的语义ID（Semantic ID）成为默认物品词表，而强化学习（RL）后训练仅由快手和腾讯的五个系统报告。商业价值核心在于计算效率：OneRec将训练MFU从4.6%提升至23.7%，推理MFU从11.2%提升至28.8%，运营成本仅为被替代级联的10.6%。无特征与富特征模型之争尚无定论，双方均报告收益但未进行直接对比。",
+    "norm_url": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026"
+  },
+  {
+    "id": "20261203-google-says-its-new-gemini-4-voice-model-3ef4e0",
+    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "title_en": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "title_zh": "Google 发布 Gemini 4 Live 语音模型：响应速度提升三倍，可主动预警",
+    "source_name": "The Verge AI",
+    "published": "2026-12-02T19:01:43Z",
+    "fetched_at": "2026-12-03T20:56:11Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "voice-ai",
+      "model-release",
+      "gemini",
+      "realtime",
+      "accessibility"
+    ],
+    "image": "images/20261203-google-says-its-new-gemini-4-voice-model-3ef4e0.jpg",
+    "summary_en": "Google launched Gemini 4 Live, its latest voice AI model, which responds three times faster than the previous generation. The update introduces a 'proactive video' option for developers, enabling the AI to analyze live camera feeds or screens and alert users to changes without being prompted. Aira, a service for blind or low-vision users, is already testing this feature to describe surroundings and identify objects. Google also updated Gemini 4 Live Translate, reducing translation wait times from over three seconds to two seconds, and added adjustable thinking levels and over 2,000 preset voices. The release precedes Google's smart glasses launch on December 10th.",
+    "summary_zh": "Google 推出最新语音 AI 模型 Gemini 4 Live，响应速度比上一代提升三倍。该更新为开发者引入“主动视频”选项，使 AI 能分析实时摄像头画面或屏幕，并在检测到变化时主动提醒用户，无需等待指令。为盲人或低视力用户提供服务的 Aira 已在使用该功能测试描述周围环境和识别物体。Google 还更新了 Gemini 4 Live Translate 模型，将翻译等待时间从超过三秒缩短至两秒，并新增可调节的思考层级和超过 2000 种预设语音。此次发布正值 Google 于 12 月 10 日推出智能眼镜产品线之前。",
+    "norm_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+  },
+  {
     "id": "20261202-introducing-molmoweb-2-advancing-open-vi-4e9c7b",
     "url": "https://huggingface.co/blog/allenai/molmoweb2",
     "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
@@ -20,6 +152,72 @@
     "summary_en": "MolmoWeb 2 is a family of visual web agents released with open model weights, training data, and code for three sizes (4B, 27B, and an intermediate size). It builds on Qwen3.5 and uses a two-stage supervised fine-tuning followed by reinforcement learning on live websites with an asynchronous setup and a single-call model judge. The 27B model achieves 75.3% task success on Online-Mind2Web (up from 64.8% after SFT) and 46.0% perfect completion on Odysseys, and refuses 95.5% of harmful requests on WebTailBench-Refusals after adding 4K refusal examples.",
     "summary_zh": "MolmoWeb 2 是一系列视觉网页智能体，发布了三种规模（4B、27B 及中间规模）的模型权重、训练数据和代码。它基于 Qwen3.5，采用两阶段监督微调后，在真实网站上通过异步强化学习（RL）和单次调用的模型评判器进行训练。27B 模型在 Online-Mind2Web 上任务成功率达 75.3%（SFT 后为 64.8%），在 Odysseys 上完美完成率为 46.0%，并在加入 4K 拒绝示例后，在 WebTailBench-Refusals 上对有害请求的拒绝率达 95.5%。",
     "norm_url": "https://huggingface.co/blog/allenai/molmoweb2"
+  },
+  {
+    "id": "20261203-alibaba-qwen-releases-qwen-audio-3-1-liv-5c7440",
+    "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+    "title_en": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+    "title_zh": "阿里巴巴Qwen发布Qwen-Audio-3.1-Live：全双工语音模型，边对话边执行任务",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-02T13:42:13Z",
+    "fetched_at": "2026-12-03T20:54:21Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "voice-model",
+      "full-duplex",
+      "model-release",
+      "benchmark",
+      "alibaba"
+    ],
+    "image": null,
+    "summary_en": "Alibaba's Qwen team released Qwen-Audio-3.1-Live, a hosted full-duplex speech model for live calls and task work. It uses an interleaved dual-stream architecture where one stream encodes user audio and another tracks the model's own state, enabling simultaneous listening, speaking, and delegating to a backend model or agent. The model supports custom backend models and existing business agent systems, with two delegation modes: Responses mode (QwenCloud calls a named backend model) and Client mode (app runs the task in its own agent). Self-reported benchmarks show 58.0 pass@1 and 92.1 Tool F1 on FDB-V3, a smooth turn handover rate of 0.9916, and an average of 83.65 across 10 duplex sub-capability tests. Pricing is $0.00071 per second in Singapore (about $0.043 per minute), roughly 15% below OpenAI's GPT-Live-1 active rate, with a 64K max input and 5 concurrent WebSocket connections.",
+    "summary_zh": "阿里巴巴Qwen团队发布了Qwen-Audio-3.1-Live，一款用于实时通话和任务工作的托管全双工语音模型。它采用交错双流架构，一个流编码用户音频，另一个流记录模型自身状态，从而能够同时听、说并委托给后端模型或代理。该模型支持自定义后端模型和现有业务代理系统，提供两种委托模式：Responses模式（QwenCloud调用指定的后端模型）和Client模式（应用在自己的代理中运行任务）。自报基准显示，在FDB-V3上pass@1为58.0、Tool F1为92.1，平滑轮次切换率为0.9916，10项双工子能力测试平均分为83.65。新加坡定价为每秒0.00071美元（约每分钟0.043美元），比OpenAI的GPT-Live-1活跃费率低约15%，最大输入64K，支持5个并发WebSocket连接。",
+    "norm_url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model"
+  },
+  {
+    "id": "20261203-prior-labs-releases-tabpfn-4-a-tabular-f-a65b2e",
+    "url": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+    "title_en": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+    "title_zh": "Prior Labs 发布 TabPFN-4：单次前向传播可处理 1000 万行上下文的表格基础模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-02T08:38:21Z",
+    "fetched_at": "2026-12-03T20:54:34Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "tabular",
+      "foundation-model",
+      "model-release",
+      "benchmark",
+      "in-context-learning"
+    ],
+    "image": "images/20261203-prior-labs-releases-tabpfn-4-a-tabular-f-a65b2e.jpg",
+    "summary_en": "Prior Labs has released TabPFN-4, a tabular foundation model that can use up to 10 million rows as context in a single forward pass, 10x the 1M-row limit of TabPFN-3.5. It uses a novel sub-quadratic architecture, enabling 10M rows to be processed in 38 minutes on one NVIDIA RTX PRO 6000, versus an extrapolated ~65 hours for TabPFN-3.5. TabPFN-4 ranks first on 9 of 10 benchmark rows in Prior Labs' self-reported preview, including 1,560 Elo on BeyondArena 100k+ rows (vs 1,268 for RealMLP), though it trails LimiX-2 on TabArena (1,984 vs 1,994). The model is available via Prior Labs API with a free tier, and open weights are planned for 2027.",
+    "summary_zh": "Prior Labs 发布了 TabPFN-4，这是一种表格基础模型，单次前向传播即可使用多达 1000 万行作为上下文，是 TabPFN-3.5 的 100 万行上限的 10 倍。它采用新颖的次二次方架构，在单块 NVIDIA RTX PRO 6000 上处理 1000 万行仅需 38 分钟，而 TabPFN-3.5 外推约需 65 小时。在 Prior Labs 自报的预览报告中，TabPFN-4 在 10 个基准行中的 9 个排名第一，包括 BeyondArena 10 万+ 行上的 1,560 Elo（对比 RealMLP 的 1,268），但在 TabArena 上落后于 LimiX-2（1,984 对 1,994）。该模型目前通过 Prior Labs API 提供，有免费层级，计划于 2027 年开放权重。",
+    "norm_url": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows"
+  },
+  {
+    "id": "20261203-google-deepmind-releases-cellgemma-an-op-ac7db4",
+    "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+    "title_en": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+    "title_zh": "Google DeepMind 发布 CellGemma：用于细胞药物反应预测的开放模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-02T06:54:35Z",
+    "fetched_at": "2026-12-03T20:56:36Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "perturbation-prediction",
+      "gemma",
+      "drug-discovery",
+      "benchmark"
+    ],
+    "image": "images/20261203-google-deepmind-releases-cellgemma-an-op-ac7db4.jpg",
+    "summary_en": "Google DeepMind and Google Research released CellGemma, an open biological foundation model for perturbation prediction built on Gemma 4 E4B under Apache 2.0. It has 8B total parameters (4.5B effective) with a 16K token context and runs on a single workstation GPU (~18 GB VRAM in bf16). The model predicts gene expression shifts by outputting ranked residual genes, which a dataset-specific MLP decoder converts into expression and log-fold-change vectors. It beats a mean-shift baseline on all 32 held-out splits across 10 datasets, achieving up to 0.76 Pearson Δ on Tahoe (unseen perturbation and cell line) versus a 0.56 baseline, though margins are thin on L1000 cell-line transfer (0.15 vs 0.13). A virtual screen of over 1 million simulations identified drugs that sensitized GPNMB-low thyroid cancer cells to CAR T therapy.",
+    "summary_zh": "Google DeepMind 与 Google Research 发布了 CellGemma，这是一个基于 Gemma 4 E4B 构建的开放生物基础模型，采用 Apache 2.0 许可，用于扰动预测。模型总参数 8B（有效参数 4.5B），上下文长度 16K token，可在单块工作站 GPU 上运行（bf16 精度约需 18 GB 显存）。它通过输出排序后的残差基因，再由数据集特定的 MLP 解码器转换为表达量和对数倍数变化向量，从而预测基因表达变化。在 10 个数据集的 32 个留出划分上，CellGemma 均优于均值偏移基线，在 Tahoe 数据集（未见扰动和细胞系）上达到 0.76 Pearson Δ（基线 0.56），但在 L1000 细胞系迁移任务上优势微弱（0.15 对 0.13）。一项超过 100 万次模拟的虚拟筛选发现了可使 GPNMB 低表达甲状腺癌细胞对 CAR T 疗法敏感的候选药物。",
+    "norm_url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response"
   },
   {
     "id": "20261202-amazon-releases-ergo-1-1t-open-weight-mo-f390c1",
