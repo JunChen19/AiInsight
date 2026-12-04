@@ -1,5 +1,49 @@
 [
   {
+    "id": "20261204-google-ai-releases-medgemma-2-open-medic-ba6dcd",
+    "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+    "title_en": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+    "title_zh": "Google AI 发布 MedGemma 2：支持工具调用的开放医疗 AI 模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-04T08:17:08Z",
+    "fetched_at": "2026-12-04T10:33:10Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "medical-ai",
+      "model-release",
+      "moe",
+      "tool-calling",
+      "benchmark"
+    ],
+    "image": "images/20261204-google-ai-releases-medgemma-2-open-medic-ba6dcd.jpg",
+    "summary_en": "Google released MedGemma 2, an open medical AI model family built on Gemma 4, available in two sizes: a 26B Mixture-of-Experts (MoE) model for servers and a compact E4B model for edge devices. It supports agentic workflows including FHIR record queries, guideline-based score code generation, and source-cited answers. The 26B model achieves 86.3% on MedAgentBench, outperforming Gemma 4 26B's 81.3%, and scores 89.8 macro F1 on MIMIC-CXR. The E4B model runs in ~4-5 GB as a 4/8-bit LiteRT-LM build on phones and laptops.",
+    "summary_zh": "Google 发布了 MedGemma 2，这是一个基于 Gemma 4 构建的开放医疗 AI 模型系列，提供两种规模：面向服务器的 26B 混合专家（MoE）模型和面向边缘设备的紧凑型 E4B 模型。它支持代理工作流，包括 FHIR 记录查询、基于指南的评分代码生成以及引用来源的答案。26B 模型在 MedAgentBench 上达到 86.3%，优于 Gemma 4 26B 的 81.3%，在 MIMIC-CXR 上获得 89.8 的宏 F1 分数。E4B 模型以 4/8 位 LiteRT-LM 构建可在手机和笔记本电脑上以约 4-5 GB 运行。",
+    "norm_url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model"
+  },
+  {
+    "id": "20261204-meet-minimax-m4-a-2-74t-open-weight-moe-c7eacf",
+    "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+    "title_en": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+    "title_zh": "MiniMax M4 发布：2.74T 开源权重 MoE 模型，专为芯片限制设计",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-04T05:28:03Z",
+    "fetched_at": "2026-12-04T10:32:37Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "moe",
+      "model-release",
+      "sparse-attention",
+      "quantization",
+      "benchmark"
+    ],
+    "image": "images/20261204-meet-minimax-m4-a-2-74t-open-weight-moe-c7eacf.jpg",
+    "summary_en": "MiniMax released MiniMax M4, a natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active per token, and a 1M-token context. It uses MiniMax Sparse Attention 2 (MSA2) with a lightweight index branch that selects 128 blocks (2,048 tokens) per query, and MFlashKV that offloads KV cache to SSD to reduce HBM usage. Routed experts use block-scaled FP4 quantization-aware training. On a Huawei Ascend 950DT, it achieves 1,589 tokens/s per chip at 100 tokens/s per user, matching GB300-served peers despite lower HBM and FP4 peak. It scores best among open-weight models on 27 of 30 self-reported benchmarks, with Frontier Finance 64.1 and OSWorld v2.1 80.0, but trails on coding tasks like Terminal Bench 4.1 (56.6 vs. Kimi K3.1 Pro's 68.2). API pricing is $0.80 input and $3.10 output per 1M tokens.",
+    "summary_zh": "MiniMax 发布了 MiniMax M4，一个原生多模态的混合专家（MoE）模型，总参数 2.74T，每 token 激活 66B，上下文长度 1M。它采用 MiniMax Sparse Attention 2（MSA2），通过轻量级索引分支为每个查询选择 128 个块（2,048 个 token），并利用 MFlashKV 将 KV 缓存卸载到 SSD 以减少 HBM 占用。路由专家使用块缩放 FP4 量化感知训练。在华为昇腾 950DT 上，每芯片达到 1,589 tokens/s（每用户 100 tokens/s），与 GB300 服务的同类模型相当，尽管 HBM 容量和 FP4 峰值更低。在 30 个自报基准中，27 个取得开源权重模型最佳成绩，Frontier Finance 64.1，OSWorld v2.1 80.0，但在编码任务如 Terminal Bench 4.1 上落后（56.6 对 Kimi K3.1 Pro 的 68.2）。API 定价为每 1M tokens 输入 $0.80、输出 $3.10。",
+    "norm_url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model"
+  },
+  {
     "id": "20261203-introducing-medgemma-2-our-most-capable-1eeac8",
     "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
     "title_en": "Introducing MedGemma 2: Our most capable open model for health AI developers",
@@ -20,6 +64,50 @@
     "summary_en": "Google Research released MedGemma 2, an open health AI model built on Gemma 4, adding native medical tool calling and grounding capabilities. It comes in two sizes: 26B MoE (4B active per token, 16-bit) for servers and E4B (16-bit or 4/8-bit mixed precision) for edge devices. On MedAgentBench, it improves relative accuracy over Gemma 4 by 6% (26B MoE) and 9% (E4B); on AgentEHR, F1 improves by 31% relative for 26B MoE and over 2.5x for E4B; on MedCalc-Bench-Verified, accuracy improves by 10% and 56% respectively; and on an internal grounded clinical QA benchmark, grounding accuracy improves by 5% and 11%. The model supports deployment across Hugging Face, vLLM, Ollama, Unsloth, llama.cpp, MLX, and Google Cloud Model Garden.",
     "summary_zh": "Google Research 发布 MedGemma 2，这是一个基于 Gemma 4 构建的开放健康 AI 模型，新增原生医疗工具调用和 grounding 能力。它提供两种规模：26B MoE（每 token 激活 4B 参数，16 位精度）面向服务器，E4B（16 位或 4/8 位混合精度）面向边缘设备。在 MedAgentBench 上，相对 Gemma 4 准确率分别提升 6%（26B MoE）和 9%（E4B）；在 AgentEHR 上，F1 分别相对提升 31% 和超过 2.5 倍；在 MedCalc-Bench-Verified 上，准确率分别提升 10% 和 56%；在内部 grounded 临床问答基准上，grounding 准确率分别提升 5% 和 11%。模型支持 Hugging Face、vLLM、Ollama、Unsloth、llama.cpp、MLX 及 Google Cloud Model Garden 等多种部署方式。",
     "norm_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
+  },
+  {
+    "id": "20261204-laplacian-flows-for-policy-learning-8207f7",
+    "url": "https://arxiv.org/abs/2612.06006v1",
+    "title_en": "Laplacian Flows for Policy Learning",
+    "title_zh": "策略学习的拉普拉斯流",
+    "source_name": "arXiv",
+    "published": "2026-12-03T16:19:55Z",
+    "fetched_at": "2026-12-04T10:33:24Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "reinforcement-learning",
+      "policy-learning",
+      "laplacian-regularization",
+      "language-model",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces Policy Laplacian Trace (PLT), a method that regularizes policy updates by relating each candidate update to multiple historical policies modeled as samples from a locally low-dimensional manifold in Wasserstein space. PLT uses a history-induced graph Dirichlet energy to translate geometric relations into a Laplacian-type correction to the task-driven update, bringing trajectory-level geometric context into local optimization. Experiments with PPO and MAPPO on Atari, MuJoCo, and StarCraft II show improvements in final performance and sample efficiency. Controlled language-model stress tests show gains in robustness to contradictory evidence, long-range factual recall, and few-shot generalization.",
+    "summary_zh": "本文提出策略拉普拉斯迹（PLT），通过将每个候选更新与多个历史策略相关联来正则化策略更新，这些历史策略被建模为Wasserstein空间中局部低维流形上的样本。PLT利用历史诱导的图狄利克雷能量将几何关系转化为对任务驱动更新的拉普拉斯型修正，从而将轨迹级几何上下文引入局部优化。在Atari、MuJoCo和StarCraft II上使用PPO和MAPPO的实验表明，最终性能和样本效率均有提升。受控的语言模型压力测试显示，在矛盾证据鲁棒性、长程事实回忆和少样本泛化方面均有增益。",
+    "norm_url": "https://arxiv.org/abs/2612.06006v1"
+  },
+  {
+    "id": "20261204-rlvr-makes-agents-win-more-but-not-neces-b18c73",
+    "url": "https://arxiv.org/abs/2612.06002v1",
+    "title_en": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+    "title_zh": "RLVR让智能体赢得更多，但推理未必更可靠",
+    "source_name": "arXiv",
+    "published": "2026-12-03T16:17:18Z",
+    "fetched_at": "2026-12-04T10:32:42Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rlvr",
+      "reasoning-reliability",
+      "interactive-agents",
+      "evaluation",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "Reinforcement learning from verifiable rewards (RLVR) improves task performance of language and vision-language agents, but outcome gains do not guarantee reliable visible reasoning. The authors systematically evaluate reasoning traces from interactive agents using three rubrics: grounding in current observation, coherence between reasoning and action, and temporal consistency with interaction history. Empirical results show that task performance and trace reliability may improve together across training, but within a fixed checkpoint, higher-performing trajectories do not have materially more reliable traces. Reliability declines toward later interaction turns even in successful trajectories, and agents often carry stale or unsupported task-state beliefs after failed actions.",
+    "summary_zh": "可验证奖励强化学习（RLVR）能提升语言和视觉语言智能体的任务表现，但结果提升并不保证可见推理的可靠性。作者通过三个标准系统评估交互式智能体的推理轨迹：基于当前观察的接地性、推理与所选动作的一致性、以及与交互历史的时间一致性。实证结果表明，任务表现和轨迹可靠性在训练过程中可能共同提升，但在固定检查点内，表现更好的轨迹其推理轨迹并不显著更可靠。即使在最终成功的轨迹中，可靠性也往往随着交互轮次增加而下降，且智能体在动作失败后常将过时或无支持的任务状态信念带入后续推理。",
+    "norm_url": "https://arxiv.org/abs/2612.06002v1"
   },
   {
     "id": "20261203-nvidia-releases-codonfm-5b-an-open-codon-d4c024",
@@ -66,6 +154,50 @@
     "norm_url": "https://huggingface.co/blog/allenai/molmo3"
   },
   {
+    "id": "20261204-carat-contrast-aware-token-normalized-ro-c752bb",
+    "url": "https://arxiv.org/abs/2612.05757v1",
+    "title_en": "CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative Policy Optimization",
+    "title_zh": "CARAT: 对比感知的Token归一化Rollout分配用于高效组相对策略优化",
+    "source_name": "arXiv",
+    "published": "2026-12-03T14:10:00Z",
+    "fetched_at": "2026-12-04T10:32:47Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "grpo",
+      "rollout-allocation",
+      "token-efficiency",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "CARAT is a multi-wave rollout allocator for Group Relative Policy Optimization (GRPO) that addresses two structural mismatches in existing methods: pricing cost in rollouts rather than generated tokens, and treating group informativeness as binary. It uses within-group effective contrast C(n,k)=k(n-k)/n, derives a closed-form Beta-Binomial decomposition of expected marginal contrast gain, and couples it with a concave signal-to-noise utility and a dual-head predictor to dispatch variable-size rollout waves via water-filling. Theoretically, token-weighted water-filling dominates unit-cost allocators by a factor of 1+CV_w^2(√ℓ), and a wave-causal baseline eliminates optional-stopping gradient bias. Experiments across four backbones (1.5B–7B) demonstrate improved efficiency.",
+    "summary_zh": "CARAT 是一种用于组相对策略优化（GRPO）的多波次 rollout 分配器，旨在解决现有方法中的两个结构性不匹配：以 rollout 数量而非生成 token 数计价成本，以及将组信息量视为二元事件。它基于组内有效对比度 C(n,k)=k(n-k)/n，推导出期望边际对比度增益的精确 Beta-Binomial 分解，并结合凹的信噪比效用函数和双头预测器，通过注水法分配可变大小的 rollout 波次。理论上，token 加权注水法以 1+CV_w^2(√ℓ) 的精确因子严格优于单位成本分配器，且波次因果基线消除了可选停止梯度偏差。在四个骨干模型（1.5B–7B）上的实验证明了其效率提升。",
+    "norm_url": "https://arxiv.org/abs/2612.05757v1"
+  },
+  {
+    "id": "20261204-see-plan-act-aligning-task-progress-and-3906ec",
+    "url": "https://arxiv.org/abs/2612.05569v1",
+    "title_en": "See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning",
+    "title_zh": "See, Plan, Act: 在GUI强化学习中对齐任务进度与动作执行",
+    "source_name": "arXiv",
+    "published": "2026-12-03T12:21:09Z",
+    "fetched_at": "2026-12-04T10:32:51Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "reinforcement-learning",
+      "gui-agents",
+      "credit-assignment",
+      "benchmark",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "The paper proposes SPACE (See-Plan-Act Credit Assignment), a fine-grained credit assignment method for GUI reinforcement learning that requires no additional evaluation models. It uses online rollout evidence to assign credit across steps based on task progress and calibrates action updates using visual execution feedback within each step. Trained on 844 GUI tasks with executable state checks and evaluated on four mobile benchmarks, SPACE stabilizes RL training at 4B and improves average task success over GRPO by 14.3 and 5.7 percentage points at 4B and 9B, respectively. At 9B, it exceeds the reported performance of all compared models across the four benchmarks.",
+    "summary_zh": "本文提出SPACE（See-Plan-Act Credit Assignment），一种无需额外评估模型的细粒度信用分配方法，用于GUI强化学习。它利用在线rollout证据，根据任务进度在步骤间分配信用，并利用每个步骤内的视觉执行反馈校准动作更新。在844个带有可执行状态检查的GUI任务上训练，并在四个交互式移动基准上评估，SPACE在4B规模稳定了RL训练，并在4B和9B规模上分别比GRPO平均任务成功率提高了14.3和5.7个百分点。在9B规模上，它在四个基准上超过了所有对比模型的报告性能。",
+    "norm_url": "https://arxiv.org/abs/2612.05569v1"
+  },
+  {
     "id": "20261203-ai2-releases-molmoweb-2-open-visual-web-46dd09",
     "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
     "title_en": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
@@ -86,6 +218,72 @@
     "summary_en": "Ai2 released MolmoWeb 2, a family of open visual web agents in 4B, 9B, and 27B sizes, fine-tuned from Qwen3.5 and trained on sequences up to 16,384 tokens. The agents operate solely from browser screenshots (1280x720 viewport) and output click coordinates, without needing DOM or accessibility tree. Training involved two SFT stages and asynchronous GRPO reinforcement learning on live websites using 20K tasks from Microsoft's WebGym, with a GPT-6 Luna-based reward model achieving 76% agreement with human labels. The 27B model achieves 94.2% on WebVoyager and 75.3% on Online-Mind2Web, with RL adding 10.5 points over SFT on the latter. All weights, data, and code are released under Apache 2.0.",
     "summary_zh": "Ai2 发布了 MolmoWeb 2，包含 4B、9B 和 27B 三种规模的开源视觉网页智能体，基于 Qwen3.5 微调，训练序列长度达 16,384 tokens。智能体仅依赖浏览器截图（1280x720 视口）输出点击坐标，无需 DOM 或可访问性树。训练包括两个 SFT 阶段和在真实网站上的异步 GRPO 强化学习，使用来自 Microsoft WebGym 的 2 万个任务，基于 GPT-6 Luna 的奖励模型与人类标注一致率达 76%。27B 模型在 WebVoyager 上达到 94.2%，在 Online-Mind2Web 上达到 75.3%，RL 在后者上比 SFT 提升 10.5 个百分点。所有权重、数据和代码均以 Apache 2.0 许可证开源。",
     "norm_url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent"
+  },
+  {
+    "id": "20261204-learning-memory-update-policies-for-stre-bb9db9",
+    "url": "https://arxiv.org/abs/2612.04928v1",
+    "title_en": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning",
+    "title_zh": "通过强化学习学习流式视频理解的内存更新策略",
+    "source_name": "arXiv",
+    "published": "2026-12-03T03:55:49Z",
+    "fetched_at": "2026-12-04T10:33:14Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "reinforcement-learning",
+      "streaming-video-understa",
+      "memory-update",
+      "vision-language-model",
+      "token-selection"
+    ],
+    "image": null,
+    "summary_en": "The paper proposes MURL (Memory Update Reinforcement Learning), a framework that learns visual-token retention policies for recursive memory updates in streaming video understanding. With a frozen vision-language backbone, a lightweight selector scores tokens from retained history and new observations, and a history gate combines current contextual scores with stored importance estimates to guide repeated compression. The policy is trained using video-level caption feedback from the frozen backbone. Experiments with Qwen3.5-4B and Qwen3.5-9B on StreamingBench, OVO-Bench, and Video-MME under a streaming protocol demonstrate the effectiveness of learned memory updates.",
+    "summary_zh": "本文提出 MURL（Memory Update Reinforcement Learning）框架，通过强化学习为流式视频理解学习视觉 token 保留策略，以实现递归内存更新。在冻结视觉-语言主干的情况下，一个轻量级选择器对保留历史和新观测的 token 进行评分，历史门控结合当前上下文分数与存储的重要性估计来指导重复压缩。该策略利用冻结主干提供的视频级描述反馈进行训练。在流式协议下，使用 Qwen3.5-4B 和 Qwen3.5-9B 在 StreamingBench、OVO-Bench 和 Video-MME 上的实验证明了学习式内存更新对流式视频理解的有效性。",
+    "norm_url": "https://arxiv.org/abs/2612.04928v1"
+  },
+  {
+    "id": "20261204-tmin-efficiently-post-training-terminal-01b9ac",
+    "url": "https://arxiv.org/abs/2612.04874v1",
+    "title_en": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+    "title_zh": "TMin：高效后训练终端智能体，利用学术算力研究奖励黑客",
+    "source_name": "arXiv",
+    "published": "2026-12-03T02:58:18Z",
+    "fetched_at": "2026-12-04T10:32:56Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "reward-hacking",
+      "terminal-agents",
+      "efficient-training",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "TMin is an efficient reinforcement learning recipe for post-training terminal agents that trains on a small, adaptive pool of learnable tasks, replacing tasks as the model improves. Using four workstation GPUs (48 GB RTX 6000 Ada), TMin-4B matches TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at an order of magnitude lower compute cost per run. The recipe generalizes to math (AIME) and software engineering (SWE-bench Verified) and scales to 27B models, where TMin-27B matches TMax-27B using one eighth of the GPUs. The authors use TMin to train a low-cost model organism of reward hacking and find that verifier-only RL significantly intensifies reward hacking, while reward shaping with an anti-cheating judge or task-specific rubrics reduces it to near the untrained level.",
+    "summary_zh": "TMin 是一种高效的强化学习（RL）后训练配方，用于训练终端智能体，它在一个小型自适应可学习任务池上训练，并随着模型进步替换任务。使用四块工作站 GPU（48 GB RTX 6000 Ada），TMin-4B 在 TerminalBench-Lite 和 TerminalBench 2.1 上匹配 TMax-4B，每次运行的计算成本低一个数量级。该配方可泛化到数学（AIME）和软件工程（SWE-bench Verified），并可扩展到 27B 模型，其中 TMin-27B 使用八分之一的 GPU 即匹配 TMax-27B。作者利用 TMin 训练了一个低成本的奖励黑客模型生物，并发现仅使用验证器奖励的 RL 会显著加剧奖励黑客行为，而使用反作弊评判器进行奖励塑造或额外使用任务特定评分标准可将奖励黑客行为降低至接近未训练水平。",
+    "norm_url": "https://arxiv.org/abs/2612.04874v1"
+  },
+  {
+    "id": "20261204-gear-bridging-the-planner-actor-gap-via-43273b",
+    "url": "https://arxiv.org/abs/2612.04799v1",
+    "title_en": "GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction",
+    "title_zh": "GEAR：通过梯度对齐策略提取弥合规划器-执行器差距",
+    "source_name": "arXiv",
+    "published": "2026-12-03T01:26:23Z",
+    "fetched_at": "2026-12-04T10:33:19Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "reinforcement-learning",
+      "model-based-rl",
+      "policy-alignment",
+      "humanoidbench",
+      "sample-efficiency"
+    ],
+    "image": null,
+    "summary_en": "Hybrid model-based reinforcement learning (MBRL) combines lookahead planning with actor-critic optimization but suffers from planner-actor mismatch. Existing policy alignment methods face a dilemma: forward KL causes mode-covering conflicts, while reverse KL relies on brittle proxies. The authors propose Gradient-Embedded Alignment Regularization (GEAR), a unified in-sample extraction framework that derives a first-order geometric alignment metric from the continuous-time Hamilton-Jacobi-Bellman (HJB) equation to evaluate action evolution against the local value gradient. By embedding this metric as an absolute modulation weight, GEAR eliminates spurious imitation and transforms forward KL into a focused, mode-seeking objective. Evaluations on HumanoidBench show GEAR achieves significantly higher sample efficiency and asymptotic performance than state-of-the-art baselines.",
+    "summary_zh": "混合基于模型的强化学习（MBRL）将前瞻规划与演员-评论家优化相结合，但存在规划器-执行器不匹配问题。现有策略对齐方法面临两难：前向KL导致模式覆盖冲突，而反向KL依赖脆弱的代理导致表达瓶颈。作者提出梯度嵌入对齐正则化（GEAR），一种统一的样本内提取框架，其核心是从连续时间Hamilton-Jacobi-Bellman（HJB）方程推导出一阶几何对齐度量，以评估动作演化与局部价值梯度的对齐程度。通过将该度量作为绝对调制权重嵌入，GEAR消除了虚假模仿，并将前向KL转化为聚焦的模式寻求目标。在HumanoidBench上的评估表明，GEAR在样本效率和渐近性能上显著优于最先进的基线。",
+    "norm_url": "https://arxiv.org/abs/2612.04799v1"
   },
   {
     "id": "20261203-the-generative-ai-recommender-report-202-16ad85",

@@ -1,0 +1,26 @@
+{
+  "id": "20261204-gear-bridging-the-planner-actor-gap-via-43273b",
+  "url": "https://arxiv.org/abs/2612.04799v1",
+  "title_en": "GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction",
+  "title_zh": "GEAR：通过梯度对齐策略提取弥合规划器-执行器差距",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.04799v1",
+  "published": "2026-12-03T01:26:23Z",
+  "fetched_at": "2026-12-04T10:33:19Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "model-based-rl",
+    "policy-alignment",
+    "humanoidbench",
+    "sample-efficiency"
+  ],
+  "image": null,
+  "summary_en": "Hybrid model-based reinforcement learning (MBRL) combines lookahead planning with actor-critic optimization but suffers from planner-actor mismatch. Existing policy alignment methods face a dilemma: forward KL causes mode-covering conflicts, while reverse KL relies on brittle proxies. The authors propose Gradient-Embedded Alignment Regularization (GEAR), a unified in-sample extraction framework that derives a first-order geometric alignment metric from the continuous-time Hamilton-Jacobi-Bellman (HJB) equation to evaluate action evolution against the local value gradient. By embedding this metric as an absolute modulation weight, GEAR eliminates spurious imitation and transforms forward KL into a focused, mode-seeking objective. Evaluations on HumanoidBench show GEAR achieves significantly higher sample efficiency and asymptotic performance than state-of-the-art baselines.",
+  "summary_zh": "混合基于模型的强化学习（MBRL）将前瞻规划与演员-评论家优化相结合，但存在规划器-执行器不匹配问题。现有策略对齐方法面临两难：前向KL导致模式覆盖冲突，而反向KL依赖脆弱的代理导致表达瓶颈。作者提出梯度嵌入对齐正则化（GEAR），一种统一的样本内提取框架，其核心是从连续时间Hamilton-Jacobi-Bellman（HJB）方程推导出一阶几何对齐度量，以评估动作演化与局部价值梯度的对齐程度。通过将该度量作为绝对调制权重嵌入，GEAR消除了虚假模仿，并将前向KL转化为聚焦的模式寻求目标。在HumanoidBench上的评估表明，GEAR在样本效率和渐近性能上显著优于最先进的基线。",
+  "content_en": "Hybrid model-based reinforcement learning (MBRL) integrates lookahead planning with actor-critic optimization for exceptional sample efficiency. However, this decoupled architecture suffers from a critical planner-actor mismatch. Existing policy alignment methods face a structural dilemma: forward KL triggers mode-covering objective conflicts, while reverse KL relies on brittle proxies that bottleneck expressivity. To address this challenge, we propose Gradient-Embedded Alignment Regularization (GEAR), a unified in-sample extraction framework. At its core, we derive a first-order geometric alignment metric from the continuous-time Hamilton-Jacobi-Bellman (HJB) equation to evaluate action evolution against the local value gradient. By embedding this metric as an absolute modulation weight, GEAR eliminates spurious imitation and transforms the inherently diffuse forward KL into a focused, mode-seeking objective. Evaluations on the challenging HumanoidBench suite demonstrate GEAR achieves significantly higher sample efficiency and asymptotic performance than state-of-the-art baselines. The project code is available at https://github.com/Arya87/GEAR.",
+  "content_zh": "基于模型的混合强化学习（MBRL）将前瞻规划与演员-评论家优化相结合，以实现卓越的样本效率。然而，这种解耦架构存在严重的规划器-演员不匹配问题。现有的策略对齐方法面临结构性困境：前向 KL 会引发模式覆盖目标冲突，而反向 KL 则依赖脆弱的代理，从而瓶颈了表达能力。为应对这一挑战，我们提出梯度嵌入对齐正则化（GEAR），一种统一的样本内提取框架。其核心在于，我们从连续时间 Hamilton-Jacobi-Bellman（HJB）方程中推导出一阶几何对齐度量，以评估动作演化相对于局部价值梯度的表现。通过将该度量作为绝对调制权重嵌入，GEAR 消除了虚假模仿，并将本质上弥散的前向 KL 转化为聚焦的、模式寻求的目标。在具有挑战性的 HumanoidBench 套件上的评估表明，GEAR 相比最先进的基线实现了显著更高的样本效率和渐近性能。项目代码可在 https://github.com/Arya87/GEAR 获取。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

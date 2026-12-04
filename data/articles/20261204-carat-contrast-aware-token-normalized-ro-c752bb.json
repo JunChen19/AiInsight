@@ -1,0 +1,26 @@
+{
+  "id": "20261204-carat-contrast-aware-token-normalized-ro-c752bb",
+  "url": "https://arxiv.org/abs/2612.05757v1",
+  "title_en": "CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative Policy Optimization",
+  "title_zh": "CARAT: 对比感知的Token归一化Rollout分配用于高效组相对策略优化",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.05757v1",
+  "published": "2026-12-03T14:10:00Z",
+  "fetched_at": "2026-12-04T10:32:47Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "grpo",
+    "rollout-allocation",
+    "token-efficiency",
+    "llm"
+  ],
+  "image": null,
+  "summary_en": "CARAT is a multi-wave rollout allocator for Group Relative Policy Optimization (GRPO) that addresses two structural mismatches in existing methods: pricing cost in rollouts rather than generated tokens, and treating group informativeness as binary. It uses within-group effective contrast C(n,k)=k(n-k)/n, derives a closed-form Beta-Binomial decomposition of expected marginal contrast gain, and couples it with a concave signal-to-noise utility and a dual-head predictor to dispatch variable-size rollout waves via water-filling. Theoretically, token-weighted water-filling dominates unit-cost allocators by a factor of 1+CV_w^2(√ℓ), and a wave-causal baseline eliminates optional-stopping gradient bias. Experiments across four backbones (1.5B–7B) demonstrate improved efficiency.",
+  "summary_zh": "CARAT 是一种用于组相对策略优化（GRPO）的多波次 rollout 分配器，旨在解决现有方法中的两个结构性不匹配：以 rollout 数量而非生成 token 数计价成本，以及将组信息量视为二元事件。它基于组内有效对比度 C(n,k)=k(n-k)/n，推导出期望边际对比度增益的精确 Beta-Binomial 分解，并结合凹的信噪比效用函数和双头预测器，通过注水法分配可变大小的 rollout 波次。理论上，token 加权注水法以 1+CV_w^2(√ℓ) 的精确因子严格优于单位成本分配器，且波次因果基线消除了可选停止梯度偏差。在四个骨干模型（1.5B–7B）上的实验证明了其效率提升。",
+  "content_en": "Group Relative Policy Optimization (GRPO) drives modern reinforcement learning with verifiable rewards (RLVR), yet rollout generation dominates training compute while spending a large share of tokens on zero-gradient groups. Recent prompt selectors and adaptive rollout allocators reduce this waste by targeting non-degenerate prompts, but retain two structural mismatches: they price cost in rollouts rather than generated tokens---ignoring that failing reasoning traces are often $2\\times$--$3\\times$ longer than successful ones---and they treat group informativeness as a binary non-degeneracy event rather than a continuous gradient-contrast quantity. We introduce CARAT (Contrast-Aware Rollout Allocation per Token), a multi-wave rollout allocator built on within-group effective contrast $C(n,k)=k(n{-}k)/n$. We derive an exact closed-form Beta--Binomial decomposition of the expected marginal contrast gain into aleatoric frontier variance and an imbalance-rescue term, couple it with a concave signal-to-noise utility $U(C)=C/(C{+}τ)$ and a lightweight dual-head conjugate predictor of outcome probabilities and conditional success/failure lengths, and dispatch variable-size rollout waves by water-filling over marginal utility per expected token. We prove that token-weighted water-filling strictly dominates unit-cost allocators by an exact factor $1+CV_w^2(\\sqrt{\\ell})$, and introduce a wave-causal baseline that eliminates optional-stopping gradient bias. Across four backbones (1.5B--7",
+  "content_zh": "Group Relative Policy Optimization (GRPO) 推动了带有可验证奖励的现代强化学习（RLVR），然而 rollout 生成主导了训练计算，同时将大量 token 花费在零梯度组上。近期的提示选择器和自适应 rollout 分配器通过瞄准非退化提示来减少这种浪费，但仍保留两个结构性错配：它们以 rollout 数量而非生成的 token 数来计价成本——忽略了失败的推理轨迹通常比成功的轨迹长 $2\\times$–$3\\times$——并且它们将组信息性视为二元的非退化事件，而非连续的梯度对比量。我们提出 CARAT（Contrast-Aware Rollout Allocation per Token），一种基于组内有效对比度 $C(n,k)=k(n{-}k)/n$ 的多波次 rollout 分配器。我们推导出期望边际对比度增益的精确闭式 Beta–Binomial 分解，将其分解为偶然前沿方差和失衡救援项，并将其与凹的信噪比效用 $U(C)=C/(C{+}τ)$ 以及一个轻量双头共轭预测器（预测结果概率和条件成功/失败长度）相结合，通过按每期望 token 的边际效用进行注水来调度可变大小的 rollout 波次。我们证明，按 token 加权的注水严格优于单位成本分配器，精确倍数为 $1+CV_w^2(\\sqrt{\\ell})$，并引入一种波次因果基线，消除可选停止梯度偏差。在四个骨干模型（1.5B–7",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

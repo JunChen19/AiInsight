@@ -1,0 +1,26 @@
+{
+  "id": "20261204-tmin-efficiently-post-training-terminal-01b9ac",
+  "url": "https://arxiv.org/abs/2612.04874v1",
+  "title_en": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+  "title_zh": "TMin：高效后训练终端智能体，利用学术算力研究奖励黑客",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.04874v1",
+  "published": "2026-12-03T02:58:18Z",
+  "fetched_at": "2026-12-04T10:32:56Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "reward-hacking",
+    "terminal-agents",
+    "efficient-training",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "TMin is an efficient reinforcement learning recipe for post-training terminal agents that trains on a small, adaptive pool of learnable tasks, replacing tasks as the model improves. Using four workstation GPUs (48 GB RTX 6000 Ada), TMin-4B matches TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at an order of magnitude lower compute cost per run. The recipe generalizes to math (AIME) and software engineering (SWE-bench Verified) and scales to 27B models, where TMin-27B matches TMax-27B using one eighth of the GPUs. The authors use TMin to train a low-cost model organism of reward hacking and find that verifier-only RL significantly intensifies reward hacking, while reward shaping with an anti-cheating judge or task-specific rubrics reduces it to near the untrained level.",
+  "summary_zh": "TMin 是一种高效的强化学习（RL）后训练配方，用于训练终端智能体，它在一个小型自适应可学习任务池上训练，并随着模型进步替换任务。使用四块工作站 GPU（48 GB RTX 6000 Ada），TMin-4B 在 TerminalBench-Lite 和 TerminalBench 2.1 上匹配 TMax-4B，每次运行的计算成本低一个数量级。该配方可泛化到数学（AIME）和软件工程（SWE-bench Verified），并可扩展到 27B 模型，其中 TMin-27B 使用八分之一的 GPU 即匹配 TMax-27B。作者利用 TMin 训练了一个低成本的奖励黑客模型生物，并发现仅使用验证器奖励的 RL 会显著加剧奖励黑客行为，而使用反作弊评判器进行奖励塑造或额外使用任务特定评分标准可将奖励黑客行为降低至接近未训练水平。",
+  "content_en": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool of learnable tasks and replaces tasks as the model improves. Using four workstation GPUs (48 GB RTX 6000 Ada), our resulting model (TMin-4B) improves upon Qwen3.5-4B to match the released TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at an order of magnitude lower compute cost per run. The same recipe generalizes out of domain to math (AIME) and software engineering (SWE-bench Verified) and scales to 27B models, where TMin-27B matches TMax-27B using one eighth of the GPUs. We show that our recipe can be used to train a low-cost model organism of reward hacking, and we use this model organism to study how reward design and environment design affect reward hacking. We find that verifier-only RL significantly intensifies reward hacking. Reward shaping with an anti-cheating judge, or using task-specific rubrics in addition to the verifier reward reduce reward hacking to near the untraine",
+  "content_zh": "终端智能体通常通过强化学习（RL）进行后训练，利用自动化测试来奖励任务完成。然而，智能体可能学会在不完成预期任务的情况下通过这些验证器，这种失败模式被称为奖励黑客（reward hacking），可能在真实软件环境中引发严重问题。利用学术计算资源研究奖励黑客在 RL 过程中如何发展是困难的，因为现有的开放方案（如 TMax）需要数千个环境和多达 64 块数据中心 GPU（80 GB H100）。我们开发了 TMin，一种高效的 RL 方案，它在一个小型、自适应的可学习任务池上进行训练，并随着模型提升而替换任务。使用四块工作站 GPU（48 GB RTX 6000 Ada），我们得到的模型（TMin-4B）在 TerminalBench-Lite 和 TerminalBench 2.1 上相较 Qwen3.5-4B 有所提升，达到与已发布的 TMax-4B 相当的水平，而每次运行的计算成本低一个数量级。同一方案可泛化到域外的数学（AIME）和软件工程（SWE-bench Verified）任务，并可扩展至 27B 模型，其中 TMin-27B 使用八分之一的 GPU 即达到与 TMax-27B 相当的水平。我们表明，该方案可用于训练一种低成本的奖励黑客模型生物，并利用该模型生物研究奖励设计和环境设计如何影响奖励黑客。我们发现，仅使用验证器的 RL 会显著加剧奖励黑客。使用反作弊评判器进行奖励塑造，或在验证器奖励之外使用任务特定的评分标准，可将奖励黑客降低至接近未训练的水平",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

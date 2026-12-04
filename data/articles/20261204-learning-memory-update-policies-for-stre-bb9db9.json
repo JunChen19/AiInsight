@@ -1,0 +1,26 @@
+{
+  "id": "20261204-learning-memory-update-policies-for-stre-bb9db9",
+  "url": "https://arxiv.org/abs/2612.04928v1",
+  "title_en": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning",
+  "title_zh": "通过强化学习学习流式视频理解的内存更新策略",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.04928v1",
+  "published": "2026-12-03T03:55:49Z",
+  "fetched_at": "2026-12-04T10:33:14Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "streaming-video-understa",
+    "memory-update",
+    "vision-language-model",
+    "token-selection"
+  ],
+  "image": null,
+  "summary_en": "The paper proposes MURL (Memory Update Reinforcement Learning), a framework that learns visual-token retention policies for recursive memory updates in streaming video understanding. With a frozen vision-language backbone, a lightweight selector scores tokens from retained history and new observations, and a history gate combines current contextual scores with stored importance estimates to guide repeated compression. The policy is trained using video-level caption feedback from the frozen backbone. Experiments with Qwen3.5-4B and Qwen3.5-9B on StreamingBench, OVO-Bench, and Video-MME under a streaming protocol demonstrate the effectiveness of learned memory updates.",
+  "summary_zh": "本文提出 MURL（Memory Update Reinforcement Learning）框架，通过强化学习为流式视频理解学习视觉 token 保留策略，以实现递归内存更新。在冻结视觉-语言主干的情况下，一个轻量级选择器对保留历史和新观测的 token 进行评分，历史门控结合当前上下文分数与存储的重要性估计来指导重复压缩。该策略利用冻结主干提供的视频级描述反馈进行训练。在流式协议下，使用 Qwen3.5-4B 和 Qwen3.5-9B 在 StreamingBench、OVO-Bench 和 Video-MME 上的实验证明了学习式内存更新对流式视频理解的有效性。",
+  "content_en": "Streaming video understanding requires compact memory that preserves useful information as new observations arrive. Existing training-free methods often compress visual memory using heuristic criteria, while conventional KV-cache pruning has limited applicability to the linear-attention layers of hybrid backbones. We propose MURL (Memory Update Reinforcement Learning), a framework that learns visual-token retention policies for recursive memory updates through reinforcement learning. With the vision-language backbone frozen, a lightweight selector scores tokens from retained history and newly arrived observations. A history gate combines current contextual scores with stored importance estimates to guide repeated compression. We train the policy using video-level caption feedback from a frozen backbone. Experiments with Qwen3.5-4B and Qwen3.5-9B on StreamingBench, OVO-Bench and Video-MME under a streaming protocol demonstrate the effectiveness of learned memory updates for streaming video understanding.",
+  "content_zh": "流式视频理解需要紧凑的记忆，在新观测到来时保留有用信息。现有的免训练方法通常使用启发式准则压缩视觉记忆，而传统的 KV-cache 剪枝对混合骨干网络中的线性注意力层适用性有限。我们提出 MURL（Memory Update Reinforcement Learning），一个通过强化学习为递归记忆更新学习视觉 token 保留策略的框架。在视觉-语言骨干网络冻结的情况下，一个轻量级选择器对来自保留历史和新到达观测的 token 进行评分。历史门控将当前上下文分数与存储的重要性估计相结合，以指导重复压缩。我们使用来自冻结骨干网络的视频级描述反馈来训练该策略。在流式协议下，使用 Qwen3.5-4B 和 Qwen3.5-9B 在 StreamingBench、OVO-Bench 和 Video-MME 上的实验证明了学习式记忆更新对流式视频理解的有效性。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

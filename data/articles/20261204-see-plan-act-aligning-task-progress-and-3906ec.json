@@ -1,0 +1,26 @@
+{
+  "id": "20261204-see-plan-act-aligning-task-progress-and-3906ec",
+  "url": "https://arxiv.org/abs/2612.05569v1",
+  "title_en": "See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning",
+  "title_zh": "See, Plan, Act: 在GUI强化学习中对齐任务进度与动作执行",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.05569v1",
+  "published": "2026-12-03T12:21:09Z",
+  "fetched_at": "2026-12-04T10:32:51Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "gui-agents",
+    "credit-assignment",
+    "benchmark",
+    "llm"
+  ],
+  "image": null,
+  "summary_en": "The paper proposes SPACE (See-Plan-Act Credit Assignment), a fine-grained credit assignment method for GUI reinforcement learning that requires no additional evaluation models. It uses online rollout evidence to assign credit across steps based on task progress and calibrates action updates using visual execution feedback within each step. Trained on 844 GUI tasks with executable state checks and evaluated on four mobile benchmarks, SPACE stabilizes RL training at 4B and improves average task success over GRPO by 14.3 and 5.7 percentage points at 4B and 9B, respectively. At 9B, it exceeds the reported performance of all compared models across the four benchmarks.",
+  "summary_zh": "本文提出SPACE（See-Plan-Act Credit Assignment），一种无需额外评估模型的细粒度信用分配方法，用于GUI强化学习。它利用在线rollout证据，根据任务进度在步骤间分配信用，并利用每个步骤内的视觉执行反馈校准动作更新。在844个带有可执行状态检查的GUI任务上训练，并在四个交互式移动基准上评估，SPACE在4B规模稳定了RL训练，并在4B和9B规模上分别比GRPO平均任务成功率提高了14.3和5.7个百分点。在9B规模上，它在四个基准上超过了所有对比模型的报告性能。",
+  "content_en": "Reinforcement learning (RL) enables GUI agents to learn to complete multi-step tasks using binary task-completion rewards. However, in long-horizon GUI tasks, outcome-based GRPO can reinforce incorrect actions in successful rollouts and penalize useful steps in failed ones. Moreover, identical terminal rewards within a rollout group yield zero advantages. Although step-level process rewards provide finer feedback, auxiliary models add training overhead, and shared step advantages still assign identical credit to sound planning and faulty execution. We propose SPACE (See-Plan-Act Credit Assignment), a fine-grained credit assignment method that requires no additional evaluation models. It uses evidence from online rollouts (See) to assign credit across steps based on task progress (Plan) and calibrate action updates using visual execution feedback within each step (Act). Trained on 844 GUI tasks that we construct with executable state checks and evaluated across four interactive mobile benchmarks, SPACE stabilizes RL training at 4B and improves average task success over GRPO by 14.3 and 5.7 percentage points at 4B and 9B, respectively. At 9B, it exceeds the reported performance of all compared models across the four benchmarks. Code and training data are available at https://github.com/lrandirene/SPACE-GUI.",
+  "content_zh": "强化学习（RL）使 GUI 智能体能够利用二值化的任务完成奖励来学习完成多步任务。然而，在长时程 GUI 任务中，基于结果的 GRPO 可能会在成功的 rollout 中强化错误动作，并在失败的 rollout 中惩罚有用的步骤。此外，同一 rollout 组内相同的终端奖励会导致零优势。尽管步骤级过程奖励提供了更细粒度的反馈，但辅助模型会增加训练开销，而共享的步骤优势仍会对合理的规划与错误的执行赋予相同的信用。我们提出 SPACE（See-Plan-Act Credit Assignment），一种细粒度信用分配方法，无需额外的评估模型。它利用在线 rollout 中的证据（See），基于任务进度（Plan）在步骤间分配信用，并利用每个步骤内的视觉执行反馈（Act）校准动作更新。在我们构建的 844 个带有可执行状态检查的 GUI 任务上训练，并在四个交互式移动基准上评估，SPACE 在 4B 规模上稳定了 RL 训练，并在 4B 和 9B 规模上分别将平均任务成功率较 GRPO 提升了 14.3 和 5.7 个百分点。在 9B 规模上，它在四个基准上均超过了所有对比模型所报告的性能。代码和训练数据可在 https://github.com/lrandirene/SPACE-GUI 获取。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
