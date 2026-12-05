@@ -1,0 +1,26 @@
+{
+  "id": "20261205-learning-along-the-way-student-state-sup-ebfa63",
+  "url": "https://arxiv.org/abs/2612.05599v1",
+  "title_en": "Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning",
+  "title_zh": "STAGER：面向交互式千兆像素病理图像推理的学生状态监督学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.05599v1",
+  "published": "2026-12-03T12:43:19Z",
+  "fetched_at": "2026-12-05T02:49:08Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "pathology",
+    "reinforcement-learning",
+    "student-state-supervisio",
+    "gigapixel-images",
+    "vision-language"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces STAGER, a student-state-aligned training framework for interactive reasoning over gigapixel whole-slide images (WSIs). STAGER decouples spatial retrieval from agent reasoning using a frozen vision-language retriever and provides guidance from a stronger teacher at student-visited states, followed by outcome-based reinforcement learning (GRPO). Across five WSI tasks, STAGER outperforms teacher-trajectory imitation on both 9B and 4B agents, achieving up to 44.77% Macro accuracy for a 9B agent (vs. 35.25% untuned), comparable to an unadapted 35B agent (44.99%) under the same retrieval interface.",
+  "summary_zh": "本文提出了STAGER，一种面向千兆像素全切片图像（WSI）交互式推理的学生状态对齐训练框架。STAGER通过冻结的视觉-语言检索器将空间检索与智能体推理解耦，并在学生访问的状态上由更强的教师提供指导，随后进行基于结果的强化学习（GRPO）。在五个WSI任务上，STAGER在9B和4B智能体上均优于教师轨迹模仿，9B智能体达到高达44.77%的宏平均准确率（未调优时为35.25%），与相同检索接口下未适配的35B智能体（44.99%）相当。",
+  "content_en": "Interactive reasoning over gigapixel whole-slide images (WSIs) requires agents to seek visual evidence across vast regions and make decisions through multiple interactions. Training such agents is challenging, as coordinate-based navigation requires models to jointly handle spatial localization and diagnostic reasoning, with localization errors potentially affecting subsequent decisions. Meanwhile, teacher-trajectory imitation provides limited supervision for the states students encounter. We introduce STAGER (Student-state Training with Aligned Guidance for Evidence-Grounded Reasoning), a student-state-aligned training framework that decouples spatial retrieval from agent reasoning through a frozen vision-language retriever. Rather than imitating complete teacher trajectories, STAGER provides guidance from a stronger teacher at student-visited states, followed by outcome-based reinforcement learning. Across five WSI tasks, STAGER's student-state supervision outperforms teacher-trajectory imitation on both 9B and 4B agents. With subsequent GRPO refinement, STAGER achieves up to 44.77% Macro accuracy for a 9B agent (vs. 35.25% untuned), comparable to an unadapted 35B agent (44.99%) under the same retrieval interface. Behavioral and fixed-evidence analyses further suggest that these gains extend beyond evidence selection to more effective reasoning and decision-making from visual observations.",
+  "content_zh": "对千兆像素全切片图像（WSI）进行交互式推理，要求智能体在广阔区域内寻找视觉证据，并通过多次交互做出决策。训练此类智能体颇具挑战，因为基于坐标的导航要求模型同时处理空间定位与诊断推理，而定位错误可能影响后续决策。与此同时，教师轨迹模仿对学生实际遇到的状态提供的监督有限。我们提出 STAGER（Student-state Training with Aligned Guidance for Evidence-Grounded Reasoning，面向证据落地推理的学生状态对齐引导训练），这是一个学生状态对齐的训练框架，通过冻结的视觉-语言检索器将空间检索与智能体推理解耦。STAGER 不模仿完整的教师轨迹，而是在学生访问到的状态上由更强的教师提供引导，随后进行基于结果的强化学习。在五项 WSI 任务上，STAGER 的学生状态监督在 9B 和 4B 智能体上均优于教师轨迹模仿。经过后续 GRPO 精调，STAGER 使 9B 智能体达到最高 44.77% 的 Macro 准确率（未调优时为 35.25%），与相同检索接口下未经适配的 35B 智能体（44.99%）相当。行为分析与固定证据分析进一步表明，这些收益不仅限于证据选择，还体现在基于视觉观察进行更有效的推理与决策。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261205-from-visual-questions-to-execution-learn-7e46fc",
+  "url": "https://arxiv.org/abs/2612.05163v1",
+  "title_en": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+  "title_zh": "EviPilot：通过基于证据的智能体后训练学习具身智能体",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.05163v1",
+  "published": "2026-12-03T07:41:55Z",
+  "fetched_at": "2026-12-05T02:48:34Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "embodied-ai",
+    "vision-language-model",
+    "reinforcement-learning",
+    "agentic-training",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "EviPilot is a vision-language model (VLM) trained via a unified code-based harness that connects visual reasoning and environment interaction. It uses a persistent Python workspace to compose tools, compute over outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts, improving over the base VLM across 12 visual benchmarks and closed-loop embodied evaluations.",
+  "summary_zh": "EviPilot 是一个通过统一的基于代码的框架训练的视觉语言模型（VLM），该框架连接视觉推理和环境交互。它使用持久的 Python 工作区来组合工具、对输出进行计算并重用中间结果。训练结合了冷启动监督微调和由可验证答案奖励引导的智能体强化学习。训练期间视觉输入保持固定，但推理是交互式的：模型执行代码、检查反馈并修正计算。所得策略无需模拟器推演即可迁移到 VIGIL 和 EmbodiedBench，在 12 个视觉基准和闭环具身评估中优于基础 VLM。",
+  "content_en": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution.",
+  "content_zh": "具身智能体必须获取并解读视觉证据，才能在不断变化的环境中可靠行动。虽然感知与空间工具可以提供此类证据，但有效使用这些工具需要学习何时调用它们、如何组合其输出，以及如何响应执行反馈。我们提出 EviPilot，这是一种通过统一的基于代码的框架训练的 VLM，该框架将视觉推理与环境交互连接起来。一个持久的 Python 工作区使模型能够组合工具、对其输出进行计算，并复用中间结果。训练结合了冷启动监督微调与由可验证答案奖励引导的智能体强化学习。视觉输入在训练期间保持固定，但推理是交互式的：模型执行代码、检查反馈并修正其计算。所得策略可迁移至 VIGIL 和 EmbodiedBench，且在后训练期间无需模拟器 rollout。在 12 个视觉基准和闭环具身评估中，EviPilot 使用相同框架相比基础 VLM 提升了结果。轨迹分析揭示了任务相关的工具使用、反馈引导的修正，以及从更新后的观测中获取证据。在 VIGIL 训练任务上进行额外 RL 进一步提升了性能。这些结果确立了视觉问题训练作为学习具身执行所需证据使用能力的一条实用路径。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

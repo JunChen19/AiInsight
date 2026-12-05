@@ -1,5 +1,71 @@
 [
   {
+    "id": "20261205-mistral-ai-releases-crashtral-a-1-5b-cra-4d9031",
+    "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+    "title_en": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+    "title_zh": "Mistral AI 发布 Crashtral：1.5B 碰撞模拟基础模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-04T16:37:31Z",
+    "fetched_at": "2026-12-05T02:48:45Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "physics-simulation",
+      "foundation-model",
+      "transformer",
+      "crash-simulation",
+      "mistral-ai"
+    ],
+    "image": "images/20261205-mistral-ai-releases-crashtral-a-1-5b-cra-4d9031.jpg",
+    "summary_en": "Mistral AI released Crashtral (Mistral Crash Dynamics), a 1.5B-parameter physics foundation model for full-vehicle frontal crash simulation. Built on the Armadillo multi-scale transformer, it predicts node displacements, von Mises stress, and plastic strain from finite-element meshes, impact speed, and query time in one forward pass. Trained on 55,049 simulations of 10 vehicles, it achieves 15-17% lower displacement error than SMART on a single vehicle and, at 1.5B scale, outperforms 8 per-vehicle specialists at equal compute. Fine-tuning requires 6.8x to 27x fewer simulations on new vehicles, and inference takes 9 seconds per frame for a 20M-node mesh on one H200.",
+    "summary_zh": "Mistral AI 发布了 Crashtral（Mistral Crash Dynamics），一个 1.5B 参数的物理基础模型，用于全车正面碰撞模拟。它基于 Armadillo 多尺度 Transformer 架构，输入有限元网格、碰撞速度和查询时间，单次前向传播即可预测节点位移、von Mises 应力和塑性应变。模型在 10 款车的 55,049 次模拟上训练，在单车型上位移误差比 SMART 低 15-17%，且在 1.5B 规模下，同等计算量时性能超越 8 个单车专家模型。微调时，新车型所需模拟次数减少 6.8 至 27 倍；在单张 H200 上，2000 万节点网格每帧推理仅需 9 秒。",
+    "norm_url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model"
+  },
+  {
+    "id": "20261205-commitment-tuning-training-reasoning-mod-a66c9e",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "title_en": "Commitment tuning: Training reasoning models without annotated rationales",
+    "title_zh": "Commitment tuning：无需标注推理过程的推理模型训练方法",
+    "source_name": "Google Research",
+    "published": "2026-12-04T16:05:12Z",
+    "fetched_at": "2026-12-05T02:49:04Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "rl",
+      "reasoning",
+      "post-training",
+      "cold-start",
+      "noise-robustness"
+    ],
+    "image": "images/20261205-commitment-tuning-training-reasoning-mod-a66c9e.jpg",
+    "summary_en": "Researchers at Google Cloud introduce a family of post-training losses J_Q for reasoning models, where a single commitment parameter q interpolates between reinforcement learning (q=0) and maximum likelihood (q=1). The loss amplifies per-example gradients inversely with the model's current success probability, enabling escape from cold start without annotated rationales. The resulting algorithm, GARL, trains a reasoning model in a single stage from input-output pairs alone. Experiments on Qwen 3 0.6B/8B and Gemma 4 E4B show that GARL at intermediate q (e.g., 0.75) escapes cold start and is robust to 20% label noise, outperforming GRPO with prompting and reward shaping on pass@16 and majority vote@16.",
+    "summary_zh": "Google Cloud 的研究者提出了一类后训练损失 J_Q，通过单个 commitment 参数 q 在强化学习（q=0）与最大似然（q=1）之间插值。该损失根据模型当前成功概率的倒数对每个样本的梯度进行放大，使模型无需标注推理过程即可逃离冷启动。由此得到的算法 GARL 仅从输入-输出对进行单阶段训练。在 Qwen 3 0.6B/8B 和 Gemma 4 E4B 上的实验表明，GARL 在中间 q 值（如 0.75）下既能逃离冷启动，又能抵抗 20% 的标签噪声，并在 pass@16 和多数投票@16 上优于带提示和奖励塑形的 GRPO。",
+    "norm_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales"
+  },
+  {
+    "id": "20261205-alibaba-releases-qwen4-35b-a3b-open-weig-7cf10d",
+    "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+    "title_en": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+    "title_zh": "阿里巴巴发布Qwen4-35B-A3B：支持1M上下文的开放权重MoE模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-04T10:50:28Z",
+    "fetched_at": "2026-12-05T02:47:52Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "moe",
+      "multimodal",
+      "long-context",
+      "benchmark"
+    ],
+    "image": "images/20261205-alibaba-releases-qwen4-35b-a3b-open-weig-7cf10d.jpg",
+    "summary_en": "Alibaba's Qwen team released Qwen4-35B-A3B, the first open-weight model in the Qwen4 family, under Apache 2.0. It is a natively multimodal Mixture-of-Experts model with 35B main parameters (3B active per token) and a native context of 1,048,576 tokens. The architecture uses Gated DeltaNet and Qwen Sparse Attention layers, 256 experts, and a 20.5B-parameter n-gram embedding table. It beats dense Qwen3.8-27B on all 8 charted benchmarks but trails Qwen3.8-Flash-Next on 5 of 8, with best score 61.8 on DeepSWE v1.1 and worst 16.1 on FrontierCode-AA 2.0. 4-bit quantization fits in 20.5-24.7 GB, enabling local inference on a 24 GB GPU or Mac.",
+    "summary_zh": "阿里巴巴Qwen团队发布了Qwen4系列首个开放权重模型Qwen4-35B-A3B，采用Apache 2.0许可。这是一个原生多模态混合专家（MoE）模型，主参数35B，每token激活约3B，原生上下文长度达1,048,576个token。架构采用Gated DeltaNet和Qwen Sparse Attention层，包含256个专家，并有一个20.5B参数的n-gram嵌入表。在8个图表基准上全面超越稠密模型Qwen3.8-27B，但在8项中有5项落后于Qwen3.8-Flash-Next，最佳成绩为DeepSWE v1.1的61.8分，最差为FrontierCode-AA 2.0的16.1分。4-bit量化仅需20.5-24.7 GB内存，可在24 GB GPU或Mac上本地运行。",
+    "norm_url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context"
+  },
+  {
     "id": "20261204-google-ai-releases-medgemma-2-open-medic-ba6dcd",
     "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
     "title_en": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
@@ -42,6 +108,28 @@
     "summary_en": "MiniMax released MiniMax M4, a natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active per token, and a 1M-token context. It uses MiniMax Sparse Attention 2 (MSA2) with a lightweight index branch that selects 128 blocks (2,048 tokens) per query, and MFlashKV that offloads KV cache to SSD to reduce HBM usage. Routed experts use block-scaled FP4 quantization-aware training. On a Huawei Ascend 950DT, it achieves 1,589 tokens/s per chip at 100 tokens/s per user, matching GB300-served peers despite lower HBM and FP4 peak. It scores best among open-weight models on 27 of 30 self-reported benchmarks, with Frontier Finance 64.1 and OSWorld v2.1 80.0, but trails on coding tasks like Terminal Bench 4.1 (56.6 vs. Kimi K3.1 Pro's 68.2). API pricing is $0.80 input and $3.10 output per 1M tokens.",
     "summary_zh": "MiniMax 发布了 MiniMax M4，一个原生多模态的混合专家（MoE）模型，总参数 2.74T，每 token 激活 66B，上下文长度 1M。它采用 MiniMax Sparse Attention 2（MSA2），通过轻量级索引分支为每个查询选择 128 个块（2,048 个 token），并利用 MFlashKV 将 KV 缓存卸载到 SSD 以减少 HBM 占用。路由专家使用块缩放 FP4 量化感知训练。在华为昇腾 950DT 上，每芯片达到 1,589 tokens/s（每用户 100 tokens/s），与 GB300 服务的同类模型相当，尽管 HBM 容量和 FP4 峰值更低。在 30 个自报基准中，27 个取得开源权重模型最佳成绩，Frontier Finance 64.1，OSWorld v2.1 80.0，但在编码任务如 Terminal Bench 4.1 上落后（56.6 对 Kimi K3.1 Pro 的 68.2）。API 定价为每 1M tokens 输入 $0.80、输出 $3.10。",
     "norm_url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model"
+  },
+  {
+    "id": "20261205-welcome-qwen-4-cutting-edge-intelligence-b41f08",
+    "url": "https://huggingface.co/blog/qwen4",
+    "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "title_zh": "Qwen 4 发布：端侧前沿智能",
+    "source_name": "Hugging Face",
+    "published": "2026-12-04T00:00:00Z",
+    "fetched_at": "2026-12-05T02:48:22Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "multimodal",
+      "moe",
+      "llm",
+      "benchmark"
+    ],
+    "image": "images/20261205-welcome-qwen-4-cutting-edge-intelligence-b41f08.jpg",
+    "summary_en": "Alibaba's Qwen Team released Qwen4-35B-A3B, a natively multimodal Mixture-of-Experts model with ~35B total parameters, ~3.8B active parameters per token, and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total). It supports text, image, and video inputs with a 1M token context window and is licensed under Apache-2.0. The architecture uses Gated DeltaNet and Qwen Sparse Attention (QSA) in a repeating four-layer pattern, with four residual streams and a large PLE table in the second decoder layer. Day-0 support is available across transformers, llama.cpp, vLLM, SGLang, MLX, and more, with benchmarks showing performance comparable to larger models.",
+    "summary_zh": "阿里巴巴 Qwen 团队发布了 Qwen4-35B-A3B，这是一个原生多模态的混合专家（MoE）模型，总参数约 350 亿，每 token 激活参数约 38 亿，并包含约 205 亿的逐层 N-gram 嵌入（PLE）参数（总计约 560 亿）。它支持文本、图像和视频输入，具有 100 万 token 的上下文窗口，并以 Apache-2.0 许可发布。架构上采用 Gated DeltaNet 和 Qwen 稀疏注意力（QSA）的四层重复模式，包含四个残差流，并在第二解码层中集成了大型 PLE 表。该模型在 transformers、llama.cpp、vLLM、SGLang、MLX 等框架上提供首日支持，基准测试显示其性能可与更大模型相媲美。",
+    "norm_url": "https://huggingface.co/blog/qwen4"
   },
   {
     "id": "20261203-introducing-medgemma-2-our-most-capable-1eeac8",
@@ -176,6 +264,28 @@
     "norm_url": "https://arxiv.org/abs/2612.05757v1"
   },
   {
+    "id": "20261205-learning-along-the-way-student-state-sup-ebfa63",
+    "url": "https://arxiv.org/abs/2612.05599v1",
+    "title_en": "Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning",
+    "title_zh": "STAGER：面向交互式千兆像素病理图像推理的学生状态监督学习",
+    "source_name": "arXiv",
+    "published": "2026-12-03T12:43:19Z",
+    "fetched_at": "2026-12-05T02:49:08Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "pathology",
+      "reinforcement-learning",
+      "student-state-supervisio",
+      "gigapixel-images",
+      "vision-language"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces STAGER, a student-state-aligned training framework for interactive reasoning over gigapixel whole-slide images (WSIs). STAGER decouples spatial retrieval from agent reasoning using a frozen vision-language retriever and provides guidance from a stronger teacher at student-visited states, followed by outcome-based reinforcement learning (GRPO). Across five WSI tasks, STAGER outperforms teacher-trajectory imitation on both 9B and 4B agents, achieving up to 44.77% Macro accuracy for a 9B agent (vs. 35.25% untuned), comparable to an unadapted 35B agent (44.99%) under the same retrieval interface.",
+    "summary_zh": "本文提出了STAGER，一种面向千兆像素全切片图像（WSI）交互式推理的学生状态对齐训练框架。STAGER通过冻结的视觉-语言检索器将空间检索与智能体推理解耦，并在学生访问的状态上由更强的教师提供指导，随后进行基于结果的强化学习（GRPO）。在五个WSI任务上，STAGER在9B和4B智能体上均优于教师轨迹模仿，9B智能体达到高达44.77%的宏平均准确率（未调优时为35.25%），与相同检索接口下未适配的35B智能体（44.99%）相当。",
+    "norm_url": "https://arxiv.org/abs/2612.05599v1"
+  },
+  {
     "id": "20261204-see-plan-act-aligning-task-progress-and-3906ec",
     "url": "https://arxiv.org/abs/2612.05569v1",
     "title_en": "See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning",
@@ -196,6 +306,94 @@
     "summary_en": "The paper proposes SPACE (See-Plan-Act Credit Assignment), a fine-grained credit assignment method for GUI reinforcement learning that requires no additional evaluation models. It uses online rollout evidence to assign credit across steps based on task progress and calibrates action updates using visual execution feedback within each step. Trained on 844 GUI tasks with executable state checks and evaluated on four mobile benchmarks, SPACE stabilizes RL training at 4B and improves average task success over GRPO by 14.3 and 5.7 percentage points at 4B and 9B, respectively. At 9B, it exceeds the reported performance of all compared models across the four benchmarks.",
     "summary_zh": "本文提出SPACE（See-Plan-Act Credit Assignment），一种无需额外评估模型的细粒度信用分配方法，用于GUI强化学习。它利用在线rollout证据，根据任务进度在步骤间分配信用，并利用每个步骤内的视觉执行反馈校准动作更新。在844个带有可执行状态检查的GUI任务上训练，并在四个交互式移动基准上评估，SPACE在4B规模稳定了RL训练，并在4B和9B规模上分别比GRPO平均任务成功率提高了14.3和5.7个百分点。在9B规模上，它在四个基准上超过了所有对比模型的报告性能。",
     "norm_url": "https://arxiv.org/abs/2612.05569v1"
+  },
+  {
+    "id": "20261205-vai-1-3-sovereign-vietnamese-llms-throug-9c9952",
+    "url": "https://arxiv.org/abs/2612.05507v1",
+    "title_en": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+    "title_zh": "VAI-1.3：通过前沿规模后训练打造主权越南语大模型",
+    "source_name": "arXiv",
+    "published": "2026-12-03T11:28:02Z",
+    "fetched_at": "2026-12-05T02:48:26Z",
+    "type": "paper",
+    "category": "model-release",
+    "tags": [
+      "llm",
+      "vietnamese",
+      "post-training",
+      "rlvr",
+      "model-release"
+    ],
+    "image": null,
+    "summary_en": "VAI-1.3 is a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model via a rebuilt end-to-end adaptation and post-training pipeline. The pipeline comprises continual pretraining (CPT), two-stage supervised fine-tuning (SFT-8K and SFT-128K), multi-environment reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD) with GRPO-based alignment, drawing on over 80B Vietnamese token exposures. CPT adds Vietnamese knowledge while limiting catastrophic forgetting, SFT builds instruction-following, long-context, and tool-use skills, RLVR improves reasoning and task completion, and OPD transfers behaviors from stronger teachers. The multi-token prediction head is recalibrated to speed up speculative decoding. Compared with the Nemotron 3 Super instruction-tuned model, VAI-1.3 improves VMLU from 76.56 to 85.47 and Vi-Safety from 81.54 to 97.99 while retaining 93.33 on AIME and 78.00 on Tau2-Airline, and reaches 88.78 on the Vietnamese Legal Harness Benchmark.",
+    "summary_zh": "VAI-1.3 是基于预训练 Nemotron 3 Super 120B-A12B Base 模型构建的主权越南语大模型，采用重建的端到端适配与后训练流水线。该流水线包括持续预训练（CPT）、两阶段监督微调（SFT-8K 与 SFT-128K）、带可验证奖励的多环境强化学习（RLVR），以及基于 GRPO 对齐的在线策略蒸馏（OPD），训练各阶段累计使用超过 800 亿越南语 token 曝光。CPT 在注入越南语知识的同时抑制灾难性遗忘，SFT 培养指令遵循、长上下文与工具使用能力，RLVR 提升推理与任务完成度，OPD 从更强教师模型迁移行为并对齐越南语部署需求。团队还重新校准多 token 预测头以加速推测解码。相比 Nemotron 3 Super 指令微调模型，VAI-1.3 将 VMLU 从 76.56 提升至 85.47，Vi-Safety 从 81.54 提升至 97.99，同时保持 AIME 93.33 与 Tau2-Airline 78.00 的通用表现，并在越南语法律 Harness 基准上达到 88.78。",
+    "norm_url": "https://arxiv.org/abs/2612.05507v1"
+  },
+  {
+    "id": "20261205-navbrain-vln-a-self-evolving-and-collabo-9fed03",
+    "url": "https://arxiv.org/abs/2612.05398v1",
+    "title_en": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",
+    "title_zh": "NavBrain-VLN：自进化与协作的视觉语言导航系统",
+    "source_name": "arXiv",
+    "published": "2026-12-03T10:08:42Z",
+    "fetched_at": "2026-12-05T02:48:49Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "vision-language-navigati",
+      "self-evolving-learning",
+      "collaborative-inference",
+      "reinforcement-learning",
+      "robot-evaluation"
+    ],
+    "image": null,
+    "summary_en": "NavBrain-VLN is a vision-language navigation system for continuous indoor environments that combines self-evolving learning during training with optional collaborative inference at decision time. Training starts from difficulty-guided supervised learning, uses policy execution to identify and correct errors, and applies route-aware online reinforcement learning to emphasize unresolved physical choices. The system is trained on 970,209 instruction-conditioned decision samples from HM3D, MP3D, R2R, RxR, and ScaleVLN. At inference, the Navigation Policy acts by default and can request a frozen General-Purpose VLM to verify its cached proposal or provide a bounded correction of at most three high-level pixel-goal decisions. On R2R-CE val-unseen, the panoramic Navigation Policy reaches 79.3% success, and Collaborative Inference reaches 82.5%; on RxR-CE, the corresponding success rates are 83.8% and 87.7%. A separate physical-robot evaluation reports 26 successes in 30 trials (86.7%) for the single-front-view Navigation Policy running offline onboard after simulation-only training, without General-Purpose VLM assistance.",
+    "summary_zh": "NavBrain-VLN 是一个面向连续室内环境的视觉语言导航系统，在训练阶段采用自进化学习，在决策阶段可选地使用协作推理。训练从难度引导的监督学习开始，通过策略执行识别并纠正错误，并应用路线感知的在线强化学习来强调未解决的物理选择。系统在包含来自 HM3D、MP3D、R2R、RxR 和 ScaleVLN 的 970,209 个指令条件决策样本的多源语料库上训练。推理时，导航策略默认执行动作，并可请求一个冻结的通用 VLM 来验证其缓存提案或提供最多三个高层像素目标决策的有界修正。在 R2R-CE val-unseen 上，全景导航策略达到 79.3% 的成功率，协作推理达到 82.5%；在 RxR-CE 上，相应的成功率分别为 83.8% 和 87.7%。一项独立的物理机器人评估报告称，单前视图导航策略在仅模拟训练后于机载离线运行，在 30 次试验中成功 26 次（86.7%），该机器人结果不包括通用 VLM 辅助。",
+    "norm_url": "https://arxiv.org/abs/2612.05398v1"
+  },
+  {
+    "id": "20261205-thoughtful-prediction-for-data-efficient-5e81b5",
+    "url": "https://arxiv.org/abs/2612.05253v1",
+    "title_en": "Thoughtful Prediction for Data-Efficient Pretraining",
+    "title_zh": "TRIP：面向数据高效预训练的思考式预测",
+    "source_name": "arXiv",
+    "published": "2026-12-03T08:40:48Z",
+    "fetched_at": "2026-12-05T02:48:30Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "data-efficient-pretraini",
+      "reinforcement-learning",
+      "reward-model",
+      "scaling",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "TRIP (Thoughtful ReInforcement Pretraining) addresses data-efficient pretraining by combining reasoning reinforcement learning (RL) with continued pretraining (CPT). It first warmstarts a text prediction reward model with CPT to robustly condition on thoughts, then alternates between reasoning RL and CPT using thoughts. In data-constrained CPT on machine learning papers, TRIP matches standard CPT with 1.94× more tokens. It also shows favorable scaling: at 8B parameters, TRIP matches standard CPT with 3× more unique tokens.",
+    "summary_zh": "TRIP（Thoughtful ReInforcement Pretraining）通过结合推理强化学习（RL）与持续预训练（CPT）来实现数据高效预训练。它首先用CPT热启动文本预测奖励模型，使其能稳健地基于思考进行条件预测，然后交替进行推理RL和基于思考的CPT。在机器学习论文的数据受限CPT中，TRIP匹配使用1.94倍更多token的标准CPT。在8B参数规模下，TRIP匹配使用3倍更多唯一token的标准CPT，并在唯一token数、参数数量和优化步数方面表现出良好的扩展性。",
+    "norm_url": "https://arxiv.org/abs/2612.05253v1"
+  },
+  {
+    "id": "20261205-from-visual-questions-to-execution-learn-7e46fc",
+    "url": "https://arxiv.org/abs/2612.05163v1",
+    "title_en": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "title_zh": "EviPilot：通过基于证据的智能体后训练学习具身智能体",
+    "source_name": "arXiv",
+    "published": "2026-12-03T07:41:55Z",
+    "fetched_at": "2026-12-05T02:48:34Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "embodied-ai",
+      "vision-language-model",
+      "reinforcement-learning",
+      "agentic-training",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "EviPilot is a vision-language model (VLM) trained via a unified code-based harness that connects visual reasoning and environment interaction. It uses a persistent Python workspace to compose tools, compute over outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts, improving over the base VLM across 12 visual benchmarks and closed-loop embodied evaluations.",
+    "summary_zh": "EviPilot 是一个通过统一的基于代码的框架训练的视觉语言模型（VLM），该框架连接视觉推理和环境交互。它使用持久的 Python 工作区来组合工具、对输出进行计算并重用中间结果。训练结合了冷启动监督微调和由可验证答案奖励引导的智能体强化学习。训练期间视觉输入保持固定，但推理是交互式的：模型执行代码、检查反馈并修正计算。所得策略无需模拟器推演即可迁移到 VIGIL 和 EmbodiedBench，在 12 个视觉基准和闭环具身评估中优于基础 VLM。",
+    "norm_url": "https://arxiv.org/abs/2612.05163v1"
   },
   {
     "id": "20261203-ai2-releases-molmoweb-2-open-visual-web-46dd09",

@@ -1,0 +1,26 @@
+{
+  "id": "20261205-navbrain-vln-a-self-evolving-and-collabo-9fed03",
+  "url": "https://arxiv.org/abs/2612.05398v1",
+  "title_en": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",
+  "title_zh": "NavBrain-VLN：自进化与协作的视觉语言导航系统",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.05398v1",
+  "published": "2026-12-03T10:08:42Z",
+  "fetched_at": "2026-12-05T02:48:49Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "vision-language-navigati",
+    "self-evolving-learning",
+    "collaborative-inference",
+    "reinforcement-learning",
+    "robot-evaluation"
+  ],
+  "image": null,
+  "summary_en": "NavBrain-VLN is a vision-language navigation system for continuous indoor environments that combines self-evolving learning during training with optional collaborative inference at decision time. Training starts from difficulty-guided supervised learning, uses policy execution to identify and correct errors, and applies route-aware online reinforcement learning to emphasize unresolved physical choices. The system is trained on 970,209 instruction-conditioned decision samples from HM3D, MP3D, R2R, RxR, and ScaleVLN. At inference, the Navigation Policy acts by default and can request a frozen General-Purpose VLM to verify its cached proposal or provide a bounded correction of at most three high-level pixel-goal decisions. On R2R-CE val-unseen, the panoramic Navigation Policy reaches 79.3% success, and Collaborative Inference reaches 82.5%; on RxR-CE, the corresponding success rates are 83.8% and 87.7%. A separate physical-robot evaluation reports 26 successes in 30 trials (86.7%) for the single-front-view Navigation Policy running offline onboard after simulation-only training, without General-Purpose VLM assistance.",
+  "summary_zh": "NavBrain-VLN 是一个面向连续室内环境的视觉语言导航系统，在训练阶段采用自进化学习，在决策阶段可选地使用协作推理。训练从难度引导的监督学习开始，通过策略执行识别并纠正错误，并应用路线感知的在线强化学习来强调未解决的物理选择。系统在包含来自 HM3D、MP3D、R2R、RxR 和 ScaleVLN 的 970,209 个指令条件决策样本的多源语料库上训练。推理时，导航策略默认执行动作，并可请求一个冻结的通用 VLM 来验证其缓存提案或提供最多三个高层像素目标决策的有界修正。在 R2R-CE val-unseen 上，全景导航策略达到 79.3% 的成功率，协作推理达到 82.5%；在 RxR-CE 上，相应的成功率分别为 83.8% 和 87.7%。一项独立的物理机器人评估报告称，单前视图导航策略在仅模拟训练后于机载离线运行，在 30 次试验中成功 26 次（86.7%），该机器人结果不包括通用 VLM 辅助。",
+  "content_en": "NavBrain-VLN is a vision-language navigation system for continuous indoor environments. It combines Self-Evolving Learning during training with optional Collaborative Inference at decision time. The training process starts from difficulty-guided supervised learning, uses policy execution to identify and correct errors, and applies route-aware online reinforcement learning to emphasize unresolved physical choices. The system is trained on a multi-source corpus containing 970,209 instruction-conditioned decision samples from HM3D, MP3D, R2R, RxR, and ScaleVLN. At inference, the Navigation Policy acts by default and can request a frozen General-Purpose VLM to verify its cached proposal or provide a bounded correction of at most three high-level pixel-goal decisions. On R2R-CE val-unseen, the panoramic Navigation Policy reaches 79.3% success, and Collaborative Inference reaches 82.5%. On RxR-CE, the corresponding success rates are 83.8% and 87.7%. A separate physical-robot evaluation reports 26 successes in 30 trials (86.7%) for the single-front-view Navigation Policy running offline onboard after simulation-only training. This robot result does not include General-Purpose VLM assistance.",
+  "content_zh": "NavBrain-VLN 是一个面向连续室内环境的视觉-语言导航系统。它将训练过程中的自进化学习与决策时的可选协同推理相结合。训练过程从难度引导的监督学习开始，利用策略执行来识别和纠正错误，并应用路线感知的在线强化学习来强调未解决的实际选择。该系统在一个多源语料库上训练，该语料库包含来自 HM3D、MP3D、R2R、RxR 和 ScaleVLN 的 970,209 个指令条件决策样本。在推理时，导航策略默认执行动作，并可请求一个冻结的通用 VLM 来验证其缓存的提议，或提供至多三个高层像素目标决策的有界修正。在 R2R-CE val-unseen 上，全景导航策略达到 79.3% 的成功率，协同推理达到 82.5%。在 RxR-CE 上，相应的成功率分别为 83.8% 和 87.7%。一项独立的物理机器人评估报告称，单前视图导航策略在仅仿真训练后于机载离线运行，在 30 次试验中成功 26 次（86.7%）。该机器人结果不包括通用 VLM 辅助。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

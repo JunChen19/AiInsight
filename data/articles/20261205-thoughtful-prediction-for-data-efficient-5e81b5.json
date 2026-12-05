@@ -1,0 +1,26 @@
+{
+  "id": "20261205-thoughtful-prediction-for-data-efficient-5e81b5",
+  "url": "https://arxiv.org/abs/2612.05253v1",
+  "title_en": "Thoughtful Prediction for Data-Efficient Pretraining",
+  "title_zh": "TRIP：面向数据高效预训练的思考式预测",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.05253v1",
+  "published": "2026-12-03T08:40:48Z",
+  "fetched_at": "2026-12-05T02:48:30Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "data-efficient-pretraini",
+    "reinforcement-learning",
+    "reward-model",
+    "scaling",
+    "llm"
+  ],
+  "image": null,
+  "summary_en": "TRIP (Thoughtful ReInforcement Pretraining) addresses data-efficient pretraining by combining reasoning reinforcement learning (RL) with continued pretraining (CPT). It first warmstarts a text prediction reward model with CPT to robustly condition on thoughts, then alternates between reasoning RL and CPT using thoughts. In data-constrained CPT on machine learning papers, TRIP matches standard CPT with 1.94× more tokens. It also shows favorable scaling: at 8B parameters, TRIP matches standard CPT with 3× more unique tokens.",
+  "summary_zh": "TRIP（Thoughtful ReInforcement Pretraining）通过结合推理强化学习（RL）与持续预训练（CPT）来实现数据高效预训练。它首先用CPT热启动文本预测奖励模型，使其能稳健地基于思考进行条件预测，然后交替进行推理RL和基于思考的CPT。在机器学习论文的数据受限CPT中，TRIP匹配使用1.94倍更多token的标准CPT。在8B参数规模下，TRIP匹配使用3倍更多唯一token的标准CPT，并在唯一token数、参数数量和优化步数方面表现出良好的扩展性。",
+  "content_en": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing documents through next-token prediction has been highly successful, but makes each prediction with a fixed amount of computation. Prior works have considered applying reasoning reinforcement learning (RL) to pretraining as a data efficiency intervention, optimizing chain-of-thought to unroll challenging next-token predictions and hence learn more from a given document. However, these methods have required complex interventions to combat instability in text prediction rewards and have not outperformed standard continued pretraining (CPT) in compressing text. We introduce TRIP (Thoughtful ReInforcement Pretraining), which first warmstarts a text prediction reward model with CPT, teaching it to robustly condition on thoughts. This enables a simple, stable pretraining algorithm that alternates between reasoning RL and CPT using thoughts. In data-constrained CPT on a corpus of machine learning papers, TRIP matches standard CPT given $1.94\\times$ more tokens. We observe favorable scaling along the axes of unique token count, parameter count, and optimization steps, matching standard CPT given $3\\times$ more unique tokens at 8B parameters. Our results suggest a path to scaling data-constrained pretraining by directly optimizing reasoning for compression.",
+  "content_zh": "随着算力供给的增长速度超过人类撰写网页的增长速度，语言模型预训练的持续扩展需要数据高效的算法，以便从语料中学习更多内容。通过下一词预测来压缩文档的目标已取得高度成功，但其每次预测都使用固定数量的计算。先前的工作曾考虑将推理强化学习（RL）应用于预训练，作为一种数据效率干预手段，优化思维链以展开具有挑战性的下一词预测，从而从给定文档中学习更多。然而，这些方法需要复杂的干预措施来对抗文本预测奖励中的不稳定性，并且在压缩文本方面未能超越标准的持续预训练（CPT）。我们提出 TRIP（Thoughtful ReInforcement Pretraining），它首先通过 CPT 对文本预测奖励模型进行热启动，教会其稳健地以思维为条件。这使得一种简单、稳定的预训练算法成为可能，该算法在使用思维的推理 RL 与 CPT 之间交替进行。在机器学习论文语料库上的数据受限 CPT 中，TRIP 在给定 $1.94\\times$ 更多 token 的情况下达到标准 CPT 的效果。我们观察到在唯一 token 数量、参数数量和优化步数等维度上有利的扩展性，在 8B 参数下给定 $3\\times$ 更多唯一 token 时达到标准 CPT 的效果。我们的结果表明了一条通过直接优化推理以实现压缩来扩展数据受限预训练的路径。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

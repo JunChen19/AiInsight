@@ -1,0 +1,26 @@
+{
+  "id": "20261205-vai-1-3-sovereign-vietnamese-llms-throug-9c9952",
+  "url": "https://arxiv.org/abs/2612.05507v1",
+  "title_en": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+  "title_zh": "VAI-1.3：通过前沿规模后训练打造主权越南语大模型",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.05507v1",
+  "published": "2026-12-03T11:28:02Z",
+  "fetched_at": "2026-12-05T02:48:26Z",
+  "type": "paper",
+  "category": "model-release",
+  "tags": [
+    "llm",
+    "vietnamese",
+    "post-training",
+    "rlvr",
+    "model-release"
+  ],
+  "image": null,
+  "summary_en": "VAI-1.3 is a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model via a rebuilt end-to-end adaptation and post-training pipeline. The pipeline comprises continual pretraining (CPT), two-stage supervised fine-tuning (SFT-8K and SFT-128K), multi-environment reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD) with GRPO-based alignment, drawing on over 80B Vietnamese token exposures. CPT adds Vietnamese knowledge while limiting catastrophic forgetting, SFT builds instruction-following, long-context, and tool-use skills, RLVR improves reasoning and task completion, and OPD transfers behaviors from stronger teachers. The multi-token prediction head is recalibrated to speed up speculative decoding. Compared with the Nemotron 3 Super instruction-tuned model, VAI-1.3 improves VMLU from 76.56 to 85.47 and Vi-Safety from 81.54 to 97.99 while retaining 93.33 on AIME and 78.00 on Tau2-Airline, and reaches 88.78 on the Vietnamese Legal Harness Benchmark.",
+  "summary_zh": "VAI-1.3 是基于预训练 Nemotron 3 Super 120B-A12B Base 模型构建的主权越南语大模型，采用重建的端到端适配与后训练流水线。该流水线包括持续预训练（CPT）、两阶段监督微调（SFT-8K 与 SFT-128K）、带可验证奖励的多环境强化学习（RLVR），以及基于 GRPO 对齐的在线策略蒸馏（OPD），训练各阶段累计使用超过 800 亿越南语 token 曝光。CPT 在注入越南语知识的同时抑制灾难性遗忘，SFT 培养指令遵循、长上下文与工具使用能力，RLVR 提升推理与任务完成度，OPD 从更强教师模型迁移行为并对齐越南语部署需求。团队还重新校准多 token 预测头以加速推测解码。相比 Nemotron 3 Super 指令微调模型，VAI-1.3 将 VMLU 从 76.56 提升至 85.47，Vi-Safety 从 81.54 提升至 97.99，同时保持 AIME 93.33 与 Tau2-Airline 78.00 的通用表现，并在越南语法律 Harness 基准上达到 88.78。",
+  "content_en": "Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and agentic abilities of frontier-scale pretrained models. We present VAI-1.3, a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model. Rather than adapting an already aligned model, VAI-1.3 rebuilds an end-to-end adaptation and post-training pipeline: continual pretraining (CPT), two-stage supervised fine-tuning (SFT-8K and SFT-128K), multi-environment reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD) with GRPO-based alignment, drawing on a Vietnamese data ecosystem providing more than 80B Vietnamese token exposures across the training stages. CPT builds Vietnamese knowledge while limiting catastrophic forgetting; SFT develops instruction following, long-context, and tool-use skills; RLVR improves reasoning and task completion; and OPD transfers behaviors from stronger teachers while aligning the model to Vietnamese deployment. We subsequently recalibrate the multi-token prediction head to speed up speculative decoding. Compared with the Nemotron 3 Super instruction-tuned model, VAI-1.3 improves VMLU from 76.56 to 85.47 and Vi-Safety from 81.54 to 97.99 while retaining strong general performance, including 93.33 on AIME and 78.00 on Tau2-Airline. On our Vietnamese Legal Harness Benchmark, the final checkpoint reaches 88.78 document",
+  "content_zh": "为低资源语言开发主权大语言模型，需要在强化语言特定知识的同时，不侵蚀前沿规模预训练模型的推理、编程、多语言和智能体能力。我们提出 VAI-1.3，这是一个基于预训练 Nemotron 3 Super 120B-A12B Base 模型构建的主权越南语 LLM。VAI-1.3 并非对已完成对齐的模型进行适配，而是重建了一套端到端的适配与后训练流水线：持续预训练（CPT）、两阶段监督微调（SFT-8K 和 SFT-128K）、带可验证奖励的多环境强化学习（RLVR），以及基于 GRPO 对齐的在线策略蒸馏（OPD），并依托一个越南语数据生态，在各训练阶段提供超过 80B 越南语 token 的曝光量。CPT 构建越南语知识并限制灾难性遗忘；SFT 培养指令遵循、长上下文和工具使用能力；RLVR 提升推理与任务完成能力；OPD 从更强的教师模型迁移行为，同时使模型对齐越南语部署场景。随后我们重新校准多 token 预测头，以加速投机解码。与 Nemotron 3 Super 指令微调模型相比，VAI-1.3 将 VMLU 从 76.56 提升至 85.47，Vi-Safety 从 81.54 提升至 97.99，同时保持强劲的通用性能，包括 AIME 上的 93.33 和 Tau2-Airline 上的 78.00。在我们的越南语法律 Harness 基准上，最终检查点达到 88.78 文档",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
