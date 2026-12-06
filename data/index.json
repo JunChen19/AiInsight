@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261206-sakana-ai-introduces-hilbnets-a-unified-3b69ba",
+    "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+    "title_en": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+    "title_zh": "Sakana AI 推出 HilbNets：统一几何深度学习框架",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-05T15:18:20Z",
+    "fetched_at": "2026-12-06T02:06:44Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "geometric-deep-learning",
+      "graph-neural-networks",
+      "hilbert-bundles",
+      "traffic-forecasting",
+      "model-release"
+    ],
+    "image": "images/20261206-sakana-ai-introduces-hilbnets-a-unified-3b69ba.jpg",
+    "summary_en": "Sakana AI and collaborators released HilbNets, a geometric deep learning framework where each point in space carries an entire function, generalizing graph convolutional, sheaf, gauge-equivariant, and spatio-temporal graph networks as special cases. The convolution operator is the bundle's connection Laplacian, and the framework learns a parallel transport rule to align signals before comparison. On traffic forecasting, a 119,036-parameter HilbNet with free O(T) transport achieved 3.938 MAE at 60 minutes on METR-LA, 14.5% below the frozen identity variant, though it trails the larger STAEformer (3.34 MAE). Convergence theorems extend Belkin and Niyogi (2008) to function-valued data, and code is open source under MIT.",
+    "summary_zh": "Sakana AI 联合多所高校发布 HilbNets，一个统一的几何深度学习框架，其中每个空间点可承载完整函数，图卷积、层、规范等变和时空图网络均成为其特例。卷积算子为丛的连接拉普拉斯算子，框架学习平行移动规则以在比较前对齐信号。在交通预测任务中，119,036 参数的自由 O(T) 传输 HilbNet 在 METR-LA 上 60 分钟 MAE 为 3.938，比冻结恒等变体低 14.5%，但仍落后于更大的 STAEformer（3.34 MAE）。收敛定理将 Belkin 和 Niyogi (2008) 推广到函数值数据，代码以 MIT 许可证开源。",
+    "norm_url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework"
+  },
+  {
     "id": "20261205-mistral-ai-releases-crashtral-a-1-5b-cra-4d9031",
     "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
     "title_en": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
@@ -42,6 +64,28 @@
     "summary_en": "Researchers at Google Cloud introduce a family of post-training losses J_Q for reasoning models, where a single commitment parameter q interpolates between reinforcement learning (q=0) and maximum likelihood (q=1). The loss amplifies per-example gradients inversely with the model's current success probability, enabling escape from cold start without annotated rationales. The resulting algorithm, GARL, trains a reasoning model in a single stage from input-output pairs alone. Experiments on Qwen 3 0.6B/8B and Gemma 4 E4B show that GARL at intermediate q (e.g., 0.75) escapes cold start and is robust to 20% label noise, outperforming GRPO with prompting and reward shaping on pass@16 and majority vote@16.",
     "summary_zh": "Google Cloud 的研究者提出了一类后训练损失 J_Q，通过单个 commitment 参数 q 在强化学习（q=0）与最大似然（q=1）之间插值。该损失根据模型当前成功概率的倒数对每个样本的梯度进行放大，使模型无需标注推理过程即可逃离冷启动。由此得到的算法 GARL 仅从输入-输出对进行单阶段训练。在 Qwen 3 0.6B/8B 和 Gemma 4 E4B 上的实验表明，GARL 在中间 q 值（如 0.75）下既能逃离冷启动，又能抵抗 20% 的标签噪声，并在 pass@16 和多数投票@16 上优于带提示和奖励塑形的 GRPO。",
     "norm_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales"
+  },
+  {
+    "id": "20261206-ash-a-leading-physical-ai-model-built-fo-aab698",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title_en": "Ash: a leading Physical AI model built for the edge",
+    "title_zh": "Ash：专为边缘计算打造的前沿物理AI模型",
+    "source_name": "Hugging Face",
+    "published": "2026-12-04T15:30:06Z",
+    "fetched_at": "2026-12-06T02:07:09Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-compression",
+      "vla",
+      "edge-ai",
+      "robotics",
+      "benchmark"
+    ],
+    "image": "images/20261206-ash-a-leading-physical-ai-model-built-fo-aab698.jpg",
+    "summary_en": "Multiverse Computing applied its CompactifAI compression technology to the open-source π0.5 vision-language-action model, creating Ash-Droid (generalist) and Ash-Libero (specialist), both about 60% smaller (1.51B and 1.46B parameters vs. 3.62B). The compressed models outperform the original on public benchmarks: Ash-Droid scores 30.8% on MolmoSpaces (vs. 20.5%) and 41.8% on RoboLab (vs. 30.6%), while Ash-Libero scores 58.1% on LIBERO-PRO (vs. 53.7%). They also run 40-50% faster with half the memory, fitting on an 8GB NVIDIA Jetson Orin Nano Super edge computer where the original runs out of memory, achieving about 4 decisions per second at ~21W power.",
+    "summary_zh": "Multiverse Computing 将其 CompactifAI 压缩技术应用于开源视觉-语言-动作模型 π0.5，推出 Ash-Droid（通用型）和 Ash-Libero（专用型），两者参数量分别约为 1.51B 和 1.46B，比原版 3.62B 减少约 60%。压缩模型在公开基准上超越原版：Ash-Droid 在 MolmoSpaces 上得分 30.8%（原版 20.5%），在 RoboLab 上得分 41.8%（原版 30.6%）；Ash-Libero 在 LIBERO-PRO 上得分 58.1%（原版 53.7%）。它们运行速度提升 40-50%，内存减半，可在 8GB 的 NVIDIA Jetson Orin Nano Super 边缘计算机上运行（原版内存不足），实现每秒约 4 次决策，功耗约 21W。",
+    "norm_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
   },
   {
     "id": "20261205-alibaba-releases-qwen4-35b-a3b-open-weig-7cf10d",
