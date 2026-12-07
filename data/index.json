@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261207-amazon-releases-chronos-3-a-1-5b-time-se-5d05aa",
+    "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+    "title_en": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+    "title_zh": "Amazon 发布 Chronos-3：1.5B 参数、文本引导的时间序列模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-06T04:15:25Z",
+    "fetched_at": "2026-12-07T02:18:41Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "time-series",
+      "model-release",
+      "text-steering",
+      "zero-shot",
+      "benchmark"
+    ],
+    "image": "images/20261207-amazon-releases-chronos-3-a-1-5b-time-se-5d05aa.jpg",
+    "summary_en": "Amazon released Chronos-3, a zero-shot time series foundation model that accepts plain-text notes to steer forecasts. It is an encoder-only transformer that patches series and predicts 103 quantile levels (0.001–0.999) in one shot, with context up to 32,768 steps. The model comes in 5 Apache 2.0 sizes from 25M to 1.5B parameters. On Amazon's fev-text benchmark, text context reduced forecast error by about 30% on average, and the pipeline runs about 12x faster and 98% cheaper than letting an LLM revise forecasts directly. Chronos-3 Large ranks first on fev-bench, GIFT-Eval and TIME in self-reported evaluations, with a GIFT-Eval skill score of 56.9.",
+    "summary_zh": "Amazon 发布了 Chronos-3，这是一个零样本时间序列基础模型，能够读取纯文本注释来引导预测。它采用仅编码器（encoder-only）的 Transformer 架构，将序列分块并一次性预测 103 个分位数水平（0.001 至 0.999），上下文长度最高达 32,768 步。模型以 Apache 2.0 许可证提供 5 种规模，从 25M 到 1.5B 参数。在 Amazon 的 fev-text 基准上，文本上下文平均降低约 30% 的预测误差，且该流程比让 LLM 直接修正预测快约 12 倍、便宜 98%。在自报评估中，Chronos-3 Large 在 fev-bench、GIFT-Eval 和 TIME 上均排名第一，GIFT-Eval 技能得分为 56.9。",
+    "norm_url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model"
+  },
+  {
     "id": "20261206-sakana-ai-introduces-hilbnets-a-unified-3b69ba",
     "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
     "title_en": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
