@@ -1,0 +1,26 @@
+{
+  "id": "20261208-carpo-calibrated-affective-reasoning-pol-4fb4d4",
+  "url": "https://arxiv.org/abs/2612.06841",
+  "title_en": "CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition",
+  "title_zh": "CARPO：用于多模态情感识别的校准情感推理策略优化",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.06841",
+  "published": "2026-12-04T04:21:21Z",
+  "fetched_at": "2026-12-08T02:17:48Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "emotion-recognition",
+    "multimodal",
+    "grpo",
+    "reward-model"
+  ],
+  "image": null,
+  "summary_en": "CARPO is a GRPO-based reinforcement learning framework for multimodal emotion recognition that addresses reasoning-answer inconsistency and coherent hallucination. Its core mechanism, correctness-anchored adaptive modulation, gates the consistency reward quadratically by classification evidence, so coherence is credited proportionally to correctness without a learned reward model or external verifier. Hierarchical minimal-sufficient evidence distillation compresses free-text reasoning into quantifiable intermediate states, and process self-consistency measures agreement among cue-level affect, candidate distributions, and final prediction on the continuous valence-arousal manifold, with a peak penalty as uncertainty calibrator. Experiments show state-of-the-art emotion recognition with competitive reasoning quality, and ablations confirm the correctness gate and peak penalty each contribute to imbalance-sensitive metrics.",
+  "summary_zh": "CARPO 是一个基于 GRPO 的强化学习框架，用于多模态情感识别，旨在解决推理与答案不一致以及连贯幻觉两个问题。其核心机制“正确性锚定的自适应调制”利用分类证据对一致性奖励进行二次方门控，使连贯性按正确性比例获得奖励，且无需学习奖励模型或外部验证器。分层最小充分证据蒸馏将自由文本推理压缩为可量化、因果关联的中间状态，过程自一致性在连续效价-唤醒（VA）流形上衡量线索级情感、候选分布与最终预测之间的一致性，峰值惩罚作为不确定性校准器保留合理模糊性。实验表明 CARPO 在多个基准上达到最先进的情感识别性能并具有竞争力的推理质量，消融实验证实正确性门控和峰值惩罚各自对不平衡敏感指标有贡献。",
+  "content_en": "Reinforcement learning with Group Relative Policy Optimization (GRPO) has improved the reasoning capabilities of multimodal large language models, yet transferring it to emotion reasoning remains difficult. Discrete hard-label rewards cannot capture the continuous and subjective nature of human affect, while unconstrained process rewards reinforce reasoning that is logically coherent but factually incorrect. We identify two interconnected failure modes: reasoning-answer inconsistency and coherent hallucination. To address them, we propose CARPO (Calibrated Affective Reasoning Policy Optimization), a GRPO-based reinforcement learning framework that anchors reasoning consistency in prediction correctness. Its core mechanism, correctness-anchored adaptive modulation, gates the consistency reward quadratically by classification evidence, so that coherence is credited in proportion to correctness rather than independently of it, and requires neither a learned reward model nor an external verifier. Two components supply the quantities this gate acts on. Hierarchical minimal-sufficient evidence distillation compresses free-text reasoning into quantifiable, causally grounded intermediate states, forming an information bottleneck. On these states, process self-consistency measures agreement among cue-level affect, candidate distributions, and the final prediction on the continuous valence-arousal (VA) manifold, while a peak penalty acts as an uncertainty calibrator that keeps plausible ambiguity instead of unwarranted certainty. Experiments on multiple benchmarks demonstrate that CARPO achieves state-of-the-art emotion recognition with competitive reasoning quality, with ablations showing that the correctness gate and the peak penalty each contribute to the imbalance-sensitive metrics.",
+  "content_zh": "基于组相对策略优化（GRPO）的强化学习已提升多模态大语言模型的推理能力，但将其迁移至情感推理仍然困难。离散硬标签奖励无法捕捉人类情感的连续性与主观性，而无约束的过程奖励则会强化逻辑连贯但事实错误的推理。我们识别出两种相互关联的失败模式：推理-答案不一致与连贯性幻觉。为解决这些问题，我们提出 CARPO（校准情感推理策略优化），一种基于 GRPO 的强化学习框架，将推理一致性锚定于预测正确性。其核心机制——正确性锚定的自适应调制——通过分类证据对一致性奖励进行二次方门控，使连贯性按正确性比例获得奖励，而非独立于正确性，且无需学习奖励模型或外部验证器。两个组件为该门控提供作用量。分层最小充分证据蒸馏将自由文本推理压缩为可量化、因果 grounded 的中间状态，形成信息瓶颈。在这些状态上，过程自一致性在连续效价-唤醒（VA）流形上衡量线索级情感、候选分布与最终预测之间的一致性，而峰值惩罚作为不确定性校准器，保留合理的模糊性而非无根据的确定性。在多个基准上的实验表明，CARPO 实现了最先进的情感识别与有竞争力的推理质量，消融实验显示正确性门控与峰值惩罚各自对不平衡敏感指标有所贡献。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

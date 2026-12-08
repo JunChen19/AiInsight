@@ -1,0 +1,26 @@
+{
+  "id": "20261208-minimax-sparse-attention-2-hardware-effi-ffe5b3",
+  "url": "https://arxiv.org/abs/2612.07395",
+  "title_en": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+  "title_zh": "MiniMax Sparse Attention 2：面向前沿规模长上下文建模的硬件高效稀疏注意力",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.07395",
+  "published": "2026-12-04T12:44:38Z",
+  "fetched_at": "2026-12-08T02:17:43Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "sparse-attention",
+    "long-context",
+    "kv-cache",
+    "gpu-kernels",
+    "model-release"
+  ],
+  "image": null,
+  "summary_en": "MiniMax introduces MiniMax Sparse Attention 2 (MSA2), a sparse attention design co-designed with GPU hardware constraints, since reducing theoretical FLOPs alone does not yield end-to-end speedups. Its Main Branch uses shared-KV MQA with expanded query heads and larger head dimensions to raise arithmetic intensity, amortize softmax exponential costs, and enable fine-grained block selection. The Index Branch scores blocks via a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, with keys compressed by learned softmax pooling; a 2-layer lookahead feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. The work also provides efficient kernels for sparse attention, Top-k selection, and KL loss, plus a context-parallel training system, MagiSparse, that balances causal workloads and overlaps mask-aware hierarchical KV communication with computation. Deployed in every attention layer of MiniMax-M4, MSA2 cuts per-token, per-layer KV cache by 4x versus MiniMax-M3 and reaches 4.48x and 8.00x the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+  "summary_zh": "MiniMax 提出 MiniMax Sparse Attention 2（MSA2），与 GPU 硬件约束协同设计，因为仅降低理论 FLOPs 并不能自动带来端到端加速。其主分支（Main Branch）采用共享 KV 的 MQA，扩大 query 头数与头维度，以提升算术强度、摊薄 softmax 指数开销并支持细粒度块选择。索引分支（Index Branch）仅用低精度矩阵乘与 max 归约，对多头 logits 取最大值来给块打分，并用可学习的 softmax 池化压缩 key；2 层 lookahead 让每个 indexer 读取更早的隐状态，将索引打分与 KV 加载移出关键路径，并在解码时支持完整 KV-cache 卸载。系统侧还实现了稀疏注意力、Top-k 选择与 KL loss 的高效 kernel，以及上下文并行训练系统 MagiSparse，平衡因果负载并以低计算单元开销将掩码感知的分层 KV 通信与计算重叠。MSA2 部署于 MiniMax-M4 的每一层注意力，相比 MiniMax-M3 将每 token 每层 KV cache 降低 4 倍，并在 FP8 prefill 与解码中分别达到 MSA 稀疏注意力 TFLOP/s 的 4.48 倍和 8.00 倍。",
+  "content_en": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+  "content_zh": "稀疏注意力限制了每个查询所关注的 token 数量，但降低理论 FLOPs 并不会自动转化为端到端的加速。在现代 GPU 上，实际效率由矩阵单元的算术强度、特殊函数硬件的吞吐量，以及计算、通信与内存访问的编排方式共同决定。我们提出 MiniMax Sparse Attention 2（MSA2），它与这些硬件约束协同设计。主分支引入了共享 KV 的 MQA，扩展了查询头数量并增大了头维度，从而提升了算术强度、摊薄了 softmax 指数运算开销，并支持细粒度的块选择。索引分支仅使用低精度矩阵乘法和最大值归约，通过多头 logits 上的简单最大值对块进行打分，并用学习到的 softmax 池化对其键进行压缩。2 层前瞻进一步让每个索引器从更早的隐藏状态获取输入，将索引打分和 KV 加载移出关键路径，并在解码期间实现完整的 KV 缓存卸载。在系统层面，我们为稀疏注意力、Top-k 选择和 KL 损失开发了高效内核，实现了高硬件利用率。在训练方面，我们的上下文并行系统 MagiSparse 平衡了因果工作负载，并以较低的计算单元开销将掩码感知的分层 KV 通信与计算重叠。MSA2 部署于 MiniMax-M4 的每一层注意力中，相比 MiniMax-M3 将每 token、每层的 KV 缓存减少 4 倍，并在 FP8 预填充和解码中分别达到 MSA 稀疏注意力 TFLOP/s 的 4.48 倍和 8.00 倍。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

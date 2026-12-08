@@ -1,0 +1,26 @@
+{
+  "id": "20261208-system-0-5-learning-to-restore-nominal-v-5cfa69",
+  "url": "https://arxiv.org/abs/2612.08624",
+  "title_en": "System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes",
+  "title_zh": "System 0.5：在未知底层变化下学习恢复标称VLA执行",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.08624",
+  "published": "2026-12-05T06:40:53Z",
+  "fetched_at": "2026-12-08T02:17:33Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "vla",
+    "robot-control",
+    "tracking-error",
+    "sim-to-real",
+    "model-release"
+  ],
+  "image": null,
+  "summary_en": "The paper proposes System 0.5, a layer between a frozen vision-language-action (VLA) policy and System 0 (controller and robot body) that corrects each action command toward the nominal execution of its chunk. System 0.5 estimates System 0's dynamics online from recent commands and measured motion, without a separate identification phase, and is trained in simulation via a learned forward model, avoiding reinforcement learning. Under eight unseen changes to System 0, System 0.5 raises LIBERO success of π_{0.5} from 76.9% to 84.7% and outperforms four baselines. Training toward the command instead drops success to 25.6%, confirming nominal execution as the correct reference. The layer also improves OpenVLA-OFT and GR00T N1.7 without retraining, and on a real UR5e reduces free-motion tracking error by 87% and cuts median task time by over half.",
+  "summary_zh": "本文提出System 0.5，一个位于冻结的视觉-语言-动作（VLA）策略与System 0（控制器与机器人本体）之间的层，用于将每个动作指令校正至其动作块的标称执行。System 0.5无需单独辨识阶段，从近期指令和实测运动中在线估计System 0的动力学，并通过学习的前向模型在仿真中训练，避免使用强化学习。在八种训练中未见的System 0变化下，System 0.5将π_{0.5}的LIBERO成功率从76.9%提升至84.7%，并优于四个基线。若改为向指令训练，成功率降至25.6%，证实标称执行是正确参考。该层仅用π_{0.5}的轨迹训练，也能在不重新训练的情况下提升OpenVLA-OFT和GR00T N1.7的成功率。在真实UR5e上，针对该机器人拟合的仿真器中重新训练的层将自由运动跟踪误差降低87%，并将任务时间中位数缩短一半以上。",
+  "content_en": "Vision-language-action (VLA) policies output action chunks that a controller and the robot body, jointly termed System 0, convert into motion. During deployment, System 0 departs from the nominal System 0 under which the demonstrations were recorded, so a chunk no longer produces its nominal execution, the motion that the nominal System 0 produces from the same state. We hypothesize that this difference, the tracking error, is one cause of the loss of task success, and that reducing it within each chunk recovers success. We propose System 0.5, a layer between a frozen VLA and System 0 that corrects each command toward the nominal execution of its chunk. System 0.5 estimates the dynamics of System 0 from its own recent commands and the measured motion during the task, without a separate identification phase, and is trained in simulation through a learned forward model, without reinforcement learning. Under eight changes of System 0 whose form is absent from training, System 0.5 raises the LIBERO success of $π_{0.5}$ from 76.9% to 84.7% and outperforms four baselines. The same layer trained toward the command instead lowers success to 25.6%, which supports the nominal execution as the reference. Trained only on rollouts of $π_{0.5}$, the layer also raises the success of OpenVLA-OFT and GR00T N1.7 under the same changes without retraining. On a real UR5e, a layer retrained in a simulator fitted to that robot lowers the tracking error in free motion by 87% and cuts the median task time by more than half.",
+  "content_zh": "视觉-语言-动作（VLA）策略输出的动作块，由控制器与机器人本体（合称 System 0）转换为运动。在部署过程中，System 0 偏离了记录演示时所依据的标称 System 0，因此一个动作块不再产生其标称执行，即标称 System 0 从同一状态产生的运动。我们假设这一差异，即跟踪误差，是任务成功率下降的原因之一，而在每个动作块内减小该误差可以恢复成功率。我们提出 System 0.5，一个位于冻结 VLA 与 System 0 之间的层，将每条指令校正至其动作块的标称执行。System 0.5 从自身近期的指令和任务期间测得的运动中估计 System 0 的动力学，无需单独的辨识阶段，并通过学习的前向模型在仿真中训练，无需强化学习。在八种训练中未出现其形式的 System 0 变化下，System 0.5 将 $π_{0.5}$ 的 LIBERO 成功率从 76.9% 提升至 84.7%，并优于四个基线。同一层若朝向指令训练，则成功率降至 25.6%，这支持以标称执行作为参考。仅使用 $π_{0.5}$ 的 rollout 训练，该层在相同变化下也提升了 OpenVLA-OFT 和 GR00T N1.7 的成功率，且无需重新训练。在真实 UR5e 上，在针对该机器人拟合的仿真器中重新训练的层将自由运动中的跟踪误差降低了 87%，并将任务时间中位数缩短了一半以上。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

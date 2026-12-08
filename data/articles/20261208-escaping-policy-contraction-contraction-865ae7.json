@@ -1,0 +1,26 @@
+{
+  "id": "20261208-escaping-policy-contraction-contraction-865ae7",
+  "url": "https://arxiv.org/abs/2612.08568",
+  "title_en": "Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning",
+  "title_zh": "CaPPO：面向稳定语言模型微调的收缩感知PPO",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.08568",
+  "published": "2026-12-05T04:47:13Z",
+  "fetched_at": "2026-12-08T02:17:21Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rlhf",
+    "ppo",
+    "policy-contraction",
+    "language-model",
+    "fine-tuning"
+  ],
+  "image": null,
+  "summary_en": "The paper formalizes \"policy contraction\" in RLHF with PPO, where the policy's support shrinks during on-policy optimization, measured by the Support Retention Ratio (SRR). It proposes Contraction-Aware PPO (CaPPO), a minimum-norm multi-gradient update that co-optimizes reward, entropy, and KL divergence, paired with a controller steering exploration toward a target token entropy. On HH-RLHF, Summarize-from-Feedback, and UltraFeedback with Qwen2-7B, Qwen2.5-14B, Mistral-7B-Instruct, and Llama-3-8B-Instruct, CaPPO increases win rate by 2 to 4 points over PPO and improves diversity, gaining 0.2 to 0.3 higher SRR. The gains persist under decoding sweeps and are robust to reward scaling and critic variance.",
+  "summary_zh": "本文形式化了RLHF中PPO的“策略收缩”现象，即策略支持集在在线优化中缩小，并用支持保留率（SRR）衡量。提出收缩感知PPO（CaPPO），一种最小范数多梯度更新，同时优化奖励、熵和KL散度，并配合控制器将探索导向目标token熵。在HH-RLHF、Summarize-from-Feedback和UltraFeedback数据集上，使用Qwen2-7B、Qwen2.5-14B、Mistral-7B-Instruct和Llama-3-8B-Instruct，CaPPO相比PPO将胜率提升2至4个百分点，并提高多样性，SRR提升0.2至0.3。增益在解码扫描下持续存在，且对奖励缩放和批评家方差具有鲁棒性。",
+  "content_en": "Reinforcement learning from human feedback (RLHF) with proximal policy optimization (PPO) is widely used but often yields less diverse outputs than supervised fine-tuning, suggesting an effect in which the policy's support contracts during on-policy optimization. We formalize this \"policy contraction\" with the Support Retention Ratio (SRR) - the share of SFT completions that retain non-negligible probability under the RL policy - and additionally track token-entropy, Kullback-Leibler (KL) divergence to the reference, and repetition. We propose Contraction-Aware PPO (CaPPO), a minimum-norm multi-gradient update that co-optimizes reward, entropy, and KL, paired with a controller that steers exploration toward a target token entropy. On HH-RLHF, Summarize-from-Feedback, and UltraFeedback with Qwen2-7B, Qwen2.5-14B, Mistral-7B-Instruct, and Llama-3-8B-Instruct, CaPPO increases win rate by 2 to 4 points over PPO and improves diversity, gaining 0.2 to 0.3 higher SRR. The gains persist under decoding sweeps and are robust to reward scaling and critic variance. Treating reward, diversity, and stability as first-class objectives, CaPPO mitigates contraction without sacrificing alignment performance.",
+  "content_zh": "基于人类反馈的强化学习（RLHF）结合近端策略优化（PPO）被广泛使用，但其输出多样性往往低于监督微调，这表明在在线策略优化过程中策略的支撑集会出现收缩效应。我们用支撑保留率（Support Retention Ratio, SRR）将这种“策略收缩”形式化——即在 RL 策略下，SFT 补全中仍保留不可忽略概率的比例——并额外跟踪 token 熵、相对参考模型的 Kullback-Leibler（KL）散度以及重复度。我们提出收缩感知 PPO（Contraction-Aware PPO, CaPPO），一种最小范数多梯度更新方法，协同优化奖励、熵和 KL，并配合一个控制器将探索导向目标 token 熵。在 HH-RLHF、Summarize-from-Feedback 和 UltraFeedback 数据集上，使用 Qwen2-7B、Qwen2.5-14B、Mistral-7B-Instruct 和 Llama-3-8B-Instruct，CaPPO 相比 PPO 将胜率提高 2 到 4 个百分点并改善多样性，SRR 提升 0.2 到 0.3。这些增益在解码扫描下持续存在，并且对奖励缩放和 critic 方差具有鲁棒性。将奖励、多样性和稳定性视为一等目标，CaPPO 在不牺牲对齐性能的情况下缓解了收缩。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

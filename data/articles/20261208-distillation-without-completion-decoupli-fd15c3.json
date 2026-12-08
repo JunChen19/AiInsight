@@ -1,0 +1,26 @@
+{
+  "id": "20261208-distillation-without-completion-decoupli-fd15c3",
+  "url": "https://arxiv.org/abs/2612.07748",
+  "title_en": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
+  "title_zh": "无需完整生成的蒸馏：将在线策略蒸馏与全词表和全轨迹解耦",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.07748",
+  "published": "2026-12-04T16:21:14Z",
+  "fetched_at": "2026-12-08T02:17:38Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "distillation",
+    "on-policy",
+    "efficiency",
+    "llm",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Distillation Without Completion (DWC), a method that decouples on-policy distillation (OPD) from full-vocabulary evaluation and full rollout completion to improve token training efficiency. DWC computes restricted forward KL over a student-sampled candidate subset, eliminating dense output projections for both teacher and student. On the rollout side, it submits fixed-length windows early, trims long tails via stochastic boundary stopping, and reuses recomputed prefixes for extra supervision. On a single H100, DWC raises supervised token throughput by 29.1% over Full OPD (3,634 vs. 2,814 obs/GPU-s), completes math reasoning distillation 1.61x faster (3.32 vs. 5.36 h), and lifts six-benchmark macro-average accuracy from 53.41% to 55.02%.",
+  "summary_zh": "本文提出无需完整生成的蒸馏（DWC），将在线策略蒸馏（OPD）与全词表评估和完整轨迹生成解耦，以提高 token 训练效率。在词表方面，DWC 在学生采样的候选子集上计算受限的前向 KL，消除了教师和学生的密集输出投影。在轨迹方面，DWC 提前提交固定长度窗口，通过随机边界停止修剪长尾，并重用重新计算的前缀进行廉价额外监督。在单张 H100 上，DWC 将监督 token 吞吐量比 Full OPD 提高 29.1%（3,634 vs. 2,814 obs/GPU-s），数学推理蒸馏完成速度快 1.61 倍（3.32 vs. 5.36 小时），并将六基准宏平均准确率从 53.41% 提升至 55.02%。",
+  "content_en": "On-policy distillation (OPD) trains a student language model on its own rollouts with teacher supervision, mitigating train-inference mismatch. Standard OPD evaluates full-vocabulary KL at every token and, inheriting the episode loop of reinforcement learning, waits for every rollout to finish before updating. Yet neither constraint is inherent to OPD: a small set of sampled candidates suffices for teacher supervision, and causal teacher feedback depends only on the current prefix, allowing updates without waiting for completion. We introduce Distillation Without Completion (DWC), which decouples OPD updates from both full vocabularies and full rollouts to improve token training efficiency without degrading quality. On the vocabulary side, DWC computes restricted forward KL over a student-sampled candidate subset, eliminating dense output projections for both teacher and student. On the rollout side, DWC submits fixed-length windows early, trims long tails via stochastic boundary stopping, and reuses recomputed prefixes for cheap extra supervision. Across multi-update windows, lagged synchronization with sync-boundary termination avoids cross-version KV-cache rebuilds. On a single H100, DWC raises supervised token throughput by 29.1% over Full OPD (3,634 vs. 2,814 obs/GPU-s), completes math reasoning distillation 1.61x faster (3.32 vs. 5.36 h), and lifts six-benchmark macro-average accuracy from 53.41% to 55.02%. Code is available at https://github.com/dwe-lab/DWC.",
+  "content_zh": "在线策略蒸馏（OPD）利用教师监督，在学生语言模型自身的 rollout 上对其进行训练，从而缓解训练-推理不匹配问题。标准 OPD 在每个 token 上评估全词表 KL，并继承强化学习的 episode 循环，等待所有 rollout 完成后才更新。然而，这两项约束都不是 OPD 固有的：一小组采样候选就足以提供教师监督，而因果教师反馈仅依赖于当前前缀，因此无需等待完成即可更新。我们提出 Distillation Without Completion（DWC），它将 OPD 更新与全词表和完整 rollout 解耦，在不降低质量的前提下提升 token 训练效率。在词表方面，DWC 在学生采样的候选子集上计算受限前向 KL，从而消除教师和学生的稠密输出投影。在 rollout 方面，DWC 提前提交固定长度窗口，通过随机边界停止裁剪长尾，并复用重新计算的前缀以低成本获得额外监督。在多更新窗口上，带同步边界终止的滞后同步避免了跨版本 KV-cache 重建。在单张 H100 上，DWC 将监督 token 吞吐量较 Full OPD 提升 29.1%（3,634 vs. 2,814 obs/GPU-s），数学推理蒸馏完成速度快 1.61 倍（3.32 vs. 5.36 h），并将六基准宏平均准确率从 53.41% 提升至 55.02%。代码见 https://github.com/dwe-lab/DWC。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
