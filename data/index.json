@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261208-a-web-app-for-running-live-transcription-484288",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "title_en": "A web app for running live transcription through Cohere Transcribe 2",
+    "title_zh": "Cohere Transcribe 2 实时转录 Web 应用",
+    "source_name": "Simon Willison",
+    "published": "2026-12-07T21:46:56Z",
+    "fetched_at": "2026-12-08T02:24:52Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "speech-to-text",
+      "model-release",
+      "web-app",
+      "live-transcription",
+      "cohere"
+    ],
+    "image": "images/20261208-a-web-app-for-running-live-transcription-484288.jpg",
+    "summary_en": "Cohere released the Transcribe 2 family of speech-to-text models, including a full-sized model (4.32GB) and a Nano variant (933MB), both under the Apache 2.0 license. The models perform well on the Hugging Face OpenASR leaderboard. A developer built a web app using Claude Opus 5.5 that adds live transcription by detecting pauses in audio and re-processing growing clips up to 20 seconds, with occasional word corrections as more context becomes available.",
+    "summary_zh": "Cohere 发布了 Transcribe 2 系列语音转文本模型，包括完整版（4.32GB）和 Nano 版（933MB），均采用 Apache 2.0 许可证。这些模型在 Hugging Face OpenASR 排行榜上表现良好。一位开发者借助 Claude Opus 5.5 构建了一个 Web 应用，通过检测音频中的短暂停顿并重新处理不断增长的音频片段（上限 20 秒）来实现实时转录，随着上下文增多会偶尔修正词语。",
+    "norm_url": "https://simonwillison.net/2026/Dec/7/transcribe-2"
+  },
+  {
     "id": "20261207-amazon-releases-chronos-3-a-1-5b-time-se-5d05aa",
     "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
     "title_en": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
@@ -64,6 +86,28 @@
     "summary_en": "The paper proposes System 0.5, a layer between a frozen vision-language-action (VLA) policy and System 0 (controller and robot body) that corrects each action command toward the nominal execution of its chunk. System 0.5 estimates System 0's dynamics online from recent commands and measured motion, without a separate identification phase, and is trained in simulation via a learned forward model, avoiding reinforcement learning. Under eight unseen changes to System 0, System 0.5 raises LIBERO success of π_{0.5} from 76.9% to 84.7% and outperforms four baselines. Training toward the command instead drops success to 25.6%, confirming nominal execution as the correct reference. The layer also improves OpenVLA-OFT and GR00T N1.7 without retraining, and on a real UR5e reduces free-motion tracking error by 87% and cuts median task time by over half.",
     "summary_zh": "本文提出System 0.5，一个位于冻结的视觉-语言-动作（VLA）策略与System 0（控制器与机器人本体）之间的层，用于将每个动作指令校正至其动作块的标称执行。System 0.5无需单独辨识阶段，从近期指令和实测运动中在线估计System 0的动力学，并通过学习的前向模型在仿真中训练，避免使用强化学习。在八种训练中未见的System 0变化下，System 0.5将π_{0.5}的LIBERO成功率从76.9%提升至84.7%，并优于四个基线。若改为向指令训练，成功率降至25.6%，证实标称执行是正确参考。该层仅用π_{0.5}的轨迹训练，也能在不重新训练的情况下提升OpenVLA-OFT和GR00T N1.7的成功率。在真实UR5e上，针对该机器人拟合的仿真器中重新训练的层将自由运动跟踪误差降低87%，并将任务时间中位数缩短一半以上。",
     "norm_url": "https://arxiv.org/abs/2612.08624"
+  },
+  {
+    "id": "20261208-vision-based-punch-evasion-and-rapid-sta-1a6d86",
+    "url": "https://arxiv.org/abs/2612.08611",
+    "title_en": "Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense",
+    "title_zh": "基于视觉的人形拳击防御：闪避与快速姿态恢复",
+    "source_name": "arXiv",
+    "published": "2026-12-05T06:10:12Z",
+    "fetched_at": "2026-12-08T02:24:58Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "humanoid",
+      "reinforcement-learning",
+      "visuomotor",
+      "boxing",
+      "zero-shot"
+    ],
+    "image": null,
+    "summary_en": "This paper addresses the challenge of humanoid boxing defense, requiring evasion of a punch within ~0.5s and rapid recovery to a balanced stance. The authors formulate the dodge-and-recover maneuver as a single reach-avoid problem and train a reinforcement learning policy to maximize safe-arrival value, which credits only trajectories that reach a stable stance without prior failure and favors earlier recovery. The end-to-end visuomotor policy, trained without reference motions, maps proprioception and egocentric glove depth to whole-body joint targets using a curriculum that shortens punch time-to-contact. In simulation, it evades and recovers from 96.8% of jabs, crosses, and hooks, outperforming baselines; deployed zero-shot on a Unitree G1, it achieves 76% success against human punches with time-to-contact as short as 0.37s.",
+    "summary_zh": "本文解决人形机器人拳击防御的挑战，要求在大约0.5秒内闪避来拳并快速恢复平衡姿态。作者将完整的闪避-恢复动作建模为单一reach-avoid问题，训练强化学习策略最大化安全到达值，该值仅奖励无先验失败且到达稳定姿态的轨迹，并偏好更早恢复。端到端视觉运动策略无需参考动作训练，将本体感觉与自我中心手套深度映射为全身关节目标，并采用逐步缩短来拳接触时间的课程学习。仿真中，该策略对刺拳、直拳和勾拳的闪避与恢复成功率达96.8%，优于运动先验和惩罚基线；在Unitree G1上零样本部署，对人类出拳的闪避与恢复成功率为76%，接触时间最短0.37秒。",
+    "norm_url": "https://arxiv.org/abs/2612.08611"
   },
   {
     "id": "20261208-escaping-policy-contraction-contraction-865ae7",

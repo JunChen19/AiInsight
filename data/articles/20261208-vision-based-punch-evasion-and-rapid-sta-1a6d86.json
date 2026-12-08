@@ -1,0 +1,26 @@
+{
+  "id": "20261208-vision-based-punch-evasion-and-rapid-sta-1a6d86",
+  "url": "https://arxiv.org/abs/2612.08611",
+  "title_en": "Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense",
+  "title_zh": "基于视觉的人形拳击防御：闪避与快速姿态恢复",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.08611",
+  "published": "2026-12-05T06:10:12Z",
+  "fetched_at": "2026-12-08T02:24:58Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "humanoid",
+    "reinforcement-learning",
+    "visuomotor",
+    "boxing",
+    "zero-shot"
+  ],
+  "image": null,
+  "summary_en": "This paper addresses the challenge of humanoid boxing defense, requiring evasion of a punch within ~0.5s and rapid recovery to a balanced stance. The authors formulate the dodge-and-recover maneuver as a single reach-avoid problem and train a reinforcement learning policy to maximize safe-arrival value, which credits only trajectories that reach a stable stance without prior failure and favors earlier recovery. The end-to-end visuomotor policy, trained without reference motions, maps proprioception and egocentric glove depth to whole-body joint targets using a curriculum that shortens punch time-to-contact. In simulation, it evades and recovers from 96.8% of jabs, crosses, and hooks, outperforming baselines; deployed zero-shot on a Unitree G1, it achieves 76% success against human punches with time-to-contact as short as 0.37s.",
+  "summary_zh": "本文解决人形机器人拳击防御的挑战，要求在大约0.5秒内闪避来拳并快速恢复平衡姿态。作者将完整的闪避-恢复动作建模为单一reach-avoid问题，训练强化学习策略最大化安全到达值，该值仅奖励无先验失败且到达稳定姿态的轨迹，并偏好更早恢复。端到端视觉运动策略无需参考动作训练，将本体感觉与自我中心手套深度映射为全身关节目标，并采用逐步缩短来拳接触时间的课程学习。仿真中，该策略对刺拳、直拳和勾拳的闪避与恢复成功率达96.8%，优于运动先验和惩罚基线；在Unitree G1上零样本部署，对人类出拳的闪避与恢复成功率为76%，接触时间最短0.37秒。",
+  "content_en": "Humanoids have achieved highly agile whole-body movements by tracking human reference motions, yet reacting effectively to rapidly approaching threats remains a critical challenge. Boxing defense is a demanding instance of this challenge, as a humanoid must evade a punch within roughly half a second and then quickly return to a balanced stance, ready for the next attack. These two requirements are tightly coupled, since the evasive motion affects how quickly the robot can recover. Existing approaches often draw on human motion priors that may not favor responses suited to the robot's dynamics. Moreover, optimizing evasion without accounting for subsequent recovery can also leave the robot slow to reset. In this paper, we formulate the complete dodge-and-recover maneuver as a single reach-avoid problem. We train a reinforcement learning policy to maximize the safe-arrival value, which credits only trajectories that reach a stable stance without prior failure and favors earlier recovery. Our end-to-end visuomotor policy, trained without reference motions, maps proprioception and egocentric glove depth to whole-body joint targets and is trained with a curriculum that progressively shortens punch time-to-contact. In simulation, the policy evades and recovers from 96.8% of jabs, crosses, and hooks, outperforming motion-prior and penalty-based baselines in both success rate and recovery speed. Deployed zero-shot on a Unitree G1, it evades and recovers from 76% of punches thrown by human participants, with time-to-contact as short as 0.37 s.",
+  "content_zh": "人形机器人通过跟踪人类参考动作已实现高度敏捷的全身运动，然而对快速逼近的威胁做出有效反应仍是一项关键挑战。拳击防守是这一挑战的高难度实例，因为人形机器人必须在大约半秒内躲避一拳，然后迅速恢复到平衡站姿，为下一次攻击做好准备。这两项要求紧密耦合，因为闪避动作会影响机器人恢复的速度。现有方法通常借鉴人类运动先验，而这些先验可能不利于做出适合机器人动力学的响应。此外，仅优化闪避而不考虑后续恢复，也会导致机器人重置缓慢。本文将完整的闪避-恢复动作形式化为单一的到达-规避问题。我们训练一个强化学习策略以最大化安全到达价值，该价值仅对在未先失败的情况下到达稳定站姿的轨迹给予奖励，并偏好更早的恢复。我们的端到端视觉运动策略在无参考动作的情况下训练，将本体感觉和自我中心手套深度映射到全身关节目标，并采用逐步缩短拳击接触时间的课程学习进行训练。在仿真中，该策略对刺拳、直拳和勾拳的闪避与恢复成功率达到96.8%，在成功率和恢复速度上均优于运动先验和基于惩罚的基线方法。在Unitree G1上零样本部署时，它能够闪避并恢复人类参与者打出的76%的拳击，接触时间最短可达0.37秒。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

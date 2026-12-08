@@ -1,0 +1,26 @@
+{
+  "id": "20261208-a-web-app-for-running-live-transcription-484288",
+  "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+  "title_en": "A web app for running live transcription through Cohere Transcribe 2",
+  "title_zh": "Cohere Transcribe 2 实时转录 Web 应用",
+  "source_name": "Simon Willison",
+  "source_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+  "published": "2026-12-07T21:46:56Z",
+  "fetched_at": "2026-12-08T02:24:52Z",
+  "type": "blog",
+  "category": "model-release",
+  "tags": [
+    "speech-to-text",
+    "model-release",
+    "web-app",
+    "live-transcription",
+    "cohere"
+  ],
+  "image": "images/20261208-a-web-app-for-running-live-transcription-484288.jpg",
+  "summary_en": "Cohere released the Transcribe 2 family of speech-to-text models, including a full-sized model (4.32GB) and a Nano variant (933MB), both under the Apache 2.0 license. The models perform well on the Hugging Face OpenASR leaderboard. A developer built a web app using Claude Opus 5.5 that adds live transcription by detecting pauses in audio and re-processing growing clips up to 20 seconds, with occasional word corrections as more context becomes available.",
+  "summary_zh": "Cohere 发布了 Transcribe 2 系列语音转文本模型，包括完整版（4.32GB）和 Nano 版（933MB），均采用 Apache 2.0 许可证。这些模型在 Hugging Face OpenASR 排行榜上表现良好。一位开发者借助 Claude Opus 5.5 构建了一个 Web 应用，通过检测音频中的短暂停顿并重新处理不断增长的音频片段（上限 20 秒）来实现实时转录，随着上下文增多会偶尔修正词语。",
+  "content_en": "## A web app for running live transcription through Cohere Transcribe 2\n\n7th December 2026\n\nCohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.\n\nThe new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here.\n\nI read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.\n\nAfter some iteration—almost all of it through my phone, previewing the app via Tailscale—I had something that worked really well.\n\nThe code is at simonw/cohere-transcribe-ui. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).\n\nThe best feature is the **live transcription** mode, which displays results directly as you talk.\n\nLive transcription isn’t supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.\n\nHere’s a video demo showing that in action. The UI occasionally has to replace a word—“ocean” becoming “oceonography” for example—when the extended audio clip reveals that the original guess was incorrect.\n\n## More recent articles\n\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026\n- Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026\n- Three LLM inflection points in twelve months - 24th November 2026\n- Ladybird's first alpha release - 23rd November 2026",
+  "content_zh": "## 一个通过 Cohere Transcribe 2 运行实时转录的 Web 应用\n\n2026年12月7日\n\nCohere 今天上午发布了全新的 Transcribe 2 系列语音转文本模型——共两个模型，一个完整版和一个“nano”变体，均采用 Apache 2.0 许可证。我让 Claude Opus 5.5 帮忙构建了一个用于测试这些模型的 Web 应用，并将其升级以支持实时转录。\n\n新模型在 Hugging Face OpenASR 排行榜上表现优异。完整版模型大小为 4.32GB，而 Nano 模型仅为 933MB。Cohere 在此处提供了一个在线演示。\n\n我今天早上在手机上读到了关于新模型的消息，由于我配置了 Claude Code Remote Control，我便在 MacBook Pro 上启动了一个远程会话，让 Claude 安装模型并研究如何运行它。\n\n经过一些迭代——几乎全部通过我的手机完成，通过 Tailscale 预览应用——我得到了一个运行得非常好的东西。\n\n代码位于 simonw/cohere-transcribe-ui。该应用允许你上传音频，或通过麦克风录音，使用两个模型中的任意一个（或同时使用两个）来转录音频。\n\n最好的功能是**实时转录**模式，它会在你说话时直接显示结果。\n\n模型本身并不直接支持实时转录，但 Claude Opus 5.5 想出了办法：我们可以检测音频中的短暂停顿，处理从起点到该停顿处的所有内容，然后随着片段增长不断重新处理，上限为 20 秒。\n\n这里有一个视频演示展示了实际效果。当延长的音频片段表明最初的猜测不正确时，界面偶尔需要替换某个词——例如“ocean”变成“oceonography”。\n\n## 更多近期文章\n\n- Lenny's Podcast：编码问题已解决——接下来我们做什么？ - 2026年11月29日\n- 代码驱动的 AI 插图比专用图像模型生成的图像更有用 - 2026年11月28日\n- 十二个月内的三个 LLM 拐点 - 2026年11月24日\n- Ladybird 的首个 alpha 版本 - 2026年11月23日",
+  "content_note": "fulltext",
+  "translation_failed": false
+}
