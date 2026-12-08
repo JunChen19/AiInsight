@@ -18,6 +18,12 @@ def normalize_url(url: str) -> str:
         qs = [(k, v) for k, v in parse_qsl(p.query)
               if not k.lower().startswith(("utm_", "fbclid", "ref", "source"))]
         path = re.sub(r"/+$", "", p.path or "")
+        # 同一论文的 http/https、摘要页、PDF、不同版本共享一个去重键。
+        if p.hostname in {"arxiv.org", "www.arxiv.org", "export.arxiv.org", "huggingface.co"}:
+            prefix = "papers" if p.hostname == "huggingface.co" else "(?:abs|pdf|html)"
+            match = re.fullmatch(rf"/{prefix}/(\d{{4}}\.\d{{4,5}}|[\w.-]+/\d{{7}})(?:v\d+)?(?:\.pdf)?", path)
+            if match:
+                return "https://arxiv.org/abs/" + match[1]
         return urlunparse((p.scheme or "https", p.netloc.lower(), path, "", urlencode(qs), ""))
     except Exception:
         return url.strip().lower()

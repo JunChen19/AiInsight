@@ -5,13 +5,14 @@
 """
 import logging
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import config
 import extract
 import llm
-from common import hash8, load_json, now_utc, save_json, slugify
-from sources import gather_candidates
+from health import Health
+from common import normalize_url, hash8, load_json, now_utc, save_json, slugify
+from sources import balanced, gather_candidates
 
 log = logging.getLogger("pipeline")
 
@@ -25,6 +26,33 @@ def _parse_ts(ts: str | None) -> datetime:
         return datetime(1970, 1, 1, tzinfo=timezone.utc)
 
 
+BEIJING = timezone(timedelta(hours=8))
+
+
+def remaining(index, now):
+    today = now.astimezone(BEIJING).date()
+    used = sum(_parse_ts(e.get("fetched_at")).astimezone(BEIJING).date() == today for e in index)
+    return max(0, config.MAX_PER_DAY - used)
+
+
+def select(candidates, limit, health, covered=()):
+    if not limit:
+        return []
+    kept = []
+    for start in range(0, len(candidates), config.CANDIDATE_LIMIT):
+        batch = candidates[start:start + config.CANDIDATE_LIMIT]
+        health.stage("送审", batch)
+        kept.extend(llm.curate(batch, list(covered) + [k["title"] for k in kept]))
+        if len(kept) >= min(limit, config.MIN_PER_DAY):
+            break
+    # 优先近期内容。同一北京时间日期内优先模型发布和高分条目。
+    kept.sort(key=lambda x: (_parse_ts(x["published"]).astimezone(BEIJING).date(),
+                             x["category"] == "model-release", x["llm_score"],
+                             x["published"], x["score"]), reverse=True)
+    health.stage("通过精筛", kept)
+    return list(balanced(kept))[:limit]
+
+
 def main() -> int:
     logging.basicConfig(level=logging.INFO,
                         format="%(asctime)s %(levelname)s [%(name)s] %(message)s")
@@ -33,14 +61,28 @@ def main() -> int:
         log.error("缺少 DEEPSEEK_API_KEY 环境变量，退出")
         return 1
 
+    health = Health()
+    try:
+        return run(health)
+    finally:
+        health.finish()
+
+
+def run(health):
     index = load_json(config.INDEX_FILE, [])
     failed = load_json(config.FAILED_FILE, {})
 
-    seen_urls = {e.get("norm_url") for e in index if e.get("norm_url")}
+    limit = remaining(index, datetime.now(timezone.utc))
+    log.info("北京时间今日剩余名额 %d", limit)
+    failed = {normalize_url(url): count for url, count in failed.items()}
+    seen_urls = {normalize_url(e.get("norm_url") or e["url"]) for e in index}
     seen_urls |= {u for u, n in failed.items() if n >= config.MAX_FAILED_ATTEMPTS}
     seen_titles = [e.get("title_en", "") for e in index]
 
-    candidates = gather_candidates(seen_urls, seen_titles)
+    candidates = gather_candidates(seen_urls, seen_titles, health)
+    if not limit:
+        log.info("今日已达上限，仅更新来源统计")
+        return 0
     if not candidates:
         log.info("本次没有新候选，结束")
         return 0
@@ -48,11 +90,8 @@ def main() -> int:
     for c in candidates:
         c["cid"] = hash8(c["norm_url"])
 
-    kept = llm.curate(candidates)[: config.MAX_PER_DAY]
-    # 产量不足保底：对剩余候选补一轮精筛（LLM 只会加回它认可的，不会硬凑数）
-    if len(kept) < config.MIN_PER_DAY and len(candidates) > config.CANDIDATE_LIMIT:
-        log.info("首轮流筛仅 %d 篇（保底 %d），对剩余候选补筛", len(kept), config.MIN_PER_DAY)
-        kept = (kept + llm.curate(candidates[config.CANDIDATE_LIMIT:]))[: config.MAX_PER_DAY]
+    kept = select(candidates, limit, health, seen_titles[:80])
+    health.stage("入选", kept)
     if not kept:
         log.info("LLM 精筛后无入选文章，结束")
         return 0
@@ -130,6 +169,7 @@ def main() -> int:
             log.error("✘ 处理失败(%d/%d) %s：%s", failed[norm],
                       config.MAX_FAILED_ATTEMPTS, item["title"][:60], e)
 
+    health.stage("入库", new_entries)
     if new_entries:
         index = sorted(new_entries + index, key=lambda e: _parse_ts(e.get("published") or e.get("fetched_at")), reverse=True)
         save_json(config.INDEX_FILE, index)

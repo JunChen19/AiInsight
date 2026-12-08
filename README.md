@@ -26,3 +26,11 @@ cd pipeline
 pip install -r requirements.txt
 DEEPSEEK_API_KEY=你的key python main.py
 ```
+
+## 采集与排查
+
+- 每次回看最近 7 天。按原文发布时间归档，论文使用 arXiv 首次提交时间，推荐日与抓取日不参与归档。
+- 每个北京时间自然日最多新增 9 篇，重复运行共享额度。新闻和论文交替进入候选，某类不足时另一类可补齐。首轮精筛不足 5 篇时才尝试剩余候选，不强行凑数。
+- arXiv 分页检索 cs.AI、cs.LG、cs.CL，并从 Hugging Face Daily Papers 补充论文，按论文 ID 去重。模型权重上线、框架发布和官方公告独立采集。
+- 在 Daily digest 的 Summary 或 `data/source_health.json` 查看每个来源的窗口内数量、筛选结果和异常。连续两次失败或七天未发现更新时提示。部分来源受限不影响其他来源。
+- 手动运行 Daily digest 即可重新检查最近一周。达到当日额度时仍更新来源统计。离线测试运行 `python -m unittest discover -s tests`。
