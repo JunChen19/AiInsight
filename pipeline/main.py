@@ -4,11 +4,13 @@
 流程：抓源 → 初筛去重 → LLM 精筛 → 全文/头图 → 双语概括 → 全文翻译 → 写入 data/
 """
 import logging
+import os
 import sys
 from datetime import datetime, timedelta, timezone
 
 import config
 import extract
+from extra_sources import model_intro
 import llm
 from health import Health
 from common import normalize_url, hash8, load_json, now_utc, save_json, slugify
@@ -29,10 +31,14 @@ def _parse_ts(ts: str | None) -> datetime:
 BEIJING = timezone(timedelta(hours=8))
 
 
-def remaining(index, now):
-    today = now.astimezone(BEIJING).date()
+def remaining(index, now, scheduled=False):
+    local = now.astimezone(BEIJING)
+    today = local.date()
     used = sum(_parse_ts(e.get("fetched_at")).astimezone(BEIJING).date() == today for e in index)
-    return max(0, config.MAX_PER_DAY - used)
+    # 按实际启动时间判断，避免排队到早晨的任务仍按凌晨额度执行。
+    early = scheduled and (local.hour, local.minute) < (6, 30)
+    cap = min(config.MAX_PER_DAY, 6) if early else config.MAX_PER_DAY
+    return max(0, cap - used)
 
 
 def select(candidates, limit, health, covered=()):
@@ -41,6 +47,11 @@ def select(candidates, limit, health, covered=()):
     kept = []
     for start in range(0, len(candidates), config.CANDIDATE_LIMIT):
         batch = candidates[start:start + config.CANDIDATE_LIMIT]
+        for item in batch:
+            if item.get("source_name", "").startswith("HF "):
+                intro = model_intro(item["url"])
+                if intro:
+                    item["snippet"] = intro + " " + item["snippet"]
         health.stage("送审", batch)
         kept.extend(llm.curate(batch, list(covered) + [k["title"] for k in kept]))
         if len(kept) >= min(limit, config.MIN_PER_DAY):
@@ -72,8 +83,8 @@ def run(health):
     index = load_json(config.INDEX_FILE, [])
     failed = load_json(config.FAILED_FILE, {})
 
-    limit = remaining(index, datetime.now(timezone.utc))
-    log.info("北京时间今日剩余名额 %d", limit)
+    limit = remaining(index, datetime.now(timezone.utc), os.getenv("GITHUB_EVENT_NAME") == "schedule")
+    log.info("北京时间本轮可用名额 %d", limit)
     failed = {normalize_url(url): count for url, count in failed.items()}
     seen_urls = {normalize_url(e.get("norm_url") or e["url"]) for e in index}
     seen_urls |= {u for u, n in failed.items() if n >= config.MAX_FAILED_ATTEMPTS}
@@ -81,7 +92,7 @@ def run(health):
 
     candidates = gather_candidates(seen_urls, seen_titles, health)
     if not limit:
-        log.info("今日已达上限，仅更新来源统计")
+        log.info("本时段已达上限，仅更新来源统计")
         return 0
     if not candidates:
         log.info("本次没有新候选，结束")

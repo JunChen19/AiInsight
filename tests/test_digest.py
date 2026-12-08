@@ -22,6 +22,16 @@ class DigestTest(unittest.TestCase):
         self.assertEqual(main.remaining([old, new], now), 8)
         self.assertEqual(main.remaining([new] * 9, now), 0)
 
+    def test_early_schedule_reserves_room_for_morning_news(self):
+        early = datetime(2026, 12, 7, 22, 29, tzinfo=timezone.utc)
+        morning = datetime(2026, 12, 7, 22, 30, tzinfo=timezone.utc)
+        first = [dict(fetched_at="2026-12-07T17:00:00Z")] * 6
+        self.assertEqual(main.remaining([], early, scheduled=True), 6)
+        self.assertEqual(main.remaining(first, early, scheduled=True), 0)
+        self.assertEqual(main.remaining(first, morning, scheduled=True), 3)
+        self.assertEqual(main.remaining(first, early), 3)
+        self.assertEqual(main.remaining(first + first[:3], morning, scheduled=True), 0)
+
     def test_shortlist_keeps_news_and_original_date(self):
         now = datetime(2026, 12, 8, tzinfo=timezone.utc)
         pool = [item(i) for i in range(80)] + [item(0, "blog")]

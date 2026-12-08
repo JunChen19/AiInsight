@@ -122,6 +122,19 @@ def _first_weights(model, deadline):
     return None
 
 
+def model_intro(url):
+    """提取模型卡技术说明，跳过元数据、徽章和导航。读取失败时沿用仓库标签。"""
+    try:
+        text = _get(url + "/raw/main/README.md").content.decode("utf-8", "replace")
+    except requests.RequestException:
+        return ""
+    text = re.sub(r"\A---\s*\n.*?\n---\s*\n", "", text, count=1, flags=re.S)
+    text = re.sub(r"!\[[^]]*\]\([^)]*\)", "", text)
+    text = re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", strip_html(text))
+    return " ".join(line.strip() for line in text.splitlines()
+                    if len(line.strip()) >= 60 and not line.lstrip().startswith(("|", "<", "http")))[:1100]
+
+
 def _models(org, cutoff):
     deadline = monotonic() + 45
     models = _get("https://huggingface.co/api/models", author=org, sort="lastModified",

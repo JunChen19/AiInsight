@@ -22,6 +22,14 @@ class ExtraSourcesTest(unittest.TestCase):
             rows = list(sources._models("org", sources._date("2026-12-01")))
         self.assertEqual(rows[0][-1], sources._date("2026-12-07"))
 
+    def test_model_intro_skips_metadata_and_preserves_technical_details(self):
+        text = "---\ntags: " + "x" * 80 + "\n---\n![badge](url)\n"
+        text += "A new multimodal model with [open weights](url) and a million token context window."
+        with patch.object(sources, "_get", return_value=Mock(content=text.encode())):
+            intro = sources.model_intro("https://huggingface.co/org/model")
+        self.assertTrue(intro.startswith("A new multimodal model with open weights"))
+        self.assertNotIn("tags:", intro)
+
     def test_incomplete_commit_history_does_not_invent_date(self):
         with patch.object(sources, "_get", return_value=Mock(links={"next": {}})):
             self.assertIsNone(sources._first_weights("org/model", float("inf")))

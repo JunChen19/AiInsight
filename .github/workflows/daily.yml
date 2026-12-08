@@ -2,7 +2,10 @@ name: Daily digest
 
 on:
   schedule:
-    - cron: "0 21 * * *"   # UTC 21:00 = 北京时间 05:00（GitHub 定时任务有排队延迟，提前量给足）
+    # UTC。北京时间 00:17 先采集，02:43 和 07:37 补抓，避开整点。
+    - cron: "17 16 * * *"
+    - cron: "43 18 * * *"
+    - cron: "37 23 * * *"
   workflow_dispatch:          # 支持手动触发
 
 # 同一时间只允许一个实例，避免重复抓取
@@ -52,8 +55,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          digest_day=$(TZ=Asia/Shanghai date +%F)
           git add data
-          git diff --cached --quiet || (git commit -m "chore(data): daily digest $(date -u +%Y-%m-%d) [skip ci]" && git push)
+          git diff --cached --quiet || (git commit -m "chore(data): daily digest ${digest_day} [skip ci]" && git push)
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
