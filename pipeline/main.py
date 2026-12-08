@@ -14,7 +14,7 @@ from extra_sources import model_intro
 import llm
 from health import Health
 from common import normalize_url, hash8, load_json, now_utc, save_json, slugify
-from sources import balanced, gather_candidates
+from sources import gather_candidates, publication_windows
 
 log = logging.getLogger("pipeline")
 
@@ -31,37 +31,71 @@ def _parse_ts(ts: str | None) -> datetime:
 BEIJING = timezone(timedelta(hours=8))
 
 
+def early_run(now, scheduled):
+    local = now.astimezone(BEIJING)
+    return scheduled and (local.hour, local.minute) < (6, 30)
+
+
 def remaining(index, now, scheduled=False):
     local = now.astimezone(BEIJING)
     today = local.date()
     used = sum(_parse_ts(e.get("fetched_at")).astimezone(BEIJING).date() == today for e in index)
     # 按实际启动时间判断，避免排队到早晨的任务仍按凌晨额度执行。
-    early = scheduled and (local.hour, local.minute) < (6, 30)
+    early = early_run(now, scheduled)
     cap = min(config.MAX_PER_DAY, 6) if early else config.MAX_PER_DAY
     return max(0, cap - used)
 
 
-def select(candidates, limit, health, covered=()):
+def editorial_priority(item):
+    # 加分只在同一时间窗内生效，不能让历史文章越过更新的合格新闻。
+    score = item["llm_score"]
+    official_release = item["tier"] == "official" and (
+        item["category"] == "model-release" or item["source_name"].startswith("HF "))
+    important_rl = item["category"] == "rl" and score >= 7
+    bonus = 2 if official_release else int(important_rl)
+    return (score + bonus, official_release, important_rl, item["published"], item["score"])
+
+
+def select(candidates, limit, health, covered=(), now=None, allow_history=True):
     if not limit:
         return []
-    kept = []
-    for start in range(0, len(candidates), config.CANDIDATE_LIMIT):
-        batch = candidates[start:start + config.CANDIDATE_LIMIT]
-        for item in batch:
-            if item.get("source_name", "").startswith("HF "):
-                intro = model_intro(item["url"])
-                if intro:
-                    item["snippet"] = intro + " " + item["snippet"]
-        health.stage("送审", batch)
-        kept.extend(llm.curate(batch, list(covered) + [k["title"] for k in kept]))
-        if len(kept) >= min(limit, config.MIN_PER_DAY):
+    selected = []
+    reviewed_titles = list(covered)
+    groups = publication_windows(candidates, now or datetime.now(timezone.utc))
+    if not allow_history:
+        groups = groups[:2]
+    for label, group in zip(("近24小时", "24至48小时", "历史补抓"), groups):
+        if len(selected) >= limit:
             break
-    # 优先近期内容。同一北京时间日期内优先模型发布和高分条目。
-    kept.sort(key=lambda x: (_parse_ts(x["published"]).astimezone(BEIJING).date(),
-                             x["category"] == "model-release", x["llm_score"],
-                             x["published"], x["score"]), reverse=True)
-    health.stage("通过精筛", kept)
-    return list(balanced(kept))[:limit]
+        passed = []
+        interrupted = False
+        for start in range(0, len(group), config.CANDIDATE_LIMIT):
+            batch = group[start:start + config.CANDIDATE_LIMIT]
+            for item in batch:
+                if item["source_name"].startswith("HF "):
+                    intro = model_intro(item["url"])
+                    if intro:
+                        item["snippet"] = intro + " " + item["snippet"]
+            health.stage("送审", batch)
+            try:
+                accepted = llm.curate(batch, reviewed_titles)
+            except llm.LLMError:
+                if not (selected or passed):
+                    raise
+                log.exception("精筛中断，保留已有结果，暂停向更早窗口补抓")
+                interrupted = True
+                break
+            passed.extend(accepted)
+            reviewed_titles.extend(k["title"] for k in accepted)
+            if len(selected) + len(passed) >= limit:
+                break
+        health.stage("通过精筛", passed)
+        added = sorted(passed, key=editorial_priority, reverse=True)[:limit - len(selected)]
+        selected.extend(added)
+        log.info("%s：候选 %d，精筛通过 %d，入选 %d", label, len(group), len(passed), len(added))
+        if interrupted:
+            break
+    return selected
 
 
 def main() -> int:
@@ -83,14 +117,16 @@ def run(health):
     index = load_json(config.INDEX_FILE, [])
     failed = load_json(config.FAILED_FILE, {})
 
-    limit = remaining(index, datetime.now(timezone.utc), os.getenv("GITHUB_EVENT_NAME") == "schedule")
+    now = datetime.now(timezone.utc)
+    scheduled = os.getenv("GITHUB_EVENT_NAME") == "schedule"
+    limit = remaining(index, now, scheduled)
     log.info("北京时间本轮可用名额 %d", limit)
     failed = {normalize_url(url): count for url, count in failed.items()}
     seen_urls = {normalize_url(e.get("norm_url") or e["url"]) for e in index}
     seen_urls |= {u for u, n in failed.items() if n >= config.MAX_FAILED_ATTEMPTS}
     seen_titles = [e.get("title_en", "") for e in index]
 
-    candidates = gather_candidates(seen_urls, seen_titles, health)
+    candidates = gather_candidates(seen_urls, seen_titles, health, now)
     if not limit:
         log.info("本时段已达上限，仅更新来源统计")
         return 0
@@ -101,7 +137,8 @@ def run(health):
     for c in candidates:
         c["cid"] = hash8(c["norm_url"])
 
-    kept = select(candidates, limit, health, seen_titles[:80])
+    kept = select(candidates, limit, health, seen_titles[:80], now,
+                  allow_history=not early_run(now, scheduled))
     health.stage("入选", kept)
     if not kept:
         log.info("LLM 精筛后无入选文章，结束")
@@ -181,6 +218,8 @@ def run(health):
                       config.MAX_FAILED_ATTEMPTS, item["title"][:60], e)
 
     health.stage("入库", new_entries)
+    counts = [len(group) for group in publication_windows(new_entries, now)]
+    log.info("按原文时间统计入库：近24小时 %d，24至48小时 %d，历史补抓 %d", *counts)
     if new_entries:
         index = sorted(new_entries + index, key=lambda e: _parse_ts(e.get("published") or e.get("fetched_at")), reverse=True)
         save_json(config.INDEX_FILE, index)

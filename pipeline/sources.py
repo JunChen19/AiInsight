@@ -127,24 +127,48 @@ def balanced(items):
                 yield queue.popleft()
 
 
+def publication_windows(items, now):
+    """按原文时间划分互斥的滚动窗口。所有阶段共用本轮开始时间。"""
+    groups = [[], [], []]
+    oldest = now - timedelta(hours=config.FETCH_WINDOW_HOURS)
+    day, two_days = now - timedelta(hours=24), now - timedelta(hours=48)
+    for item in items:
+        try:
+            published = datetime.fromisoformat(item["published"].replace("Z", "+00:00"))
+        except (KeyError, ValueError, AttributeError):
+            continue
+        if published.tzinfo is None or not oldest <= published <= now:
+            continue
+        group = 0 if published >= day else 1 if published >= two_days else 2
+        groups[group].append(item)
+    return groups
+
+
+def _candidate_priority(item):
+    text = (item["title"] + " " + item.get("snippet", "")).lower()
+    official = item["tier"] == "official"
+    release = official and any(term in text for term in RELEASE_TERMS)
+    rl = any(term in text for term in RL_TERMS)
+    return (release, rl, official, item["score"], item["published"])
+
+
 def shortlist(scored, now):
-    # 优先近期高分内容，同一来源的后续条目轮流进入候选。
-    def priority(item):
-        age = now - datetime.fromisoformat(item["published"].replace("Z", "+00:00"))
-        return (-age.days, item["tier"] == "official", item["score"], item["published"])
+    # 分窗限额和轮换来源，避免历史论文挤掉新报道，也避免较新窗口全被拒后无候选可补。
+    result = []
+    for group in publication_windows(scored, now):
+        counts = Counter()
+        ranked = []
+        for item in sorted(group, key=_candidate_priority, reverse=True):
+            name = item["source_name"]
+            ranked.append((counts[name], item))
+            counts[name] += 1
+        ordered = [it for _, it in sorted(ranked, key=lambda pair: pair[0])]
+        result.extend(list(balanced(ordered))[:2 * config.CANDIDATE_LIMIT])
+    return result
 
-    counts = Counter()
-    ranked = []
-    for item in sorted(scored, key=priority, reverse=True):
-        name = item["source_name"]
-        ranked.append((counts[name], item))
-        counts[name] += 1
-    ordered = [it for _, it in sorted(ranked, key=lambda pair: pair[0])]
-    return list(balanced(ordered))[:2 * config.CANDIDATE_LIMIT]
 
-
-def gather_candidates(seen_norm_urls, seen_titles, health):
-    now = datetime.now(timezone.utc)
+def gather_candidates(seen_norm_urls, seen_titles, health, now=None):
+    now = now or datetime.now(timezone.utc)
     cutoff = now - timedelta(hours=config.FETCH_WINDOW_HOURS)
     upper = now - timedelta(hours=config.FETCH_UNTIL_HOURS)
     all_items = []
@@ -162,10 +186,12 @@ def gather_candidates(seen_norm_urls, seen_titles, health):
     all_items.extend(extra_sources.fetch(cutoff, upper, health.report))
     all_items.extend(papers.fetch(cutoff, upper, health.report))
 
-    # URL 去重（含历史）；同批同 URL 保留先出现者（源列表按优先级排序）
+    # 先按时效、再按一手来源去重，避免列表中靠前的旧转载遮住新原文。
+    ordered = [it for group in publication_windows(all_items, now)
+               for it in sorted(group, key=lambda x: x["tier"] == "official", reverse=True)]
     uniq: list[dict] = []
     batch_urls: set = set()
-    for it in all_items:
+    for it in ordered:
         if not it["norm_url"] or it["norm_url"] in seen_norm_urls or it["norm_url"] in batch_urls:
             continue
         # 标题去重：同一新闻被多个源报道（与历史 & 本批）
