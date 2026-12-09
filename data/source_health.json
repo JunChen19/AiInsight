@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T03:56:50Z",
+  "checked_at": "2026-12-09T07:55:02Z",
   "sources": {
     "OpenAI": {
       "in_window": 12,
@@ -77,10 +77,10 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 4,
+      "consecutive_errors": 5,
       "error": "HTTP 429",
       "alerts": [
-        "连续 4 次采集异常"
+        "连续 5 次采集异常"
       ],
       "stages": {
         "去重": 0,
@@ -112,27 +112,27 @@
       }
     },
     "Simon Willison": {
-      "in_window": 20,
-      "latest_published": "2026-12-08T23:58:28Z",
-      "unchanged_since": "2026-12-09T01:51:20Z",
+      "in_window": 23,
+      "latest_published": "2026-12-09T05:52:48Z",
+      "unchanged_since": "2026-12-09T07:55:02Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 19,
-        "初筛": 11
+        "去重": 22,
+        "初筛": 14
       }
     },
     "Mistral": {
-      "in_window": 4,
+      "in_window": 3,
       "latest_published": "2026-12-03T12:00:09Z",
       "unchanged_since": "2026-12-08T02:15:21Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 4,
-        "初筛": 4
+        "去重": 3,
+        "初筛": 3
       }
     },
     "NVIDIA Developer": {
@@ -400,27 +400,27 @@
       }
     },
     "arXiv": {
-      "in_window": 312,
-      "latest_published": "2026-12-08T11:03:15Z",
-      "unchanged_since": "2026-12-09T03:56:50Z",
+      "in_window": 314,
+      "latest_published": "2026-12-08T18:54:25Z",
+      "unchanged_since": "2026-12-09T07:55:02Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 292,
-        "初筛": 290
+        "去重": 294,
+        "初筛": 291
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 184,
-      "latest_published": "2026-12-08T05:43:01Z",
-      "unchanged_since": "2026-12-09T03:56:50Z",
+      "in_window": 202,
+      "latest_published": "2026-12-08T18:59:55Z",
+      "unchanged_since": "2026-12-09T07:55:02Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 165,
-        "初筛": 162
+        "去重": 181,
+        "初筛": 176
       }
     }
   }
