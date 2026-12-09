@@ -1,0 +1,26 @@
+{
+  "id": "20261209-minimax-m4-scaling-model-intelligence-un-854173",
+  "url": "https://arxiv.org/abs/2612.11484",
+  "title_en": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+  "title_zh": "MiniMax-M4：在计算约束下扩展模型智能",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.11484",
+  "published": "2026-12-07T16:59:01Z",
+  "fetched_at": "2026-12-09T01:54:23Z",
+  "type": "paper",
+  "category": "model-release",
+  "tags": [
+    "model-release",
+    "moe",
+    "multimodal",
+    "rl",
+    "efficiency"
+  ],
+  "image": null,
+  "summary_en": "MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. It maximizes compute efficiency via hardware-aware model-system co-design, pushing training and inference to the hardware power wall. To mitigate HBM capacity constraints, it introduces MiniMax Sparse Attention 2 (MSA2) and MFlashKV, enabling runtime KV caches to be offloaded to SSDs without latency compromise. For RL scaling, it uses a scale-out-then-scale-in strategy: training specialized models in parallel across clusters with domain experts, then consolidating via multi-teacher on-policy distillation (MOPD). Evaluations show M4 advances the intelligence frontier of open-weight models on long-horizon coding and agentic tasks, and on Ascend 950DT it achieves higher throughput and lower latency than many smaller open-weight models on GB300.",
+  "summary_zh": "MiniMax-M4 是一个开放权重的原生多模态混合专家（MoE）模型，总参数 2.74T，每 token 激活 66B，上下文窗口达 100 万 token。它通过硬件感知的模型-系统协同设计最大化计算效率，将训练和推理负载推至硬件功耗墙。为缓解 HBM 容量限制，引入 MiniMax Sparse Attention 2（MSA2）和 MFlashKV，可将运行时 KV 缓存卸载至 SSD 而不影响延迟。在强化学习（RL）扩展上，采用先扩展后收敛策略：跨集群并行训练专家模型，再通过多教师同策略蒸馏（MOPD）整合为统一模型。评估显示，M4 在长程编码和智能体任务上推进了开放权重模型的智能前沿；在 Ascend 950DT 加速器上，其吞吐量高于、延迟低于许多在 GB300 上运行的更小开放权重模型。",
+  "content_en": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be offloaded directly to SSDs without compromising latency. Building on these foundations, we adopt a scale-out-then-scale-in strategy to scale the compute devoted to reinforcement learning (RL): we scale out across multiple clusters, collaborating with domain experts to train specialized models in parallel, and then scale in by consolidating their capabilities into a single unified model via multi-teacher on-policy distillation (MOPD). Evaluations show that M4 advances the intelligence frontier of open-weight models, demonstrating competitive performance on long-horizon coding and agentic tasks. At the same time, it delivers high inference efficiency -- on the Ascend 950DT accelerator, M4 achieves higher throughput and lower latency than many smaller open-weight models running on GB300.",
+  "content_zh": "我们提出 MiniMax-M4，一个开放权重、原生多模态的混合专家（MoE）模型，总参数 2.74T，每 token 激活参数 66B，上下文窗口 1M token。为持续扩展模型智能，我们通过深度模型-系统协同设计最大化计算效率，同时在更广泛的加速器范围内扩展可用算力容量。通过硬件感知的模型设计，我们将训练和推理负载推向硬件功耗墙，实现高计算利用率。为缓解多样化硬件上的 HBM 容量约束，我们引入 MiniMax Sparse Attention 2（MSA2）与 MFlashKV，使运行时 KV 缓存可直接卸载至 SSD 而不损害延迟。在此基础上，我们采用先扩展后收敛的策略来扩展强化学习（RL）所投入的算力：我们在多个集群上横向扩展，与领域专家合作并行训练专用模型，然后通过多教师同策略蒸馏（MOPD）将其能力整合到单一统一模型中，实现收敛。评估表明，M4 推进了开放权重模型的智能前沿，在长程编程和智能体任务上展现出有竞争力的性能。同时，它提供高推理效率——在 Ascend 950DT 加速器上，M4 相比许多运行在 GB300 上的更小开放权重模型，实现了更高的吞吐量和更低的延迟。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

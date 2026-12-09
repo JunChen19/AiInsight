@@ -1,0 +1,26 @@
+{
+  "id": "20261209-loopvim-looped-visual-memory-transformer-ccb106",
+  "url": "https://arxiv.org/abs/2612.11715",
+  "title_en": "LoopViM: Looped Visual Memory Transformer",
+  "title_zh": "LoopViM：循环视觉记忆Transformer",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.11715",
+  "published": "2026-12-07T18:59:47Z",
+  "fetched_at": "2026-12-09T01:55:19Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "transformer",
+    "visual-memory",
+    "recurrent-reasoning",
+    "3d-reconstruction",
+    "efficient-attention"
+  ],
+  "image": null,
+  "summary_en": "LoopViM is a looped visual memory transformer that enables recurrent visual reasoning via a compact working memory while retaining dense features for fine-grained prediction. The memory, initialized from sampled input features, persists across iterations and is jointly updated with dense features, gathering evidence and redistributing information to guide feature updates. Training a single model across memory capacities and recurrent depths allows inference-time adjustment. On multi-view 3D reconstruction, it matches the full-attention recurrent baseline (DVLT) with 4.7x less computation, or achieves a 37.8% higher mean task score at comparable compute, with runtime speedups of 3x-12x across five presets at 1,000 views.",
+  "summary_zh": "LoopViM 是一种循环视觉记忆 Transformer，通过紧凑的工作记忆支持循环视觉推理，同时保留稠密特征用于细粒度预测。记忆从采样的输入特征初始化，在循环迭代中持续存在，并与稠密特征联合更新：每次迭代从稠密上下文收集证据，再重新分配信息以指导后续特征更新。训练单个模型覆盖不同记忆容量和循环深度，使得推理时可调整这两个量。在多视图 3D 重建任务上，与全注意力循环基线（DVLT）相比，计算量减少 4.7 倍而质量相当；或在同等计算量下平均任务得分提高 37.8%。在 1000 个视图下对五种预设进行运行时分析，显示约 3 倍至 12 倍的加速。",
+  "content_en": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.",
+  "content_zh": "循环 Transformer 复用参数进行迭代推理，但完整注意力机制的计算成本随循环深度线性增长，并随输入 token 数量呈二次增长。我们提出 LoopViM，一种循环视觉记忆 Transformer，通过紧凑的工作记忆支持循环视觉推理，同时保留稠密特征以进行细粒度预测。该记忆从采样的输入特征初始化，在循环迭代过程中持续存在，并与稠密特征联合更新。在每次迭代中，它从稠密上下文中收集证据，并重新分配所得信息以指导后续的特征更新。在多种记忆容量和循环深度上训练单一模型，使得这两个量均可在推理时调整。在多视角 3D 重建上的实验表明，与完整注意力的循环基线（DVLT）相比，在计算量减少 4.7 倍的情况下质量相当，或在同等计算量下平均任务得分提高 37.8%。在五种预设下对 1,000 个视角进行运行时分析，显示约 3 倍至 12 倍的加速。这些结果将紧凑工作记忆定位为高效迭代空间推理的实用接口。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

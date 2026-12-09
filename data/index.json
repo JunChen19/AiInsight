@@ -1,5 +1,71 @@
 [
   {
+    "id": "20261209-the-creator-of-pok-mon-go-has-built-an-a-83acc8",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "title_en": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "title_zh": "Niantic Spatial 推出 Vega：将现实世界转化为实时更新的 3D 地图",
+    "source_name": "MIT Tech Review AI",
+    "published": "2026-12-08T17:00:00Z",
+    "fetched_at": "2026-12-09T01:53:55Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "3d-mapping",
+      "robotics",
+      "neural-map",
+      "spatial-ai"
+    ],
+    "image": "images/20261209-the-creator-of-pok-mon-go-has-built-an-a-83acc8.jpg",
+    "summary_en": "Niantic Spatial, a spinout from Pokémon Go creator Niantic, has unveiled Vega, an AI model that converts photos and sensor data into accurate 3D maps of the real world. Vega builds neural maps from inputs like 360-degree video, drone footage, or sensor data, enabling text-based search for objects without manual labeling. It reconstructs scenes about 25 times faster than the company's previous system and can localize photos within a map to an average of 17 centimeters. In a robotics pilot, a navigation model trained on Vega data achieved 98% success versus 94% with synthetic data. Vega is available to early-access customers via API and will roll out more widely in January.",
+    "summary_zh": "Niantic Spatial（从 Pokémon Go 开发商 Niantic 分拆出的公司）发布了 AI 模型 Vega，可将照片和传感器数据转化为精确的现实世界 3D 地图。Vega 利用 360 度视频、无人机影像或传感器数据构建神经地图，支持用纯文本搜索物体而无需人工标注。其场景重建速度比公司此前系统快约 25 倍，并能在已建地图中以平均 17 厘米的精度定位照片拍摄位置。在机器人试点中，使用 Vega 数据训练的导航模型成功率达 98%，而使用合成数据训练的同一模型为 94%。Vega 现已通过 API 向早期访问客户开放，并将于明年 1 月更广泛推出。",
+    "norm_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world"
+  },
+  {
+    "id": "20261209-google-s-nano-banana-3-ai-image-generato-2dbff1",
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "title_en": "Google’s Nano Banana 3 AI image generator can match your custom style",
+    "title_zh": "Google 发布 Nano Banana 3 AI 图像生成器，可匹配自定义风格",
+    "source_name": "The Verge AI",
+    "published": "2026-12-08T17:00:00Z",
+    "fetched_at": "2026-12-09T01:53:59Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "image-generation",
+      "model-release",
+      "google",
+      "gemini",
+      "ai-editing"
+    ],
+    "image": "images/20261209-google-s-nano-banana-3-ai-image-generato-2dbff1.jpg",
+    "summary_en": "Google announced Nano Banana 3, its new AI image model, alongside an updated image generation experience in the Gemini app. The model enables editing single objects, changing object colors via hex codes, updating text to specific fonts, making backgrounds transparent, and adapting images to different aspect ratios. Google claims improvements in multi-turn consistency, subject consistency, and text rendering. The model is rolling out globally starting today across the Gemini App, Google Search, Antigravity, and Gemini Notebook, with access for Google AI Pro and Ultra subscribers in Google Pics, Docs, Slides, and Drive.",
+    "summary_zh": "Google 发布了新一代 AI 图像模型 Nano Banana 3，并同步更新了 Gemini 应用中的图像生成体验。该模型支持编辑单个对象、通过十六进制颜色码更改物体颜色、将文本更新为特定字体、使背景透明以及适配不同宽高比。Google 表示，Nano Banana 3 在多轮一致性、主体一致性和文本渲染方面有所改进。该模型即日起在全球范围内推出，覆盖 Gemini 应用、Google 搜索、Antigravity 和 Gemini Notebook，Google AI Pro 和 Ultra 订阅者还可在 Google Pics、Docs、Slides 和 Drive 中使用。",
+    "norm_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+  },
+  {
+    "id": "20261209-vllm-release-v0-35-0-58309c",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "title_en": "vllm release v0.35.0",
+    "title_zh": "vLLM v0.35.0 发布：新增多模型支持与性能优化",
+    "source_name": "vllm-project/vllm releases",
+    "published": "2026-12-08T11:07:57Z",
+    "fetched_at": "2026-12-09T01:53:42Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "vllm",
+      "model-release",
+      "performance",
+      "cuda",
+      "rocm"
+    ],
+    "image": "images/20261209-vllm-release-v0-35-0-58309c.jpg",
+    "summary_en": "vLLM v0.35.0 includes 1709 commits from 571 contributors, adding support for new models such as Kimi K3.1 Pro, Tencent HY4, Thinking Machines Inkling 2, and NVIDIA Nemotron Shortcut. The release upgrades default Docker images to Python 3.14, CUDA 13.2, and ROCm 10.1, and introduces major NVIDIA decode and prefill speedups, including a 27.0% E2E throughput gain for GLM-5.3-Flash on GB300 and a 32-33% faster decode step for MiniMax-M3.1-Flash. AMD ROCm improvements include a 2.16x faster decode step for DeepSeek-V4.1-Flash on MI300X and a 46.2% output throughput increase for Kimi-K3 on MI355X. The release also features engine core enhancements like DSpine speculative decoding and security hardening with 24 PRs, while removing Mamba1 models and the lm-format-enforcer backend.",
+    "summary_zh": "vLLM v0.35.0 包含来自 571 位贡献者的 1709 次提交，新增对 Kimi K3.1 Pro、腾讯 HY4、Thinking Machines Inkling 2 和 NVIDIA Nemotron Shortcut 等模型的支持。该版本将默认 Docker 镜像升级至 Python 3.14、CUDA 13.2 和 ROCm 10.1，并带来显著的 NVIDIA 解码与预填充加速，例如 GLM-5.3-Flash 在 GB300 上端到端吞吐量提升 27.0%，MiniMax-M3.1-Flash 解码步骤提速 32-33%。AMD ROCm 方面，DeepSeek-V4.1-Flash 在 MI300X 上解码步骤提速 2.16 倍，Kimi-K3 在 MI355X 上输出吞吐量提升 46.2%。此外，引擎核心引入 DSpine 投机解码等增强，并通过 24 个 PR 加强安全性，同时移除了 Mamba1 模型和 lm-format-enforcer 后端。",
+    "norm_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+  },
+  {
     "id": "20261208-a-web-app-for-running-live-transcription-484288",
     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
     "title_en": "A web app for running live transcription through Cohere Transcribe 2",
@@ -20,6 +86,138 @@
     "summary_en": "Cohere released the Transcribe 2 family of speech-to-text models, including a full-sized model (4.32GB) and a Nano variant (933MB), both under the Apache 2.0 license. The models perform well on the Hugging Face OpenASR leaderboard. A developer built a web app using Claude Opus 5.5 that adds live transcription by detecting pauses in audio and re-processing growing clips up to 20 seconds, with occasional word corrections as more context becomes available.",
     "summary_zh": "Cohere 发布了 Transcribe 2 系列语音转文本模型，包括完整版（4.32GB）和 Nano 版（933MB），均采用 Apache 2.0 许可证。这些模型在 Hugging Face OpenASR 排行榜上表现良好。一位开发者借助 Claude Opus 5.5 构建了一个 Web 应用，通过检测音频中的短暂停顿并重新处理不断增长的音频片段（上限 20 秒）来实现实时转录，随着上下文增多会偶尔修正词语。",
     "norm_url": "https://simonwillison.net/2026/Dec/7/transcribe-2"
+  },
+  {
+    "id": "20261209-nvidia-halos-safety-reasoner-model-weigh-9cfde0",
+    "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+    "title_en": "nvidia/Halos-Safety-Reasoner model weights released on Hugging Face",
+    "title_zh": "NVIDIA 发布 Halos Safety Reasoner 模型权重",
+    "source_name": "HF nvidia",
+    "published": "2026-12-07T19:47:31Z",
+    "fetched_at": "2026-12-09T01:55:14Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "safety",
+      "autonomous-driving",
+      "vision-language",
+      "nvidia"
+    ],
+    "image": "images/20261209-nvidia-halos-safety-reasoner-model-weigh-9cfde0.jpg",
+    "summary_en": "NVIDIA released the Halos Safety Reasoner model weights on Hugging Face on December 7, 2026. Built on Qwen3.5-9B (9.4B parameters), it reviews driving simulation rollouts to determine whether the ego vehicle caused a collision or left the road, outputting JSON verdicts (confirmed, uncertain, not_observed) with evidence citations. The model uses a 27-layer vision encoder and 32-layer language decoder, processing front-camera images (576×320) and bird's-eye views (640×640) alongside structured scene JSON. It was fine-tuned on 137,265 simulated event records plus real-world dashcam data, and tested on NVIDIA H100 and RTX A6000 hardware.",
+    "summary_zh": "NVIDIA 于 2026 年 12 月 7 日在 Hugging Face 发布 Halos Safety Reasoner 模型权重。该模型基于 Qwen3.5-9B（94 亿参数）构建，用于审查驾驶仿真回放，判断自车是否导致碰撞或驶离道路，输出 JSON 格式的判定结果（confirmed、uncertain、not_observed）并附证据引用。模型采用 27 层视觉编码器和 32 层语言解码器，处理前视摄像头图像（576×320）和鸟瞰图（640×640）以及结构化场景 JSON。微调数据包含 137,265 条仿真事件记录及真实行车记录仪数据，已在 NVIDIA H100 和 RTX A6000 硬件上测试。",
+    "norm_url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner"
+  },
+  {
+    "id": "20261209-loopvim-looped-visual-memory-transformer-ccb106",
+    "url": "https://arxiv.org/abs/2612.11715",
+    "title_en": "LoopViM: Looped Visual Memory Transformer",
+    "title_zh": "LoopViM：循环视觉记忆Transformer",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-07T18:59:47Z",
+    "fetched_at": "2026-12-09T01:55:19Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "transformer",
+      "visual-memory",
+      "recurrent-reasoning",
+      "3d-reconstruction",
+      "efficient-attention"
+    ],
+    "image": null,
+    "summary_en": "LoopViM is a looped visual memory transformer that enables recurrent visual reasoning via a compact working memory while retaining dense features for fine-grained prediction. The memory, initialized from sampled input features, persists across iterations and is jointly updated with dense features, gathering evidence and redistributing information to guide feature updates. Training a single model across memory capacities and recurrent depths allows inference-time adjustment. On multi-view 3D reconstruction, it matches the full-attention recurrent baseline (DVLT) with 4.7x less computation, or achieves a 37.8% higher mean task score at comparable compute, with runtime speedups of 3x-12x across five presets at 1,000 views.",
+    "summary_zh": "LoopViM 是一种循环视觉记忆 Transformer，通过紧凑的工作记忆支持循环视觉推理，同时保留稠密特征用于细粒度预测。记忆从采样的输入特征初始化，在循环迭代中持续存在，并与稠密特征联合更新：每次迭代从稠密上下文收集证据，再重新分配信息以指导后续特征更新。训练单个模型覆盖不同记忆容量和循环深度，使得推理时可调整这两个量。在多视图 3D 重建任务上，与全注意力循环基线（DVLT）相比，计算量减少 4.7 倍而质量相当；或在同等计算量下平均任务得分提高 37.8%。在 1000 个视图下对五种预设进行运行时分析，显示约 3 倍至 12 倍的加速。",
+    "norm_url": "https://arxiv.org/abs/2612.11715"
+  },
+  {
+    "id": "20261209-outcome-gated-reread-credit-zero-hyperpa-d3935e",
+    "url": "https://arxiv.org/abs/2612.11646",
+    "title_en": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+    "title_zh": "Outcome-Gated Reread Credit：面向 grounded RLVR 的零超参数 token 级信用分配",
+    "source_name": "arXiv",
+    "published": "2026-12-07T18:37:06Z",
+    "fetched_at": "2026-12-09T01:54:18Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rlvr",
+      "credit-assignment",
+      "grpo",
+      "llm",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces Asymmetric-Reread-GRPO (ARG), a zero-hyperparameter token-level credit assignment rule for grounded RLVR that addresses the uniform broadcast of a single scalar sequence advantage in group-relative methods like GRPO and Dr.GRPO. ARG leaves successful rollouts, homogeneous groups, and parse failures uniform, and invokes a frozen single-pass reread span tagger (zero generated tokens, zero new trainable parameters) only on syntactically valid mixed-group failures. Using token unsupported probabilities p_it in [0,1], it applies centered weights w_it = 1 + p_it - mean(p_i), preserving mean-one conservation, strict bounds [1/T_i, 2 - 1/T_i], and flat invariance. Across 252 isolated runs and 102,224 verified predictions on Qwen2.5-1.5B/3B, Llama-3.2-3B, unseen-API calling, and zero-shot RAGTruth, ARG raises accuracy by +7.42 pp (p_Holm = 0.039) and cuts commissions by -8.58 pp on 12/12 seeds (p_Holm = 0.0024) over Uniform, while outperforming Circular-Shift, Value-Span-Only, and StringMismatch at 1.39% online overhead and zero collapses.",
+    "summary_zh": "本文提出 Asymmetric-Reread-GRPO（ARG），一种面向 grounded RLVR 的零超参数 token 级信用分配规则，用于解决 GRPO、Dr.GRPO 等组相对方法将单一标量序列优势均匀广播到失败轨迹每个 token 的问题。ARG 对成功轨迹、同质组和解析失败保持均匀处理，仅对语法有效的混合组失败调用冻结的单遍重读跨度标注器（零生成 token、零新增可训练参数）。给定 token 不支持概率 p_it ∈ [0,1]，ARG 施加中心化权重 w_it = 1 + p_it - p_i 均值，保持均值一守恒、严格边界 [1/T_i, 2 - 1/T_i] 和平坦不变性。在 252 次隔离运行和 102,224 条已验证预测（Qwen2.5-1.5B/3B、Llama-3.2-3B、未见 API 调用和零样本 RAGTruth）上，ARG 相比 Uniform 将准确率提升 +7.42 个百分点（p_Holm = 0.039），并在 12/12 个随机种子上将 commissions 降低 -8.58 个百分点（p_Holm = 0.0024），同时优于 Circular-Shift（-11.10 pp）、Value-Span-Only（-10.77 pp）和 StringMismatch（-13.31 pp），在线开销为 1.39% 且零崩溃。",
+    "norm_url": "https://arxiv.org/abs/2612.11646"
+  },
+  {
+    "id": "20261209-minimax-m4-scaling-model-intelligence-un-854173",
+    "url": "https://arxiv.org/abs/2612.11484",
+    "title_en": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+    "title_zh": "MiniMax-M4：在计算约束下扩展模型智能",
+    "source_name": "arXiv",
+    "published": "2026-12-07T16:59:01Z",
+    "fetched_at": "2026-12-09T01:54:23Z",
+    "type": "paper",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "moe",
+      "multimodal",
+      "rl",
+      "efficiency"
+    ],
+    "image": null,
+    "summary_en": "MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. It maximizes compute efficiency via hardware-aware model-system co-design, pushing training and inference to the hardware power wall. To mitigate HBM capacity constraints, it introduces MiniMax Sparse Attention 2 (MSA2) and MFlashKV, enabling runtime KV caches to be offloaded to SSDs without latency compromise. For RL scaling, it uses a scale-out-then-scale-in strategy: training specialized models in parallel across clusters with domain experts, then consolidating via multi-teacher on-policy distillation (MOPD). Evaluations show M4 advances the intelligence frontier of open-weight models on long-horizon coding and agentic tasks, and on Ascend 950DT it achieves higher throughput and lower latency than many smaller open-weight models on GB300.",
+    "summary_zh": "MiniMax-M4 是一个开放权重的原生多模态混合专家（MoE）模型，总参数 2.74T，每 token 激活 66B，上下文窗口达 100 万 token。它通过硬件感知的模型-系统协同设计最大化计算效率，将训练和推理负载推至硬件功耗墙。为缓解 HBM 容量限制，引入 MiniMax Sparse Attention 2（MSA2）和 MFlashKV，可将运行时 KV 缓存卸载至 SSD 而不影响延迟。在强化学习（RL）扩展上，采用先扩展后收敛策略：跨集群并行训练专家模型，再通过多教师同策略蒸馏（MOPD）整合为统一模型。评估显示，M4 在长程编码和智能体任务上推进了开放权重模型的智能前沿；在 Ascend 950DT 加速器上，其吞吐量高于、延迟低于许多在 GB300 上运行的更小开放权重模型。",
+    "norm_url": "https://arxiv.org/abs/2612.11484"
+  },
+  {
+    "id": "20261209-optimize-biomedical-database-agents-on-a-51568d",
+    "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+    "title_en": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+    "title_zh": "在AgentCore上使用强化学习优化生物医学数据库智能体",
+    "source_name": "AWS Machine Learning",
+    "published": "2026-12-07T16:15:32Z",
+    "fetched_at": "2026-12-09T01:54:43Z",
+    "type": "blog",
+    "category": "rl",
+    "tags": [
+      "reinforcement-learning",
+      "biomedical",
+      "agent",
+      "mcp",
+      "model-release"
+    ],
+    "image": "images/20261209-optimize-biomedical-database-agents-on-a-51568d.jpg",
+    "summary_en": "Amazon researchers trained two biomedical database agents (Open Targets and GWAS Catalog) built with Strands and powered by Qwen3.6-27B, using reinforcement learning with GRPO and LoRA on the AgentCore RL Toolkit (ART). The agents were exposed as MCP tools. Across 138 evaluation questions, RL improved accuracy from 47.8% to 73.2%. In an integration test, Codex with GPT Astra using the trained agents via MCP achieved 73.9% accuracy versus 71.7% with raw database tools, while reducing Astra token usage by 75%.",
+    "summary_zh": "亚马逊研究人员使用AgentCore强化学习工具包（ART），通过GRPO和LoRA对基于Strands构建、由Qwen3.6-27B驱动的两个生物医学数据库智能体（分别查询Open Targets和GWAS Catalog）进行强化学习训练，并将训练后的智能体作为MCP工具暴露。在138个评估问题上，强化学习将准确率从47.8%提升至73.2%。在集成测试中，Codex搭配GPT Astra通过MCP调用训练后的智能体，准确率达到73.9%，而直接使用原始数据库工具时为71.7%，同时Astra的token使用量减少了75%。",
+    "norm_url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning"
+  },
+  {
+    "id": "20261209-inclusionai-ling-3-2-flash-model-weights-5f80be",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "title_en": "inclusionAI/Ling-3.2-flash model weights released on Hugging Face",
+    "title_zh": "Ling-3.2-flash 模型权重在 Hugging Face 发布",
+    "source_name": "HF inclusionAI",
+    "published": "2026-12-07T06:09:37Z",
+    "fetched_at": "2026-12-09T01:54:12Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "multimodal",
+      "mixture-of-experts",
+      "benchmark",
+      "llm"
+    ],
+    "image": "images/20261209-inclusionai-ling-3-2-flash-model-weights-5f80be.jpg",
+    "summary_en": "Ling-3.2-flash is a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token, supporting text, image, and video inputs in a 1M-token context window. It achieves 72.1% on DeepSWE (up from 59.7%), 19.1% on Terminal-Bench-Science 0.1 (up from 4.3%), and an Artificial Analysis Intelligence Index v5.0.2 score of 33 (up from 30). The model also scores 92.1 on OmniDocBench 1.5 and an Elo of 1,534 on AA-Briefcase v1.1. Its architecture uses 63 KDA + 9 Gated MLA layers (7:1 ratio), 512 routed experts, and 8 activated experts.",
+    "summary_zh": "Ling-3.2-flash 是一个原生多模态混合专家模型，总参数 560B，每 token 激活 25B，支持文本、图像和视频输入，上下文窗口达 1M token。在 DeepSWE 上解决 72.1% 的多步工程任务（前代 59.7%），在 Terminal-Bench-Science 0.1 上完成 19.1% 的终端科学工作流（前代 4.3%），Artificial Analysis Intelligence Index v5.0.2 得分从 30 提升至 33。模型在 OmniDocBench 1.5 上得分 92.1，在 AA-Briefcase v1.1 上 Elo 评分为 1,534。架构采用 63 层 KDA + 9 层 Gated MLA（7:1 比例），512 个路由专家，激活 8 个专家。",
+    "norm_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
   },
   {
     "id": "20261207-amazon-releases-chronos-3-a-1-5b-time-se-5d05aa",

@@ -1,0 +1,26 @@
+{
+  "id": "20261209-google-s-nano-banana-3-ai-image-generato-2dbff1",
+  "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "title_en": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "title_zh": "Google 发布 Nano Banana 3 AI 图像生成器，可匹配自定义风格",
+  "source_name": "The Verge AI",
+  "source_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "published": "2026-12-08T17:00:00Z",
+  "fetched_at": "2026-12-09T01:53:59Z",
+  "type": "blog",
+  "category": "model-release",
+  "tags": [
+    "image-generation",
+    "model-release",
+    "google",
+    "gemini",
+    "ai-editing"
+  ],
+  "image": "images/20261209-google-s-nano-banana-3-ai-image-generato-2dbff1.jpg",
+  "summary_en": "Google announced Nano Banana 3, its new AI image model, alongside an updated image generation experience in the Gemini app. The model enables editing single objects, changing object colors via hex codes, updating text to specific fonts, making backgrounds transparent, and adapting images to different aspect ratios. Google claims improvements in multi-turn consistency, subject consistency, and text rendering. The model is rolling out globally starting today across the Gemini App, Google Search, Antigravity, and Gemini Notebook, with access for Google AI Pro and Ultra subscribers in Google Pics, Docs, Slides, and Drive.",
+  "summary_zh": "Google 发布了新一代 AI 图像模型 Nano Banana 3，并同步更新了 Gemini 应用中的图像生成体验。该模型支持编辑单个对象、通过十六进制颜色码更改物体颜色、将文本更新为特定字体、使背景透明以及适配不同宽高比。Google 表示，Nano Banana 3 在多轮一致性、主体一致性和文本渲染方面有所改进。该模型即日起在全球范围内推出，覆盖 Gemini 应用、Google 搜索、Antigravity 和 Gemini Notebook，Google AI Pro 和 Ultra 订阅者还可在 Google Pics、Docs、Slides 和 Drive 中使用。",
+  "content_en": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a “custom style” to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva.\n\n# Google’s Nano Banana 3 AI image generator can match your custom style\n\nGoogle’s upgrades to its AI image model help you make simple tweaks without an editor like Photoshop or Canva.\n\nOne big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object’s color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistency, subject consistency, and text rendering.\n\nThe new model is rolling out globally beginning today, including inside the Gemini App, Google Search, Google’s Antigravity vibe-coding tool, and Gemini Notebook. Google AI Pro and Ultra subscribers can also use Nano Banana 3 in the company’s Google Pics AI image-editing tool and in Docs, Slides, and Drive.\n\n**Follow topics and authors**from this story to see more like this in your personalized homepage feed and to receive email updates.",
+  "content_zh": "Google 今日宣布推出全新的 Nano Banana 3 图像模型，同时 Gemini 应用中的图像生成体验也迎来更新。作为此次更新的一部分，你现在可以创建用于图像的“自定义风格”，并进行一些简单的调整——这些调整有时需要在 Photoshop 或 Canva 等更强大的编辑器中才能完成。\n\n# Google 的 Nano Banana 3 AI 图像生成器可匹配你的自定义风格\n\nGoogle 对其 AI 图像模型的升级，让你无需 Photoshop 或 Canva 这类编辑器即可进行简单调整。\n\nNano Banana 3 的一大变化是，新模型允许你编辑单个对象，你可以通过十六进制色码更改对象颜色，或将文本更新为特定字体。你可以将背景设为透明，并让图像适配不同的宽高比。Google 还表示，Nano Banana 3 在多轮一致性、主体一致性和文本渲染方面均有改进。\n\n新模型从今日起在全球范围内逐步推出，包括在 Gemini 应用、Google 搜索、Google 的 Antigravity vibe-coding 工具和 Gemini Notebook 中。Google AI Pro 和 Ultra 订阅用户还可以在公司的 Google Pics AI 图像编辑工具以及 Docs、Slides 和 Drive 中使用 Nano Banana 3。\n\n**关注本报道的话题和作者**，即可在个性化首页信息流中看到更多类似内容，并接收邮件更新。",
+  "content_note": "fulltext",
+  "translation_failed": false
+}

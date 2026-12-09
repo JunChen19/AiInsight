@@ -1,0 +1,26 @@
+{
+  "id": "20261209-outcome-gated-reread-credit-zero-hyperpa-d3935e",
+  "url": "https://arxiv.org/abs/2612.11646",
+  "title_en": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+  "title_zh": "Outcome-Gated Reread Credit：面向 grounded RLVR 的零超参数 token 级信用分配",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.11646",
+  "published": "2026-12-07T18:37:06Z",
+  "fetched_at": "2026-12-09T01:54:18Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rlvr",
+    "credit-assignment",
+    "grpo",
+    "llm",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Asymmetric-Reread-GRPO (ARG), a zero-hyperparameter token-level credit assignment rule for grounded RLVR that addresses the uniform broadcast of a single scalar sequence advantage in group-relative methods like GRPO and Dr.GRPO. ARG leaves successful rollouts, homogeneous groups, and parse failures uniform, and invokes a frozen single-pass reread span tagger (zero generated tokens, zero new trainable parameters) only on syntactically valid mixed-group failures. Using token unsupported probabilities p_it in [0,1], it applies centered weights w_it = 1 + p_it - mean(p_i), preserving mean-one conservation, strict bounds [1/T_i, 2 - 1/T_i], and flat invariance. Across 252 isolated runs and 102,224 verified predictions on Qwen2.5-1.5B/3B, Llama-3.2-3B, unseen-API calling, and zero-shot RAGTruth, ARG raises accuracy by +7.42 pp (p_Holm = 0.039) and cuts commissions by -8.58 pp on 12/12 seeds (p_Holm = 0.0024) over Uniform, while outperforming Circular-Shift, Value-Span-Only, and StringMismatch at 1.39% online overhead and zero collapses.",
+  "summary_zh": "本文提出 Asymmetric-Reread-GRPO（ARG），一种面向 grounded RLVR 的零超参数 token 级信用分配规则，用于解决 GRPO、Dr.GRPO 等组相对方法将单一标量序列优势均匀广播到失败轨迹每个 token 的问题。ARG 对成功轨迹、同质组和解析失败保持均匀处理，仅对语法有效的混合组失败调用冻结的单遍重读跨度标注器（零生成 token、零新增可训练参数）。给定 token 不支持概率 p_it ∈ [0,1]，ARG 施加中心化权重 w_it = 1 + p_it - p_i 均值，保持均值一守恒、严格边界 [1/T_i, 2 - 1/T_i] 和平坦不变性。在 252 次隔离运行和 102,224 条已验证预测（Qwen2.5-1.5B/3B、Llama-3.2-3B、未见 API 调用和零样本 RAGTruth）上，ARG 相比 Uniform 将准确率提升 +7.42 个百分点（p_Holm = 0.039），并在 12/12 个随机种子上将 commissions 降低 -8.58 个百分点（p_Holm = 0.0024），同时优于 Circular-Shift（-11.10 pp）、Value-Span-Only（-10.77 pp）和 StringMismatch（-13.31 pp），在线开销为 1.39% 且零崩溃。",
+  "content_en": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API function calling, retrieval-grounded summarization), most failures are mixed: one unsupported value or distractor-row copy invalidates an otherwise accurate response, so uniform negative updates penalize supported facts and valid syntax alongside the error span. We introduce Asymmetric-Reread-GRPO (ARG), a zero-hyperparameter token-level credit assignment rule for grounded RLVR. ARG leaves successful rollouts ($A_i > 0$), homogeneous groups ($A_i = 0$), and parse failures uniform, invoking a frozen single-pass reread span tagger (zero generated tokens, zero new trainable parameters) solely on syntactically valid mixed-group failures ($A_i < 0$). Given token unsupported probabilities $p_{it} \\in [0, 1]$, ARG applies centered weights $w_{it} = 1 + p_{it} - \\bar{p}_i$, preserving exact mean-one conservation, strict bounds $[1/T_i, 2 - 1/T_i]$, and flat invariance ($p_{it} \\equiv c \\Rightarrow w_{it} \\equiv 1$). Theoretically, failure-only centered credit separates errors from syntax and supported values, whereas circular-shift controls add variance with near-zero signal ($-Δ_p/(T_i-1)$), value-slot masking yields zero within-value separation, and symmetric reweighting adds false-positive variance at twice the cost. Across 252 isolated runs and 102,224 verified predictions (Qwen2.5-1.5B/3B, Llama-3.2-3B, unseen-API calling, and zero-shot RAGTruth), ARG raises accuracy by +7.42 pp ($p_{\\mathrm{Holm}} = 0.039$) and cuts commissions by -8.58 pp on 12/12 seeds ($p_{\\mathrm{Holm}} = 0.0024$) over Uniform, while beating Circular-Shift (-11.10 pp), Value-Span-Only (-10.77 pp), and StringMismatch (-13.31 pp) at 1.39% online overhead and zero collapses.",
+  "content_zh": "像 GRPO 和 Dr.GRPO 这类组相对 RLVR 方法，会将单一标量序列优势均匀广播到失败 rollout 的每个 token 上。在接地生成（工具日志报告、API 函数调用、检索接地摘要）中，大多数失败是混合型的：一个不受支持的值或干扰行复制会使原本准确的响应失效，因此均匀的负向更新会连同错误片段一起惩罚受支持的事实和有效语法。我们提出 Asymmetric-Reread-GRPO（ARG），这是一种用于接地 RLVR 的零超参数 token 级信用分配规则。ARG 对成功 rollout（$A_i > 0$）、同质组（$A_i = 0$）和解析失败保持均匀，仅对语法有效的混合组失败（$A_i < 0$）调用冻结的单遍重读片段标注器（零生成 token、零新增可训练参数）。给定 token 不受支持概率 $p_{it} \\in [0, 1]$，ARG 应用中心化权重 $w_{it} = 1 + p_{it} - \\bar{p}_i$，保持精确的均值一守恒、严格边界 $[1/T_i, 2 - 1/T_i]$ 和平坦不变性（$p_{it} \\equiv c \\Rightarrow w_{it} \\equiv 1$）。理论上，仅失败的中心化信用将错误与语法和受支持值分离，而循环移位控制以接近零的信号（$-Δ_p/(T_i-1)$）增加方差，值槽掩码产生零值内分离，对称重加权以两倍成本增加假阳性方差。在 252 次隔离运行和 102,224 条验证预测（Qwen2.5-1.5B/3B、Llama-3.2-3B、未见 API 调用和零样本 RAGTruth）中，ARG 相比 Uniform 将准确率提高 +7.42 pp（$p_{\\mathrm{Holm}} = 0.039$），并在 12/12 个种子上将 commissions 降低 -8.58 pp（$p_{\\mathrm{Holm}} = 0.0024$），同时在 1.39% 在线开销和零崩溃下优于 Circular-Shift（-11.10 pp）、Value-Span-Only（-10.77 pp）和 StringMismatch（-13.31 pp）。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
