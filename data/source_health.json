@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-10T07:54:30Z",
+  "checked_at": "2026-12-10T11:33:55Z",
   "sources": {
     "OpenAI": {
-      "in_window": 12,
+      "in_window": 11,
       "latest_published": "2026-12-09T18:00:00Z",
       "unchanged_since": "2026-12-10T06:16:45Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 12,
-        "初筛": 12
+        "去重": 11,
+        "初筛": 11
       }
     },
     "Google DeepMind": {
@@ -26,15 +26,15 @@
       }
     },
     "Hugging Face": {
-      "in_window": 8,
-      "latest_published": "2026-12-09T19:14:53Z",
-      "unchanged_since": "2026-12-10T06:16:45Z",
+      "in_window": 9,
+      "latest_published": "2026-12-10T09:18:08Z",
+      "unchanged_since": "2026-12-10T11:33:55Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 6,
-        "初筛": 6
+        "去重": 7,
+        "初筛": 7
       }
     },
     "Google Research": {
@@ -63,13 +63,13 @@
     },
     "MarkTechPost": {
       "in_window": 10,
-      "latest_published": "2026-12-10T04:21:02Z",
-      "unchanged_since": "2026-12-10T06:16:45Z",
+      "latest_published": "2026-12-10T11:12:51Z",
+      "unchanged_since": "2026-12-10T11:33:55Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 3,
+        "去重": 4,
         "初筛": 3
       }
     },
@@ -77,10 +77,10 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 7,
+      "consecutive_errors": 8,
       "error": "HTTP 429",
       "alerts": [
-        "连续 7 次采集异常"
+        "连续 8 次采集异常"
       ],
       "stages": {
         "去重": 0,
@@ -316,15 +316,15 @@
       }
     },
     "HF inclusionAI": {
-      "in_window": 2,
+      "in_window": 1,
       "latest_published": "2026-12-07T06:09:37Z",
       "unchanged_since": "2026-12-08T02:15:21Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 1,
-        "初筛": 1
+        "去重": 0,
+        "初筛": 0
       }
     },
     "HF ByteDance-Seed": {
@@ -400,19 +400,19 @@
       }
     },
     "arXiv": {
-      "in_window": 299,
+      "in_window": 290,
       "latest_published": "2026-12-09T18:51:44Z",
       "unchanged_since": "2026-12-10T06:16:45Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 278,
-        "初筛": 275
+        "去重": 272,
+        "初筛": 269
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 193,
+      "in_window": 194,
       "latest_published": "2026-12-09T18:59:28Z",
       "unchanged_since": "2026-12-10T06:16:45Z",
       "consecutive_errors": 0,
@@ -420,7 +420,7 @@
       "alerts": [],
       "stages": {
         "去重": 171,
-        "初筛": 165
+        "初筛": 163
       }
     }
   }
