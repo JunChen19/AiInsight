@@ -1,0 +1,26 @@
+{
+  "id": "20261210-lore-learning-to-omit-redundant-experts-c0742b",
+  "url": "https://arxiv.org/abs/2612.15200",
+  "title_en": "LORE: Learning to Omit Redundant Experts",
+  "title_zh": "LORE：学习省略冗余专家",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.15200",
+  "published": "2026-12-09T15:56:10Z",
+  "fetched_at": "2026-12-10T06:18:34Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "moe",
+    "expert-pruning",
+    "model-compression",
+    "fine-tuning",
+    "llm"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces LORE (Learning to Omit Redundant Experts), a framework that adapts Mixture-of-Experts (MoE) models before pruning so that experts become dispensable rather than merely identifying dispensable ones. During supervised fine-tuning, LORE assigns differentiated routing costs across experts, adaptively updates them from observed activation frequencies (lower costs for more popular experts), and adds the expected routing cost as an auxiliary training loss. Joint optimization with the task loss pushes replaceable experts to transfer their tokens to popular peers that adapt to take over while preserving irreplaceable functionality, enabling later pruning of low-usage experts. Evaluated on OLMoE-7B and Qwen3-30B across seven benchmarks in four domains, LORE achieves the highest average score among compared methods at both 25% and 50% pruning ratios. At 50% pruning it beats the strongest baseline by 3.7 percentage points on OLMoE-7B and 1.4 points on Qwen3-30B, retaining over 96% of the unpruned baseline's average performance on Qwen3-30B.",
+  "summary_zh": "本文提出 LORE（Learning to Omit Redundant Experts）框架，在剪枝前对混合专家（MoE）模型进行适配，使专家变得可省略，而非仅识别可丢弃的专家。在监督微调阶段，LORE 为各专家分配差异化路由成本，并依据观测到的激活频率自适应更新（更受欢迎的专家成本更低），同时将期望路由成本作为辅助训练损失。与任务损失的联合优化促使可替换专家把 token 转移给能适应接管的受欢迎同伴，同时保留不可替代的功能，从而可在之后剪除低使用率专家。在 OLMoE-7B 和 Qwen3-30B 上跨四个领域七个基准的评估中，LORE 在 25% 和 50% 专家剪枝率下均取得对比方法中最高的平均分。50% 剪枝时，LORE 在 OLMoE-7B 上平均分领先最强基线 3.7 个百分点，在 Qwen3-30B 上领先 1.4 个百分点，并在 Qwen3-30B 上保留未剪枝基线平均性能的 96% 以上。",
+  "content_en": "Expert pruning reduces the memory footprint of Mixture-of-Experts (MoE) models, but directly removing experts can degrade performance when the remaining experts are unprepared to take over. Rather than merely identifying dispensable experts, we aim to make experts dispensable through adaptation before pruning. To this end, we introduce LORE (Learning to Omit Redundant Experts), a framework that trains the model to rely on fewer experts by accounting for both expert irreplaceability and popularity, two key factors governing expert retention. Specifically, during supervised fine-tuning, LORE assigns differentiated routing costs across experts and adaptively updates them from observed activation frequencies, giving lower costs to more popular experts, while introducing the expected routing cost as an auxiliary training loss. Joint optimization with the task loss drives replaceable experts to transfer their tokens to popular peers that adapt to take over, while preserving irreplaceable functionality, allowing low-usage experts to be pruned afterward. We evaluate LORE on OLMoE-7B and Qwen3-30B across seven benchmarks spanning four domains, with separate fine-tuning for each domain. LORE achieves the highest average benchmark score among the compared methods at both 25% and 50% expert pruning ratios. Notably, at 50% pruning, LORE outperforms the strongest competing baseline in average score by 3.7 percentage points on OLMoE-7B and 1.4 percentage points on Qwen3-30B, while retaining over 96% of the unpruned baseline's average performance on Qwen3-30B. These results support adaptation before pruning as an effective approach to MoE compression.",
+  "content_zh": "专家剪枝降低了混合专家（MoE）模型的显存占用，但当剩余专家尚未准备好接管时，直接移除专家会导致性能下降。我们的目标不仅仅在于识别可弃置的专家，更在于通过剪枝前的适应过程使专家变得可弃置。为此，我们提出了 LORE（Learning to Omit Redundant Experts），该框架通过综合考虑专家不可替代性与流行度这两个决定专家保留的关键因素，训练模型依赖更少的专家。具体而言，在有监督微调过程中，LORE 为各专家分配差异化的路由成本，并根据观测到的激活频率自适应更新这些成本，为更流行的专家赋予较低成本，同时将期望路由成本作为辅助训练损失引入。与任务损失的联合优化促使可替代专家将其 token 转移给能够适应接管的流行同伴，同时保留不可替代的功能，从而使低使用率的专家可在后续被剪枝。我们在 OLMoE-7B 和 Qwen3-30B 上，跨四个领域的七个基准对 LORE 进行了评估，每个领域分别进行微调。在 25% 和 50% 的专家剪枝比例下，LORE 在对比方法中均取得了最高的平均基准分数。值得注意的是，在 50% 剪枝率下，LORE 的平均分数在 OLMoE-7B 上比最强竞争基线高出 3.7 个百分点，在 Qwen3-30B 上高出 1.4 个百分点，同时在 Qwen3-30B 上保留了未剪枝基线平均性能的 96% 以上。这些结果支持将剪枝前的适应作为 MoE 压缩的一种有效方法。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

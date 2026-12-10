@@ -1,0 +1,26 @@
+{
+  "id": "20261210-learning-to-write-contextualized-visual-5960d7",
+  "url": "https://arxiv.org/abs/2612.15489",
+  "title_en": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+  "title_zh": "pix2mem-agent：为个人 AI 智能体学习编写情境化视觉记忆",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.15489",
+  "published": "2026-12-09T18:59:28Z",
+  "fetched_at": "2026-12-10T06:18:06Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "memory-agent",
+    "visual-memory",
+    "personal-ai",
+    "image-captioning"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces pix2mem-agent, a memory-writing agent that transforms isolated image captions into contextualized visual memories for personal AI agents. The agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. It is trained using reinforcement learning with a dual reward balancing contextual informativeness and visual fidelity, without access to downstream questions. Experiments show a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage.",
+  "summary_zh": "本文提出 pix2mem-agent，一种记忆编写智能体，可将孤立的图像描述转化为情境化的视觉记忆，服务于个人 AI 智能体。该智能体自主探索用户的长期照片历史，跨图像和时间连接相关观察，并用个性化信息丰富描述。它采用强化学习训练，使用双重奖励平衡上下文信息量和视觉保真度，且无需访问下游问题。实验表明，下游问答分数提升 12.3%，同时减少任务智能体的 token 使用量。",
+  "content_en": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access to downstream questions. Experiments demonstrate a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage. Our results highlight the importance of learning not just what to see, but what to remember for personal AI agents.",
+  "content_zh": "标准图像描述将图像孤立地进行描述，忽视了使图像具有意义的个人背景和跨图像关联。我们提出 pix2mem-agent，一种记忆写入智能体，它学习将孤立的图像描述转化为情境化的视觉记忆。我们的智能体自主探索用户的长期照片历史，连接跨图像和时间段的相关观察，并用个性化信息丰富描述内容。我们使用强化学习训练该智能体，采用平衡情境信息量与视觉保真度的双重奖励，且不访问下游问题。实验表明，下游问答得分提升了 12.3%，同时减少了任务智能体的 token 使用量。我们的结果凸显了对于个人 AI 智能体而言，不仅要学习看到什么，还要学习记住什么的重要性。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

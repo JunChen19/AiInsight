@@ -1,0 +1,26 @@
+{
+  "id": "20261210-c-vis-targeted-self-evolution-of-vision-47169b",
+  "url": "https://arxiv.org/abs/2612.15338",
+  "title_en": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
+  "title_zh": "C-Vis：通过自主课程合成实现视觉语言模型的定向自我进化",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.15338",
+  "published": "2026-12-09T17:24:47Z",
+  "fetched_at": "2026-12-10T06:18:23Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "vision-language-model",
+    "self-evolution",
+    "curriculum-learning",
+    "data-synthesis",
+    "multimodal-reasoning"
+  ],
+  "image": null,
+  "summary_en": "C-Vis is a framework for vision-language model (VLM) self-evolution that uses autonomous curriculum synthesis to target knowledge gaps. A curriculum scheduler evaluates the solver on a probe set and allocates data generation budget across topics and difficulty levels, prioritizing weaker tasks. A data synthesis pipeline with a proposer and coder, both built on the same backbone VLM, generates targeted image-QA pairs without external labels or models. Experiments on seven multimodal reasoning benchmarks show C-Vis consistently outperforms strong self-evolution baselines and achieves performance comparable to supervised reinforcement learning with lower training costs.",
+  "summary_zh": "C-Vis 是一个视觉语言模型（VLM）自我进化框架，通过自主课程合成来定向弥补知识缺口。课程调度器在探测集上评估求解器，并跨主题和难度级别分配数据生成预算，优先处理较弱任务。数据合成流水线包含提议器和编码器，二者均基于与求解器相同的主干 VLM，无需外部标签或模型即可生成定向的图像-问答对。在七个多模态推理基准上的实验表明，C-Vis 持续优于强自我进化基线，并以更低的训练成本达到与监督强化学习相当的性能。",
+  "content_en": "Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on Proposer-Solver self-play to escalate task difficulty, yet may not reliably identify the specific topical knowledge gaps where the solver struggles, leading to training bottlenecks. To this end, we propose C-Vis, a framework that steers VLM self-evolution via autonomous curriculum synthesis. First, a curriculum scheduler evaluates the current solver on a separate probe set. It then allocates the data generation budget across topics and difficulty levels, prioritizing weaker tasks while adjusting the difficulty distribution based on performance dynamics. Second, to scalably generate data matching the curriculum without external labels or models, a data synthesis pipeline comprising a proposer and a coder, both built on the same backbone VLM as the solver, jointly produces targeted image-QA pairs. The proposer outlines an image and a matching question, while the coder renders the visual content via executable plotting code. Experiments across seven multimodal reasoning benchmarks show that C-Vis consistently outperforms strong self-evolution baselines, and achieves performance comparable to supervised reinforcement learning methods while incurring lower training costs.",
+  "content_zh": "自进化已成为视觉语言模型（VLM）一种有效的后训练方案，因为它对最小外部监督的需求较低。当前的自进化框架通常依赖提议者-求解者（Proposer-Solver）自博弈来提升任务难度，但可能无法可靠地识别求解者所挣扎的具体主题知识缺口，从而导致训练瓶颈。为此，我们提出 C-Vis，一个通过自主课程合成来引导 VLM 自进化的框架。首先，课程调度器在一个独立的探测集上评估当前求解者。然后，它在各主题和难度级别之间分配数据生成预算，优先处理较弱任务，并根据性能动态调整难度分布。其次，为了在无需外部标签或模型的情况下可扩展地生成与课程匹配的数据，一个由提议者和编码器组成的数据合成流水线——二者均构建在与求解者相同的主干 VLM 上——联合生成有针对性的图像-问答对。提议者勾勒出一幅图像及一个匹配问题，而编码器则通过可执行的绘图代码渲染视觉内容。在七个多模态推理基准上的实验表明，C-Vis 始终优于强大的自进化基线，并达到与监督强化学习方法相当的性能，同时训练成本更低。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

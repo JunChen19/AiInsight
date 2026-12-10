@@ -1,0 +1,26 @@
+{
+  "id": "20261210-robot-daily-exam-benchmarking-self-impro-e5166a",
+  "url": "https://arxiv.org/abs/2612.15352",
+  "title_en": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+  "title_zh": "Robot Daily Exam：评估日常工作中自我改进的机器人使用代理的基准",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.15352",
+  "published": "2026-12-09T17:36:59Z",
+  "fetched_at": "2026-12-10T06:18:13Z",
+  "type": "paper",
+  "category": "performance",
+  "tags": [
+    "benchmark",
+    "embodied-ai",
+    "robot-use-agents",
+    "self-improvement",
+    "multimodal-llm"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Robot Daily Exam (RDE), a benchmark where an agent works 10 consecutive workdays in six realistic workplaces (Home, Office, Hospital, Library, Restaurant, Supermarket), each with a stateful user simulator modeling daily routines and human-robot collaboration. Agents must operate continuously and distill interactive feedback into reusable workspace notes and control code, testing self-improvement in physical environments. Evaluating frontier multimodal LLMs with the same Codex harness, the authors find: (1) in low-level motor-only mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform other models (0.3%-6.6%), and top five models achieve positive cross-day gains (+1.9%-6.1%); (2) cross-day memory yields consistent improvements (+13.2%), and hidden workplace constraints lower Day 1 scores but overtake disclosed context on Days 6-10 due to richer workspace accumulation; (3) using the user simulator as a verifier closely tracks physical verification in overall rankings but systematically overestimates subtask completion, highlighting the need to decouple dialogue feedback from physical verification.",
+  "summary_zh": "本文介绍了 Robot Daily Exam (RDE) 基准，代理在六个真实工作场所（家庭、办公室、医院、图书馆、餐厅、超市）中连续工作 10 个工作日，每个场所都包含一个有状态的用户模拟器，用于建模日常 routine 和人机协作。代理必须持续运行，并将交互反馈提炼为可复用的工作区笔记和控制代码，以测试其在物理环境中的自我改进能力。作者使用相同的 Codex 框架评估前沿多模态大语言模型，主要发现有三点：（1）在仅低级运动（motors）模式下，GPT-6.2 Astra（31.7%）和 GPT-6.2 Sol（31.5%）显著优于其他模型（0.3%-6.6%），且前五名模型均实现正向跨日增益（+1.9%-6.1%）；（2）跨日记忆带来一致提升（+13.2%），隐藏工作场所约束会降低第 1 天得分，但交互反馈驱动更丰富的工作区积累，隐藏上下文在第 6-10 天反超公开上下文；（3）使用用户模拟器作为验证器在整体排名上紧密跟踪物理验证，但系统性地高估子任务完成度，凸显了将对话反馈与物理验证解耦的必要性。",
+  "content_en": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments. We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.",
+  "content_zh": "大语言模型（LLM）正越来越多地被部署为直接控制物理机器人的机器人使用智能体。然而，现有的大多数具身基准仅评估孤立任务，忽视了持续的人机交互、持久物理状态以及跨天自我改进。为填补这一空白，我们提出了 Robot Daily Exam（RDE）基准，其中智能体在六个真实工作场景——家庭、办公室、医院、图书馆、餐厅和超市——中各连续工作 10 个工作日。每个工作场景都包含一个有状态的用户模拟器，用于建模日常流程与人机协作。智能体必须在多个工作日中持续运行，并将交互反馈提炼为可复用的工作区笔记和控制代码，以此检验其在物理环境中的自我改进能力。我们使用相同的 Codex harness 评估前沿多模态大语言模型（MLLM）。我们的主要发现有三点：(1) 在仅底层运动（motors）模式下，GPT-6.2 Astra（31.7%）和 GPT-6.2 Sol（31.5%）显著优于所有其他模型（0.3%-6.6%），且排名前五的模型均实现了正向的跨天增益（+1.9%-6.1%）。(2) 跨天记忆在各模型层级上均带来一致提升（+13.2%）；将工作场景约束作为隐藏上下文保留，会使第 1 天得分低于预先披露约束的情况，但交互反馈会推动更丰富的工作区积累，且隐藏上下文在第 6-10 天反超披露上下文。(3) 使用用户模拟器作为验证器，在整体模型排名上与物理验证高度一致，但会系统性高估子任务完成度，凸显了将对话反馈与物理验证解耦的必要性。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

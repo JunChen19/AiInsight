@@ -1,0 +1,26 @@
+{
+  "id": "20261210-genius-holo-unified-robot-learning-with-9060f1",
+  "url": "https://arxiv.org/abs/2612.15208",
+  "title_en": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
+  "title_zh": "Genius-Holo：融合语义世界预测的统一机器人学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.15208",
+  "published": "2026-12-09T15:59:55Z",
+  "fetched_at": "2026-12-10T06:18:28Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "robot-learning",
+    "world-model",
+    "mixture-of-transformers",
+    "action-generation",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "Genius-Holo is a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation for robotic policies. It introduces the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to build a semantically rich, decodable video latent space that preserves generation fidelity while giving stronger visual prediction supervision for action learning. All task conditions are encoded in a single understanding tower optimized jointly for understanding, world prediction, and action generation, which then conditions a separately parameterized generation tower. After joint pretraining on multiple data sources and post-training on target tasks, it supports independent or joint generation of actions and future videos. It reports state-of-the-art results on LIBERO and RoboTwin 2.0 simulation benchmarks and four real-world manipulation tasks.",
+  "summary_zh": "Genius-Holo 是一个混合 Transformer（Mixture-of-Transformers, MoT）模型，联合学习视觉语言理解、世界预测与动作生成，用于机器人策略。它提出时序一致表征自编码器（Temporally Consistent Representation Autoencoder, T-RAE），将预训练视觉语义特征与时序一致重建结合，构建语义丰富且可解码的视频潜空间，在保持视频生成保真度的同时为动作学习提供更有效的视觉预测监督。模型将所有任务条件编码进单一理解塔，并针对视觉语言理解、世界预测和动作生成联合优化，再以此条件化单独参数化的生成塔。经多数据源联合预训练与目标任务后训练后，模型支持动作与未来视频的独立或联合生成。其在 LIBERO 与 RoboTwin 2.0 仿真基准及四项真实机器人操作任务上取得当前最优性能。",
+  "content_en": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to construct a semantically rich, decodable video latent space. This space maintains video generation fidelity while providing more effective visual prediction supervision for action learning. Second, Genius-Holo encodes all task conditions in a single understanding tower, jointly optimized for vision-language understanding, world prediction, and action generation. This representation integrates task semantics with action-induced state changes and conditions a separately parameterized generation tower. Following joint pretraining on multiple data sources and post-training on target tasks, the model supports independent or joint generation of actions and future videos. Genius-Holo achieves state-of-the-art performance on the LIBERO and RoboTwin 2.0 simulation benchmarks and four real-world robotic manipulation tasks.",
+  "content_zh": "世界动作模型（WAMs）通过预测物理世界变化来增强机器人策略中的动力学建模。然而，其视觉预测表征难以在物理保真度与动作相关性之间取得平衡。此外，现有 WAMs 通过独立的条件通路编码任务语义和给定动作。其理解模块与预测和控制目标相互隔离，导致任务语义与动作诱导的状态变化解耦。我们提出 Genius-Holo，一种混合 Transformer（MoT）模型，联合学习视觉-语言理解、世界预测和动作生成。首先，我们引入时序一致表征自编码器（T-RAE），它将预训练的视觉语义特征与时序一致重建相结合，构建语义丰富且可解码的视频潜空间。该空间在保持视频生成保真度的同时，为动作学习提供更有效的视觉预测监督。其次，Genius-Holo 在单一理解塔中编码所有任务条件，并针对视觉-语言理解、世界预测和动作生成进行联合优化。该表征将任务语义与动作诱导的状态变化相融合，并为单独参数化的生成塔提供条件。经过多数据源联合预训练和目标任务后训练，该模型支持动作与未来视频的独立或联合生成。Genius-Holo 在 LIBERO 和 RoboTwin 2.0 仿真基准以及四个真实世界机器人操作任务上取得了最先进的性能。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

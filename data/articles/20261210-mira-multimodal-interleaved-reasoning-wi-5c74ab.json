@@ -1,0 +1,26 @@
+{
+  "id": "20261210-mira-multimodal-interleaved-reasoning-wi-5c74ab",
+  "url": "https://arxiv.org/abs/2612.15131",
+  "title_en": "MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens",
+  "title_zh": "MIRA：基于自适应视觉Token的多模态交错推理",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.15131",
+  "published": "2026-12-09T15:16:40Z",
+  "fetched_at": "2026-12-10T06:18:39Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "vision-language-model",
+    "latent-reasoning",
+    "interleaved-reasoning",
+    "policy-optimization",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "MIRA is a framework that augments text vocabulary with continuous visual latent tokens distilled from vision foundation models, enabling sequences that alternate between text and visual tokens for interpretable interleaved reasoning. It introduces Interleaved Reasoning Policy Optimization (IRPO) to incentivize task-relevant visual token selection while preserving perceptual fidelity. Evaluations show MIRA significantly improves spatial and functional reasoning on vision-centric benchmarks, addressing limitations of prior latent methods that lack meaningful visual representations or use fixed reasoning templates.",
+  "summary_zh": "MIRA 是一个框架，通过从视觉基础模型中蒸馏出的连续视觉潜在Token来扩充文本词表，使生成的序列在文本和视觉Token之间交替，形成可解释的交错推理链。该框架引入交错推理策略优化（IRPO），激励模型主动选择与任务相关的视觉Token，同时保持感知保真度。评估表明，MIRA 在多个以视觉为中心的基准上显著提升了空间和功能推理能力，克服了先前潜在方法缺乏有意义视觉表示或使用固定推理模板的局限。",
+  "content_en": "Vision-Language Models (VLMs) have demonstrated remarkable semantic understanding. Yet, their reliance on discrete linguistic tokens fundamentally bottlenecks performance on vision-centric tasks that demand fine-grained perceptual understanding, such as spatial localization, depth estimation, and detailed visual recognition. Recent advances in latent reasoning attempt to mitigate this by operating in continuous spaces. However, current latent methods either lack meaningful visual representations or adopt fixed reasoning templates that generate a predetermined set of visual tokens regardless of the input task. To overcome these limitations, we propose MIRA (Multimodal Interleaved Reasoning with Adaptive Visual Tokens), a novel framework that augments the conventional text vocabulary with continuous visual latent tokens distilled from vision foundation models. Our generated sequences seamlessly alternate between text and visual tokens, forming an interpretable interleaved reasoning chain. We further introduce Interleaved Reasoning Policy Optimization (IRPO), which incentivizes the model to actively select task-relevant visual tokens while preserving perceptual fidelity. Extensive evaluations demonstrate that MIRA significantly improves spatial and functional reasoning capabilities across diverse vision-centric benchmarks.",
+  "content_zh": "视觉语言模型（VLM）已展现出卓越的语义理解能力。然而，其对离散语言 token 的依赖从根本上制约了在需要细粒度感知理解的视觉中心任务上的表现，例如空间定位、深度估计和细粒度视觉识别。近期潜空间推理的进展试图通过在连续空间中操作来缓解这一问题。然而，现有的潜空间方法要么缺乏有意义的视觉表示，要么采用固定的推理模板，无论输入任务如何都生成一组预先确定的视觉 token。为克服这些局限，我们提出 MIRA（Multimodal Interleaved Reasoning with Adaptive Visual Tokens），这是一个新颖的框架，通过从视觉基础模型中蒸馏出的连续视觉潜 token 来扩充传统文本词表。我们生成的序列在文本 token 和视觉 token 之间无缝交替，形成可解释的交错推理链。我们进一步引入交错推理策略优化（Interleaved Reasoning Policy Optimization, IRPO），激励模型主动选择与任务相关的视觉 token，同时保持感知保真度。大量评估表明，MIRA 在多种视觉中心基准上显著提升了空间推理和功能推理能力。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
