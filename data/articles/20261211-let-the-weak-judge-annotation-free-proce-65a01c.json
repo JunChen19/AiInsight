@@ -1,0 +1,26 @@
+{
+  "id": "20261211-let-the-weak-judge-annotation-free-proce-65a01c",
+  "url": "https://arxiv.org/abs/2612.16666",
+  "title_en": "Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance",
+  "title_zh": "WISE-GRPO：面向多模态电商相关性的无标注过程奖励方法",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.16666",
+  "published": "2026-12-10T12:41:09Z",
+  "fetched_at": "2026-12-11T08:05:43Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "process-reward",
+    "multimodal",
+    "e-commerce",
+    "grpo"
+  ],
+  "image": null,
+  "summary_en": "WISE-GRPO is proposed to address the issue that outcome-only reinforcement learning (e.g., GRPO) can exploit lexical shortcuts and fabricate forced associations in multimodal e-commerce relevance tasks. It introduces an annotation-free process reward based on evidence recoverability: at each intermediate step, the policy's upfront answer is masked, and an independent weak-model committee continues from the reasoning prefix; the prefix is rewarded only if the committee can recover the ground-truth label from the evidence. An answer-first policy and think-first evaluator prevent answer leakage, and progressive weights emphasize integrative decisions near the end. Across four e-commerce benchmarks and two multimodal backbones, WISE-GRPO achieves the best accuracy in all eight settings, improving over outcome-only GRPO by +1.5 to +4.8 accuracy points, while reducing forced-association behavior without step-level human annotation.",
+  "summary_zh": "WISE-GRPO 旨在解决仅使用结果奖励的强化学习（如 GRPO）在多模态电商相关性任务中可能利用词汇捷径并捏造强制关联的问题。该方法提出一种基于证据可恢复性的无标注过程奖励：在每个中间步骤，屏蔽策略的预先答案，并让一个独立的弱模型委员会从推理前缀继续推理；仅当前缀包含的证据能让委员会恢复真实标签时，才给予奖励。答案优先策略和思考优先评估器防止答案泄漏，渐进权重强调任务模板末尾的整合决策。在四个电商基准和两个多模态骨干网络上，WISE-GRPO 在全部八种设置中取得了评估方法中的最佳准确率，比仅结果奖励的 GRPO 提升 1.5 至 4.8 个准确率点，同时减少了强制关联行为，且无需步骤级人工标注。",
+  "content_en": "Outcome-only reinforcement learning can improve final-label accuracy without making discriminative multimodal reasoning evidence-grounded. In tasks with a small label space, GRPO can exploit lexical shortcuts and fabricate forced associations: rhetorically plausible links that reach a target label without a supporting cross-modal evidence chain. Process reward models (PRMs) address this problem in principle, but usually require costly step-level annotations and can mis-score policy traces outside their training distribution. We propose WISE-GRPO, an annotation-free process reward based on evidence recoverability. At each intermediate step, we mask the policy's upfront answer and ask an independent weak-model committee to continue from the reasoning prefix. The prefix is rewarded only when the evidence it contains lets the committee recover the ground-truth label. An answer-first policy and a think-first evaluator prevent answer leakage, while progressive weights emphasize the integrative decisions near the end of the task template. Across four e-commerce benchmarks and two multimodal backbones, WISE-GRPO achieves the best accuracy among the evaluated methods in all eight settings, improving over outcome-only GRPO by +1.5 to +4.8 accuracy points. Analyses show that the reward tracks evidence rather than surface form and reduces forced-association behavior, without step-level human annotation.",
+  "content_zh": "仅基于结果的强化学习可以提高最终标签准确率，却无法使判别性多模态推理具备证据基础。在标签空间较小的任务中，GRPO 可能利用词汇捷径并捏造强制关联：这些关联在修辞上看似合理，能够导向目标标签，却缺乏支撑性的跨模态证据链。过程奖励模型（PRMs）原则上可以解决这一问题，但通常需要昂贵的步骤级标注，并且可能对其训练分布之外的策略轨迹给出错误评分。我们提出 WISE-GRPO，一种基于证据可恢复性的免标注过程奖励。在每个中间步骤，我们遮蔽策略的预先答案，并让一个独立的弱模型委员会从推理前缀继续。仅当前缀所含证据使委员会能够恢复真实标签时，该前缀才会获得奖励。答案优先的策略与思考优先的评估器可防止答案泄漏，而渐进权重则强调任务模板接近末尾处的整合性决策。在四个电商基准和两个多模态骨干网络上，WISE-GRPO 在全部八种设置中取得了所评估方法中的最佳准确率，相较仅基于结果的 GRPO 提升了 +1.5 至 +4.8 个准确率点。分析表明，该奖励追踪的是证据而非表面形式，并减少了强制关联行为，且无需步骤级人工标注。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

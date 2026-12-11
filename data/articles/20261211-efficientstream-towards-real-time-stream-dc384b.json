@@ -1,0 +1,26 @@
+{
+  "id": "20261211-efficientstream-towards-real-time-stream-dc384b",
+  "url": "https://arxiv.org/abs/2612.17232",
+  "title_en": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+  "title_zh": "EfficientStream: 面向移动设备的实时流式视频理解",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.17232",
+  "published": "2026-12-10T18:14:25Z",
+  "fetched_at": "2026-12-11T08:06:15Z",
+  "type": "paper",
+  "category": "performance",
+  "tags": [
+    "streaming-video-llm",
+    "efficient-inference",
+    "mobile-ai",
+    "context-caching",
+    "timing-correction"
+  ],
+  "image": null,
+  "summary_en": "EfficientStream is a streaming video LLM that avoids redundant context rebuilding by caching context and storing each chunk once. In hybrid models, it evicts old chunks only from attention layers, offloading evicted keys and values to disk and restoring them for past questions without re-encoding frames. Timing correction extends training streams past the answer and trains on model rollouts, relabeling only wrong answers, improving OVO-Timing F1 by 7.8%. On GPU, caching makes EfficientStream-0.8B 2.6x faster than rebuilding context at comparable accuracy; on iPhone 17 Pro, it streams live video for an hour using 8% battery with 0.12s time to first token.",
+  "summary_zh": "EfficientStream 是一种流式视频 LLM，通过缓存上下文并仅存储每个视频块一次来避免冗余的上下文重建。在混合模型中，它仅从注意力层中逐出旧块，将逐出的键值对存储到磁盘，并在回答关于过去的问题时重新加载它们而无需重新编码任何帧。时序校正将训练流扩展到答案之后，并在模型 rollout 上训练，仅重新标记错误答案，使 OVO-Timing F1 提升 7.8%。在 GPU 上，缓存使 EfficientStream-0.8B 比重建上下文快 2.6 倍，且精度相当；在 iPhone 17 Pro 上，它以 8% 的电量流式传输实时视频一小时，首 token 时间为 0.12 秒。",
+  "content_en": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets the past, and most models answer before the awaited event and keep answering after it. The fix for all three is to avoid redundant work, which a video assistant pays for at every chunk. We present EfficientStream, a streaming video LLM that does not rebuild its context at every step, stores each chunk once, and is trained to answer once per event. It caches the context and, in hybrid models, evicts old chunks only from the attention layers. Evicted keys and values go to disk, and a question about the past places them back without re-encoding any frame. We trace early and redundant answers to training streams that end at the answer and do not show the model its mistakes. Timing correction extends these streams past the answer and trains on the model's rollouts, relabeling only its wrong answers, which raises OVO-Timing F1 by 7.8%. By avoiding redundant work, EfficientStream sets a new accuracy-latency frontier among streaming video LLMs. On a GPU, caching makes EfficientStream-0.8B 2.6x faster than rebuilding its context, at comparable accuracy. On an iPhone 17 Pro, EfficientStream-0.8B streams live video for an hour on 8% of the battery, with a time to first token of 0.12 s. Code and models will be released. Code: https://github.com/ahmedheakl/EfficientStream",
+  "content_zh": "手机或智能眼镜上的视频助手必须跟上摄像头的节奏、检索很久以前的事件，并且只在应该说话时说话。当前的流式视频 LLM 至少缺少其中一项能力。每一步都重建上下文比实时更慢，只保留最近帧会遗忘过去，而大多数模型会在等待的事件发生之前就作答，并在事件结束后继续作答。解决这三个问题的办法是避免冗余工作，而视频助手在每个 chunk 上都要为此付出代价。我们提出 EfficientStream，一种流式视频 LLM，它不在每一步重建上下文，每个 chunk 只存储一次，并被训练为每个事件只作答一次。它缓存上下文，并且在混合模型中，仅从注意力层驱逐旧 chunk。被驱逐的键和值会写入磁盘，而关于过去的问题会将它们放回，无需重新编码任何帧。我们将过早和冗余的作答追溯到训练流——这些流在答案处结束，且不向模型展示其错误。时序校正将这些流延伸到答案之后，并在模型的 rollout 上训练，仅对其错误答案重新标注，这将 OVO-Timing F1 提高了 7.8%。通过避免冗余工作，EfficientStream 在流式视频 LLM 中树立了新的准确率-延迟前沿。在 GPU 上，缓存使 EfficientStream-0.8B 比重建其上下文快 2.6 倍，且准确率相当。在 iPhone 17 Pro 上，EfficientStream-0.8B 以 8% 的电量流式传输实时视频一小时，首 token 时间为 0.12 s。代码和模型将发布。代码：https://github.com/ahmedheakl/EfficientStream",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

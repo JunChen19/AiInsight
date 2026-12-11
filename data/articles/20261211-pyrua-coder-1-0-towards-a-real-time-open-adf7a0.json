@@ -1,0 +1,26 @@
+{
+  "id": "20261211-pyrua-coder-1-0-towards-a-real-time-open-adf7a0",
+  "url": "https://arxiv.org/abs/2612.17172",
+  "title_en": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+  "title_zh": "PyRUA-Coder 1.0：迈向实时开放世界机器人使用智能体",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.17172",
+  "published": "2026-12-10T17:37:58Z",
+  "fetched_at": "2026-12-11T08:06:21Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "robot-use-agent",
+    "code-as-action",
+    "reinforcement-learning",
+    "zero-shot",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "PyRUA-Coder 1.0 is an open 27B robot-use agent trained exclusively in simulation via Residual Context Distillation and reinforcement learning. It introduces Residual Contextual Reasoning (RCR), which replaces standalone chain-of-thought with line-level semantic annotations in executable code, unifying action, reasoning, and memory. Across five simulation benchmarks, it outperforms an equally sized reasoning agent with 18-45x lower token consumption and ~1s per inference turn. RCR improves zero-shot task success by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0 with an unseen robot and physics engine, it achieves 57.1% success (3.8x the strongest baseline) and operates zero-shot in real time on a physical dual-arm robot.",
+  "summary_zh": "PyRUA-Coder 1.0 是一个开源的 27B 机器人使用智能体，完全在仿真中通过残差上下文蒸馏（Residual Context Distillation）和强化学习训练。它提出残差上下文推理（RCR），用代码中的行级语义注释替代独立的思维链，统一了动作、推理和记忆。在五个仿真基准上，它以 18-45 倍的更低 token 消耗超越同等规模的推理智能体，每轮推理约 1 秒。RCR 在两个未见基准上将零样本任务成功率分别提升 6.6 和 12.1 个百分点。在 RoboTwin 2.0（涉及未见机器人和物理引擎）上，它达到 57.1% 的成功率，是最强评估基线（视觉-语言-动作或世界动作模型）的 3.8 倍。同一策略在未见过的物理双臂机器人上零样本实时运行。",
+  "content_en": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+  "content_zh": "机器人使用智能体必须协调两个看似相互竞争的目标：实时执行与开放世界泛化。我们观察到，对显式推理的需求本质上与基于文本的动作表示相关联。当涉及基于代码的动作表示时，情况则有所不同。传统末端执行器（EEF）动作编码的是孤立运动，而可执行代码天然地捕捉空间关系、时间依赖和组合逻辑，使得大量显式思维链变得冗余。这促使我们提出残差上下文推理（RCR），它用行级语义标注取代独立推理，保留可执行代码所表达内容之外的任务相关上下文。通过将直接 EEF 控制和高层函数调用与残差上下文语义统一起来，代码成为动作、推理和记忆的共享表示。基于这一原则，我们推出 PyRUA-Coder 1.0，一个完全在仿真中通过残差上下文蒸馏和强化学习训练的开放 27B 机器人使用智能体。在五个仿真基准上，PyRUA-Coder 优于同等规模的推理智能体，token 消耗低 18-45 倍，每轮推理约 1 秒。在两个未见过的基准上，RCR 相比仅代码生成进一步将零样本任务成功率分别提升 6.6 和 12.1 个百分点。在涉及未见过的机器人和物理引擎的 RoboTwin 2.0 上，PyRUA-Coder 达到 57.1% 的成功率，是评估中最强的视觉-语言-动作模型或世界动作模型的 3.8 倍。同一策略可在未见过的物理双臂机器人上零样本实时运行。这些结果表明，有效的开放世界机器人使用需要的不是更多显式推理，而是更具表达力的动作表示，并辅以任务相关的残差上下文。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

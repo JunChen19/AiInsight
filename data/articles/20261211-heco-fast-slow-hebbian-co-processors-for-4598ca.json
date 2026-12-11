@@ -1,0 +1,26 @@
+{
+  "id": "20261211-heco-fast-slow-hebbian-co-processors-for-4598ca",
+  "url": "https://arxiv.org/abs/2612.16354",
+  "title_en": "HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates",
+  "title_zh": "HeCo：用于冻结语言模型的快慢Hebbian协处理器：单令牌答案的组合状态跟踪与无优化器更新",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.16354",
+  "published": "2026-12-10T08:43:07Z",
+  "fetched_at": "2026-12-11T08:06:33Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "hebbian",
+    "co-processor",
+    "frozen-llm",
+    "state-tracking",
+    "optimizer-free"
+  ],
+  "image": null,
+  "summary_en": "HeCo introduces an external fast-slow Hebbian co-processor inserted between the final normalization layer and vocabulary head of frozen Gemma 4 models (4.63B dense and 25.23B mixture-of-experts) to separate fast within-episode memory from slow cross-episode rule learning without modifying pretrained weights. Fast outer-product memory binds entity names to initial states and resets each episode, while a 4 KiB slow bank updates four transition operators via local cross-covariance averaging from paired feedback. Trained only on single-step examples, the interface composes multi-step operator chains internally and emits a single answer token. On symbolic benchmarks, swapping fast bindings drops single-step accuracy from 100% to 12.32%, and rebuilding cleared slow operators restores 100% with the interface fixed. On 512 post-freeze three-step episodes, six frozen checkpoints achieve 43.73% exact match on Dense and 94.15% on MoE, versus 0.27% and 0.00% for native prompts. After an unannounced rule switch, step-1/8 local averaging reaches steady-state recovery without an optimizer, and support-free norm-scaled readout leaves GSM8K prefixes unchanged (ΔNLL ≤ +8.56e-6 on WikiText-103).",
+  "summary_zh": "HeCo 是一种外部快慢 Hebbian 协处理器，插入在冻结的 Gemma 4 模型（4.63B 稠密和 25.23B 混合专家）的最终归一化层与词汇头之间，在不修改预训练权重的情况下分离快速（回合内）记忆和慢速（跨回合）规则学习。快速外积记忆将实体名称绑定到初始状态并在每个回合后重置；4 KiB 慢速库通过局部互协方差平均从配对反馈中更新四个转移算子。仅用单步示例训练，接口内部组合多步算子链并输出单个答案令牌。在符号基准上，替换快速绑定使单步准确率从 100% 降至 12.32%，而用配对反馈重建清除的慢速算子可在接口固定时恢复 100%。在 512 个冻结后三步回合上，六个冻结检查点在 Dense 上平均精确匹配 43.73%，在 MoE 上 94.15%，而原生提示仅为 0.27% 和 0.00%。在未宣布的规则切换后，step-1/8 局部平均无需优化器即可达到稳态恢复阈值，且无支持范数缩放读出使 GSM8K 前缀保持不变（WikiText-103 上 ΔNLL ≤ +8.56e-6）。",
+  "content_en": "Following a sequence of state-changing instructions requires remembering each entity's episode-specific starting state while reusing or revising the underlying transition rules across episodes. To isolate these two memory functions without modifying pretrained weights, we introduce HeCo, an external fast-slow Hebbian co-processor placed between the final normalization layer and vocabulary head of frozen dense (4.63B) and mixture-of-experts (25.23B) Gemma 4 models. Within each episode, fast outer-product memory binds entity names to initial states and resets afterward; across episodes, a 4 KiB slow bank updates four transition operators from paired feedback via local cross-covariance averaging. Trained solely on single-step examples, the interface composes supplied multi-step operator chains internally and emits a single answer token. On symbolic benchmarks, substituting another episode's fast bindings drops single-step accuracy from 100% to 12.32% on both backbones, whereas rebuilding cleared slow operators from paired feedback restores 100% with the interface fixed. On 512 post-freeze three-step episodes per backbone using new entity names and a held-out initial-state phrasing, six frozen checkpoints average 43.73% exact match on Dense and 94.15% on MoE, compared with 0.27% and 0.00% for 160-token native prompts that nearly always hit the generation limit. After an unannounced rule switch, step-1/8 local averaging reaches the steady-state recovery threshold across all 16 stream conditions per backbone without an optimizer (while an online gradient bank recovers throughout at higher cumulative accuracy), and support-free norm-scaled readout leaves all 320 GSM8K greedy prefixes unchanged ($Δ\\mathrm{NLL} \\le +8.56 \\times 10^{-6}$ on WikiText-103).",
+  "content_zh": "在一系列改变状态的指令中，需要记住每个实体在特定回合中的初始状态，同时跨回合复用或修正底层的转移规则。为了在不修改预训练权重的情况下分离这两种记忆功能，我们引入了 HeCo，一种外部快慢 Hebbian 协处理器，置于冻结的稠密（4.63B）和混合专家（25.23B）Gemma 4 模型的最终归一化层与词表头之间。在每个回合内，快速外积记忆将实体名称绑定到初始状态，并在之后重置；跨回合时，一个 4 KiB 的慢速库通过局部互协方差平均从成对反馈中更新四个转移算子。仅用单步示例训练，该接口在内部组合所提供的多步算子链，并输出单个答案 token。在符号基准上，替换为另一回合的快速绑定会使两个骨干网络的单步准确率从 100% 降至 12.32%，而通过成对反馈重建被清除的慢速算子则在接口固定的情况下恢复 100%。在每个骨干网络 512 个冻结后三步回合上，使用新实体名称和留出的初始状态措辞，六个冻结检查点在 Dense 上平均达到 43.73% 的精确匹配，在 MoE 上达到 94.15%，而 160 token 的原生提示分别为 0.27% 和 0.00%，后者几乎总是触及生成上限。在未宣布的规则切换后，每个骨干网络的全部 16 种流条件下，第 1/8 步局部平均在无优化器的情况下达到稳态恢复阈值（而在线梯度库在整个过程中以更高的累积准确率恢复），且无支持范数缩放读出使所有 320 个 GSM8K 贪心前缀保持不变（WikiText-103 上 $Δ\\mathrm{NLL} \\le +8.56 \\times 10^{-6}$）。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

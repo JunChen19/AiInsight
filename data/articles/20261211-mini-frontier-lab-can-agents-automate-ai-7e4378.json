@@ -1,0 +1,26 @@
+{
+  "id": "20261211-mini-frontier-lab-can-agents-automate-ai-7e4378",
+  "url": "https://arxiv.org/abs/2612.17333",
+  "title_en": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+  "title_zh": "Mini-Frontier-Lab：智能体能否自动化AI研究并从零训练语言模型？",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.17333",
+  "published": "2026-12-10T18:59:30Z",
+  "fetched_at": "2026-12-11T08:05:38Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "benchmark",
+    "agent",
+    "llm",
+    "recursive-self-improveme",
+    "training"
+  ],
+  "image": null,
+  "summary_en": "Mini-Frontier-Lab (MFL) is a new benchmark that emulates the development loop of frontier models, consisting of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks, and an 8-GPU node. Its key feature is 'chain-of-environments', where an agent carries its deliverable from one task to the next, mirroring the full R&D cycle; for example, a 'full-loop' setting uses 5 tasks (pre-training, mid-training, SFT, RL, RLHF) to evaluate building an LLM from scratch. Each task has a 'frontier bar' set by human experts. Across 8 frontier models, the best achieves a pass@1 rate of only 3.4%, indicating a significant gap between current AI capabilities and full recursive self-improvement (RSI).",
+  "summary_zh": "Mini-Frontier-Lab (MFL) 是一个新基准，模拟前沿模型的开发循环，包含 29 个长视野、开放式研究任务，涉及大规模架构、真实 LLM 训练栈和 8-GPU 节点。其核心是“环境链”（chain-of-environments），智能体将交付物从一个任务传递到下一个，镜像完整研发周期；例如“全循环”设置使用 5 个任务（预训练、中期训练、SFT、RL、RLHF）评估从零构建 LLM。每个任务设有专家设定的“前沿门槛”。在 8 个前沿模型中，最佳模型的 pass@1 仅 3.4%，表明当前 AI 能力与完全递归自我改进（RSI）之间存在显著差距。",
+  "content_en": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a rate of 3.4\\% (pass@1). Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI.",
+  "content_zh": "AI 系统正日益具备构建其继任者的能力，使递归自我改进（RSI）从一个理念转变为可衡量的能力。然而，现有大多数关于 RSI 的基准仅覆盖有限场景，且聚焦于小模型和有限的 GPU 资源。我们推出 Mini-Frontier-Lab（MFL），一个模拟前沿模型开发循环的基准。该基准包含 29 个长时程、开放式研究任务，涉及大规模架构、贴近真实的 LLM 训练技术栈以及一个 8-GPU 节点。该基准的真实性与难度关键在于\\emph{环境链}（chain-of-environments）：智能体将一个任务的可交付成果带入下一个任务，这种评估设置模拟了前沿模型的完整研发周期。例如，在“全循环”设置中，我们选取 29 个任务中的 5 个，分别涉及预训练、中期训练、SFT、RL 和 RLHF，并评估智能体从零构建一个 LLM 的能力。我们为每个开放式任务设定了一个前沿标杆：由人类专家设定的、智能体必须达到才能解决该任务的性能水平。我们发现该基准对当前模型而言极其困难：在 8 个前沿模型中，表现最佳者的达标率仅为 3.4%（pass@1）。总体而言，我们的基准表明当前 AI 能力与完整 RSI 之间存在显著差距。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

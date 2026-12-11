@@ -1,0 +1,26 @@
+{
+  "id": "20261211-unlocking-compositional-visual-generatio-172692",
+  "url": "https://arxiv.org/abs/2612.16496",
+  "title_en": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+  "title_zh": "Imago：通过强化学习解锁组合式视觉生成",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.16496",
+  "published": "2026-12-10T10:22:48Z",
+  "fetched_at": "2026-12-11T08:05:50Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "text-to-image",
+    "model-release",
+    "reward-model",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "Imago is an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. It introduces a length-stratified evaluation suite with an independent visual-appeal metric, and shows that zero-shot probability-weighted scoring (ProbScore) from a compact multimodal LLM (MLLM) outperforms preference-trained and prompt-likelihood rewards without larger backbones. The recipe uses scene-graph-controlled prompt corpora as the RL environment and a two-stage short-to-long curriculum, combined with prefix-sharing tree sampling, training-free feature modulation, and velocity norm regularization to improve rollout efficiency and diversity. Applying this recipe yields Imago-2B, -4B, -6B, and -8B models, establishing open-source state-of-the-art results at 6B and 8B while closely approaching Nano-Banana~2. The code, prompt corpora, evaluation infrastructure, and model weights are released as an open recipe.",
+  "summary_zh": "Imago 是一种用于组合式文本到图像（T2I）生成的在线强化学习（RL）后训练方案。它引入了长度分层的评估套件和独立的视觉吸引力指标，并表明来自紧凑多模态大语言模型（MLLM）的零样本概率加权评分（ProbScore）优于偏好训练和提示似然奖励，且无需更大骨干网络。该方案将场景图控制的提示语料库作为 RL 环境，采用两阶段从短到长的课程，并结合前缀共享树采样、免训练特征调制和速度范数正则化来提高 rollout 效率和多样性。应用该方案得到 Imago-2B、-4B、-6B 和 -8B 模型，在 6B 和 8B 上建立了开源最先进结果，同时接近 Nano-Banana~2。代码、提示语料库、评估基础设施和模型权重作为 T2I RL 后训练的开放方案发布。",
+  "content_en": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a length-stratified evaluation suite with an independent visual-appeal metric. Under this controlled protocol, preference-trained rewards may induce reward hacking; what works instead is zero-shot probability-weighted scoring (ProbScore) from a compact multimodal LLM (MLLM), which outperforms preference-trained and prompt-likelihood rewards without requiring larger backbones. Treating the prompt corpus as the RL environment, we construct scene-graph-controlled corpora and show that a two-stage short-to-long curriculum outperforms single-stage training and naive mixing. To improve rollout efficiency and diversity, we combine prefix-sharing tree sampling with training-free feature modulation and velocity norm regularization, cutting compute and gradient variance while raising accuracy. Collectively, applying this recipe yields Imago-2B, -4B, -6B, and -8B without sacrificing visual appeal, establishing open-source state-of-the-art results at 6B and 8B while closely approaching Nano-Banana~2. We release our code, prompt corpora, evaluation infrastructure, and model weights as an open recipe for T2I RL post-training.",
+  "content_zh": "我们提出 Imago，一种用于组合式文本到图像（T2I）生成的在线强化学习（RL）后训练方案。虽然在线 RL 能够激发预训练 T2I 模型中潜在的组合能力，但先前的工作集中于策略目标，而对评估、奖励、提示语料库和 rollout 采样探索不足。我们首先审查现有基准和美学指标，以构建一个长度分层的评估套件，并配备独立的视觉吸引力指标。在该受控协议下，偏好训练的奖励可能引发奖励黑客；取而代之有效的是来自紧凑多模态 LLM（MLLM）的零样本概率加权评分（ProbScore），它优于偏好训练和提示似然奖励，且无需更大的骨干网络。将提示语料库视为 RL 环境，我们构建了场景图控制的语料库，并表明两阶段的短到长课程优于单阶段训练和朴素混合。为提高 rollout 效率和多样性，我们将前缀共享树采样与免训练特征调制和速度范数正则化相结合，在降低计算量和梯度方差的同时提高准确率。综合应用该方案可得到 Imago-2B、-4B、-6B 和 -8B，且不牺牲视觉吸引力，在 6B 和 8B 上确立了开源最先进结果，同时接近 Nano-Banana~2。我们发布代码、提示语料库、评估基础设施和模型权重，作为 T2I RL 后训练的开放方案。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

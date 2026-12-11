@@ -1,0 +1,26 @@
+{
+  "id": "20261211-joyai-retail-vl-e-commerce-native-multim-6a588e",
+  "url": "https://arxiv.org/abs/2612.16321",
+  "title_en": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+  "title_zh": "JoyAI-Retail-VL：电商原生多模态基础模型",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.16321",
+  "published": "2026-12-10T08:14:58Z",
+  "fetched_at": "2026-12-11T08:06:40Z",
+  "type": "paper",
+  "category": "model-release",
+  "tags": [
+    "multimodal",
+    "e-commerce",
+    "model-release",
+    "benchmark",
+    "moe"
+  ],
+  "image": null,
+  "summary_en": "JoyAI-Retail-VL is a family of retail-focused multimodal language models released in three sizes: a 27B dense flagship, a 35B-A3B MoE, and a 4B dense model for low-latency serving. The models are built with a three-level capability-to-task data hierarchy, proprietary e-commerce data, and realistic noise augmentation. Training uses a progressive recipe of domain-adaptive mid-training, iterative supervised fine-tuning, reinforcement learning, and multi-business on-policy distillation. On the in-house JoyAI-Retail-VLBench (11 categories, 59 test sets, 13,109 questions), the 27B model ranks first overall in both thinking and non-thinking modes, and all sizes outperform size-matched open-weight baselines on general and e-commerce benchmarks. The models are deployed across tens of business units, handling billions of requests.",
+  "summary_zh": "JoyAI-Retail-VL 是一个面向零售场景的多模态语言模型系列，包含三个尺寸：27B Dense 旗舰版、35B-A3B MoE 高效版和 4B Dense 紧凑版（用于低延迟高并发服务）。模型构建涵盖数据、训练和基础设施：数据方面采用三级能力到任务层次结构、专有电商数据和真实噪声增强；训练采用渐进式方案，包括领域自适应中期训练、迭代监督微调、强化学习和多业务在线策略蒸馏。在自研电商基准 JoyAI-Retail-VLBench（11 个类别、59 个测试集、13,109 个问题）上，27B 模型在思考和非思考模式下均排名第一，所有尺寸在通用基准和下游电商微调任务上均优于同尺寸开源基线。模型已部署在数十个业务单元和数百个团队，处理数十亿次请求。",
+  "content_en": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at scale. We introduce JoyAI-Retail-VL, a retail multimodal model family balancing domain mastery, general capability, and efficiency: a flagship 27B Dense, an efficient 35B-A3B MoE, and a compact 4B Dense model for low-latency, high-concurrency serving. We build JoyAI-Retail-VL across data, training, and infrastructure. For data, we cover heterogeneous scenarios via a three-level capability-to-task hierarchy, curated and validated proprietary e-commerce data, and realistic noise augmentation. For training, to tackle imbalanced task difficulty and cross-business consolidation conflicts, we design a progressive recipe of domain-adaptive mid-training, iterative supervised fine-tuning, reinforcement learning, and multi-business on-policy distillation to incorporate new capabilities while preserving existing ones. For infrastructure, we boost multimodal training throughput via asynchronous workload decoupling and dynamic sequence packing while adapting to domestic AI accelerators. On our in-house e-commerce benchmark, JoyAI-Retail-VLBench (11 categories, 59 test sets, 13,109 questions), JoyAI-Retail-VL-27B ranks first overall in both thinking and non-thinking modes. All three sizes outperform size-matched open-weight baselines on general benchmarks and downstream e-commerce fine-tuning tasks. JoyAI-Retail-VL is deployed across tens of business units and hundreds of teams, handling billions of requests on its shared serving platform.",
+  "content_zh": "多模态大语言模型是线上零售的核心基础设施，支撑着视觉搜索、购物助手、内容审核和质量检测等场景。真实世界的电子商务既需要强大的通用能力以应对嘈杂的开放世界场景，也需要面向消费者、商家和平台的深厚领域专业知识，而严格的延迟与成本约束使得千亿参数级模型难以大规模落地。我们推出 JoyAI-Retail-VL，一个在领域精通度、通用能力与效率之间取得平衡的零售多模态模型系列：包括旗舰级 27B Dense、高效 35B-A3B MoE，以及面向低延迟、高并发服务的紧凑型 4B Dense 模型。我们从数据、训练和基础设施三个层面构建 JoyAI-Retail-VL。在数据方面，我们通过三级能力到任务的层级体系覆盖异构场景，构建经过筛选与验证的自有电商数据，并进行贴近真实的噪声增强。在训练方面，为应对任务难度不均衡和跨业务整合冲突，我们设计了领域自适应中期训练、迭代式监督微调、强化学习以及多业务同策略蒸馏的渐进式方案，在引入新能力的同时保留已有能力。在基础设施方面，我们通过异步工作负载解耦和动态序列打包提升多模态训练吞吐，并适配国产 AI 加速器。在我们的自研电商基准 JoyAI-Retail-VLBench（11 个类别、59 个测试集、13,109 道题）上，JoyAI-Retail-VL-27B 在思考模式与非思考模式下均位列总榜第一。三个规模版本在通用基准和下游电商微调任务上均优于同等规模的开源权重基线。JoyAI-Retail-VL 已部署于数十个业务单元和数百个团队，在其共享服务平台上年处理数十亿次请求。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
