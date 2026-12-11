@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T09:27:03Z",
+  "checked_at": "2026-12-11T12:19:17Z",
   "sources": {
     "OpenAI": {
       "in_window": 12,
@@ -26,15 +26,15 @@
       }
     },
     "Hugging Face": {
-      "in_window": 12,
-      "latest_published": "2026-12-10T19:15:09Z",
-      "unchanged_since": "2026-12-11T08:04:51Z",
+      "in_window": 13,
+      "latest_published": "2026-12-11T00:00:00Z",
+      "unchanged_since": "2026-12-11T12:19:17Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 11,
-        "初筛": 11
+        "去重": 12,
+        "初筛": 12
       }
     },
     "Google Research": {
@@ -63,24 +63,24 @@
     },
     "MarkTechPost": {
       "in_window": 10,
-      "latest_published": "2026-12-11T03:32:19Z",
-      "unchanged_since": "2026-12-11T08:04:51Z",
+      "latest_published": "2026-12-11T12:02:45Z",
+      "unchanged_since": "2026-12-11T12:19:17Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 5,
-        "初筛": 3
+        "去重": 6,
+        "初筛": 4
       }
     },
     "VentureBeat AI": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 10,
+      "consecutive_errors": 11,
       "error": "HTTP 429",
       "alerts": [
-        "连续 10 次采集异常"
+        "连续 11 次采集异常"
       ],
       "stages": {
         "去重": 0,
@@ -400,15 +400,15 @@
       }
     },
     "arXiv": {
-      "in_window": 291,
+      "in_window": 285,
       "latest_published": "2026-12-10T18:59:30Z",
       "unchanged_since": "2026-12-11T08:04:51Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 275,
-        "初筛": 272
+        "去重": 269,
+        "初筛": 266
       }
     },
     "Hugging Face Daily Papers": {
@@ -419,8 +419,8 @@
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 170,
-        "初筛": 159
+        "去重": 169,
+        "初筛": 158
       }
     }
   }
