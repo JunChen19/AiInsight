@@ -1,0 +1,26 @@
+{
+  "id": "20261212-tree-msa-eliminating-prefix-recomputatio-f82ded",
+  "url": "https://arxiv.org/abs/2612.16864",
+  "title_en": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+  "title_zh": "Tree-MSA：利用 MiniMax 稀疏注意力消除生产级 Agent RL 中的前缀重计算",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.16864",
+  "published": "2026-12-10T14:50:17Z",
+  "fetched_at": "2026-12-12T08:15:24Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "agent-rl",
+    "sparse-attention",
+    "prefix-sharing",
+    "training-system",
+    "long-context"
+  ],
+  "image": null,
+  "summary_en": "Tree-MSA is a prefix-sharing training system for long-context models with MiniMax Sparse Attention (MSA), where an indexer selects TopK KV blocks per query. It packs block-aligned prefix trees into fixed-capacity inputs, recovering per-call losses and mathematically equivalent gradients in a single forward/backward pass. The system balances indexer scans across GPUs, hierarchically exchanges shared history, and overlaps communication with sparse block selection. On agent RL workloads, prefix sharing reduces training tokens by 25–83%, accelerating 192K-context training on MiniMax-M3.1 by 1.31× (up to 1.77× per step) and delivering 1.4×–2.5× per-step speedups for MiniMax-M4 at up to 1M context.",
+  "summary_zh": "Tree-MSA 是一个面向长上下文模型的训练系统，采用 MiniMax 稀疏注意力（MSA），其中索引器为每个查询选择 TopK KV 块。它将块对齐的前缀树打包成固定容量的输入，在单次前向和反向传播中恢复每次调用的损失和数学等价的梯度。该系统在 GPU 间平衡索引器扫描，分层交换共享历史，并将通信与稀疏块选择重叠。在 agent RL 工作负载上，前缀共享将训练 token 减少 25–83%，在 MiniMax-M3.1 上将 192K 上下文训练加速 1.31 倍（每步最高 1.77 倍），并在高达 1M 上下文的 MiniMax-M4 上实现每步 1.4–2.5 倍的加速。",
+  "content_en": "In agentic reinforcement learning (agent RL), multi-turn trajectories frequently branch from shared interaction histories rather than strictly extending prior turns, forcing training updates to recompute common prefixes. Organizing shared prefixes into a tree avoids this redundancy, but flattening trees into training batches breaks the contiguous causal structure assumed by context parallelism (CP) and block-sparse attention kernels. We introduce Tree-MSA, a prefix-sharing training system for long-context models with MiniMax Sparse Attention (MSA), where an indexer scans each query's visible history to select TopK KV blocks for main attention. Tree-MSA packs block-aligned prefix trees into self-contained, fixed-capacity inputs with low prefix replication, recovering per-call losses and mathematically equivalent gradients from a single forward and backward pass. Because branch-visibility masks are derived ahead of execution, Tree-MSA balances the indexer scan across GPUs, exchanges shared history hierarchically across nodes, and overlaps communication with sparse block selection. It also precompiles reusable tile masks for the indexer kernel and passes the selected blocks directly to existing sparse-attention kernels. Across representative agent RL workloads, prefix sharing reduces training tokens by 25--83\\%. Tree-MSA accelerates the training phase of 192K-context agent RL on MiniMax-M3.1 by $1.31\\times$ (up to $1.77\\times$ per step) while matching baseline reward curves, and delivers \\mbox{$1.4\\times$--$2.5\\times$} per-step speedups in large-scale post-training of MiniMax-M4 at up to 1M context length.",
+  "content_zh": "在智能体强化学习（agent RL）中，多轮轨迹常常从共享的交互历史中分支，而非严格延续先前的轮次，这迫使训练更新重新计算公共前缀。将共享前缀组织成树可以避免这种冗余，但将树展平为训练批次会破坏上下文并行（CP）和块稀疏注意力内核所假设的连续因果结构。我们提出 Tree-MSA，一种面向长上下文模型的前缀共享训练系统，采用 MiniMax 稀疏注意力（MSA），其中索引器扫描每个查询的可见历史，以选择 TopK KV 块用于主注意力。Tree-MSA 将块对齐的前缀树打包为自包含、固定容量的输入，前缀复制率低，从单次前向和反向传播中恢复每次调用的损失和数学等价的梯度。由于分支可见性掩码在执行前导出，Tree-MSA 在 GPU 间平衡索引器扫描，跨节点分层交换共享历史，并将通信与稀疏块选择重叠。它还为索引器内核预编译可复用的 tile 掩码，并将选定的块直接传递给现有的稀疏注意力内核。在代表性智能体 RL 工作负载中，前缀共享将训练 token 减少 25--83\\%。Tree-MSA 在 MiniMax-M3.1 上将 192K 上下文智能体 RL 的训练阶段加速 $1.31\\times$（每步最高 $1.77\\times$），同时匹配基线奖励曲线，并在高达 1M 上下文长度的 MiniMax-M4 大规模后训练中实现 \\mbox{$1.4\\times$--$2.5\\times$} 的每步加速。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

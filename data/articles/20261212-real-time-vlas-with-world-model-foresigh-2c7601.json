@@ -1,0 +1,26 @@
+{
+  "id": "20261212-real-time-vlas-with-world-model-foresigh-2c7601",
+  "url": "https://arxiv.org/abs/2612.17132",
+  "title_en": "Real-Time VLAs with World Model Foresight",
+  "title_zh": "基于世界模型前瞻的实时VLA推理框架WM4VLA",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.17132",
+  "published": "2026-12-10T17:13:33Z",
+  "fetched_at": "2026-12-12T08:15:34Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "vla",
+    "world-model",
+    "real-time",
+    "robot-control",
+    "inference"
+  ],
+  "image": null,
+  "summary_en": "WM4VLA is a real-time inference framework for vision-language-action (VLA) policies that mitigates observation-execution misalignment in asynchronous action chunking by forecasting the execution-time observation. It coordinates robot execution with sequential world-model forecasting and VLA inference: as the robot executes committed actions, a horizon-conditioned world model forecasts the observation at the scheduled horizon without generating intermediate frames, and the VLA plans the next chunk from that forecast. An end-to-end acceleration scheme reduces world-model latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. Experiments on Kinetix and Meta-World simulations and a real-world dynamic conveyor-picking task show that WM4VLA outperforms real-time asynchronous VLA baselines both without and with policy retraining.",
+  "summary_zh": "WM4VLA是一个实时视觉-语言-动作（VLA）策略推理框架，通过预测执行时刻的观测来缓解异步动作分块中的观测-执行错位问题。它采用执行对齐调度，协调机器人执行、世界模型顺序预测与VLA推理：机器人执行已提交动作时，一个以预测时域为条件的世界模型直接预测调度时域上的观测（不生成中间帧），VLA再基于该预测规划下一个动作块。端到端加速方案在单块消费级NVIDIA RTX 4090 GPU上将世界模型延迟从4.18秒降至31.3毫秒。在Kinetix和Meta-World仿真以及真实动态传送带拾取任务上的实验表明，无论是否重新训练策略，WM4VLA均优于实时异步VLA基线。",
+  "content_en": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+  "content_zh": "视觉-语言-动作（VLA）策略的高推理延迟仍然是实时机器人控制的主要障碍。异步动作分块将 VLA 推理与机器人执行重叠进行，但每个新分块仍然基于过时的视觉观测进行规划，导致观测-执行错位。我们提出 WM4VLA，一种实时 VLA 推理框架，通过预测执行时刻的观测来缓解这种错位。WM4VLA 遵循执行对齐的调度方案，协调正在进行的机器人执行与顺序进行的世界模型预测和 VLA 推理。当机器人执行已提交的动作时，世界模型首先预测执行时刻的观测，然后 VLA 基于该预测规划下一个分块。由于预测先于 VLA 推理，世界模型的每一毫秒延迟都会延长所需的预测时域，从而将预测精度与速度紧密耦合。WM4VLA 通过两个关键设计解决这种耦合问题，即一个时域条件世界模型，它学习动作条件动力学并直接预测调度时域上的观测，而无需生成中间帧；以及一个端到端加速方案，在单块消费级 NVIDIA RTX 4090 GPU 上将延迟从 4.18 s 降低到 31.3 ms。为了评估 WM4VLA，我们在 Kinetix 和 Meta-World 上进行了具有挑战性的仿真实验，并在真实世界的动态传送带拾取任务上进行了实验。我们的方法在无策略重训练和有策略重训练两种情况下均优于实时异步 VLA 基线，证明了世界模型前瞻用于高保真实时控制的可行性。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

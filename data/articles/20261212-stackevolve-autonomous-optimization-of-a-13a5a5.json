@@ -1,0 +1,26 @@
+{
+  "id": "20261212-stackevolve-autonomous-optimization-of-a-13a5a5",
+  "url": "https://arxiv.org/abs/2612.16914",
+  "title_en": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+  "title_zh": "StackEvolve：用编码智能体自主优化 AI 系统",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.16914",
+  "published": "2026-12-10T15:18:43Z",
+  "fetched_at": "2026-12-12T08:15:44Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "coding-agents",
+    "system-optimization",
+    "rl",
+    "benchmarking",
+    "verification"
+  ],
+  "image": null,
+  "summary_en": "StackEvolve is a target-agnostic, verification-first framework for autonomous optimization of live distributed AI systems using coding agents. It coordinates parallel agents asynchronously across isolated worktrees via file-scoped claim leases, subsystem maps, bounded microprobes, and profile-guided steering, while a frozen four-gate core (static checks, same-node interleaved AB/BA benchmarking with small-sample sequential gating, evidence-only review, and whole-step rollback) controls acceptance. Deployed unchanged across three 8-GPU stacks (verl and Slime for 262k coding-agent RL, and vLLM for multi-GPU serving), it blocks timing false positives and invalid patches. On verl coding-agent RL, the evolved stack achieves 2.32x whole-step speedup (2.18x token-normalized; 2.47x non-environment) in paired runs and 3.81x non-environment (3.09x step) across snapshots, combining kernel/scheduling patches with agent-engineered speculative decoding and selective routed-expert FP8, while preserving coding accuracy and BF16 rollout-to-actor alignment. The same verification core transfers to serving and Slime, and reusing evolved verl unchanged accelerates 200-step math RL by 1.65x at matched accuracy.",
+  "summary_zh": "StackEvolve 是一个目标无关、验证优先的框架，利用编码智能体对运行中的分布式 AI 系统进行自主优化。它通过文件作用域声明租约、子系统映射、有界微探针和性能分析引导，在隔离的工作树间异步协调并行智能体，同时由一个冻结的四门核心（静态检查、同节点交错 AB/BA 基准测试与小样本序贯门控、仅证据审查、全步回滚）控制验收。该框架在三个 8-GPU 堆栈（用于 262k 编码智能体 RL 的 verl 和 Slime，以及用于多 GPU 服务的 vLLM）上原样部署，能阻止时序误报和无效补丁。在 verl 编码智能体 RL 上，进化后的堆栈在配对运行中实现 2.32 倍全步加速（2.18 倍 token 归一化；2.47 倍非环境），跨快照实现 3.81 倍非环境加速（3.09 倍步加速），结合了内核/调度补丁与智能体设计的推测解码和选择性路由专家 FP8，同时保持编码准确性和 BF16  rollout 到 actor 对齐。相同的验证核心可直接迁移到服务和 Slime，且重用未修改的进化版 verl 在匹配精度下将 200 步数学 RL 加速 1.65 倍。",
+  "content_en": "Optimizing live distributed AI systems end to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts, single-run benchmarks are noisy, and faster patches can silently violate numerical or service contracts. We present StackEvolve, a target-agnostic, verification-first framework for autonomous optimization of AI systems with coding agents. Parallel agents coordinate asynchronously across isolated worktrees via file-scoped claim leases, subsystem maps, bounded microprobes, and profile-guided steering, while a frozen four-gate core controls acceptance through static checks, same-node interleaved AB/BA benchmarking with small-sample sequential gating, evidence-only review, and whole-step rollback--returning sealed verdicts and failures solely as read-only context to compound subsequent search. Deployed unchanged across three 8-GPU stacks--verl and Slime for 262k coding-agent RL, and vLLM for multi-GPU serving--StackEvolve blocks timing false positives and benchmark-winning invalid patches before merge. On verl coding-agent RL, the evolved stack achieves 2.32x whole-step speedup (2.18x token-normalized; 2.47x non-environment) in paired runs and 3.81x non-environment (3.09x step) across snapshots--combining kernel/scheduling patches with agent-engineered speculative decoding and selective routed-expert FP8--while preserving coding accuracy and BF16 rollout-to-actor alignment. The same verification core transfers directly to serving and Slime, while reusing evolved verl unchanged accelerates 200-step math RL by 1.65x at matched accuracy, showing that once strict contracts anchor the loop, coding agents uncover transferable systems optimizations beyond known recipes.",
+  "content_zh": "端到端优化在线分布式 AI 系统远比合成独立内核困难：共享基础设施会漂移，单次运行的基准测试噪声大，更快的补丁可能悄无声息地违反数值或服务契约。我们提出 StackEvolve，一个目标无关、验证优先的框架，用于借助编码智能体自主优化 AI 系统。并行智能体通过文件作用域声明租约、子系统映射、有界微探针和性能剖析引导的调度，在隔离的工作树之间异步协调；同时，一个冻结的四门核心通过静态检查、同节点交错 AB/BA 基准测试（含小样本序贯门控）、仅证据审查和整步回滚来控制验收——将密封裁决和失败仅作为只读上下文返回，以复合后续搜索。StackEvolve 在三个 8-GPU 栈上未经改动地部署——用于 262k 编码智能体 RL 的 verl 和 Slime，以及用于多 GPU 服务的 vLLM——在合并前阻止了时序假阳性和基准测试获胜但无效的补丁。在 verl 编码智能体 RL 上，进化后的栈在配对运行中实现 2.32 倍整步加速（2.18 倍 token 归一化；2.47 倍非环境），跨快照实现 3.81 倍非环境加速（3.09 倍步加速）——将内核/调度补丁与智能体设计的推测解码和选择性路由专家 FP8 相结合——同时保持编码准确性和 BF16 rollout 到 actor 的对齐。相同的验证核心可直接迁移到服务和 Slime，而原样复用进化后的 verl 在匹配精度下将 200 步数学 RL 加速 1.65 倍，表明一旦严格契约锚定循环，编码智能体就能发现超越已知配方的可迁移系统优化。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

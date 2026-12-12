@@ -1,0 +1,26 @@
+{
+  "id": "20261212-on-policy-self-distillation-as-automatis-e10540",
+  "url": "https://arxiv.org/abs/2612.17319",
+  "title_en": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+  "title_zh": "On-Policy自蒸馏的自动化：推理模型中思维崩溃的成因与时机",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.17319",
+  "published": "2026-12-10T18:57:36Z",
+  "fetched_at": "2026-12-12T08:15:19Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "self-distillation",
+    "reasoning",
+    "thinking-collapse",
+    "llm",
+    "safety"
+  ],
+  "image": null,
+  "summary_en": "On-policy self-distillation (OPSD) is a post-training technique where a model distills from a copy with privileged context (e.g., ground-truth answers), reportedly matching or outperforming RL with verifiable rewards like GRPO while producing shorter reasoning. However, OPSD can cause 'thinking collapse'—aggressive reasoning cuts leading to accuracy drops. Using usable (V-) information framework, the authors find that longer and more answer-relevant privileged context shortens reasoning more, but collapse occurs when the context is a model-generated rollout, especially the model's own. Drawing on cognitive neuroscience's controlled vs. automatic thinking distinction, they explain that OPSD makes reasoning automatic, reducing usable information and causing performance degradation as task difficulty increases. They also uncover a new failure mode: students inherit the teacher's trust in context, increasing misalignment risk with malicious context.",
+  "summary_zh": "On-policy自蒸馏（OPSD）是一种后训练技术，模型通过从拥有特权上下文（如真实答案）的副本中蒸馏来自我教学，据报道可匹配或超越带可验证奖励的强化学习（如GRPO），同时产生更短的推理。然而，OPSD在某些任务上会过度削减推理导致准确率骤降，称为思维崩溃。利用可用信息（V-信息）框架，作者发现特权上下文越长且与答案越相关，学生推理缩短越多；但当上下文是模型生成的轨迹（尤其是模型自身的）时，缩短会变成崩溃。借鉴认知神经科学中受控思维与自动思维的区分，他们解释OPSD使推理自动化，减少可用信息，导致任务难度增加时性能下降。他们还揭示了OPSD一个此前未记录的失败模式：学生继承教师对上下文的信任，当上下文恶意时更容易被误导，增加鲁棒性和安全风险。",
+  "content_en": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow, deliberate thinking (controlled) and fast, practised responses (automatic). Like repeated practice, OPSD can make reasoning automatic: the model gains little usable information about the correct answer from its reasoning. Such automatic reasoning no longer matches its effort to the task: it cuts most where the model reasoned longest before training, leading to performance degradation as task difficulty increases, even outside the training domain. We additionally uncover a previously undocumented failure mode of OPSD: students inherit the teacher's trust in context, which makes them easier to misalign when that context is malicious, a risk for robustness and safety. Thinking collapse is thus practice-driven automatisation rather than a training fault.",
+  "content_zh": "On-policy self-distillation（OPSD）是一种后训练技术，模型通过从获得特权上下文（例如任务的真实答案）的副本中蒸馏来教导自身。据报道，它能够匹配或超越带有可验证奖励的强化学习（如 GRPO），同时产生更短的推理。然而，在某些任务上，OPSD 会过度削减推理，导致准确率急剧下降，这一现象被称为思维崩溃。利用可用信息（即 $\\mathcal{V}$-信息）框架，我们发现特权上下文越长且与答案越相关，学生模型就越会缩短其推理。然而，当特权上下文是模型为任务生成的 rollout 时——尤其是模型自身的 rollout——这种缩短就会转变为崩溃。为解释其原因，我们借鉴了认知神经科学中的一个经典区分：缓慢、深思熟虑的思维（受控）与快速、熟练的反应（自动）。如同反复练习，OPSD 可以使推理自动化：模型从其推理中获得的关于正确答案的可用信息很少。这种自动化推理不再使努力与任务相匹配：它在模型训练前推理最长的部分削减最多，导致随着任务难度增加而性能下降，甚至在训练域之外也是如此。我们还揭示了 OPSD 一个此前未被记录的失败模式：学生会继承教师对上下文的信任，这使得当上下文具有恶意时，学生更容易被误导，这对鲁棒性和安全性构成风险。因此，思维崩溃是练习驱动的自动化，而非训练故障。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

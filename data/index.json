@@ -1,5 +1,71 @@
 [
   {
+    "id": "20261212-thinking-machines-releases-inkling-2-min-aa7800",
+    "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+    "title_en": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+    "title_zh": "Thinking Machines 发布 Inkling 2 Mini Base：26.4B 开放基础模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-12T00:56:45Z",
+    "fetched_at": "2026-12-12T08:15:00Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "moe",
+      "open-weights",
+      "llm",
+      "benchmark"
+    ],
+    "image": "images/20261212-thinking-machines-releases-inkling-2-min-aa7800.jpg",
+    "summary_en": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini, under Apache 2.0. It is a 26.4B-parameter looped Mixture-of-Experts model with 24 layers, where the middle 12 layers run 3 times with shared weights, activating 3.4B parameters per loop pass and 5.4B per token across 3 passes. The model supports a 512K-token training window and text+image input, and the checkpoint is about 20GB in mixed NVFP4 and MXFP8 precision, tested on 1x NVIDIA DGX Spark with 32GB+ VRAM recommended. No standalone benchmarks are published for the base checkpoint; the post-trained Inkling 2 Mini reports 79.2% on SWE-bench Verified (bash only) and 71.6% on Terminal Bench v2.1.",
+    "summary_zh": "Thinking Machines Lab 以 Apache 2.0 协议发布了 Inkling 2 Mini 背后的预训练检查点 Inkling 2 Mini Base。这是一个 26.4B 参数的循环混合专家（looped MoE）模型，共 24 层，中间 12 层以共享权重运行 3 次，每次循环激活 3.4B 参数，3 次循环下每 token 激活 5.4B 参数。模型支持 512K token 训练窗口和文本+图像输入，检查点约 20GB（混合 NVFP4 与 MXFP8 精度），已在 1 块 NVIDIA DGX Spark 上测试，建议 32GB 以上显存。该基础检查点未发布独立基准；基于它后训练的 Inkling 2 Mini 报告 SWE-bench Verified（仅 bash）79.2%、Terminal Bench v2.1 71.6%。",
+    "norm_url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base"
+  },
+  {
+    "id": "20261212-introducing-gpt-6-3-astra-041adb",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title_en": "Introducing GPT‑6.3 Astra",
+    "title_zh": "OpenAI 发布 GPT-6.3 Astra：原生音视频理解与持久模式",
+    "source_name": "OpenAI",
+    "published": "2026-12-11T19:00:00Z",
+    "fetched_at": "2026-12-12T08:14:50Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "multimodal",
+      "audio-video",
+      "persistent-mode",
+      "benchmark"
+    ],
+    "image": "images/20261212-introducing-gpt-6-3-astra-041adb.jpg",
+    "summary_en": "OpenAI released GPT-6.3 Astra, its new flagship model, available in ChatGPT, Codex, and the API as gpt-6.3-astra. It sets a new frontier in coding, visual design, and professional work, scoring higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task. The model natively processes audio and video as tokens, enabling direct perception of motion and sound, and introduces persistent mode in Codex and the Responses API, allowing it to work independently for hours. In persistent mode, it scored 78.5% on difficult math research problems (up from 67.3% at max effort) and 76.5% on the KernelGen 1P benchmark (up from 60.8%). API pricing remains unchanged from GPT-6.2 Astra: $8 input, $0.40 cached input, and $40 output per million tokens.",
+    "summary_zh": "OpenAI 发布新一代旗舰模型 GPT-6.3 Astra，已在 ChatGPT、Codex 及 API（gpt-6.3-astra）中上线。该模型在编程、视觉设计和专业工作方面达到新前沿，在 Terminal-Bench 4.1 上得分超过 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本仅为 Fable 的十分之一。GPT-6.3 Astra 首次实现原生音视频理解，可直接将声音和视频帧作为 token 处理，并能感知动作与声音的对应关系。同时，Codex 和 Responses API 引入持久模式（persistent mode），允许模型独立工作数小时甚至超过一天；在该模式下，模型在困难数学研究问题上得分 78.5%（最高努力模式为 67.3%），在 KernelGen 1P 基准上得分 76.5%（最高努力模式为 60.8%）。API 价格与 GPT-6.2 Astra 持平：输入每百万 token 8 美元，缓存输入 0.40 美元，输出 40 美元。",
+    "norm_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+    "id": "20261212-zyphra-releases-zaya1-5-8b-diffusion-a-s-28a403",
+    "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+    "title_en": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+    "title_zh": "Zyphra 发布 ZAYA1.5-8B-Diffusion：自推测 MoE 扩散 LLM，激活参数 1.3B，解码速度最高提升 2.1 倍",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-11T12:02:45Z",
+    "fetched_at": "2026-12-12T08:15:15Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "diffusion-llm",
+      "moe",
+      "speculative-decoding",
+      "benchmark"
+    ],
+    "image": "images/20261212-zyphra-releases-zaya1-5-8b-diffusion-a-s-28a403.jpg",
+    "summary_en": "Zyphra released ZAYA1.5-8B-Diffusion, an open-weight diffusion language model for coding and agentic tasks. It is a mixture-of-experts model with 8.8B total and 1.3B active parameters, using self-speculative decoding where one set of weights drafts tokens via masked diffusion and verifies them autoregressively in a single forward pass. Zyphra reports up to 2.1x faster decoding than autoregressive decoding of the same weights, with output distribution matching autoregressive decoding. The model scores 61.1% on SWE-bench Verified and averages 49.5% over 16 evals, but trails smaller models on AA-LCR (57.7%) and SWE-bench Pro v2 (58.3%).",
+    "summary_zh": "Zyphra 发布了 ZAYA1.5-8B-Diffusion，这是一个面向编程和智能体任务的开放权重扩散语言模型。它采用混合专家（MoE）架构，总参数 8.8B，激活参数 1.3B，通过自推测解码让同一组权重在一次前向传播中先用掩码扩散起草 token，再自回归验证。Zyphra 报告其解码速度比相同权重的自回归解码最高快 2.1 倍，且输出分布与自回归解码一致。该模型在 SWE-bench Verified 上得分 61.1%，16 项评估平均 49.5%，但在 AA-LCR（57.7%）和 SWE-bench Pro v2（58.3%）上落后于更小的模型。",
+    "norm_url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release"
+  },
+  {
     "id": "20261211-sakana-ai-autosim-turns-physical-data-in-5ed289",
     "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
     "title_en": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
@@ -42,6 +108,28 @@
     "summary_en": "Mini-Frontier-Lab (MFL) is a new benchmark that emulates the development loop of frontier models, consisting of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks, and an 8-GPU node. Its key feature is 'chain-of-environments', where an agent carries its deliverable from one task to the next, mirroring the full R&D cycle; for example, a 'full-loop' setting uses 5 tasks (pre-training, mid-training, SFT, RL, RLHF) to evaluate building an LLM from scratch. Each task has a 'frontier bar' set by human experts. Across 8 frontier models, the best achieves a pass@1 rate of only 3.4%, indicating a significant gap between current AI capabilities and full recursive self-improvement (RSI).",
     "summary_zh": "Mini-Frontier-Lab (MFL) 是一个新基准，模拟前沿模型的开发循环，包含 29 个长视野、开放式研究任务，涉及大规模架构、真实 LLM 训练栈和 8-GPU 节点。其核心是“环境链”（chain-of-environments），智能体将交付物从一个任务传递到下一个，镜像完整研发周期；例如“全循环”设置使用 5 个任务（预训练、中期训练、SFT、RL、RLHF）评估从零构建 LLM。每个任务设有专家设定的“前沿门槛”。在 8 个前沿模型中，最佳模型的 pass@1 仅 3.4%，表明当前 AI 能力与完全递归自我改进（RSI）之间存在显著差距。",
     "norm_url": "https://arxiv.org/abs/2612.17333"
+  },
+  {
+    "id": "20261212-on-policy-self-distillation-as-automatis-e10540",
+    "url": "https://arxiv.org/abs/2612.17319",
+    "title_en": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "title_zh": "On-Policy自蒸馏的自动化：推理模型中思维崩溃的成因与时机",
+    "source_name": "arXiv",
+    "published": "2026-12-10T18:57:36Z",
+    "fetched_at": "2026-12-12T08:15:19Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "self-distillation",
+      "reasoning",
+      "thinking-collapse",
+      "llm",
+      "safety"
+    ],
+    "image": null,
+    "summary_en": "On-policy self-distillation (OPSD) is a post-training technique where a model distills from a copy with privileged context (e.g., ground-truth answers), reportedly matching or outperforming RL with verifiable rewards like GRPO while producing shorter reasoning. However, OPSD can cause 'thinking collapse'—aggressive reasoning cuts leading to accuracy drops. Using usable (V-) information framework, the authors find that longer and more answer-relevant privileged context shortens reasoning more, but collapse occurs when the context is a model-generated rollout, especially the model's own. Drawing on cognitive neuroscience's controlled vs. automatic thinking distinction, they explain that OPSD makes reasoning automatic, reducing usable information and causing performance degradation as task difficulty increases. They also uncover a new failure mode: students inherit the teacher's trust in context, increasing misalignment risk with malicious context.",
+    "summary_zh": "On-policy自蒸馏（OPSD）是一种后训练技术，模型通过从拥有特权上下文（如真实答案）的副本中蒸馏来自我教学，据报道可匹配或超越带可验证奖励的强化学习（如GRPO），同时产生更短的推理。然而，OPSD在某些任务上会过度削减推理导致准确率骤降，称为思维崩溃。利用可用信息（V-信息）框架，作者发现特权上下文越长且与答案越相关，学生推理缩短越多；但当上下文是模型生成的轨迹（尤其是模型自身的）时，缩短会变成崩溃。借鉴认知神经科学中受控思维与自动思维的区分，他们解释OPSD使推理自动化，减少可用信息，导致任务难度增加时性能下降。他们还揭示了OPSD一个此前未记录的失败模式：学生继承教师对上下文的信任，当上下文恶意时更容易被误导，增加鲁棒性和安全风险。",
+    "norm_url": "https://arxiv.org/abs/2612.17319"
   },
   {
     "id": "20261211-efficientstream-towards-real-time-stream-dc384b",
@@ -110,6 +198,94 @@
     "norm_url": "https://arxiv.org/abs/2612.17162"
   },
   {
+    "id": "20261212-real-time-vlas-with-world-model-foresigh-2c7601",
+    "url": "https://arxiv.org/abs/2612.17132",
+    "title_en": "Real-Time VLAs with World Model Foresight",
+    "title_zh": "基于世界模型前瞻的实时VLA推理框架WM4VLA",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-10T17:13:33Z",
+    "fetched_at": "2026-12-12T08:15:34Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "vla",
+      "world-model",
+      "real-time",
+      "robot-control",
+      "inference"
+    ],
+    "image": null,
+    "summary_en": "WM4VLA is a real-time inference framework for vision-language-action (VLA) policies that mitigates observation-execution misalignment in asynchronous action chunking by forecasting the execution-time observation. It coordinates robot execution with sequential world-model forecasting and VLA inference: as the robot executes committed actions, a horizon-conditioned world model forecasts the observation at the scheduled horizon without generating intermediate frames, and the VLA plans the next chunk from that forecast. An end-to-end acceleration scheme reduces world-model latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. Experiments on Kinetix and Meta-World simulations and a real-world dynamic conveyor-picking task show that WM4VLA outperforms real-time asynchronous VLA baselines both without and with policy retraining.",
+    "summary_zh": "WM4VLA是一个实时视觉-语言-动作（VLA）策略推理框架，通过预测执行时刻的观测来缓解异步动作分块中的观测-执行错位问题。它采用执行对齐调度，协调机器人执行、世界模型顺序预测与VLA推理：机器人执行已提交动作时，一个以预测时域为条件的世界模型直接预测调度时域上的观测（不生成中间帧），VLA再基于该预测规划下一个动作块。端到端加速方案在单块消费级NVIDIA RTX 4090 GPU上将世界模型延迟从4.18秒降至31.3毫秒。在Kinetix和Meta-World仿真以及真实动态传送带拾取任务上的实验表明，无论是否重新训练策略，WM4VLA均优于实时异步VLA基线。",
+    "norm_url": "https://arxiv.org/abs/2612.17132"
+  },
+  {
+    "id": "20261212-midivla-pretraining-vision-language-acti-57cdfb",
+    "url": "https://arxiv.org/abs/2612.16918",
+    "title_en": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "title_zh": "MiDiVLA：利用多尺度解耦潜在动作从互联网视频预训练视觉-语言-动作模型",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-10T15:22:19Z",
+    "fetched_at": "2026-12-12T08:15:39Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "vla",
+      "pretraining",
+      "latent-action",
+      "internet-video",
+      "robotic-manipulation"
+    ],
+    "image": null,
+    "summary_en": "MiDiVLA is a framework for pretraining vision-language-action (VLA) models from unlabeled Internet videos by learning latent actions via multi-scale decoupled dynamics modeling. It is motivated by two observations: action information is distributed across multiple quantization scales, and scale-specific constraints can reshape this distribution, with the coarsest scale providing the clearest localization without action leakage. The method applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions, and a temporal composition branch promotes reusable transition dynamics. The resulting latent actions serve as pseudo-labels for VLA pretraining, followed by adaptation with limited robot data. Evaluated on LARY, SimplerEnv, and four real-world Franka tasks, MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits; with EgoDex pretraining, it improves average success from 52.1% to 64.6% in SimplerEnv and from 38.7% to 61.7% on the Franka tasks.",
+    "summary_zh": "MiDiVLA 是一个通过多尺度解耦动力学建模从无标注互联网视频中学习潜在动作，进而预训练视觉-语言-动作（VLA）模型的框架。其动机基于两个经验观察：动作信息分布在多个量化尺度上，而非局限于单一尺度；尺度特定的约束可以重塑这种分布，且最粗尺度是唯一没有上游路径导致动作泄漏的位置，能产生最清晰的定位。因此，MiDiVLA 应用退化约束将时间关键动力学集中到最粗尺度，在该尺度上压缩抑制了外观特定信息，同时保留了动作相关的转换；一个时间组合分支进一步促进可重用的转换动力学而非帧特定伪影。所得的潜在动作为 VLA 预训练提供伪标签，随后用有限的机器人数据进行适应。在 LARY、SimplerEnv 和四个真实世界 Franka 操作任务上的评估表明，MiDiVLA 在 LARY 上取得了有竞争力的平均表示质量，在以机器人为中心的分割上尤其突出；使用 EgoDex 预训练后，在 SimplerEnv 中将平均成功率从 52.1% 提升至 64.6%，在 Franka 任务上从 38.7% 提升至 61.7%。",
+    "norm_url": "https://arxiv.org/abs/2612.16918"
+  },
+  {
+    "id": "20261212-stackevolve-autonomous-optimization-of-a-13a5a5",
+    "url": "https://arxiv.org/abs/2612.16914",
+    "title_en": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+    "title_zh": "StackEvolve：用编码智能体自主优化 AI 系统",
+    "source_name": "arXiv",
+    "published": "2026-12-10T15:18:43Z",
+    "fetched_at": "2026-12-12T08:15:44Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "coding-agents",
+      "system-optimization",
+      "rl",
+      "benchmarking",
+      "verification"
+    ],
+    "image": null,
+    "summary_en": "StackEvolve is a target-agnostic, verification-first framework for autonomous optimization of live distributed AI systems using coding agents. It coordinates parallel agents asynchronously across isolated worktrees via file-scoped claim leases, subsystem maps, bounded microprobes, and profile-guided steering, while a frozen four-gate core (static checks, same-node interleaved AB/BA benchmarking with small-sample sequential gating, evidence-only review, and whole-step rollback) controls acceptance. Deployed unchanged across three 8-GPU stacks (verl and Slime for 262k coding-agent RL, and vLLM for multi-GPU serving), it blocks timing false positives and invalid patches. On verl coding-agent RL, the evolved stack achieves 2.32x whole-step speedup (2.18x token-normalized; 2.47x non-environment) in paired runs and 3.81x non-environment (3.09x step) across snapshots, combining kernel/scheduling patches with agent-engineered speculative decoding and selective routed-expert FP8, while preserving coding accuracy and BF16 rollout-to-actor alignment. The same verification core transfers to serving and Slime, and reusing evolved verl unchanged accelerates 200-step math RL by 1.65x at matched accuracy.",
+    "summary_zh": "StackEvolve 是一个目标无关、验证优先的框架，利用编码智能体对运行中的分布式 AI 系统进行自主优化。它通过文件作用域声明租约、子系统映射、有界微探针和性能分析引导，在隔离的工作树间异步协调并行智能体，同时由一个冻结的四门核心（静态检查、同节点交错 AB/BA 基准测试与小样本序贯门控、仅证据审查、全步回滚）控制验收。该框架在三个 8-GPU 堆栈（用于 262k 编码智能体 RL 的 verl 和 Slime，以及用于多 GPU 服务的 vLLM）上原样部署，能阻止时序误报和无效补丁。在 verl 编码智能体 RL 上，进化后的堆栈在配对运行中实现 2.32 倍全步加速（2.18 倍 token 归一化；2.47 倍非环境），跨快照实现 3.81 倍非环境加速（3.09 倍步加速），结合了内核/调度补丁与智能体设计的推测解码和选择性路由专家 FP8，同时保持编码准确性和 BF16  rollout 到 actor 对齐。相同的验证核心可直接迁移到服务和 Slime，且重用未修改的进化版 verl 在匹配精度下将 200 步数学 RL 加速 1.65 倍。",
+    "norm_url": "https://arxiv.org/abs/2612.16914"
+  },
+  {
+    "id": "20261212-tree-msa-eliminating-prefix-recomputatio-f82ded",
+    "url": "https://arxiv.org/abs/2612.16864",
+    "title_en": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+    "title_zh": "Tree-MSA：利用 MiniMax 稀疏注意力消除生产级 Agent RL 中的前缀重计算",
+    "source_name": "arXiv",
+    "published": "2026-12-10T14:50:17Z",
+    "fetched_at": "2026-12-12T08:15:24Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "agent-rl",
+      "sparse-attention",
+      "prefix-sharing",
+      "training-system",
+      "long-context"
+    ],
+    "image": null,
+    "summary_en": "Tree-MSA is a prefix-sharing training system for long-context models with MiniMax Sparse Attention (MSA), where an indexer selects TopK KV blocks per query. It packs block-aligned prefix trees into fixed-capacity inputs, recovering per-call losses and mathematically equivalent gradients in a single forward/backward pass. The system balances indexer scans across GPUs, hierarchically exchanges shared history, and overlaps communication with sparse block selection. On agent RL workloads, prefix sharing reduces training tokens by 25–83%, accelerating 192K-context training on MiniMax-M3.1 by 1.31× (up to 1.77× per step) and delivering 1.4×–2.5× per-step speedups for MiniMax-M4 at up to 1M context.",
+    "summary_zh": "Tree-MSA 是一个面向长上下文模型的训练系统，采用 MiniMax 稀疏注意力（MSA），其中索引器为每个查询选择 TopK KV 块。它将块对齐的前缀树打包成固定容量的输入，在单次前向和反向传播中恢复每次调用的损失和数学等价的梯度。该系统在 GPU 间平衡索引器扫描，分层交换共享历史，并将通信与稀疏块选择重叠。在 agent RL 工作负载上，前缀共享将训练 token 减少 25–83%，在 MiniMax-M3.1 上将 192K 上下文训练加速 1.31 倍（每步最高 1.77 倍），并在高达 1M 上下文的 MiniMax-M4 上实现每步 1.4–2.5 倍的加速。",
+    "norm_url": "https://arxiv.org/abs/2612.16864"
+  },
+  {
     "id": "20261211-let-the-weak-judge-annotation-free-proce-65a01c",
     "url": "https://arxiv.org/abs/2612.16666",
     "title_en": "Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance",
@@ -152,6 +328,28 @@
     "summary_en": "Imago is an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. It introduces a length-stratified evaluation suite with an independent visual-appeal metric, and shows that zero-shot probability-weighted scoring (ProbScore) from a compact multimodal LLM (MLLM) outperforms preference-trained and prompt-likelihood rewards without larger backbones. The recipe uses scene-graph-controlled prompt corpora as the RL environment and a two-stage short-to-long curriculum, combined with prefix-sharing tree sampling, training-free feature modulation, and velocity norm regularization to improve rollout efficiency and diversity. Applying this recipe yields Imago-2B, -4B, -6B, and -8B models, establishing open-source state-of-the-art results at 6B and 8B while closely approaching Nano-Banana~2. The code, prompt corpora, evaluation infrastructure, and model weights are released as an open recipe.",
     "summary_zh": "Imago 是一种用于组合式文本到图像（T2I）生成的在线强化学习（RL）后训练方案。它引入了长度分层的评估套件和独立的视觉吸引力指标，并表明来自紧凑多模态大语言模型（MLLM）的零样本概率加权评分（ProbScore）优于偏好训练和提示似然奖励，且无需更大骨干网络。该方案将场景图控制的提示语料库作为 RL 环境，采用两阶段从短到长的课程，并结合前缀共享树采样、免训练特征调制和速度范数正则化来提高 rollout 效率和多样性。应用该方案得到 Imago-2B、-4B、-6B 和 -8B 模型，在 6B 和 8B 上建立了开源最先进结果，同时接近 Nano-Banana~2。代码、提示语料库、评估基础设施和模型权重作为 T2I RL 后训练的开放方案发布。",
     "norm_url": "https://arxiv.org/abs/2612.16496"
+  },
+  {
+    "id": "20261212-coroll-fast-and-memory-efficient-mixed-v-5e1341",
+    "url": "https://arxiv.org/abs/2612.16393",
+    "title_en": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+    "title_zh": "CoRoll：面向异步强化学习后训练的高效混合版本Rollout系统",
+    "source_name": "arXiv",
+    "published": "2026-12-10T09:15:43Z",
+    "fetched_at": "2026-12-12T08:15:29Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "system",
+      "asynchronous",
+      "post-training",
+      "throughput"
+    ],
+    "image": null,
+    "summary_en": "CoRoll is an asynchronous reinforcement learning (RL) post-training system that batches trajectories from multiple policy versions while maintaining per-trajectory policy consistency. It exploits the observation that consecutive RL policies differ in less than 1% of their BF16 weight bytes, storing the oldest active policy as a dense anchor and chaining sparse updates for exact reconstruction. Stage-aware kernels patch weights during prefill and fuse sparse reconstruction into shared-memory decode GEMMs, while a version-aware scheduler consolidates stragglers and live-migrates KV caches. On math and coding workloads with 2B-8B models and 8-64 GPUs, CoRoll achieves up to 2.90x and 2.53x higher throughput than Laminar and PSRL, respectively, and reaches partial rollout's peak reward in 24% less wall-clock time without mid-trajectory policy switches.",
+    "summary_zh": "CoRoll 是一个异步强化学习（RL）后训练系统，能够对来自多个策略版本的轨迹进行批处理，同时保持每条轨迹的策略一致性。它利用连续 RL 策略之间 BF16 权重字节差异小于 1% 的观察，将最旧的活跃策略存储为稠密锚点，并链接稀疏更新以精确重建新版本。阶段感知内核在预填充阶段就地修补权重，并将稀疏重建融合到共享内存解码 GEMM 中，而版本感知调度器则整合落后任务并实时迁移 KV 缓存。在 2B-8B 模型和 8-64 GPU 的数学与编码工作负载上，CoRoll 的吞吐量分别比 Laminar 和 PSRL 高出 2.90 倍和 2.53 倍，并在不进行轨迹中途策略切换的情况下，以少 24% 的实际时间达到部分 rollout 的峰值奖励。",
+    "norm_url": "https://arxiv.org/abs/2612.16393"
   },
   {
     "id": "20261211-heco-fast-slow-hebbian-co-processors-for-4598ca",

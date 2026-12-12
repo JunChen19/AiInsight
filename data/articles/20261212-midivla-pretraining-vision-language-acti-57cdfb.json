@@ -1,0 +1,26 @@
+{
+  "id": "20261212-midivla-pretraining-vision-language-acti-57cdfb",
+  "url": "https://arxiv.org/abs/2612.16918",
+  "title_en": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+  "title_zh": "MiDiVLA：利用多尺度解耦潜在动作从互联网视频预训练视觉-语言-动作模型",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.16918",
+  "published": "2026-12-10T15:22:19Z",
+  "fetched_at": "2026-12-12T08:15:39Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "vla",
+    "pretraining",
+    "latent-action",
+    "internet-video",
+    "robotic-manipulation"
+  ],
+  "image": null,
+  "summary_en": "MiDiVLA is a framework for pretraining vision-language-action (VLA) models from unlabeled Internet videos by learning latent actions via multi-scale decoupled dynamics modeling. It is motivated by two observations: action information is distributed across multiple quantization scales, and scale-specific constraints can reshape this distribution, with the coarsest scale providing the clearest localization without action leakage. The method applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions, and a temporal composition branch promotes reusable transition dynamics. The resulting latent actions serve as pseudo-labels for VLA pretraining, followed by adaptation with limited robot data. Evaluated on LARY, SimplerEnv, and four real-world Franka tasks, MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits; with EgoDex pretraining, it improves average success from 52.1% to 64.6% in SimplerEnv and from 38.7% to 61.7% on the Franka tasks.",
+  "summary_zh": "MiDiVLA 是一个通过多尺度解耦动力学建模从无标注互联网视频中学习潜在动作，进而预训练视觉-语言-动作（VLA）模型的框架。其动机基于两个经验观察：动作信息分布在多个量化尺度上，而非局限于单一尺度；尺度特定的约束可以重塑这种分布，且最粗尺度是唯一没有上游路径导致动作泄漏的位置，能产生最清晰的定位。因此，MiDiVLA 应用退化约束将时间关键动力学集中到最粗尺度，在该尺度上压缩抑制了外观特定信息，同时保留了动作相关的转换；一个时间组合分支进一步促进可重用的转换动力学而非帧特定伪影。所得的潜在动作为 VLA 预训练提供伪标签，随后用有限的机器人数据进行适应。在 LARY、SimplerEnv 和四个真实世界 Franka 操作任务上的评估表明，MiDiVLA 在 LARY 上取得了有竞争力的平均表示质量，在以机器人为中心的分割上尤其突出；使用 EgoDex 预训练后，在 SimplerEnv 中将平均成功率从 52.1% 提升至 64.6%，在 Franka 任务上从 38.7% 提升至 61.7%。",
+  "content_en": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+  "content_zh": "视觉-语言-动作（VLA）模型在通用机器人操作方面颇具前景，但其对大规模遥操作轨迹的依赖限制了可扩展性。我们提出 \\textbf{MiDiVLA}，一个通过多尺度解耦动力学建模从无标注互联网视频中学习潜在动作的框架。该框架受两个经验观察启发：（1）动作信息分布在多个量化尺度上，而非局限于任何单一尺度；（2）尺度特定的约束可以重塑这一分布，而最粗尺度是唯一没有上游路径可供动作泄漏的放置位置，因而能产生最清晰的定位。因此，MiDiVLA 施加退化约束，将时间关键动力学集中到最粗尺度，在该尺度上压缩会抑制外观特定信息，同时保留动作相关的转迁。一个时间组合分支进一步促进可复用的转迁动力学，而非帧特定的伪影。所得的潜在动作为互联网视频上的 VLA 预训练提供伪标签，随后用有限的机器人数据进行适配。我们在 LARY、SimplerEnv 和四个真实世界 Franka 操作任务上评估 MiDiVLA。MiDiVLA 在 LARY 上取得了有竞争力的平均表征质量，在以机器人为中心的分割上尤其突出。通过 EgoDex 预训练，它在 SimplerEnv 中将平均成功率从 52.1\\% 提升至 64.6\\%，在 Franka 任务上从 38.7\\% 提升至 61.7\\%。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
