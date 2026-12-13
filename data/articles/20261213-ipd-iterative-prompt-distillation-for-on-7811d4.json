@@ -1,0 +1,26 @@
+{
+  "id": "20261213-ipd-iterative-prompt-distillation-for-on-7811d4",
+  "url": "https://arxiv.org/abs/2612.10844",
+  "title_en": "IPD: Iterative-Prompt Distillation for Online Domain Adaptation",
+  "title_zh": "IPD：用于在线域适应的迭代提示蒸馏",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.10844",
+  "published": "2026-12-07T11:06:42Z",
+  "fetched_at": "2026-12-13T06:28:04Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "prompt-optimization",
+    "domain-adaptation",
+    "knowledge-distillation",
+    "lora",
+    "online-learning"
+  ],
+  "image": null,
+  "summary_en": "IPD (Iterative-Prompt Distillation) is an input-side online learning method for lightweight domain adaptation before fine-tuning. It maintains an evolving guidance state with cross-task rules, task hints, and solved examples, periodically validates teacher snapshots and guidance edits on a small dev set, and selectively runs a frozen guided teacher only on student mistakes. Verified corrections are distilled into a LoRA adapter via a three-term KL objective, with all guidance discarded at deployment. On Qwen3-0.6B across 10 held-out targets in three domains, IPD lifts default-prompt accuracy from 37.17% to 49.30% in 9.0 minutes total, running 2.01x faster than GRPO with higher overall accuracy, and scales to Qwen3.5-4B and Qwen3.5-9B while improving downstream fine-tuning convergence.",
+  "summary_zh": "IPD（迭代提示蒸馏）是一种在微调前进行轻量域适应的输入侧在线学习方法。它维护一个包含跨任务规则、任务提示和已解决示例的演化指导状态，定期在小规模开发集上验证教师快照和指导编辑，并仅在学生模型犯错时选择性运行冻结的引导教师。验证后的修正通过三项KL目标蒸馏到LoRA适配器中，部署时丢弃所有指导。在Qwen3-0.6B上，针对三个领域的10个留出目标，IPD在总计9.0分钟内将默认提示准确率从37.17%提升至49.30%，比GRPO快2.01倍且整体准确率更高，并可扩展至Qwen3.5-4B和Qwen3.5-9B，同时改善下游微调收敛。",
+  "content_en": "Prompt optimization refines instructions on the input side while keeping model weights frozen, adding prompt overhead at inference; output-side online reinforcement learning such as Group Relative Policy Optimization (GRPO) updates weights from outcome rewards, but fixes the prompt and requires multi-sample rollouts. We introduce Iterative-Prompt Distillation (IPD), an input-side online learning method for lightweight domain adaptation prior to fine-tuning. IPD maintains an evolving guidance state comprising cross-task rules, task hints, and solved examples, periodically validates teacher snapshots and guidance edits on a small dev set, and selectively runs the frozen guided teacher only on student mistakes. Verified corrections are distilled into a LoRA adapter via a three-term KL objective before discarding all guidance at deployment. Across 10 held-out targets in three domains on Qwen3-0.6B, IPD lifts default-prompt accuracy from 37.17% to 49.30% in 9.0 minutes total, running 2.01x faster than GRPO with higher overall accuracy, scaling to Qwen3.5-4B and Qwen3.5-9B, and improving downstream fine-tuning convergence.",
+  "content_zh": "提示优化在输入侧精炼指令，同时保持模型权重冻结，但会在推理时增加提示开销；输出侧的在线强化学习（如 Group Relative Policy Optimization，GRPO）根据结果奖励更新权重，但固定提示且需要多样本 rollout。我们提出 Iterative-Prompt Distillation（IPD），一种在微调之前用于轻量级领域适应的输入侧在线学习方法。IPD 维护一个不断演化的引导状态，由跨任务规则、任务提示和已解示例组成，定期在小规模开发集上验证教师快照和引导编辑，并仅在学生犯错时有选择地运行冻结的引导教师。经过验证的修正通过三项 KL 目标蒸馏到 LoRA 适配器中，随后在部署时丢弃所有引导。在 Qwen3-0.6B 上覆盖三个领域的 10 个留出目标中，IPD 在总计 9.0 分钟内将默认提示准确率从 37.17% 提升至 49.30%，运行速度比 GRPO 快 2.01 倍且整体准确率更高，可扩展至 Qwen3.5-4B 和 Qwen3.5-9B，并改善下游微调收敛。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

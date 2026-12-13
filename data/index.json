@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261213-cloudflare-releases-clef-2-an-open-weigh-d10a07",
+    "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+    "title_en": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+    "title_zh": "Cloudflare 发布 Clef 2：基于 Workers AI 的开源权重决策模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-13T02:41:28Z",
+    "fetched_at": "2026-12-13T06:27:27Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "open-weight",
+      "decision-model",
+      "workers-ai",
+      "benchmark"
+    ],
+    "image": "images/20261213-cloudflare-releases-clef-2-an-open-weigh-d10a07.jpg",
+    "summary_en": "Cloudflare released Clef 2, an open-weight decision model available on Workers AI as @cf/cloudflare/clef-2 under Apache 2.0 with weights on Hugging Face. It uses a Qwen4-35B-A3B mixture-of-experts backbone with a joint schema head to score all options for up to 64 typed questions in a single pass, returning probabilities instead of generated text. The model supports text, JSON, and up to 32 images per request with a 65,536-token context. Cloudflare reports it leads 9 of 12 decision benchmarks, with top scores like 99.8 on PhishNChips and 91.0 on MMLU-Pro, but trails on ToolRet (65.3 nDCG@10) and costs $0.24 per million input tokens.",
+    "summary_zh": "Cloudflare 发布了 Clef 2，这是一个开源权重决策模型，在 Workers AI 上以 @cf/cloudflare/clef-2 提供，采用 Apache 2.0 许可证，权重托管在 Hugging Face。它基于 Qwen4-35B-A3B 混合专家（MoE）骨干网络，配备联合模式头（joint schema head），可在单次前向传播中为最多 64 个类型化问题评分所有选项，返回概率而非生成文本。模型支持文本、JSON 和最多 32 张图像输入，上下文长度为 65,536 个 token。Cloudflare 报告称其在 12 项决策基准测试中领先 9 项，PhishNChips 准确率达 99.8，MMLU-Pro 达 91.0，但在 ToolRet 上落后（nDCG@10 为 65.3），输入价格为每百万 token 0.24 美元。",
+    "norm_url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai"
+  },
+  {
     "id": "20261212-thinking-machines-releases-inkling-2-min-aa7800",
     "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
     "title_en": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
@@ -396,6 +418,50 @@
     "norm_url": "https://arxiv.org/abs/2612.16321"
   },
   {
+    "id": "20261213-lingsante-3-1-flash-pushing-the-frontier-b80c81",
+    "url": "https://arxiv.org/abs/2612.16318",
+    "title_en": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "title_zh": "LingSante-3.1-flash：推动医疗智能前沿",
+    "source_name": "arXiv",
+    "published": "2026-12-10T08:12:49Z",
+    "fetched_at": "2026-12-13T06:27:36Z",
+    "type": "paper",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "medical-ai",
+      "mixture-of-experts",
+      "reinforcement-learning",
+      "distillation"
+    ],
+    "image": null,
+    "summary_en": "LingSante-3.1-flash is an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed for medical reasoning and professional judgment while retaining general capabilities. It uses a multi-stage pipeline: pretraining on a curated 2.4T-token medical corpus and general data, midtraining to connect clinical evidence, diagnostic reasoning, and agent interaction via diagnostic paths, case reports, and tool-use trajectories, and post-training to turn medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. The model integrates specialized reinforcement learning capabilities via multi-teacher on-policy distillation (MOPD) and exploratory MOPD (E-MOPD) to address task imbalances and teacher supervision conflicts while preserving valid student solutions. Evaluations show strong performance on complex reasoning and agentic tasks in medical and general domains. Model weights are available on Hugging Face.",
+    "summary_zh": "LingSante-3.1-flash 是一个开放权重的混合专家模型，总参数 560B，每 token 激活 25B 参数，旨在增强医疗推理和专业判断能力，同时保留通用能力。其训练采用多阶段流程：在精选的 2.4T token 医疗语料和通用数据上预训练；通过诊断路径、病例报告和工具使用轨迹进行中期训练，连接临床证据、诊断推理和智能体交互；后训练将医疗推理、行为对齐和长程交互转化为可验证任务。模型通过多教师同策略蒸馏（MOPD）整合专业强化学习能力，解决任务间不平衡和教师监督冲突，并引入探索性 MOPD（E-MOPD）以保留与教师偏好不同的有效学生解。评估显示，该模型在医疗和通用领域的复杂推理与智能体任务上表现强劲。模型权重已在 Hugging Face 上发布。",
+    "norm_url": "https://arxiv.org/abs/2612.16318"
+  },
+  {
+    "id": "20261213-minimax-open-sources-mflashkv-an-ssd-kv-0a0cee",
+    "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+    "title_en": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+    "title_zh": "MiniMax 开源 MFlashKV：以 HBM 速度从 SSD 服务 KV 缓存",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-10T04:21:02Z",
+    "fetched_at": "2026-12-13T06:27:47Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "kv-cache",
+      "ssd",
+      "sparse-attention",
+      "model-release",
+      "inference"
+    ],
+    "image": "images/20261213-minimax-open-sources-mflashkv-an-ssd-kv-0a0cee.jpg",
+    "summary_en": "MiniMax open-sourced MFlashKV, the SSD KV cache engine behind its MiniMax-M4 serving stack, under an MIT license. MFlashKV is a model-storage co-design that serves sparse attention KV from GPU HBM plus NVMe SSDs without a host DRAM tier, using a trained 2-layer lookahead, FP4-compressed index, page-aligned KV blocks, and GPU-driven NVMe I/O over RoCEv2. On MiniMax-M4 with 1,920 sessions, it reached 53.8K tokens/s under a 25 ms median TPOT target, 1.39x all-HBM, and 1.5-1.8x Janus throughput. It requires model retraining; without it, RULER-32K multi-key accuracy drops from 81.8% to 28.2%. The released code covers only the GPU-driven NVMe read/write engine.",
+    "summary_zh": "MiniMax 以 MIT 许可证开源了其 MiniMax-M4 服务栈背后的 SSD KV 缓存引擎 MFlashKV。MFlashKV 是一种模型-存储协同设计，从 GPU HBM 加 NVMe SSD 服务稀疏注意力 KV，无需主机 DRAM 层，采用训练过的 2 层前瞻、FP4 压缩索引、页对齐 KV 块和基于 RoCEv2 的 GPU 驱动 NVMe I/O。在 MiniMax-M4 上，1,920 个会话时，在 25 ms 中位 TPOT 目标下达到 53.8K tokens/s，为全 HBM 的 1.39 倍，Janus 吞吐的 1.5-1.8 倍。它需要模型重训练；不重训练时，RULER-32K 多键准确率从 81.8% 降至 28.2%。发布的代码仅包含 GPU 驱动的 NVMe 读写引擎。",
+    "norm_url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine"
+  },
+  {
     "id": "20261210-cohere-releases-transcribe-2-0-and-a-450-a8f9cc",
     "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
     "title_en": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
@@ -438,6 +504,28 @@
     "summary_en": "The paper introduces pix2mem-agent, a memory-writing agent that transforms isolated image captions into contextualized visual memories for personal AI agents. The agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. It is trained using reinforcement learning with a dual reward balancing contextual informativeness and visual fidelity, without access to downstream questions. Experiments show a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage.",
     "summary_zh": "本文提出 pix2mem-agent，一种记忆编写智能体，可将孤立的图像描述转化为情境化的视觉记忆，服务于个人 AI 智能体。该智能体自主探索用户的长期照片历史，跨图像和时间连接相关观察，并用个性化信息丰富描述。它采用强化学习训练，使用双重奖励平衡上下文信息量和视觉保真度，且无需访问下游问题。实验表明，下游问答分数提升 12.3%，同时减少任务智能体的 token 使用量。",
     "norm_url": "https://arxiv.org/abs/2612.15489"
+  },
+  {
+    "id": "20261213-mixloop-mixed-depth-serving-of-looped-la-6f8f72",
+    "url": "https://arxiv.org/abs/2612.15467",
+    "title_en": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+    "title_zh": "MixLoop：通过模型-系统协同设计实现循环语言模型的混合深度服务",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-09T18:50:22Z",
+    "fetched_at": "2026-12-13T06:27:55Z",
+    "type": "paper",
+    "category": "performance",
+    "tags": [
+      "looped-language-models",
+      "model-serving",
+      "low-rank-adaptation",
+      "model-system-co-design",
+      "throughput"
+    ],
+    "image": null,
+    "summary_en": "MixLoop is a system for mixed-depth serving of looped language models (LoopLMs) that efficiently handles requests with heterogeneous, user-specified compute budgets. It introduces a depth-specific low-rank adaptation scheme that independently trains adapters for each target total recurrence depth on a shared recurrent backbone. The serving system is co-designed with loop-level scheduling and a new depth-aware memory-management design. Theoretical analysis establishes sufficient conditions for depth-specific adaptation to reduce cross-entropy at a fixed depth. Evaluation shows MixLoop achieves up to 2.36x the throughput of prior approaches built on state-of-the-art serving systems, with lower latency for heterogeneous compute budgets.",
+    "summary_zh": "MixLoop 是一个用于循环语言模型（LoopLMs）混合深度服务的系统，能够高效处理具有异构用户指定计算预算的请求。它引入了一种深度特定的低秩适应方案，在共享的循环主干上为每个目标总循环深度独立训练适配器。服务系统与循环级调度和新的深度感知内存管理设计协同设计。理论分析建立了深度特定适应在固定深度下降低交叉熵的充分条件。评估表明，MixLoop 在基于最先进服务系统的先前方法上实现了高达 2.36 倍的吞吐量，并在服务异构计算预算请求时具有更低的延迟。",
+    "norm_url": "https://arxiv.org/abs/2612.15467"
   },
   {
     "id": "20261210-robot-daily-exam-benchmarking-self-impro-e5166a",
@@ -660,6 +748,50 @@
     "norm_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
   },
   {
+    "id": "20261213-speak-early-commit-late-an-anchor-produc-ba48b6",
+    "url": "https://arxiv.org/abs/2612.12517",
+    "title_en": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "title_zh": "Speak Early, Commit Late：全双工语音模型中的锚点-制作人架构",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-08T05:43:01Z",
+    "fetched_at": "2026-12-13T06:28:00Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "voice-model",
+      "full-duplex",
+      "reasoning",
+      "model-release",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "Sophon-Realtime v2 introduces a full-duplex audio-language model with an anchor-producer architecture: a single 27B model on one GPU judges turn-taking, reasons privately from user audio (as an executive producer), and speaks clause by clause (as an anchor). A commitment policy allows the anchor to speak freely but not state a verdict or number until the producer supports it, raising spoken answer accuracy from 83.1% to 97.6% and cutting retractions from 11.6% to 2.2% on 1,000 Big Bench Audio questions, at a cost of 0.34s extra first-sound delay. Pacing limits output to speech speed, leaving compute to the producer. The full structure improves Big Bench Audio from 52.7% to 97.6%, VoiceBench BBH from 68.0 to 88.5, and MMSU from 59.2 to 82.3, and speaks 4.4s earlier than thinking first. The released 29B system scores 97.1% on spoken audio, above all OpenAI realtime models on the public leaderboard. Weights, code, and evaluation scripts are released under Apache-2.0.",
+    "summary_zh": "Sophon-Realtime v2 提出一种全双工音频语言模型，采用锚点-制作人架构：单个 27B 模型在单 GPU 上判断用户是否说完，作为制作人（EP）从用户音频中私下推理，并作为锚点逐句朗读已到达的推理内容。承诺策略允许锚点自由说话，但在制作人支持前不陈述结论或数字，在 1,000 个 Big Bench Audio 问题上将口语答案准确率从 83.1% 提升至 97.6%，撤回率从 11.6% 降至 2.2%，代价是首音延迟增加 0.34 秒。节奏控制使锚点仅在排队语音即将耗尽时生成下一句，将输出限制在语速内，把计算留给制作人。完整结构将 Big Bench Audio 从 52.7% 提升至 97.6%，VoiceBench BBH 从 68.0 提升至 88.5，MMSU 从 59.2 提升至 82.3，且比先思考再回答早 4.4 秒发声。发布的 29B 系统在实际语音上得分 97.1%，在公开排行榜上超过所有 OpenAI 实时模型。权重、代码和评估脚本以 Apache-2.0 许可证发布。",
+    "norm_url": "https://arxiv.org/abs/2612.12517"
+  },
+  {
+    "id": "20261213-rosetta-reinforcement-learning-for-binar-263905",
+    "url": "https://arxiv.org/abs/2612.12500",
+    "title_en": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+    "title_zh": "Rosetta：通过差分执行强化学习实现二进制反编译",
+    "source_name": "arXiv",
+    "published": "2026-12-08T05:30:20Z",
+    "fetched_at": "2026-12-13T06:27:32Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "reinforcement-learning",
+      "decompilation",
+      "binary-analysis",
+      "lora",
+      "verification"
+    ],
+    "image": null,
+    "summary_en": "Rosetta is a 3.4B-active rank-32 LoRA family on Inkling-2-Mini, trained via four-stage reinforcement learning on 5,908 tasks using free Ghidra 12.2 inputs. Each rollout is graded by a four-gate verifier in a bubblewrap sandbox, combining differential fuzzing, AddressSanitizer/UBSan, Crash Parity, behavior-gated readability, and AST anti-invention checks. On HumanEval-Decompile Track B, Rosetta passes re-execution tests on 85.37% of stripped binaries (vs. 76.83% for the base model) while generating 62% fewer tokens; at higher effort, it achieves 86.59% re-execution and 81.09% exact agreement on differential fuzz tests across eight benchmarks (N=1,481). On 454 out-of-distribution builds, it reaches 91.41% (a 3.74-point gain over base, 95% CI: 0.66-6.77) and yields 78/108 live ASan-verified PoCs under an independent security auditor. With up to two rounds of repair, the same model reaches 90.48% across all eight benchmarks and 95.59% on out-of-distribution builds without ground-truth signatures.",
+    "summary_zh": "Rosetta 是一个基于 Inkling-2-Mini 的 3.4B 活跃参数、rank-32 LoRA 模型家族，在 5,908 个任务上通过四阶段强化学习训练，输入来自免费的 Ghidra 12.2。每个 rollout 在 bubblewrap 沙箱中由四门验证器评分，结合差分模糊测试、AddressSanitizer/UBSan、显式崩溃一致性（Crash Parity）、行为门控可读性和 AST 反发明检查。在 HumanEval-Decompile Track B 上，Rosetta 的输出在 85.37% 的剥离二进制上通过重执行测试（基础模型为 76.83%），同时生成 token 数减少 62%；在更高努力下，它在八个基准（N=1,481）上达到 86.59% 的重执行率和 81.09% 的差分模糊测试精确一致率。在 454 个分布外构建上，它达到 91.41%（比基础模型提升 3.74 个百分点，95% CI：0.66-6.77），并在独立安全审计下产生 78/108 个经 ASan 验证的实时 PoC。通过最多两轮利用二进制反馈的修复，同一模型在全部八个基准上达到 90.48%，在无真实签名的分布外构建上达到 95.59%。",
+    "norm_url": "https://arxiv.org/abs/2612.12500"
+  },
+  {
     "id": "20261208-a-web-app-for-running-live-transcription-484288",
     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
     "title_en": "A web app for running live transcription through Cohere Transcribe 2",
@@ -792,6 +924,50 @@
     "norm_url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning"
   },
   {
+    "id": "20261213-ipd-iterative-prompt-distillation-for-on-7811d4",
+    "url": "https://arxiv.org/abs/2612.10844",
+    "title_en": "IPD: Iterative-Prompt Distillation for Online Domain Adaptation",
+    "title_zh": "IPD：用于在线域适应的迭代提示蒸馏",
+    "source_name": "arXiv",
+    "published": "2026-12-07T11:06:42Z",
+    "fetched_at": "2026-12-13T06:28:04Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "prompt-optimization",
+      "domain-adaptation",
+      "knowledge-distillation",
+      "lora",
+      "online-learning"
+    ],
+    "image": null,
+    "summary_en": "IPD (Iterative-Prompt Distillation) is an input-side online learning method for lightweight domain adaptation before fine-tuning. It maintains an evolving guidance state with cross-task rules, task hints, and solved examples, periodically validates teacher snapshots and guidance edits on a small dev set, and selectively runs a frozen guided teacher only on student mistakes. Verified corrections are distilled into a LoRA adapter via a three-term KL objective, with all guidance discarded at deployment. On Qwen3-0.6B across 10 held-out targets in three domains, IPD lifts default-prompt accuracy from 37.17% to 49.30% in 9.0 minutes total, running 2.01x faster than GRPO with higher overall accuracy, and scales to Qwen3.5-4B and Qwen3.5-9B while improving downstream fine-tuning convergence.",
+    "summary_zh": "IPD（迭代提示蒸馏）是一种在微调前进行轻量域适应的输入侧在线学习方法。它维护一个包含跨任务规则、任务提示和已解决示例的演化指导状态，定期在小规模开发集上验证教师快照和指导编辑，并仅在学生模型犯错时选择性运行冻结的引导教师。验证后的修正通过三项KL目标蒸馏到LoRA适配器中，部署时丢弃所有指导。在Qwen3-0.6B上，针对三个领域的10个留出目标，IPD在总计9.0分钟内将默认提示准确率从37.17%提升至49.30%，比GRPO快2.01倍且整体准确率更高，并可扩展至Qwen3.5-4B和Qwen3.5-9B，同时改善下游微调收敛。",
+    "norm_url": "https://arxiv.org/abs/2612.10844"
+  },
+  {
+    "id": "20261213-joyinside-perception-vl-two-stage-predic-69f4da",
+    "url": "https://arxiv.org/abs/2612.10616",
+    "title_en": "JoyInside-Perception-VL: Two-Stage Predictive-Encoder Self-Distillation for Codec-Based Video-Language Models",
+    "title_zh": "JoyInside-Perception-VL：基于编解码器的视频语言模型两阶段预测编码器自蒸馏",
+    "source_name": "arXiv",
+    "published": "2026-12-07T08:42:53Z",
+    "fetched_at": "2026-12-13T06:28:08Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "video-language-model",
+      "self-distillation",
+      "token-compression",
+      "codec",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "JoyInside-Perception-VL is a codec-based video-language model that reduces visual token redundancy by retaining native tokens for reference frames and using compact predictive tokens for motion and residuals. It employs a two-stage self-distillation from a full-frame teacher (Qwen3.5-9B fine-tuned with SFT and GRPO) to a student that updates only its predictive encoder. Stage A aligns hidden states at frame boundaries without QA annotations; Stage B distills next-token distributions and minimizes cross-entropy on annotated answers. On seven of nine video benchmarks, student accuracy is within 1 point of the teacher, while using 84.23% fewer visual tokens; under a token cap, it outperforms the strongest compression baseline by 3.04 points.",
+    "summary_zh": "JoyInside-Perception-VL 是一种基于编解码器的视频语言模型，通过保留参考帧的原始视觉 token 并用紧凑的预测 token 编码运动与预测残差来减少冗余。它采用两阶段自蒸馏：教师模型 Qwen3.5-9B 经监督微调和分组相对策略优化训练，学生模型继承教师冻结的主干，仅更新预测编码器。阶段 A 无需问答标注，对齐学生预测帧末层隐藏状态与教师对应帧边界状态；阶段 B 蒸馏教师下一 token 分布并最小化标注答案的交叉熵。在九个视频理解基准中的七个上，学生准确率与教师相差不到 1 个百分点，同时视觉 token 减少 84.23%；在共享 token 上限下，其加权总分超过最强压缩基线 3.04 个百分点。",
+    "norm_url": "https://arxiv.org/abs/2612.10616"
+  },
+  {
     "id": "20261209-inclusionai-ling-3-2-flash-model-weights-5f80be",
     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
     "title_en": "inclusionAI/Ling-3.2-flash model weights released on Hugging Face",
@@ -812,6 +988,28 @@
     "summary_en": "Ling-3.2-flash is a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token, supporting text, image, and video inputs in a 1M-token context window. It achieves 72.1% on DeepSWE (up from 59.7%), 19.1% on Terminal-Bench-Science 0.1 (up from 4.3%), and an Artificial Analysis Intelligence Index v5.0.2 score of 33 (up from 30). The model also scores 92.1 on OmniDocBench 1.5 and an Elo of 1,534 on AA-Briefcase v1.1. Its architecture uses 63 KDA + 9 Gated MLA layers (7:1 ratio), 512 routed experts, and 8 activated experts.",
     "summary_zh": "Ling-3.2-flash 是一个原生多模态混合专家模型，总参数 560B，每 token 激活 25B，支持文本、图像和视频输入，上下文窗口达 1M token。在 DeepSWE 上解决 72.1% 的多步工程任务（前代 59.7%），在 Terminal-Bench-Science 0.1 上完成 19.1% 的终端科学工作流（前代 4.3%），Artificial Analysis Intelligence Index v5.0.2 得分从 30 提升至 33。模型在 OmniDocBench 1.5 上得分 92.1，在 AA-Briefcase v1.1 上 Elo 评分为 1,534。架构采用 63 层 KDA + 9 层 Gated MLA（7:1 比例），512 个路由专家，激活 8 个专家。",
     "norm_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+  },
+  {
+    "id": "20261213-zgcm-1-5-27b-a-fully-open-study-of-the-g-fb5f79",
+    "url": "https://arxiv.org/abs/2612.09708",
+    "title_en": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+    "title_zh": "ZGCM-1.5-27B：后训练中基准优化增益与局限的完全开放研究",
+    "source_name": "arXiv",
+    "published": "2026-12-06T13:17:17Z",
+    "fetched_at": "2026-12-13T06:27:52Z",
+    "type": "paper",
+    "category": "model-release",
+    "tags": [
+      "post-training",
+      "benchmark",
+      "model-release",
+      "quantization",
+      "distillation"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B, to study 'benchmaxxing'—using public benchmarks to diagnose capability gaps and guide post-training on contamination-screened tasks. Through Environment-Task RSI, model failures are iteratively converted into new executable tasks and environments, collecting verified successful trajectories across software engineering, terminal operation, and scientific/professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms Ornith-1.5-122B and Nex-N2.5-397B and exceeds publicly reported GLM-5.2 scores on most benchmarks; it is competitive with GLM-5.2 on held-out OOD benchmarks like ALE and OfficeQA-Pro V2. AI4AI infrastructure optimization and quantization-aware post-training yield 3.23x faster training and 3.16x faster MXFP4 inference. Seven findings highlight three lessons: rollout-time skills improve teacher and self-distillation without inference requirements; training on complementary tasks can improve targeted benchmarks and transfer to similar-capability tasks; higher benchmark scores may come at the cost of user experience with longer reasoning, redundant tool calls, and failures to deliver before context window exhaustion. The model weights, training data, environments, and infrastructure code are released.",
+    "summary_zh": "本文介绍 ZGCM-1.5-27B，一个基于 Qwen3.8-27B 构建的完全开放模型，旨在研究“基准优化”（benchmaxxing）——利用公开基准诊断能力差距，并指导在经污染筛查的新构建任务上进行后训练。通过环境-任务 RSI（Environment-Task RSI），模型失败被迭代转化为新的可执行任务和环境，并收集验证成功的轨迹，覆盖软件工程、终端操作及科学与专业工作流。在分布内评估中，ZGCM-1.5-27B 优于 Ornith-1.5-122B 和 Nex-N2.5-397B，并在多数基准上超过公开报告的 GLM-5.2 分数；在 ALE 和 OfficeQA-Pro V2 等留出分布外基准上与 GLM-5.2 竞争。AI4AI 基础设施优化和量化感知后训练带来 3.23 倍训练加速和 3.16 倍 MXFP4 推理加速。七项发现凸显三点经验：rollout 阶段技能可提升教师蒸馏与自蒸馏且无需在推理时使用；互补任务训练可提升目标基准并迁移至相似能力任务；更高基准分数可能以用户体验为代价，表现为推理更长、工具调用冗余及上下文窗口耗尽前未能交付。模型权重、训练数据、环境和基础设施代码均已发布。",
+    "norm_url": "https://arxiv.org/abs/2612.09708"
   },
   {
     "id": "20261207-amazon-releases-chronos-3-a-1-5b-time-se-5d05aa",

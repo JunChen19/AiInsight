@@ -1,0 +1,26 @@
+{
+  "id": "20261213-mixloop-mixed-depth-serving-of-looped-la-6f8f72",
+  "url": "https://arxiv.org/abs/2612.15467",
+  "title_en": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+  "title_zh": "MixLoop：通过模型-系统协同设计实现循环语言模型的混合深度服务",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.15467",
+  "published": "2026-12-09T18:50:22Z",
+  "fetched_at": "2026-12-13T06:27:55Z",
+  "type": "paper",
+  "category": "performance",
+  "tags": [
+    "looped-language-models",
+    "model-serving",
+    "low-rank-adaptation",
+    "model-system-co-design",
+    "throughput"
+  ],
+  "image": null,
+  "summary_en": "MixLoop is a system for mixed-depth serving of looped language models (LoopLMs) that efficiently handles requests with heterogeneous, user-specified compute budgets. It introduces a depth-specific low-rank adaptation scheme that independently trains adapters for each target total recurrence depth on a shared recurrent backbone. The serving system is co-designed with loop-level scheduling and a new depth-aware memory-management design. Theoretical analysis establishes sufficient conditions for depth-specific adaptation to reduce cross-entropy at a fixed depth. Evaluation shows MixLoop achieves up to 2.36x the throughput of prior approaches built on state-of-the-art serving systems, with lower latency for heterogeneous compute budgets.",
+  "summary_zh": "MixLoop 是一个用于循环语言模型（LoopLMs）混合深度服务的系统，能够高效处理具有异构用户指定计算预算的请求。它引入了一种深度特定的低秩适应方案，在共享的循环主干上为每个目标总循环深度独立训练适配器。服务系统与循环级调度和新的深度感知内存管理设计协同设计。理论分析建立了深度特定适应在固定深度下降低交叉熵的充分条件。评估表明，MixLoop 在基于最先进服务系统的先前方法上实现了高达 2.36 倍的吞吐量，并在服务异构计算预算请求时具有更低的延迟。",
+  "content_en": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence depths and system efficiency when serving requests with heterogeneous compute budgets. This paper presents MixLoop, a system for mixed-depth serving of looped language models (LoopLMs) that efficiently serves requests with heterogeneous, user-specified compute budgets. At its core is a depth-specific low-rank adaptation scheme, which independently trains adapters for each target total recurrence depth on a shared recurrent backbone. We co-design a serving system around this adaptation scheme, adopting loop-level scheduling and a new depth-aware memory-management design. Our theoretical analysis establishes sufficient conditions for depth-specific adaptation to reduce cross-entropy at a fixed depth, accounting for approximation, optimization, and generalization errors. Our evaluation shows that MixLoop achieves up to 2.36x the throughput of prior approaches built on state-of-the-art serving systems, with lower latency when serving requests with heterogeneous compute budgets.",
+  "content_zh": "潜在空间中的循环计算已成为解决复杂且逻辑密集型任务的一种高效且有前景的范式。近期的循环架构通过在生成每个 token 之前循环应用相同的 Transformer 层堆栈来实现这一范式，将计算量与参数数量解耦。我们观察到，改变循环深度可以提供一系列精度-延迟权衡，从而为满足具有不同计算预算的请求创造了机会。利用这种灵活性需要同时提升目标循环深度下的模型质量和在服务具有异构计算预算的请求时的系统效率。本文提出了 MixLoop，一个用于循环语言模型（LoopLM）混合深度服务的系统，能够高效地服务具有异构、用户指定计算预算的请求。其核心是一种深度特定的低秩适应方案，在共享的循环主干上为每个目标总循环深度独立训练适配器。我们围绕该适应方案协同设计了一个服务系统，采用循环级调度和一种新的深度感知内存管理设计。我们的理论分析建立了深度特定适应在固定深度下降低交叉熵的充分条件，并考虑了近似误差、优化误差和泛化误差。我们的评估表明，MixLoop 的吞吐量最高可达基于最先进服务系统构建的先前方法的 2.36 倍，同时在服务具有异构计算预算的请求时具有更低的延迟。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

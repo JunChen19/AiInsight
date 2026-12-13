@@ -1,0 +1,26 @@
+{
+  "id": "20261213-joyinside-perception-vl-two-stage-predic-69f4da",
+  "url": "https://arxiv.org/abs/2612.10616",
+  "title_en": "JoyInside-Perception-VL: Two-Stage Predictive-Encoder Self-Distillation for Codec-Based Video-Language Models",
+  "title_zh": "JoyInside-Perception-VL：基于编解码器的视频语言模型两阶段预测编码器自蒸馏",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.10616",
+  "published": "2026-12-07T08:42:53Z",
+  "fetched_at": "2026-12-13T06:28:08Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "video-language-model",
+    "self-distillation",
+    "token-compression",
+    "codec",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "JoyInside-Perception-VL is a codec-based video-language model that reduces visual token redundancy by retaining native tokens for reference frames and using compact predictive tokens for motion and residuals. It employs a two-stage self-distillation from a full-frame teacher (Qwen3.5-9B fine-tuned with SFT and GRPO) to a student that updates only its predictive encoder. Stage A aligns hidden states at frame boundaries without QA annotations; Stage B distills next-token distributions and minimizes cross-entropy on annotated answers. On seven of nine video benchmarks, student accuracy is within 1 point of the teacher, while using 84.23% fewer visual tokens; under a token cap, it outperforms the strongest compression baseline by 3.04 points.",
+  "summary_zh": "JoyInside-Perception-VL 是一种基于编解码器的视频语言模型，通过保留参考帧的原始视觉 token 并用紧凑的预测 token 编码运动与预测残差来减少冗余。它采用两阶段自蒸馏：教师模型 Qwen3.5-9B 经监督微调和分组相对策略优化训练，学生模型继承教师冻结的主干，仅更新预测编码器。阶段 A 无需问答标注，对齐学生预测帧末层隐藏状态与教师对应帧边界状态；阶段 B 蒸馏教师下一 token 分布并最小化标注答案的交叉熵。在九个视频理解基准中的七个上，学生准确率与教师相差不到 1 个百分点，同时视觉 token 减少 84.23%；在共享 token 上限下，其加权总分超过最强压缩基线 3.04 个百分点。",
+  "content_en": "Vision-language models (VLMs) have made substantial progress in video understanding and can support proactive interaction by interpreting successive visual observations. However, encoding each frame independently can increase response latency by introducing redundant visual tokens for unchanged scene content. The challenge is to reduce this redundancy while preserving subtle changes that reveal brief actions or state transitions. We introduce JoyInside-Perception-VL, a codec-based VLM that retains native visual tokens for reference frames and represents predictive frames with compact tokens encoding motion and prediction residuals. We train Qwen3.5-9B as a full-frame teacher for video understanding using supervised fine-tuning followed by group relative policy optimization. The student inherits the teacher's frozen backbone, and two-stage self-distillation updates only the student's predictive encoder (P-tokenizer). Without question-answer annotations, Stage A aligns the student's final-layer hidden state at the end of each predictive frame with the teacher's state at the corresponding frame boundary. Stage B distills the teacher's next-token distributions on shared prefixes from annotated or student-generated responses and minimizes cross-entropy on annotated answers. On seven of the nine video understanding benchmarks, the student's accuracy is within one percentage point of the teacher's. In a separate evaluation on 1,200 examples, the student uses 84.23% fewer visual tokens than the teacher. Under a shared per-example visual-token cap, its aggregate weighted score exceeds that of the strongest compression baseline by 3.04 percentage points. With reference frames and token count held fixed, replacing predictive tokens with those from another video reduces accuracy more on motion-dependent questions than on questions about static content.",
+  "content_zh": "视觉语言模型（VLM）在视频理解方面已取得实质性进展，能够通过解读连续视觉观察来支持主动交互。然而，独立编码每一帧会为未变化的场景内容引入冗余视觉 token，从而增加响应延迟。挑战在于减少这种冗余，同时保留揭示短暂动作或状态转换的细微变化。我们提出 JoyInside-Perception-VL，一种基于编解码器的 VLM，它为参考帧保留原生视觉 token，并用编码运动与预测残差的紧凑 token 表示预测帧。我们通过监督微调及随后的组相对策略优化，将 Qwen3.5-9B 训练为用于视频理解的全帧教师模型。学生模型继承教师冻结的主干网络，两阶段自蒸馏仅更新学生模型的预测编码器（P-tokenizer）。在无问答标注的情况下，阶段 A 将学生模型在每个预测帧末尾的最终层隐藏状态与教师模型在对应帧边界处的状态对齐。阶段 B 在来自标注或学生生成响应的共享前缀上蒸馏教师模型的下一 token 分布，并最小化标注答案上的交叉熵。在九个视频理解基准中的七个上，学生模型的准确率与教师模型相差在一个百分点以内。在另一项针对 1,200 个样本的评估中，学生模型使用的视觉 token 比教师模型少 84.23%。在共享的每样本视觉 token 上限下，其聚合加权分数超过最强压缩基线 3.04 个百分点。在参考帧和 token 数量固定的情况下，将预测 token 替换为来自另一视频的 token，对运动相关问题的准确率下降幅度大于对静态内容问题的下降幅度。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
