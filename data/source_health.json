@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T07:43:59Z",
+  "checked_at": "2026-12-13T10:16:39Z",
   "sources": {
     "OpenAI": {
       "in_window": 12,
@@ -77,10 +77,10 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 16,
+      "consecutive_errors": 17,
       "error": "HTTP 429",
       "alerts": [
-        "连续 16 次采集异常"
+        "连续 17 次采集异常"
       ],
       "stages": {
         "去重": 0,
@@ -400,27 +400,27 @@
       }
     },
     "arXiv": {
-      "in_window": 213,
+      "in_window": 211,
       "latest_published": "2026-12-10T18:59:30Z",
       "unchanged_since": "2026-12-11T08:04:51Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 193,
-        "初筛": 192
+        "去重": 191,
+        "初筛": 190
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 165,
+      "in_window": 164,
       "latest_published": "2026-12-10T18:59:58Z",
       "unchanged_since": "2026-12-11T08:04:51Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 133,
-        "初筛": 122
+        "去重": 132,
+        "初筛": 121
       }
     }
   }
