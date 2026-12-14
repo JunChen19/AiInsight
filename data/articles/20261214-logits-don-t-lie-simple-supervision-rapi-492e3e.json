@@ -1,0 +1,26 @@
+{
+  "id": "20261214-logits-don-t-lie-simple-supervision-rapi-492e3e",
+  "url": "https://arxiv.org/abs/2612.18000",
+  "title_en": "Logits Don't Lie: Simple Supervision Rapidly Calibrates Reasoning Models",
+  "title_zh": "Logits 不说谎：简单监督快速校准推理模型",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.18000",
+  "published": "2026-12-11T05:37:42Z",
+  "fetched_at": "2026-12-14T06:29:14Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "confidence-calibration",
+    "llm",
+    "supervised-fine-tuning",
+    "reinforcement-learning",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces lie-detector supervised fine-tuning (LD-SFT), a method for confidence calibration in reasoning LLMs that learns a confidence readout from next-token probabilities using graded answers, instead of training the model to reason about uncertainty in natural language as in reinforcement learning with calibration rewards (RLCR). Evaluated on BoolQ, LogiQA 2.0, and HotpotQA-Modified with Qwen3.5-2B, LD-SFT achieves lower held-out Brier scores and comparable answer accuracy to RLCR, while reducing training GPU-hours by 4.5-20.2x and generated training tokens by 7.8-24.5x. When applied after group relative policy optimization (GRPO), LD-SFT significantly improves confidence estimates while preserving the frozen model's reasoning and answers exactly.",
+  "summary_zh": "本文提出 lie-detector supervised fine-tuning (LD-SFT)，一种用于推理大语言模型置信度校准的方法。与基于校准奖励的强化学习（RLCR）训练模型用自然语言推理不确定性不同，LD-SFT 利用分级答案从下一个 token 的概率中学习置信度读出。在 BoolQ、LogiQA 2.0 和 HotpotQA-Modified 上使用 Qwen3.5-2B 评估，LD-SFT 相比 RLCR 获得更低的留出 Brier 分数和相当的答案准确率，同时训练 GPU 小时减少 4.5-20.2 倍，生成的训练 token 减少 7.8-24.5 倍。在 group relative policy optimization (GRPO) 之后应用时，LD-SFT 还能显著改善置信度估计，同时完全保留冻结模型的推理和答案。",
+  "content_en": "Despite great advances in the reasoning capabilities of large language models (LLMs), even highly accurate models can give confidently wrong answers, making them unreliable for consequential decision-making. State-of-the-art approaches to confidence calibration in reasoning models, such as reinforcement learning with calibration rewards (RLCR), train the LLM to reason about its own uncertainty in natural language and output a numerical confidence score. Hypothesizing that probabilistic reasoning in natural language is a costly learning target, we instead turn to next-token probabilities as a direct, differentiable signal for confidence estimation. We introduce lie-detector supervised fine-tuning (LD-SFT), which learns a confidence readout from next-token probabilities using graded answers. When evaluated against RLCR on BoolQ, LogiQA 2.0, and HotpotQA-Modified using Qwen3.5-2B, LD-SFT consistently yields lower held-out Brier scores and comparable answer accuracy, while providing a 4.5-20.2$\\times$ reduction in training GPU-hours and a 7.8-24.5$\\times$ reduction in generated training tokens. When applied after group relative policy optimization (GRPO), LD-SFT also significantly improves confidence estimates while preserving the frozen model's reasoning and answers exactly.",
+  "content_zh": "尽管大型语言模型（LLM）的推理能力已取得巨大进步，但即便是高度准确的模型也可能给出自信却错误的答案，使其在重要决策中不可靠。针对推理模型置信度校准的最先进方法，例如带校准奖励的强化学习（RLCR），会训练 LLM 用自然语言对自身的不确定性进行推理，并输出一个数值置信度分数。我们假设用自然语言进行概率推理是一个代价高昂的学习目标，因此转而将下一词元概率作为用于置信度估计的直接、可微信号。我们提出了谎言检测器监督微调（LD-SFT），它利用分级答案从下一词元概率中学习置信度读出。在使用 Qwen3.5-2B 于 BoolQ、LogiQA 2.0 和 HotpotQA-Modified 上与 RLCR 进行评估对比时，LD-SFT 始终产生更低的留出 Brier 分数和相当的答案准确率，同时将训练 GPU 小时数减少 4.5-20.2$\\times$，并将生成的训练词元数减少 7.8-24.5$\\times$。在组相对策略优化（GRPO）之后应用时，LD-SFT 还能显著改善置信度估计，同时完全保留冻结模型的推理和答案。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

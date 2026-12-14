@@ -1,0 +1,26 @@
+{
+  "id": "20261214-redrsi-rl-recursive-self-improvement-of-980f8a",
+  "url": "https://arxiv.org/abs/2612.18215",
+  "title_en": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+  "title_zh": "RedRSI-RL：通过记忆驱动演化工作流与运行时协同设计实现后训练基础设施的递归自我改进",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.18215",
+  "published": "2026-12-11T09:27:16Z",
+  "fetched_at": "2026-12-14T06:28:47Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "recursive-self-improveme",
+    "rl",
+    "infrastructure",
+    "multi-agent",
+    "hot-tuning"
+  ],
+  "image": null,
+  "summary_en": "RedRSI-RL is an algorithm-system co-designed framework for recursive self-improvement (RSI) of post-training and RL infrastructure, addressing bottlenecks of static workflows and launch bindings. It introduces memory-driven self-evolving multi-agent workflows with persistent cross-run memory and guarded verification, and in-engine hot-tuning that tests candidate operators inside running jobs, avoiding full restarts via multi-tier state residency. On 3-stage SFT, it achieves 1.12x speedup vs. static and 1.55x vs. cold search; on a 320-step MoE curriculum, 6.09x wall-clock speedup. Evaluated on 24 GPUs across four scenarios, it outperforms InfraRSI and Codex(/goal), reaching 1.34x (46.8% Train MFU) on 8xH800 RL (DAPO), 1.53x on Clip-Cov, and 3.18x higher throughput on Inkling-2-Mini; extending to autonomous data construction lifts Qwen3-0.6B closed-book QA to 36.92% Val F1 (6.52x).",
+  "summary_zh": "RedRSI-RL 是一个算法-系统协同设计的框架，用于后训练和强化学习（RL）基础设施的递归自我改进（RSI），解决静态工作流和启动绑定的瓶颈。它引入了记忆驱动的自演化多智能体工作流，具备持久跨运行记忆和受保护验证，以及引擎内热调优，可在运行作业内测试候选算子，通过多级状态驻留避免完全重启。在三阶段 SFT 上，相比静态和冷搜索分别实现 1.12 倍和 1.55 倍加速；在 320 步 MoE 课程上实现 6.09 倍挂钟加速。在 24 块 GPU 上的四个场景评估中，它优于 InfraRSI 和 Codex(/goal)，在生产 8xH800 RL（DAPO）上达到 1.34 倍（46.8% Train MFU），Clip-Cov 上 1.53 倍，Inkling-2-Mini 上吞吐量提高 3.18 倍；扩展到训练循环内的自主数据构建，将 Qwen3-0.6B 闭卷问答提升至 36.92% Val F1（6.52 倍）。",
+  "content_en": "Recursive self-improvement (RSI) via coding agents offers a promising paradigm for automating ML infrastructure iteration. In our production post-training and reinforcement learning (RL) stack, tightly coupling distributed training (Megatron-LM), rollout sampling (SGLang), asynchronous orchestration (Ray), and online weight synchronization, deploying coding-agent RSI exposed two practical bottlenecks: (1) static, stateless workflows stall as bottlenecks shift across tasks and stages, while serial agents leave GPUs idle and uncoordinated parallel agents collide on shared code; and (2) static launch bindings waste 34%-86% of trial time on cold restarts and prevent live adaptation as sequence lengths and rollout loads drift mid-training. We introduce RedRSI-RL, an algorithm-system co-designed RSI framework unifying: (i) memory-driven self-evolving multi-agent workflows, backed by persistent cross-run infrastructure and orchestration memory to plan stages, enforce guarded verification, and allocate parallel specialist agents across disjoint code scopes and GPU slices; and (ii) in-engine hot-tuning, testing candidate operators or configurations directly inside a running job before committing, avoiding full-job restarts via multi-tier state residency while enabling online RL rollout co-adaptation (1.12x vs. static and 1.55x vs. cold search on 3-stage SFT; 6.09x wall-clock speedup on a 320-step MoE curriculum). Evaluated across four post-training scenarios on 24 GPUs, RedRSI-RL consistently outperforms InfraRSI and Codex(/goal), reaching 1.34x (46.8% Train MFU) on production 8xH800 RL (DAPO), 1.53x on Clip-Cov, and 3.18x higher throughput on Inkling-2-Mini. Moreover, extending RedRSI-RL to autonomous data construction and filtering inside the training loop lifts Qwen3-0.6B closed-book QA accuracy to 36.92% Val F1 (6.52x).",
+  "content_zh": "通过编码智能体实现的递归自我改进（RSI）为自动化 ML 基础设施迭代提供了一种有前景的范式。在我们的生产级后训练与强化学习（RL）栈中，分布式训练（Megatron-LM）、rollout 采样（SGLang）、异步编排（Ray）与在线权重同步紧密耦合，部署编码智能体 RSI 暴露出两个实际瓶颈：(1) 静态、无状态的工作流在瓶颈随任务和阶段迁移时陷入停滞，而串行智能体使 GPU 空闲且缺乏协调，并行智能体则在共享代码上发生冲突；(2) 静态启动绑定在冷重启上浪费了 34%-86% 的试验时间，并且当序列长度和 rollout 负载在训练中途漂移时无法进行实时适配。我们提出 RedRSI-RL，一个算法-系统协同设计的 RSI 框架，统一了：(i) 记忆驱动的自演化多智能体工作流，由持久化的跨运行基础设施和编排记忆支撑，以规划阶段、执行带防护的验证，并在不相交的代码范围和 GPU 切片上分配并行专家智能体；(ii) 引擎内热调优，在提交之前直接在运行中的作业内测试候选算子或配置，通过多级状态驻留避免整作业重启，同时实现在线 RL rollout 协同适配（在 3 阶段 SFT 上相比静态方案 1.12x、相比冷搜索 1.55x；在 320 步 MoE 课程上实现 6.09x 墙钟加速）。在 24 块 GPU 上的四个后训练场景中评估，RedRSI-RL 始终优于 InfraRSI 和 Codex(/goal)，在生产级 8xH800 RL（DAPO）上达到 1.34x（46.8% Train MFU），在 Clip-Cov 上达到 1.53x，在 Inkling-2-Mini 上吞吐量提升 3.18x。此外，将 RedRSI-RL 扩展到训练循环内的自主数据构建与过滤，将 Qwen3-0.6B 闭卷 QA 准确率提升至 36.92% Val F1（6.52x）。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

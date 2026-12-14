@@ -1,0 +1,26 @@
+{
+  "id": "20261214-wemm-embedding-omni-pushing-the-embeddin-fd2287",
+  "url": "https://arxiv.org/abs/2612.15097",
+  "title_en": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+  "title_zh": "WeMM-Embedding-Omni：跨模态、任务与规模的嵌入模型新前沿",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.15097",
+  "published": "2026-12-09T14:53:42Z",
+  "fetched_at": "2026-12-14T06:29:18Z",
+  "type": "paper",
+  "category": "model-release",
+  "tags": [
+    "embedding",
+    "multimodal",
+    "model-release",
+    "benchmark",
+    "audio-visual"
+  ],
+  "image": null,
+  "summary_en": "WeMM-Embedding-Omni is a family of universal omnimodal embedding models spanning 0.9B to 35B-A3B parameters with flexible output dimensions. It supports text, images, visual documents, standalone audio, and native audio-visual videos, as well as arbitrarily interleaved inputs. All variants are trained via a three-stage pipeline combining large-scale omnimodal alignment, curated multi-teacher distillation, and joint training that incorporates closed-set decision tasks into the same bi-encoder. The 35B-A3B model achieves 65.4 on MMEB-v3, surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on MAEB audio and MVEB audio-visual video benchmarks, leads on MIEB-lite and MTEB retrieval, and shows solid generalization in closed-set decision-making. Model weights and code are released.",
+  "summary_zh": "WeMM-Embedding-Omni 是一个通用全模态嵌入模型系列，参数规模从 0.9B 到 35B-A3B，支持灵活的输出维度。它支持文本、图像、视觉文档、独立音频和原生音视频视频，以及任意交错输入。所有变体均通过三阶段流程训练：大规模全模态对齐、精选多教师蒸馏，以及将闭集决策任务融入同一双编码器的联合训练。35B-A3B 模型在 MMEB-v3 上达到 65.4，显著超越所有先前模型，甚至 0.9B 模型也超过大多数更大基线。该系列在 MAEB 音频和 MVEB 音视频视频基准上比现有基线高出近 10 分，在 MIEB-lite 和 MTEB 检索上领先，并在闭集决策的初步探索中展现出良好泛化能力。模型权重和代码已发布。",
+  "content_en": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
+  "content_zh": "在本报告中，我们提出 WeMM-Embedding-Omni，这是一个通用全模态嵌入模型系列，在模态、任务和规模上推进了 WeMM-Embedding 系列。该系列涵盖从 0.9B 到 35B-A3B 的模型规模，具有灵活的输出维度，并支持文本、图像、视觉文档、独立音频和原生音视频视频，以及任意交错输入。所有变体均通过三阶段流程训练，结合大规模全模态对齐与精选多教师蒸馏，并采用联合训练，将闭集决策任务纳入同一双编码器模型。WeMM-Embedding-Omni 在广泛的公开评测中达到最先进性能。我们的 35B-A3B 模型在 MMEB-v3 上达到 65.4，显著超越所有先前模型，甚至 0.9B 模型也超过了大多数更大的基线。该系列在 MAEB 音频和 MVEB 音视频视频基准上以近 10 个百分点的优势超越现有基线，联合音视频编码始终优于纯视觉表示。它还在 MIEB-lite 和 MTEB 检索上领先全模态模型，并在我们对闭集决策的初步探索中展现出稳健的泛化能力。在真实微信应用的内部任务上，这些模型相较强基线取得了显著提升。我们发布模型权重和代码，以促进未来研究。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

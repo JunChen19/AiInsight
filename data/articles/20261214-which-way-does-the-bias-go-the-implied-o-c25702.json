@@ -1,0 +1,26 @@
+{
+  "id": "20261214-which-way-does-the-bias-go-the-implied-o-c25702",
+  "url": "https://arxiv.org/abs/2612.14065",
+  "title_en": "Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR",
+  "title_zh": "偏差走向何方？RLVR中奖励依赖采样的隐含目标",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.14065",
+  "published": "2026-12-08T22:48:42Z",
+  "fetched_at": "2026-12-14T06:28:59Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rlvr",
+    "reward-dependent-samplin",
+    "implied-objective",
+    "stopped-sum",
+    "gradient-estimator"
+  ],
+  "image": null,
+  "summary_en": "This paper introduces an implied-objective calculus that maps sampling procedures and gradient estimators in reinforcement learning with verifiable rewards (RLVR) to their implied prompt-level objectives. Under binary rewards and group-mean centering, it proves that dynamic refill (as in DAPO) preserves relative prompt weights up to a global scaling factor, and that fixed-size estimators can only realize polynomial prompt weights, ruling out exact logarithmic and log-odds objectives. The authors propose stopped-sum, an adaptive estimator that samples until both reward outcomes appear and sums gradient contributions with a predictable baseline; without a rollout cap it exactly induces the logit(p)-p objective, while a finite cap smoothly limits emphasis on extreme success probabilities. Experiments with Qwen2.5-Math-1.5B on GSM8K and MATH levels 3-5 validate the predicted sampling and gradient allocation. Under a hard rollout cap, stopped-sum improves pass@1 over GRPO on both training distributions, maintains pass@32 on three of five benchmarks, and significantly improves it on one; a fixed-size control on MATH500 attributes most of the pass@1 gain to the predictable baseline, with the rest from adaptive stopping.",
+  "summary_zh": "本文提出一种隐含目标演算方法，将带可验证奖励的强化学习（RLVR）中的采样过程与梯度估计器映射到其隐含的提示级目标。在二值奖励和组均值中心化下，证明动态补充（如DAPO所用）在全局缩放因子内保持底层估计器的相对提示权重，且固定尺寸估计器只能实现多项式提示权重，无法精确实现对数与对数几率目标。作者提出stopped-sum自适应估计器，采样至两种奖励结果均出现，并使用可预测基线对全部采样轨迹的梯度贡献求和；无轨迹上限时精确诱导logit(p)-p目标，有限上限则平滑限制对极端成功概率提示的强调。在Qwen2.5-Math-1.5B上于GSM8K和MATH 3-5级实验验证了预测的采样与梯度分配。在硬轨迹上限下，stopped-sum在两种训练分布上均提升pass@1（优于GRPO），在五个基准中的三个上保持pass@32，并在一个上显著提升；MATH500上的固定尺寸控制实验表明大部分pass@1增益归因于可预测基线，其余归因于自适应停止。",
+  "content_en": "Reward-dependent sampling is widely used in reinforcement learning with verifiable rewards to avoid uninformative rollout groups, yet its implied objective often remains unclear. In this paper, we introduce an implied-objective calculus that maps sampling procedures and gradient estimators to their implied prompt-level objectives. Under binary rewards and group-mean centering, we prove that dynamic refill, as used in DAPO, preserves the relative prompt weights of the underlying estimator up to a global scaling factor. Although refill retains prompts of intermediate difficulty more frequently, this shift is exactly offset by the conditional gradients of the retained groups. We further show that a broad class of fixed-size estimators can realize only polynomial prompt weights, ruling out exact realization of logarithmic and log-odds objectives. To overcome this limitation, we propose stopped-sum, an adaptive estimator that samples until both reward outcomes appear and sums the gradient contributions of all sampled rollouts using a predictable baseline. Without a rollout cap, stopped-sum exactly induces the objective logit(p)-p. A finite cap smoothly limits the emphasis on prompts with extreme success probabilities, providing interpretable control over the implied objective through the rollout budget. Experiments with Qwen2.5-Math-1.5B on GSM8K and MATH levels 3--5 validate the predicted sampling and gradient allocation. Under a hard rollout cap, stopped-sum improves benchmark pass@1 over GRPO under both training distributions, maintains pass@32 on three of five benchmarks, and significantly improves it on one. A fixed-size control on MATH500 attributes most of the pass@1 gain to the predictable baseline, with the remaining gain associated with adaptive stopping.",
+  "content_zh": "依赖奖励的采样在带可验证奖励的强化学习中被广泛用于避免无信息量的 rollout 组，然而其隐含目标往往仍不明确。本文引入一种隐含目标演算，将采样过程与梯度估计器映射到其隐含的 prompt 级目标。在二值奖励与组均值中心化下，我们证明 DAPO 中使用的动态补充（dynamic refill）在全局缩放因子意义下保持了底层估计器的相对 prompt 权重。尽管补充更频繁地保留中等难度的 prompt，这一偏移恰好被所保留组的条件梯度抵消。我们进一步表明，一大类固定规模估计器只能实现多项式 prompt 权重，从而排除了对对数目标和 log-odds 目标的精确实现。为克服这一局限，我们提出 stopped-sum，一种自适应估计器，其采样直至两种奖励结果均出现，并使用可预测基线对所有采样 rollout 的梯度贡献求和。在没有 rollout 上限时，stopped-sum 精确诱导目标 logit(p)-p。有限上限会平滑地限制对成功概率极端 prompt 的强调，通过 rollout 预算对隐含目标提供可解释的控制。在 GSM8K 和 MATH 3--5 级上使用 Qwen2.5-Math-1.5B 的实验验证了预测的采样与梯度分配。在硬性 rollout 上限下，stopped-sum 在两种训练分布上均提升了基准 pass@1 优于 GRPO，在五个基准中的三个上保持了 pass@32，并在其中一个上显著提升。在 MATH500 上的固定规模对照将大部分 pass@1 增益归因于可预测基线，剩余增益则与自适应停止相关。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

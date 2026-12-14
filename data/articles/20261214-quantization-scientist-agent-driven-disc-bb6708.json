@@ -1,0 +1,26 @@
+{
+  "id": "20261214-quantization-scientist-agent-driven-disc-bb6708",
+  "url": "https://arxiv.org/abs/2612.12957",
+  "title_en": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+  "title_zh": "QScientist：面向LLM服务的自动化量化方案发现框架",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.12957",
+  "published": "2026-12-08T11:18:05Z",
+  "fetched_at": "2026-12-14T06:29:04Z",
+  "type": "paper",
+  "category": "performance",
+  "tags": [
+    "quantization",
+    "llm-serving",
+    "agent",
+    "gpu-kernel",
+    "automated-discovery"
+  ],
+  "image": null,
+  "summary_en": "QScientist is the first fully automated agentic framework that discovers deployment-specific quantization schemes and co-designs them with GPU kernels. Without human intervention, it surpasses the Pareto frontier of state-of-the-art quantization methods on downstream benchmarks. In a 4-hour exploration, it found schemes that outperform MACaQ by 1.26× on RTX PRO 6000 and NVFP4 by 1.23× on H200 with vLLM at matching accuracy. This enables automatic, deployment-specific quantization without manual co-design.",
+  "summary_zh": "QScientist是首个全自动智能体框架，能够发现针对特定部署的量化方案，并与GPU内核协同设计。无需人工干预，它在下游基准上超越了当前最优量化方法的帕累托前沿。在4小时的探索中，它发现的方案在匹配下游精度时，在RTX PRO 6000上比MACaQ快1.26倍，在H200（使用vLLM）上比NVFP4快1.23倍。这使得从业者能够自动获得部署特定的量化方案，无需依赖通用解决方案或昂贵的人工协同设计。",
+  "content_en": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26$\\times$ on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23$\\times$ on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.",
+  "content_zh": "量化降低了 LLM 推理的内存、带宽和计算需求，但其端到端收益高度依赖于具体部署环境。通常，人类专家会提出单一量化方法，并试图证明其在所有模型-硬件组合上的优越性，却忽视了针对特定部署进行优化的机会。为此，我们推出了 QScientist，这是首个全自动智能体框架，能够发现针对当前部署环境专门定制的新型量化方案，并将量化与其底层 GPU 内核协同设计，以充分利用原生硬件原语。无需人工干预，QScientist 在不同下游基准上超越了 SoTA 量化方法的帕累托前沿，并 consistently 在不同 GPU-模型组合上发现真正新颖的量化策略。例如，在一次 4 小时的探索中，QScientist 发现的量化方案在下游精度匹配的情况下，在 RTX PRO 6000 上比 SoTA MACaQ 快 1.26$\\times$，在配备 vLLM 的 H200 上比 NVIDIA 的 NVFP4 快 1.23$\\times$。QScientist 使从业者能够自动获得针对特定部署的量化方案，而无需依赖通用解决方案或昂贵的手动协同设计。更广泛地说，我们的结果凸显了自主智能体在优化关键基础设施组件（如 LLM 服务量化）方面的潜力，展示了这些智能体完整的 RSI（递归自我智能）潜力。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

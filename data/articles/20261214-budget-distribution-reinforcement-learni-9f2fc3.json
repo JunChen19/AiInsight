@@ -1,0 +1,26 @@
+{
+  "id": "20261214-budget-distribution-reinforcement-learni-9f2fc3",
+  "url": "https://arxiv.org/abs/2612.18022",
+  "title_en": "Budget-Distribution Reinforcement Learning (BDRL)",
+  "title_zh": "预算分布强化学习 (BDRL)",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.18022",
+  "published": "2026-12-11T06:09:14Z",
+  "fetched_at": "2026-12-14T06:28:53Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "rlvr",
+    "budget-distribution",
+    "pass@k",
+    "code-generation"
+  ],
+  "image": null,
+  "summary_en": "Budget-Distribution Reinforcement Learning (BDRL) trains policies for expected success under a distribution over test-time sampling budgets, reweighting prompts by success probability so larger budgets focus on hard prompts. BDRL generalizes expected-reward RL, fixed-budget pass@k optimization, and MaxRL's truncated maximum-likelihood objective, with an approximate plug-in for existing RLVR pipelines. On mathematical reasoning (SmolLM2-360M, Qwen3-1.7B, Qwen3-4B; nine model-benchmark pairs), GRPO improves pass@1 in all nine pairs but reduces coverage at the largest budget; in seven pairs, at least one fixed-budget BDRL policy improves pass@1 without coverage loss. For example, on Qwen3-4B BeyondAIME, GRPO raises pass@1 from 4.0% to 9.4% but lowers pass@4096 from 65.0% to 55.0%, while BDRL-K8 achieves 9.6% pass@1 and 83.0% pass@4096. In code generation (Qwen3.5-9B on LiveCodeBench), a small-budget mixture (1/2/5) attains 46.0% pass@1, while a larger-budget mixture (8/16/32) trades 4.8 points of pass@1 for 5.3 points of pass@128.",
+  "summary_zh": "预算分布强化学习（BDRL）在测试时采样预算的分布下训练策略以最大化期望成功，通过成功概率对每个提示重新加权，使较大预算将学习信号转向困难提示。BDRL 推广了期望奖励强化学习、固定预算 pass@k 优化以及 MaxRL 的截断最大似然目标，并提供了适用于现有 RLVR 流程的近似即插即用实现。在数学推理任务（SmolLM2-360M、Qwen3-1.7B、Qwen3-4B；九个模型-基准对）上，GRPO 在所有九对中提升了 pass@1，但在最大评估预算下解决的问题数少于初始模型；在七对中，至少一个固定预算的 BDRL 策略在提升 pass@1 的同时没有覆盖损失。例如，在 Qwen3-4B BeyondAIME 上，GRPO 将 pass@1 从 4.0% 提升至 9.4%，但将 pass@4096 从 65.0% 降至 55.0%，而 BDRL-K8 达到相近的 pass@1（9.6%），同时将 pass@4096 提升至 83.0%。在代码生成任务（Qwen3.5-9B 在 LiveCodeBench 上）中，小预算混合（1/2/5）获得最高 pass@1（46.0%），而较大预算混合（8/16/32）以 4.8 个百分点的 pass@1 换取 5.3 个百分点的 pass@128 提升。",
+  "content_en": "Reinforcement learning from verifiable rewards (RLVR) typically optimizes single-attempt success (pass@1) or likelihood-inspired objectives, yet deployed systems often draw several samples per prompt, and the number varies across requests. We introduce Budget-Distribution Reinforcement Learning (BDRL), which trains for expected success under a specified distribution over test-time sampling budgets. The resulting policy gradient reweights each prompt by its success probability: larger budgets shift learning signal toward hard prompts. BDRL recovers expected-reward RL, fixed-budget pass@k optimization, and the truncated maximum-likelihood objective of MaxRL as special cases, and admits an approximate plug-in implementation for existing RLVR pipelines. We compare BDRL with GRPO and MaxRL on mathematical reasoning (SmolLM2-360M, Qwen3-1.7B, Qwen3-4B; nine model-benchmark pairs) and code generation (Qwen3.5-9B on LiveCodeBench). GRPO improves pass@1 in all nine mathematics pairs but solves fewer problems than the starting model at the largest evaluated budget. In seven pairs, at least one fixed-budget BDRL policy improves pass@1 without this loss of coverage. On Qwen3-4B BeyondAIME, for example, GRPO raises pass@1 from 4.0% to 9.4% but lowers pass@4096 from 65.0% to 55.0%, whereas BDRL-K8 reaches a similar pass@1 (9.6%) while raising pass@4096 to 83.0%. In code generation, the budget distribution acts as a dial: a small-budget mixture (1/2/5) attains the highest pass@1 (46.0%), while a larger-budget mixture (8/16/32) trades 4.8 points of pass@1 for 5.3 points of pass@128. Training on the evaluation budget distribution does not consistently maximize expected success under it, so the training budget distribution is best treated as a tunable design choice in RL post-training.",
+  "content_zh": "基于可验证奖励的强化学习（RLVR）通常优化单次尝试成功率（pass@1）或受似然启发的目标，然而部署系统往往对每个提示抽取多个样本，且不同请求的样本数各不相同。我们提出预算分布强化学习（BDRL），它在测试时采样预算的指定分布下训练期望成功率。由此得到的策略梯度按每个提示的成功概率对其重新加权：更大的预算将学习信号转向困难提示。BDRL 将期望奖励 RL、固定预算 pass@k 优化以及 MaxRL 的截断最大似然目标作为特例涵盖在内，并允许对现有 RLVR 流水线进行近似插件式实现。我们在数学推理（SmolLM2-360M、Qwen3-1.7B、Qwen3-4B；九个模型-基准对）和代码生成（Qwen3.5-9B 在 LiveCodeBench 上）上比较了 BDRL 与 GRPO 和 MaxRL。GRPO 在全部九个数学对中提升了 pass@1，但在所评估的最大预算下解决的问题数少于起始模型。在七个对中，至少有一个固定预算的 BDRL 策略在提升 pass@1 的同时没有出现这种覆盖损失。例如，在 Qwen3-4B BeyondAIME 上，GRPO 将 pass@1 从 4.0% 提升到 9.4%，但将 pass@4096 从 65.0% 降低到 55.0%，而 BDRL-K8 达到相近的 pass@1（9.6%），同时将 pass@4096 提升到 83.0%。在代码生成中，预算分布起到调节旋钮的作用：小预算混合（1/2/5）取得最高 pass@1（46.0%），而较大预算混合（8/16/32）以 4.8 个百分点的 pass@1 换取 5.3 个百分点的 pass@128。在评估预算分布上训练并不能一致地最大化该分布下的期望成功率，因此训练预算分布最好被视为 RL 后训练中一个可调的设计选择。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

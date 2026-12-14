@@ -1,5 +1,49 @@
 [
   {
+    "id": "20261214-aleph-alpha-releases-bienenelfe-mini-11-7cce3b",
+    "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+    "title_en": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+    "title_zh": "Aleph Alpha 发布 Bienenelfe-Mini：11.9B MoE，激活参数仅 0.65B",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-13T16:54:20Z",
+    "fetched_at": "2026-12-14T06:28:29Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "moe",
+      "open-weights",
+      "llm",
+      "benchmark"
+    ],
+    "image": "images/20261214-aleph-alpha-releases-bienenelfe-mini-11-7cce3b.jpg",
+    "summary_en": "Aleph Alpha released Bienenelfe-Mini, an open-weight English-German mixture-of-experts model with 11.9B total parameters but only 0.65B active per token, under Apache 2.0. It uses 50 MoE layers, each with 384 routed experts plus 1 shared expert, selecting 6 routed experts per token, and supports a native context of 262,144 tokens (extrapolating to about 1M). Trained from scratch on ~10T tokens with Muon and AdamW, followed by SFT and RL, it scores 65.5 overall on Aleph Alpha's suite, ahead of Qwen3.5 4B (59.4) but behind Inkling 2 Mini (77.5). The release includes FP8 and BF16 RL checkpoints, base/SFT repos, and GGUF quantizations, with FP8 weights fitting on a single GPU (~12.2 GB).",
+    "summary_zh": "Aleph Alpha 发布了 Bienenelfe-Mini，这是一个开放权重的英德双语混合专家（MoE）模型，总参数 11.9B，但每个 token 仅激活 0.65B，采用 Apache 2.0 许可。模型包含 50 个 MoE 层，每层有 384 个路由专家和 1 个共享专家，每个 token 选择 6 个路由专家，原生上下文为 262,144 个 token（外推可达约 100 万）。训练从零开始，使用约 10T token，优化器为 Muon 和 AdamW，随后进行 SFT 和 RL。在 Aleph Alpha 自有的评测套件上总体得分为 65.5，领先 Qwen3.5 4B（59.4），但落后于 Inkling 2 Mini（77.5）。发布内容包括 FP8 和 BF16 的 RL 检查点、base/SFT 仓库以及 GGUF 量化版本，FP8 权重约 12.2 GB，可在单 GPU 上运行。",
+    "norm_url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model"
+  },
+  {
+    "id": "20261214-google-deepmind-releases-alphafold-kinom-2a79ca",
+    "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+    "title_en": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+    "title_zh": "Google DeepMind 发布 AlphaFold Kinome：跨 6 物种 1.54 亿激酶预测",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-13T10:25:40Z",
+    "fetched_at": "2026-12-14T06:28:42Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "protein-structure",
+      "kinase-prediction",
+      "alphafold",
+      "model-release",
+      "benchmark"
+    ],
+    "image": "images/20261214-google-deepmind-releases-alphafold-kinom-2a79ca.jpg",
+    "summary_en": "Google DeepMind released AlphaFold Kinome, built on AlphaFold 3, to predict which kinase phosphorylates a given protein site. The model uses a frozen AlphaFold 3 trunk with LoRA adapters and a 16-head ensemble, taking kinase sequence, full-length substrate, and cofactors as input to output a ranking score and calibrated probability. It was trained on ~15,000 curated human/mouse pairs plus ~4,400 self-training pairs. On a held-out human benchmark (617 sites, 372 kinases), it achieved a median true-kinase rank of 12 versus 33 for peptide screens, with top-10 accuracy of 47.00%. The team released 154,683,151 predictions across 6 species in the AlphaFold Database; code and weights will come after peer review.",
+    "summary_zh": "Google DeepMind 发布 AlphaFold Kinome，基于 AlphaFold 3 预测哪个激酶为给定蛋白质位点添加磷酸基团。模型采用冻结的 AlphaFold 3 主干加 LoRA 适配器和 16 头集成，输入激酶序列、全长底物和辅因子，输出排序分数和校准概率。训练使用约 15,000 个人/鼠精选配对及约 4,400 个自训练配对。在留出的人类基准（617 个位点、372 个激酶）上，真实激酶中位排名为 12，优于肽段筛选的 33，Top-10 准确率为 47.00%。团队在 AlphaFold 数据库中发布了跨 6 物种的 154,683,151 条预测；代码和权重将在同行评审后发布。",
+    "norm_url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions"
+  },
+  {
     "id": "20261213-cloudflare-releases-clef-2-an-open-weigh-d10a07",
     "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
     "title_en": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
@@ -66,6 +110,28 @@
     "norm_url": "https://openai.com/index/introducing-gpt-6-3-astra"
   },
   {
+    "id": "20261214-qwen-image-2-1-a-general-fast-and-strong-1ba5f3",
+    "url": "https://arxiv.org/abs/2612.18943",
+    "title_en": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+    "title_zh": "Qwen-Image-2.1：通用、快速且强大的开放图像生成基础模型",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-11T18:09:33Z",
+    "fetched_at": "2026-12-14T06:29:10Z",
+    "type": "paper",
+    "category": "model-release",
+    "tags": [
+      "image-generation",
+      "model-release",
+      "vae",
+      "attention",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "Qwen-Image-2.1 is a unified open foundation model for text-to-image generation, single- and multi-image editing, and transparent image generation. It uses latent-aligned RGB and RGBA VAEs, enabling a model trained in RGB latent space to adopt the RGBA decoder without retraining. Decoupled RGB-RGBA post-training combines raster-centric reinforcement learning, transparency-aware continual training, and on-policy distillation to unify capabilities. A hybrid-granularity causal attention (token-level for text, chunk-level for images) enables static KV cache reuse, yielding a 6.70x end-to-end speedup over full attention for 1024x1024 generation with eight reference images. The model ranks first among open-source models on LMArena for both text-to-image and single-image editing.",
+    "summary_zh": "Qwen-Image-2.1 是一个统一的开放基础模型，支持文本到图像生成、单图和多图编辑以及透明图像生成。它采用潜在对齐的 RGB 和 RGBA VAE，使在 RGB 潜在空间训练的模型无需重新训练即可采用 RGBA 解码器。解耦的 RGB-RGBA 后训练结合了以栅格为中心的强化学习、透明度感知的持续训练和同策略蒸馏，以统一能力。混合粒度因果注意力（文本 token 级、图像块级）支持静态 KV 缓存复用，在 1024x1024 生成且使用八张同分辨率参考图像时，相比全注意力基线实现 6.70 倍端到端加速。该模型在 LMArena 的文本到图像和单图编辑任务中均位列开源模型第一。",
+    "norm_url": "https://arxiv.org/abs/2612.18943"
+  },
+  {
     "id": "20261212-zyphra-releases-zaya1-5-8b-diffusion-a-s-28a403",
     "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
     "title_en": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
@@ -86,6 +152,72 @@
     "summary_en": "Zyphra released ZAYA1.5-8B-Diffusion, an open-weight diffusion language model for coding and agentic tasks. It is a mixture-of-experts model with 8.8B total and 1.3B active parameters, using self-speculative decoding where one set of weights drafts tokens via masked diffusion and verifies them autoregressively in a single forward pass. Zyphra reports up to 2.1x faster decoding than autoregressive decoding of the same weights, with output distribution matching autoregressive decoding. The model scores 61.1% on SWE-bench Verified and averages 49.5% over 16 evals, but trails smaller models on AA-LCR (57.7%) and SWE-bench Pro v2 (58.3%).",
     "summary_zh": "Zyphra 发布了 ZAYA1.5-8B-Diffusion，这是一个面向编程和智能体任务的开放权重扩散语言模型。它采用混合专家（MoE）架构，总参数 8.8B，激活参数 1.3B，通过自推测解码让同一组权重在一次前向传播中先用掩码扩散起草 token，再自回归验证。Zyphra 报告其解码速度比相同权重的自回归解码最高快 2.1 倍，且输出分布与自回归解码一致。该模型在 SWE-bench Verified 上得分 61.1%，16 项评估平均 49.5%，但在 AA-LCR（57.7%）和 SWE-bench Pro v2（58.3%）上落后于更小的模型。",
     "norm_url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release"
+  },
+  {
+    "id": "20261214-redrsi-rl-recursive-self-improvement-of-980f8a",
+    "url": "https://arxiv.org/abs/2612.18215",
+    "title_en": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+    "title_zh": "RedRSI-RL：通过记忆驱动演化工作流与运行时协同设计实现后训练基础设施的递归自我改进",
+    "source_name": "arXiv",
+    "published": "2026-12-11T09:27:16Z",
+    "fetched_at": "2026-12-14T06:28:47Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "recursive-self-improveme",
+      "rl",
+      "infrastructure",
+      "multi-agent",
+      "hot-tuning"
+    ],
+    "image": null,
+    "summary_en": "RedRSI-RL is an algorithm-system co-designed framework for recursive self-improvement (RSI) of post-training and RL infrastructure, addressing bottlenecks of static workflows and launch bindings. It introduces memory-driven self-evolving multi-agent workflows with persistent cross-run memory and guarded verification, and in-engine hot-tuning that tests candidate operators inside running jobs, avoiding full restarts via multi-tier state residency. On 3-stage SFT, it achieves 1.12x speedup vs. static and 1.55x vs. cold search; on a 320-step MoE curriculum, 6.09x wall-clock speedup. Evaluated on 24 GPUs across four scenarios, it outperforms InfraRSI and Codex(/goal), reaching 1.34x (46.8% Train MFU) on 8xH800 RL (DAPO), 1.53x on Clip-Cov, and 3.18x higher throughput on Inkling-2-Mini; extending to autonomous data construction lifts Qwen3-0.6B closed-book QA to 36.92% Val F1 (6.52x).",
+    "summary_zh": "RedRSI-RL 是一个算法-系统协同设计的框架，用于后训练和强化学习（RL）基础设施的递归自我改进（RSI），解决静态工作流和启动绑定的瓶颈。它引入了记忆驱动的自演化多智能体工作流，具备持久跨运行记忆和受保护验证，以及引擎内热调优，可在运行作业内测试候选算子，通过多级状态驻留避免完全重启。在三阶段 SFT 上，相比静态和冷搜索分别实现 1.12 倍和 1.55 倍加速；在 320 步 MoE 课程上实现 6.09 倍挂钟加速。在 24 块 GPU 上的四个场景评估中，它优于 InfraRSI 和 Codex(/goal)，在生产 8xH800 RL（DAPO）上达到 1.34 倍（46.8% Train MFU），Clip-Cov 上 1.53 倍，Inkling-2-Mini 上吞吐量提高 3.18 倍；扩展到训练循环内的自主数据构建，将 Qwen3-0.6B 闭卷问答提升至 36.92% Val F1（6.52 倍）。",
+    "norm_url": "https://arxiv.org/abs/2612.18215"
+  },
+  {
+    "id": "20261214-budget-distribution-reinforcement-learni-9f2fc3",
+    "url": "https://arxiv.org/abs/2612.18022",
+    "title_en": "Budget-Distribution Reinforcement Learning (BDRL)",
+    "title_zh": "预算分布强化学习 (BDRL)",
+    "source_name": "arXiv",
+    "published": "2026-12-11T06:09:14Z",
+    "fetched_at": "2026-12-14T06:28:53Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "reinforcement-learning",
+      "rlvr",
+      "budget-distribution",
+      "pass@k",
+      "code-generation"
+    ],
+    "image": null,
+    "summary_en": "Budget-Distribution Reinforcement Learning (BDRL) trains policies for expected success under a distribution over test-time sampling budgets, reweighting prompts by success probability so larger budgets focus on hard prompts. BDRL generalizes expected-reward RL, fixed-budget pass@k optimization, and MaxRL's truncated maximum-likelihood objective, with an approximate plug-in for existing RLVR pipelines. On mathematical reasoning (SmolLM2-360M, Qwen3-1.7B, Qwen3-4B; nine model-benchmark pairs), GRPO improves pass@1 in all nine pairs but reduces coverage at the largest budget; in seven pairs, at least one fixed-budget BDRL policy improves pass@1 without coverage loss. For example, on Qwen3-4B BeyondAIME, GRPO raises pass@1 from 4.0% to 9.4% but lowers pass@4096 from 65.0% to 55.0%, while BDRL-K8 achieves 9.6% pass@1 and 83.0% pass@4096. In code generation (Qwen3.5-9B on LiveCodeBench), a small-budget mixture (1/2/5) attains 46.0% pass@1, while a larger-budget mixture (8/16/32) trades 4.8 points of pass@1 for 5.3 points of pass@128.",
+    "summary_zh": "预算分布强化学习（BDRL）在测试时采样预算的分布下训练策略以最大化期望成功，通过成功概率对每个提示重新加权，使较大预算将学习信号转向困难提示。BDRL 推广了期望奖励强化学习、固定预算 pass@k 优化以及 MaxRL 的截断最大似然目标，并提供了适用于现有 RLVR 流程的近似即插即用实现。在数学推理任务（SmolLM2-360M、Qwen3-1.7B、Qwen3-4B；九个模型-基准对）上，GRPO 在所有九对中提升了 pass@1，但在最大评估预算下解决的问题数少于初始模型；在七对中，至少一个固定预算的 BDRL 策略在提升 pass@1 的同时没有覆盖损失。例如，在 Qwen3-4B BeyondAIME 上，GRPO 将 pass@1 从 4.0% 提升至 9.4%，但将 pass@4096 从 65.0% 降至 55.0%，而 BDRL-K8 达到相近的 pass@1（9.6%），同时将 pass@4096 提升至 83.0%。在代码生成任务（Qwen3.5-9B 在 LiveCodeBench 上）中，小预算混合（1/2/5）获得最高 pass@1（46.0%），而较大预算混合（8/16/32）以 4.8 个百分点的 pass@1 换取 5.3 个百分点的 pass@128 提升。",
+    "norm_url": "https://arxiv.org/abs/2612.18022"
+  },
+  {
+    "id": "20261214-logits-don-t-lie-simple-supervision-rapi-492e3e",
+    "url": "https://arxiv.org/abs/2612.18000",
+    "title_en": "Logits Don't Lie: Simple Supervision Rapidly Calibrates Reasoning Models",
+    "title_zh": "Logits 不说谎：简单监督快速校准推理模型",
+    "source_name": "arXiv",
+    "published": "2026-12-11T05:37:42Z",
+    "fetched_at": "2026-12-14T06:29:14Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "confidence-calibration",
+      "llm",
+      "supervised-fine-tuning",
+      "reinforcement-learning",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces lie-detector supervised fine-tuning (LD-SFT), a method for confidence calibration in reasoning LLMs that learns a confidence readout from next-token probabilities using graded answers, instead of training the model to reason about uncertainty in natural language as in reinforcement learning with calibration rewards (RLCR). Evaluated on BoolQ, LogiQA 2.0, and HotpotQA-Modified with Qwen3.5-2B, LD-SFT achieves lower held-out Brier scores and comparable answer accuracy to RLCR, while reducing training GPU-hours by 4.5-20.2x and generated training tokens by 7.8-24.5x. When applied after group relative policy optimization (GRPO), LD-SFT significantly improves confidence estimates while preserving the frozen model's reasoning and answers exactly.",
+    "summary_zh": "本文提出 lie-detector supervised fine-tuning (LD-SFT)，一种用于推理大语言模型置信度校准的方法。与基于校准奖励的强化学习（RLCR）训练模型用自然语言推理不确定性不同，LD-SFT 利用分级答案从下一个 token 的概率中学习置信度读出。在 BoolQ、LogiQA 2.0 和 HotpotQA-Modified 上使用 Qwen3.5-2B 评估，LD-SFT 相比 RLCR 获得更低的留出 Brier 分数和相当的答案准确率，同时训练 GPU 小时减少 4.5-20.2 倍，生成的训练 token 减少 7.8-24.5 倍。在 group relative policy optimization (GRPO) 之后应用时，LD-SFT 还能显著改善置信度估计，同时完全保留冻结模型的推理和答案。",
+    "norm_url": "https://arxiv.org/abs/2612.18000"
   },
   {
     "id": "20261211-sakana-ai-autosim-turns-physical-data-in-5ed289",
@@ -660,6 +792,28 @@
     "norm_url": "https://arxiv.org/abs/2612.15131"
   },
   {
+    "id": "20261214-wemm-embedding-omni-pushing-the-embeddin-fd2287",
+    "url": "https://arxiv.org/abs/2612.15097",
+    "title_en": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+    "title_zh": "WeMM-Embedding-Omni：跨模态、任务与规模的嵌入模型新前沿",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-09T14:53:42Z",
+    "fetched_at": "2026-12-14T06:29:18Z",
+    "type": "paper",
+    "category": "model-release",
+    "tags": [
+      "embedding",
+      "multimodal",
+      "model-release",
+      "benchmark",
+      "audio-visual"
+    ],
+    "image": null,
+    "summary_en": "WeMM-Embedding-Omni is a family of universal omnimodal embedding models spanning 0.9B to 35B-A3B parameters with flexible output dimensions. It supports text, images, visual documents, standalone audio, and native audio-visual videos, as well as arbitrarily interleaved inputs. All variants are trained via a three-stage pipeline combining large-scale omnimodal alignment, curated multi-teacher distillation, and joint training that incorporates closed-set decision tasks into the same bi-encoder. The 35B-A3B model achieves 65.4 on MMEB-v3, surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on MAEB audio and MVEB audio-visual video benchmarks, leads on MIEB-lite and MTEB retrieval, and shows solid generalization in closed-set decision-making. Model weights and code are released.",
+    "summary_zh": "WeMM-Embedding-Omni 是一个通用全模态嵌入模型系列，参数规模从 0.9B 到 35B-A3B，支持灵活的输出维度。它支持文本、图像、视觉文档、独立音频和原生音视频视频，以及任意交错输入。所有变体均通过三阶段流程训练：大规模全模态对齐、精选多教师蒸馏，以及将闭集决策任务融入同一双编码器的联合训练。35B-A3B 模型在 MMEB-v3 上达到 65.4，显著超越所有先前模型，甚至 0.9B 模型也超过大多数更大基线。该系列在 MAEB 音频和 MVEB 音视频视频基准上比现有基线高出近 10 分，在 MIEB-lite 和 MTEB 检索上领先，并在闭集决策的初步探索中展现出良好泛化能力。模型权重和代码已发布。",
+    "norm_url": "https://arxiv.org/abs/2612.15097"
+  },
+  {
     "id": "20261210-trl-release-v1-20-0-a783c1",
     "url": "https://github.com/huggingface/trl/releases/tag/v1.20.0",
     "title_en": "trl release v1.20.0",
@@ -680,6 +834,28 @@
     "summary_en": "TRL v1.20.0 adds tree-packed indexed attention support for Qwen4 and Qwen3.8-Flash-Next in AsyncGRPO, using a Triton kernel that makes each indexed layer attend only to selected keys, yielding a 6.4× speedup (6.22s to 0.98s forward+backward on an H100) for a Qwen4-35B-A3B layer at 64k tokens. It supports vLLM 0.35.x with full weight sync, reducing sync time from 22.6s to 1.75s on Qwen4-35B-A3B by keeping the 41GB n-gram table on the server. Online training is faster via completion-length sorting and padding trimming (-56% training time per optimizer step), concurrent async tool calls (9.7s to 2.7s per step), and skipping redundant forward passes. Host memory is bounded with SDPA on H100/B200 by padding to multiples of 128, and online trainers now stop at the chat template's end-of-turn token.",
     "summary_zh": "TRL v1.20.0 在 AsyncGRPO 中为 Qwen4 和 Qwen3.8-Flash-Next 新增树打包索引注意力支持，通过 Triton 内核让每个索引层仅关注其索引器选中的键，在 H100 上 Qwen4-35B-A3B 单层 64k tokens 的前向+反向传播从 6.22 秒降至 0.98 秒，提速 6.4 倍。支持 vLLM 0.35.x 并完整同步权重，在 Qwen4-35B-A3B 上将 41GB n-gram 表保留在服务端，使同步时间从 22.6 秒降至 1.75 秒。在线训练通过按完成长度排序并裁剪填充（每优化器步训练时间减少 56%）、并发异步工具调用（每步从 9.7 秒降至 2.7 秒）以及跳过冗余前向传播来加速。在 H100/B200 上通过填充至 128 的倍数限制 SDPA 的主机内存，在线训练器现在会在聊天模板的回合结束标记处停止生成。",
     "norm_url": "https://github.com/huggingface/trl/releases/tag/v1.20.0"
+  },
+  {
+    "id": "20261214-which-way-does-the-bias-go-the-implied-o-c25702",
+    "url": "https://arxiv.org/abs/2612.14065",
+    "title_en": "Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR",
+    "title_zh": "偏差走向何方？RLVR中奖励依赖采样的隐含目标",
+    "source_name": "arXiv",
+    "published": "2026-12-08T22:48:42Z",
+    "fetched_at": "2026-12-14T06:28:59Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rlvr",
+      "reward-dependent-samplin",
+      "implied-objective",
+      "stopped-sum",
+      "gradient-estimator"
+    ],
+    "image": null,
+    "summary_en": "This paper introduces an implied-objective calculus that maps sampling procedures and gradient estimators in reinforcement learning with verifiable rewards (RLVR) to their implied prompt-level objectives. Under binary rewards and group-mean centering, it proves that dynamic refill (as in DAPO) preserves relative prompt weights up to a global scaling factor, and that fixed-size estimators can only realize polynomial prompt weights, ruling out exact logarithmic and log-odds objectives. The authors propose stopped-sum, an adaptive estimator that samples until both reward outcomes appear and sums gradient contributions with a predictable baseline; without a rollout cap it exactly induces the logit(p)-p objective, while a finite cap smoothly limits emphasis on extreme success probabilities. Experiments with Qwen2.5-Math-1.5B on GSM8K and MATH levels 3-5 validate the predicted sampling and gradient allocation. Under a hard rollout cap, stopped-sum improves pass@1 over GRPO on both training distributions, maintains pass@32 on three of five benchmarks, and significantly improves it on one; a fixed-size control on MATH500 attributes most of the pass@1 gain to the predictable baseline, with the rest from adaptive stopping.",
+    "summary_zh": "本文提出一种隐含目标演算方法，将带可验证奖励的强化学习（RLVR）中的采样过程与梯度估计器映射到其隐含的提示级目标。在二值奖励和组均值中心化下，证明动态补充（如DAPO所用）在全局缩放因子内保持底层估计器的相对提示权重，且固定尺寸估计器只能实现多项式提示权重，无法精确实现对数与对数几率目标。作者提出stopped-sum自适应估计器，采样至两种奖励结果均出现，并使用可预测基线对全部采样轨迹的梯度贡献求和；无轨迹上限时精确诱导logit(p)-p目标，有限上限则平滑限制对极端成功概率提示的强调。在Qwen2.5-Math-1.5B上于GSM8K和MATH 3-5级实验验证了预测的采样与梯度分配。在硬轨迹上限下，stopped-sum在两种训练分布上均提升pass@1（优于GRPO），在五个基准中的三个上保持pass@32，并在一个上显著提升；MATH500上的固定尺寸控制实验表明大部分pass@1增益归因于可预测基线，其余归因于自适应停止。",
+    "norm_url": "https://arxiv.org/abs/2612.14065"
   },
   {
     "id": "20261209-the-creator-of-pok-mon-go-has-built-an-a-83acc8",
@@ -724,6 +900,28 @@
     "summary_en": "Google announced Nano Banana 3, its new AI image model, alongside an updated image generation experience in the Gemini app. The model enables editing single objects, changing object colors via hex codes, updating text to specific fonts, making backgrounds transparent, and adapting images to different aspect ratios. Google claims improvements in multi-turn consistency, subject consistency, and text rendering. The model is rolling out globally starting today across the Gemini App, Google Search, Antigravity, and Gemini Notebook, with access for Google AI Pro and Ultra subscribers in Google Pics, Docs, Slides, and Drive.",
     "summary_zh": "Google 发布了新一代 AI 图像模型 Nano Banana 3，并同步更新了 Gemini 应用中的图像生成体验。该模型支持编辑单个对象、通过十六进制颜色码更改物体颜色、将文本更新为特定字体、使背景透明以及适配不同宽高比。Google 表示，Nano Banana 3 在多轮一致性、主体一致性和文本渲染方面有所改进。该模型即日起在全球范围内推出，覆盖 Gemini 应用、Google 搜索、Antigravity 和 Gemini Notebook，Google AI Pro 和 Ultra 订阅者还可在 Google Pics、Docs、Slides 和 Drive 中使用。",
     "norm_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+  },
+  {
+    "id": "20261214-quantization-scientist-agent-driven-disc-bb6708",
+    "url": "https://arxiv.org/abs/2612.12957",
+    "title_en": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+    "title_zh": "QScientist：面向LLM服务的自动化量化方案发现框架",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-08T11:18:05Z",
+    "fetched_at": "2026-12-14T06:29:04Z",
+    "type": "paper",
+    "category": "performance",
+    "tags": [
+      "quantization",
+      "llm-serving",
+      "agent",
+      "gpu-kernel",
+      "automated-discovery"
+    ],
+    "image": null,
+    "summary_en": "QScientist is the first fully automated agentic framework that discovers deployment-specific quantization schemes and co-designs them with GPU kernels. Without human intervention, it surpasses the Pareto frontier of state-of-the-art quantization methods on downstream benchmarks. In a 4-hour exploration, it found schemes that outperform MACaQ by 1.26× on RTX PRO 6000 and NVFP4 by 1.23× on H200 with vLLM at matching accuracy. This enables automatic, deployment-specific quantization without manual co-design.",
+    "summary_zh": "QScientist是首个全自动智能体框架，能够发现针对特定部署的量化方案，并与GPU内核协同设计。无需人工干预，它在下游基准上超越了当前最优量化方法的帕累托前沿。在4小时的探索中，它发现的方案在匹配下游精度时，在RTX PRO 6000上比MACaQ快1.26倍，在H200（使用vLLM）上比NVFP4快1.23倍。这使得从业者能够自动获得部署特定的量化方案，无需依赖通用解决方案或昂贵的人工协同设计。",
+    "norm_url": "https://arxiv.org/abs/2612.12957"
   },
   {
     "id": "20261209-vllm-release-v0-35-0-58309c",
