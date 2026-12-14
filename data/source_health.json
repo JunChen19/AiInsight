@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T08:17:01Z",
+  "checked_at": "2026-12-14T10:59:03Z",
   "sources": {
     "OpenAI": {
       "in_window": 12,
@@ -77,10 +77,10 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 19,
+      "consecutive_errors": 20,
       "error": "HTTP 429",
       "alerts": [
-        "连续 19 次采集异常"
+        "连续 20 次采集异常"
       ],
       "stages": {
         "去重": 0,
@@ -100,14 +100,14 @@
       }
     },
     "MIT Tech Review AI": {
-      "in_window": 6,
-      "latest_published": "2026-12-11T18:23:07Z",
-      "unchanged_since": "2026-12-12T08:13:48Z",
+      "in_window": 7,
+      "latest_published": "2026-12-14T10:00:00Z",
+      "unchanged_since": "2026-12-14T10:59:03Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 5,
+        "去重": 6,
         "初筛": 1
       }
     },
@@ -400,27 +400,27 @@
       }
     },
     "arXiv": {
-      "in_window": 227,
+      "in_window": 219,
       "latest_published": "2026-12-11T18:20:30Z",
       "unchanged_since": "2026-12-14T06:27:22Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 204,
-        "初筛": 203
+        "去重": 197,
+        "初筛": 196
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 163,
+      "in_window": 165,
       "latest_published": "2026-12-11T18:42:05Z",
       "unchanged_since": "2026-12-14T06:27:22Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 129,
-        "初筛": 119
+        "去重": 131,
+        "初筛": 121
       }
     }
   }
