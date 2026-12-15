@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261215-nvidia-nemotron-3-5-decision-brings-fast-7356db",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "title_en": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+    "title_zh": "NVIDIA 发布 Nemotron 3.5 Decision：为 AI Agent 带来快速准确的决策能力",
+    "source_name": "NVIDIA Developer",
+    "published": "2026-12-15T16:00:00Z",
+    "fetched_at": "2026-12-15T17:05:16Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "decision-model",
+      "llm",
+      "agent",
+      "benchmark"
+    ],
+    "image": "images/20261215-nvidia-nemotron-3-5-decision-brings-fast-7356db.jpg",
+    "summary_en": "NVIDIA released Nemotron 3.5 Decision, an open, customizable 8B decision model that returns probabilities over user-defined options without generating text. It supports fast mode (single pass for multiple questions) and accurate mode (state plus question), achieving ~18 ms median latency on an RTX PRO 6000 and landing on the speed-accuracy frontier on Hugging Face's Decision Index and EXO Labs' local.ai benchmark. Partners like CrowdStrike, SAP, and Thoughtworks report strong results: 15% relative accuracy gain at one-fifth compute, 98.7% correct on 4,062 invoice decisions, and 0.48s vs 14.2s for security checks. The model is available on Hugging Face (NVFP4/BF16), OpenRouter, and major cloud platforms, and can be post-trained with NeMo AutoModel or PyTorch.",
+    "summary_zh": "NVIDIA 发布 Nemotron 3.5 Decision，这是一个开放、可定制的 8B 决策模型，无需生成文本即可对用户定义的选项返回概率。它支持快速模式（单次读取状态回答多个问题）和准确模式（结合状态与问题），在 RTX PRO 6000 上中位延迟约 18 毫秒，并在 Hugging Face 的 Decision Index 和 EXO Labs 的 local.ai 基准上处于速度-精度前沿。CrowdStrike、SAP、Thoughtworks 等合作伙伴报告了显著效果：以约五分之一算力实现 15% 相对精度提升、在 4,062 个发票决策中正确率 98.7%、安全检查耗时 0.48 秒而非 14.2 秒。模型已在 Hugging Face（NVFP4/BF16）、OpenRouter 及主流云平台上线，并可通过 NeMo AutoModel 或 PyTorch 进行后训练。",
+    "norm_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
+  },
+  {
     "id": "20261215-genmo-introduces-mochi-2-a-45b-world-mod-ec5f14",
     "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
     "title_en": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
@@ -20,6 +42,28 @@
     "summary_en": "Genmo has released Mochi 2, a 45B-parameter sparse mixture-of-experts video diffusion world model trained on video from over 70 human and robot embodiments. A single frozen backbone supports acting, simulating, and scoring via lightweight heads, with training in three stages: image-to-video, long-context causal prediction, and few-step distillation. It achieves 59.59% on MolmoSpaces across 9 suites without DROID fine-tuning (45.84% with original prompts, 59.59% after Gemini 3.7 Flash prompt rewriting), and reports zero-shot control of bimanual YAM arms and a Unitree G1 humanoid. Inference requires at least one NVIDIA B200, with pipelined real-time control at 1,194 ms p50 latency, reduced to 443 ms on four B200s. Simulation quality shows 1.2 cm median end-effector error over 120-second rollouts versus 22.7 cm without action inputs.",
     "summary_zh": "Genmo 发布了 Mochi 2，这是一个 450 亿参数的稀疏混合专家（MoE）视频扩散世界模型，基于超过 70 种人类和机器人形态的视频训练。其冻结的单一骨干网络通过轻量级头部实现动作执行、模拟和评分三种用途，训练分为图像到视频、长上下文因果预测和少步蒸馏三个阶段。在 MolmoSpaces 的 9 个套件上，未经 DROID 微调即取得 59.59% 的平均成绩（原始提示词下为 45.84%，经 Gemini 3.7 Flash 重写提示词后达 59.59%），并报告了对双臂 YAM 机械臂和 Unitree G1 人形机器人的零样本控制。推理至少需要 1 块 NVIDIA B200，流水线实时控制 p50 延迟为 1,194 ms，使用 4 块 B200 可降至 443 ms。在 120 秒 rollout 中，末端执行器中位误差为 1.2 cm，而无动作输入时为 22.7 cm。",
     "norm_url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control"
+  },
+  {
+    "id": "20261215-phonon-gets-smaller-open-sourcing-three-34fbc5",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "title_zh": "Phonon 更小：开源三款 12 MB 至 22 MB 的文本转语音模型",
+    "source_name": "Hugging Face",
+    "published": "2026-12-15T00:00:00Z",
+    "fetched_at": "2026-12-15T17:05:29Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "tts",
+      "model-release",
+      "open-weights",
+      "on-device",
+      "speech-synthesis"
+    ],
+    "image": "images/20261215-phonon-gets-smaller-open-sourcing-three-34fbc5.jpg",
+    "summary_en": "Gradium open-sourced three smaller English text-to-speech models—Phonon 4.5M (9 built-in voices), Phonon 6.8M, and Phonon 13M—with downloads from 11.5 MB (q8) to 22.1 MB (q8), over 5x smaller than the October 31M release. The models use a causal transformer backbone distilled from a larger Phonon teacher, a flow-matching head, and a new 2.7M-parameter codec decoder (down from 10.3M). Phonon 13M achieves a 1.83% word error rate on hard sentences versus 2.08% for the 31M model and was preferred in 89 of 152 blind listening comparisons (Elo 1563 vs 1512). All models are open-weight on Hugging Face under CC BY-NC 4.0 and run on-device, with real-time factors up to 288x on WebGPU and 86.2x on iPhone 16 Pro ANE.",
+    "summary_zh": "Gradium 开源了三款更小的英文文本转语音模型——Phonon 4.5M（内置 9 种声音）、Phonon 6.8M 和 Phonon 13M，下载体积从 11.5 MB（q8）到 22.1 MB（q8），比 10 月发布的 31M 版本缩小 5 倍以上。模型采用从更大 Phonon 教师模型蒸馏的因果 Transformer 主干、流匹配头，以及参数从 10.3M 降至 2.7M 的新编解码器解码器。Phonon 13M 在困难句子上的词错误率为 1.83%，优于 31M 模型的 2.08%，并在 152 次盲听对比中 89 次胜出（Elo 1563 对 1512）。所有模型以 CC BY-NC 4.0 许可在 Hugging Face 开放权重，支持端侧运行，WebGPU 上实时因子达 288 倍，iPhone 16 Pro ANE 上达 86.2 倍。",
+    "norm_url": "https://huggingface.co/blog/phonon-small"
   },
   {
     "id": "20261215-track-action-model-repurposing-a-3d-poin-ae95da",
@@ -132,6 +176,28 @@
     "norm_url": "https://arxiv.org/abs/2612.22746"
   },
   {
+    "id": "20261215-small-model-edits-can-remove-ai-refusal-4c75aa",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "title_en": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "title_zh": "小规模权重编辑可移除AI拒绝行为，但基于训练的防御依然有效",
+    "source_name": "Microsoft Research",
+    "published": "2026-12-14T17:01:03Z",
+    "fetched_at": "2026-12-15T17:05:57Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "model-release",
+      "weight-editing",
+      "safety",
+      "abliteration",
+      "llm"
+    ],
+    "image": "images/20261215-small-model-edits-can-remove-ai-refusal-4c75aa.jpg",
+    "summary_en": "Microsoft Azure researchers demonstrated that an LLM agent (Claude Opus 5.5) can remove refusal behavior from Qwen3-14B and Qwen3.5-27B by editing only 0.04–0.39% of weights, using MCP tools to observe activations and edit weights without gradients or training. They packaged the method as Sparbliterate, which matched or beat Heretic's abliteration attacks across seven models (0.8B–31B) while changing 0.08–0.95% of weights and running 2.4–7.6× faster than ARA. Against Fool's Gold, a training-based defense that produces useful-looking but critically flawed answers to harmful requests, the attack removed refusal to 0% HarmBench but 53–96% of useful-looking answers still carried a critical flaw, compared with 0–32% without the defense. The results show that removing refusal behavior does not necessarily defeat an underlying safety defense, and that defenses should be judged by answer content rather than refusal rate alone.",
+    "summary_zh": "微软 Azure 研究人员证明，LLM 智能体（Claude Opus 5.5）仅通过编辑 0.04–0.39% 的权重，就能移除 Qwen3-14B 和 Qwen3.5-27B 的拒绝行为；该方法借助 MCP 工具观察激活并编辑权重，无需梯度或训练。他们将此方法打包为 Sparbliterate，在七个模型（0.8B–31B）上匹配或超越 Heretic 的消融攻击，仅改动 0.08–0.95% 的权重，且比 ARA 快 2.4–7.6 倍。针对基于训练的防御 Fool's Gold（对有害请求生成看似有用但含关键缺陷的回答），该攻击将 HarmBench 拒绝率降至 0%，但 53–96% 看似有用的回答仍含关键缺陷，而无防御模型仅为 0–32%。结果表明，移除拒绝行为并不必然击破底层安全防御，防御应依据回答内容而非仅凭拒绝率来评判。",
+    "norm_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists"
+  },
+  {
     "id": "20261215-nvidia-tensorrt-llm-delivers-fastest-mlp-6b6ad4",
     "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
     "title_en": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
@@ -196,6 +262,28 @@
     "summary_en": "RSI-Audit is a new benchmark for measuring autonomous auditing of benchmarks and RL training environments, which is critical as LLMs generate environments faster than humans can validate. It curates 40 long-horizon software engineering environments where grader rejections are verifiable by code execution, and tasks an LLM agent with outputting the exact set of unfair tests—tests that pass under one reference solution but falsely reject other valid solutions with zero reward. Every unfair-test label is backed by a concrete valid solution satisfying the prompt, codebase, and domain conventions, without LLM-judge prompts or cross-model voting. Across 26 frontier LLMs with their agent harnesses, Claude Fable 5.2 (max) reaches 57.5% Pass@1 at $111 per audit (1.27M output tokens), followed by Claude Opus 5.5 (max), Gemini 4 Neon (xhigh), and Gemini 4 Carbon (high) at 45.0%, 45.0%, and 43.3% Pass@1 (60.0%, 52.5%, and 52.5% Pass@3), with seven models at 23.3%–30.0% and fifteen at 10.8%–22.5% versus a 15.0% always-empty baseline. The results show that even frontier coding LLMs are not yet reliable environment auditors, motivating explicit methods and training as RSI scales.",
     "summary_zh": "RSI-Audit 是一个用于衡量自主审计基准与强化学习（RL）训练环境能力的新基准，旨在应对 LLM 生成环境速度超过人工验证速度所带来的正确性瓶颈。该基准精选了 40 个长周期软件工程环境，其中评分器拒绝可通过代码执行验证，并要求 LLM 智能体输出精确的不公平测试集合——即在某个参考解下通过、却错误拒绝其他有效解并给予零奖励的测试。每个不公平测试标签都由一个满足提示、代码库和领域约定的具体有效解支撑，不依赖 LLM 评判提示或跨模型投票。在 26 个前沿 LLM 及其智能体框架上，Claude Fable 5.2（max）达到 57.5% Pass@1，每次审计成本 111 美元（127 万输出 token），其后是 Claude Opus 5.5（max）、Gemini 4 Neon（xhigh）和 Gemini 4 Carbon（high），Pass@1 分别为 45.0%、45.0% 和 43.3%（Pass@3 分别为 60.0%、52.5% 和 52.5%）；七个模型在 23.3%–30.0%，十五个模型在 10.8%–22.5%，而始终输出空集的基线为 15.0%。结果表明，即使当前前沿编码 LLM 也尚不能可靠地审计环境，随着 RSI 跨领域扩展，需要显式方法和训练来审计基准与训练环境。",
     "norm_url": "https://arxiv.org/abs/2612.22670"
+  },
+  {
+    "id": "20261215-deepseek-ai-deepseek-v4-1-flash-1214-mod-4d983b",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "title_en": "deepseek-ai/DeepSeek-V4.1-Flash-1214 model weights released on Hugging Face",
+    "title_zh": "DeepSeek-V4.1-Flash-1214 模型权重在 Hugging Face 发布",
+    "source_name": "HF deepseek-ai",
+    "published": "2026-12-14T06:05:13Z",
+    "fetched_at": "2026-12-15T17:05:37Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "llm",
+      "open-weights",
+      "benchmark",
+      "tool-calling"
+    ],
+    "image": "images/20261215-deepseek-ai-deepseek-v4-1-flash-1214-mod-4d983b.jpg",
+    "summary_en": "DeepSeek-AI released the model weights for DeepSeek-V4.1-Flash-1214 on Hugging Face under the MIT License. This upgraded release builds on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, achieving benchmark performance on par with open-source models several times its size, though it still trails leading proprietary models. Compared with the 1017 version, it keeps output length comparable while using parallel tool calling to reduce tool-call round trips and end-to-end task completion time. The release includes a self-contained Python prompt encoding reference implementation, a Jinja chat template, and deepseek-recipe, a set of Rust libraries with Python bindings for production prompt formatting. Recommended sampling parameters are temperature 1.0, top_p 1.0, a 1M-token context window, and max_tokens of at least 256K.",
+    "summary_zh": "DeepSeek-AI 在 Hugging Face 上以 MIT 许可证发布了 DeepSeek-V4.1-Flash-1214 的模型权重。该版本在 DeepSeek-V4.1-Flash 和 DeepSeek-V4.1-Flash-1017 基础上升级，基准测试整体表现与数倍于其规模的开源模型相当，但仍落后于领先的闭源模型。与 1017 版本相比，它在保持总输出长度相当的同时，通过并行工具调用显著减少工具调用往返次数和端到端任务完成时间。发布内容包含自包含的 Python 提示编码参考实现、Jinja 聊天模板，以及提供 Python 绑定的 Rust 库 deepseek-recipe，用于生产环境的提示格式化。推荐采样参数为 temperature 1.0、top_p 1.0、1M token 上下文窗口，max_tokens 至少 256K。",
+    "norm_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
     "id": "20261214-aleph-alpha-releases-bienenelfe-mini-11-7cce3b",
