@@ -1,0 +1,26 @@
+{
+  "id": "20261215-rewam-a-unified-framework-for-representa-541e93",
+  "url": "https://arxiv.org/abs/2612.22746",
+  "title_en": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+  "title_zh": "ReWAM：以表征为中心的世界-动作建模统一分析框架",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.22746",
+  "published": "2026-12-14T17:29:26Z",
+  "fetched_at": "2026-12-15T12:42:34Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "world-model",
+    "autonomous-driving",
+    "representation-learning",
+    "planning",
+    "framework"
+  ],
+  "image": null,
+  "summary_en": "ReWAM is a unified framework for studying how world representations shape planning in world-action models (WAMs) for autonomous driving. Under a common architecture, it instantiates inverse dynamics models, world models, and world-action models across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making implicit foundation latents visually inspectable as videos. Models are evaluated progressively through action recovery, appearance-agnostic world-action consistency, and planning, revealing aligned representation trends and an advantage for visual foundation representations. The framework also compares world-action interaction paradigms and introduces a method that directs world-prediction supervision to action generation during training while retaining action-only inference. ReWAM reaches 91.6 PDMS on navtest and 39.3 EPDMS on navhard; its efficient variant retains 91.6 PDMS on navtest at 59 ms, 3.6x faster than inference with future-world generation.",
+  "summary_zh": "ReWAM 是一个统一框架，用于研究自动驾驶世界-动作模型（WAM）中世界表征如何影响规划。在统一架构下，ReWAM 基于九种表征（涵盖 VAE 潜变量、视觉基础特征和驾驶专用 BEV 特征）实例化逆动力学模型、世界模型和世界-动作模型，并可将隐式基础潜变量以视频形式可视化检查。研究通过动作恢复、外观无关的世界-动作一致性和规划逐步评估这些模型，揭示了表征趋势的一致性以及视觉基础表征的优势。该框架还比较了世界-动作交互范式，并提出一种在训练时将世界预测监督导向动作生成、同时保留仅动作推理的新方法。ReWAM 在 navtest 上达到 91.6 PDMS，在 navhard 上达到 39.3 EPDMS；其高效变体在 59 ms 内保持 navtest 91.6 PDMS，比带未来世界生成的推理快 3.6 倍。",
+  "content_en": "World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos. We evaluate these models progressively through action recovery, appearance-agnostic world-action consistency, and planning, revealing aligned representation trends and an advantage for visual foundation representations. Within the same framework, we further compare world-action interaction paradigms and introduce a new method that directs world-prediction supervision to action generation during training while retaining action-only inference. ReWAM achieves strong planning performance, reaching 91.6 PDMS on navtest and 39.3 EPDMS on navhard. Its efficient variant retains 91.6 PDMS on navtest at 59 ms, 3.6x faster than inference with future-world generation.",
+  "content_zh": "世界-动作模型（WAMs）在自动驾驶中与动作一同学习未来场景动态，但世界表征如何影响规划仍不明确。我们提出 ReWAM，一个用于研究世界表征如何塑造规划的统一框架。在统一架构下，ReWAM 在涵盖 VAE latents、视觉基础特征和驾驶专用 BEV 特征的九种表征上实例化了逆动力学模型、世界模型和世界-动作模型，同时使即使是隐式的基础 latents 也能以视频形式进行视觉检查。我们通过动作恢复、外观无关的世界-动作一致性和规划逐步评估这些模型，揭示了表征趋势的一致性以及视觉基础表征的优势。在同一框架内，我们进一步比较了世界-动作交互范式，并引入了一种新方法，在训练期间将世界预测监督导向动作生成，同时保留仅动作推理。ReWAM 取得了强劲的规划性能，在 navtest 上达到 91.6 PDMS，在 navhard 上达到 39.3 EPDMS。其高效变体在 59 ms 内保持了 navtest 上的 91.6 PDMS，比带未来世界生成的推理快 3.6x。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

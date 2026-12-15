@@ -1,0 +1,26 @@
+{
+  "id": "20261215-does-prof-fix-what-it-claims-a-diagnosti-89aafd",
+  "url": "https://arxiv.org/abs/2612.22800",
+  "title_en": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
+  "title_zh": "PROF 是否解决了它声称的问题？RLVR 中过程一致性过滤的诊断性评估",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.22800",
+  "published": "2026-12-14T17:52:54Z",
+  "fetched_at": "2026-12-15T12:42:21Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rlvr",
+    "grpo",
+    "process-reward",
+    "evaluation",
+    "llm"
+  ],
+  "image": null,
+  "summary_en": "The authors independently reimplement PROF-GRPO, a process-reward filtering method for RLVR in mathematical reasoning, and evaluate it with diagnostics beyond average accuracy: pass@k against a base-model anchor, paired bootstrap tests, and cross-family Reasoning-Answer Consistency (RAC) judging. On MATH-500, baseline GRPO does not measurably improve pass@1 over the base model (p=0.88; 95% CI [-1.4, +1.2] pp), while PROF-filtered training reliably outperforms this baseline (+2.9 pp, p<0.001). However, the comparison cannot show that PROF mitigates entropy collapse because the collapse signature is a pass@1 gain paid for with a pass@k loss, and the baseline has no gain to pay with. A 50-step bf16 pilot shows gradients flow and entropy moves, yet up to 70% of rollout groups have zero reward variance and contribute no gradient, pointing to effective batch size rather than a broken pipeline. Two RAC judges from different model families disagree on the sign of the PROF-GRPO gap and are nearly uncorrelated (r=0.12), with one showing pronounced length bias; the authors argue that pass@k against a base-model anchor, paired significance tests, and multi-judge faithfulness scores should accompany accuracy claims for RLVR methods.",
+  "summary_zh": "作者独立复现了用于数学推理 RLVR 的过程奖励过滤方法 PROF-GRPO，并采用超越平均准确率的诊断指标进行评估：以基础模型为锚点的 pass@k、配对 bootstrap 检验以及跨模型家族的推理-答案一致性（RAC）评判。在 MATH-500 上，基线 GRPO 相对基础模型的 pass@1 没有可测量的提升（p=0.88；95% CI [-1.4, +1.2] 个百分点），而 PROF 过滤训练可靠地优于该基线（+2.9 个百分点，p<0.001）。但该比较无法证明 PROF 缓解了熵坍缩，因为坍缩的特征是以 pass@k 损失为代价换取 pass@1 增益，而基线并无增益可付出。50 步 bf16 试点显示梯度正常流动且熵有变化，但高达 70% 的 rollout 组奖励方差为零、不贡献梯度，说明问题在于有效批量大小而非流程故障。来自不同模型家族的两个 RAC 评判器对 PROF-GRPO 差距的符号判断不一致且几乎不相关（r=0.12），其中一个存在明显的长度偏差；作者主张 RLVR 方法的准确率声明应同时附带以基础模型为锚点的 pass@k、配对显著性检验和多评判器忠实度分数。",
+  "content_en": "We present an independent reimplementation of PROF-GRPO (Ye et al., 2025), a process-reward filtering method for RLVR in mathematical reasoning, and evaluate it with diagnostics beyond average accuracy: pass@k against a base-model anchor, paired bootstrap tests, and cross-family Reasoning-Answer Consistency (RAC) judging. On MATH-500, our baseline GRPO run does not measurably improve pass@1 over the base model (p=0.88; 95% CI [-1.4, +1.2] pp). PROF-filtered training reliably outperforms this baseline (+2.9 pp, p<0.001), but the comparison cannot show that PROF mitigates entropy collapse: the collapse signature is a pass@1 gain paid for with a pass@k loss, and our baseline has no gain to pay with. A 50-step bf16 pilot shows why the baseline does not learn: gradients flow and entropy moves, yet up to 70% of rollout groups have zero reward variance and contribute no gradient, which points to effective batch size rather than a broken pipeline. Two RAC judges from different model families disagree on the sign of the PROF-GRPO gap and are nearly uncorrelated (r=0.12), and one has a pronounced length bias. Average accuracy hides all of this. We argue that pass@k against a base-model anchor, paired significance tests, and multi-judge faithfulness scores should accompany accuracy claims for RLVR methods.",
+  "content_zh": "我们提出了 PROF-GRPO（Ye et al., 2025）的独立重新实现，这是一种用于数学推理中 RLVR 的过程奖励过滤方法，并通过超越平均准确率的诊断手段对其进行评估：以基础模型为锚点的 pass@k、配对 bootstrap 检验，以及跨模型家族的推理-答案一致性（RAC）评判。在 MATH-500 上，我们的基线 GRPO 运行在 pass@1 上相较基础模型没有可测量的提升（p=0.88；95% CI [-1.4, +1.2] pp）。经 PROF 过滤的训练可靠地优于该基线（+2.9 pp，p<0.001），但这一比较无法表明 PROF 缓解了熵坍缩：坍缩的特征是以 pass@k 损失为代价换取 pass@1 增益，而我们的基线并无增益可供付出。一项 50 步的 bf16 试点实验揭示了基线为何没有学习：梯度在流动、熵在变化，但高达 70% 的 rollout 组奖励方差为零、不贡献任何梯度，这表明问题在于有效批量大小，而非流水线损坏。来自不同模型家族的两个 RAC 评判器在 PROF-GRPO 差距的符号上存在分歧，且几乎不相关（r=0.12），其中一个还存在明显的长度偏差。平均准确率掩盖了这一切。我们认为，对于 RLVR 方法的准确率声明，应当同时附带以基础模型为锚点的 pass@k、配对显著性检验以及多评判器忠实度分数。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

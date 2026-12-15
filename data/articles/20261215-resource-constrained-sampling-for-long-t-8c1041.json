@@ -1,0 +1,26 @@
+{
+  "id": "20261215-resource-constrained-sampling-for-long-t-8c1041",
+  "url": "https://arxiv.org/abs/2612.22677",
+  "title_en": "Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR",
+  "title_zh": "面向长尾多域 RLVR 的资源受限采样方法",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.22677",
+  "published": "2026-12-14T16:52:01Z",
+  "fetched_at": "2026-12-15T12:42:38Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "rlvr",
+    "long-tailed",
+    "sampling",
+    "vision-language"
+  ],
+  "image": null,
+  "summary_en": "This paper addresses training resource allocation in long-tailed multi-domain reinforcement learning with verifiable rewards (RLVR) for vision-language tasks. Through controlled single-domain experiments, the authors characterize how each domain responds to prompt diversity and continued optimization, finding that some domains gain most with few distinct prompts while others benefit from greater diversity and longer training. They propose Reinforcement Learning with Resource-constrained Sampling (RLRS), which allocates training resources according to online estimates of domain learning potential and, within each selected domain, estimates prompt utility from mean absolute rollout advantages to sample higher-utility prompts more frequently. Because prompt reuse varies across domains, utility estimates rely on different numbers of rollout observations, and RLRS strengthens prompt prioritization as estimates become more reliable on average. Experiments on visual question-answering tasks under long-tailed multi-domain training show consistent overall accuracy gains over strong curriculum baselines.",
+  "summary_zh": "本文研究视觉语言任务中带可验证奖励的强化学习（RLVR）在长尾多域训练下的资源分配问题。作者通过受控的单域实验刻画各域对提示多样性和持续优化的响应，发现部分域仅需少量不同提示和有限优化即可获得大部分收益，而另一些域则受益于更高的多样性和更长的训练。为此提出资源受限采样强化学习（RLRS），依据在线估计的域学习潜力分配训练资源，并在选定的域内基于平均绝对 rollout 优势估计提示效用，更频繁地采样高效用提示。由于各域提示复用程度不同，效用估计基于不同数量的 rollout 观测，随着域内效用估计平均更可靠，RLRS 会加强提示优先级。在长尾多域训练的视觉问答任务上，该方法相比强课程学习基线在整体准确率上取得一致提升。",
+  "content_en": "This paper studies training resource allocation in long-tailed multi-domain reinforcement learning with verifiable rewards (RLVR) for vision-language tasks. To guide allocation between data-rich head domains and data-scarce tail domains, we characterize each domain's response to prompt diversity and continued optimization through controlled single-domain experiments. Some domains achieve most of their gains with few distinct prompts and limited optimization, while others benefit from greater diversity and continued training. Sampling domains in proportion to their size or with equal probability overlooks these differences in learning potential. We introduce Reinforcement Learning with Resource-constrained Sampling (RLRS), a simple but effective approach that allocates training resources according to online estimates of domain learning potential. Within each selected domain, RLRS estimates prompt utility from mean absolute rollout advantages and samples higher-utility prompts more frequently. Because prompt reuse varies across domains, these estimates are based on different numbers of rollout observations. As utility estimates within a domain become more reliable on average, RLRS strengthens prompt prioritization. Experiments on visual question-answering tasks under long-tailed multi-domain training show consistent gains in overall accuracy over strong curriculum baselines.",
+  "content_zh": "本文研究面向视觉语言任务、具有可验证奖励的强化学习（RLVR）中长尾多域的训练资源分配问题。为指导数据丰富的头部域与数据稀缺的尾部域之间的资源分配，我们通过受控的单域实验刻画了每个域对提示多样性和持续优化的响应。部分域仅需少量不同提示和有限优化即可获得大部分收益，而另一些域则受益于更高的多样性和持续训练。按域规模比例采样或以等概率采样，都会忽视这些学习潜力上的差异。我们提出资源受限采样强化学习（RLRS），这是一种简单而有效的方法，根据对域学习潜力的在线估计来分配训练资源。在每个选定的域内，RLRS 通过平均绝对 rollout 优势估计提示效用，并更频繁地采样高效用提示。由于提示复用情况因域而异，这些估计基于不同数量的 rollout 观测。随着域内效用估计平均而言变得更加可靠，RLRS 会加强提示优先级。在长尾多域训练下的视觉问答任务实验中，该方法在整体准确率上相较强课程学习基线取得了持续提升。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

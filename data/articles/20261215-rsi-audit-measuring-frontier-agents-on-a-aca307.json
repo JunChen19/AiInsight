@@ -1,0 +1,26 @@
+{
+  "id": "20261215-rsi-audit-measuring-frontier-agents-on-a-aca307",
+  "url": "https://arxiv.org/abs/2612.22670",
+  "title_en": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+  "title_zh": "RSI-Audit：衡量前沿智能体审计RL环境以支持递归自我改进的能力",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.22670",
+  "published": "2026-12-14T16:49:03Z",
+  "fetched_at": "2026-12-15T12:42:43Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "benchmark",
+    "rl",
+    "llm",
+    "agent",
+    "evaluation"
+  ],
+  "image": null,
+  "summary_en": "RSI-Audit is a new benchmark for measuring autonomous auditing of benchmarks and RL training environments, which is critical as LLMs generate environments faster than humans can validate. It curates 40 long-horizon software engineering environments where grader rejections are verifiable by code execution, and tasks an LLM agent with outputting the exact set of unfair tests—tests that pass under one reference solution but falsely reject other valid solutions with zero reward. Every unfair-test label is backed by a concrete valid solution satisfying the prompt, codebase, and domain conventions, without LLM-judge prompts or cross-model voting. Across 26 frontier LLMs with their agent harnesses, Claude Fable 5.2 (max) reaches 57.5% Pass@1 at $111 per audit (1.27M output tokens), followed by Claude Opus 5.5 (max), Gemini 4 Neon (xhigh), and Gemini 4 Carbon (high) at 45.0%, 45.0%, and 43.3% Pass@1 (60.0%, 52.5%, and 52.5% Pass@3), with seven models at 23.3%–30.0% and fifteen at 10.8%–22.5% versus a 15.0% always-empty baseline. The results show that even frontier coding LLMs are not yet reliable environment auditors, motivating explicit methods and training as RSI scales.",
+  "summary_zh": "RSI-Audit 是一个用于衡量自主审计基准与强化学习（RL）训练环境能力的新基准，旨在应对 LLM 生成环境速度超过人工验证速度所带来的正确性瓶颈。该基准精选了 40 个长周期软件工程环境，其中评分器拒绝可通过代码执行验证，并要求 LLM 智能体输出精确的不公平测试集合——即在某个参考解下通过、却错误拒绝其他有效解并给予零奖励的测试。每个不公平测试标签都由一个满足提示、代码库和领域约定的具体有效解支撑，不依赖 LLM 评判提示或跨模型投票。在 26 个前沿 LLM 及其智能体框架上，Claude Fable 5.2（max）达到 57.5% Pass@1，每次审计成本 111 美元（127 万输出 token），其后是 Claude Opus 5.5（max）、Gemini 4 Neon（xhigh）和 Gemini 4 Carbon（high），Pass@1 分别为 45.0%、45.0% 和 43.3%（Pass@3 分别为 60.0%、52.5% 和 52.5%）；七个模型在 23.3%–30.0%，十五个模型在 10.8%–22.5%，而始终输出空集的基线为 15.0%。结果表明，即使当前前沿编码 LLM 也尚不能可靠地审计环境，随着 RSI 跨领域扩展，需要显式方法和训练来审计基准与训练环境。",
+  "content_en": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement. We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM agent is tasked with outputting the exact set of unfair tests: tests that pass under one reference solution yet falsely reject other valid solutions with zero reward. Every unfair-test label is backed by a concrete valid solution that satisfies the prompt, codebase, and domain conventions yet fails the test, without relying on LLM-judge prompts or cross-model voting. Across 26 frontier LLMs paired with their agent harnesses, Claude Fable 5.2 (max) reaches 57.5% Pass@1 but costs $111 per audit (1.27M output tokens), followed by Claude Opus 5.5 (max), Gemini 4 Neon (xhigh), and Gemini 4 Carbon (high) at 45.0%, 45.0%, and 43.3% Pass@1 (60.0%, 52.5%, and 52.5% Pass@3), seven models at 23.3%--30.0%, and fifteen models at 10.8%--22.5% (vs. 15.0% for an always-empty baseline). These results show that even today's frontier coding LLMs are not yet reliable environment auditors, motivating explicit methods and training to audit benchmarks and training environments as RSI scales across domains.",
+  "content_zh": "自动化评估与强化学习（RL）奖励是递归自我改进（RSI）的主要驱动力，然而随着大语言模型（LLM）生成基准和 RL 环境的速度超过人类验证的速度，确保其正确性已成为关键瓶颈。若不加以控制，有缺陷的环境会扭曲评估信号并污染 RL 训练奖励，从而误导自我改进。我们提出 RSI-Audit 来衡量对基准和训练环境的自主审计，精心构建了 40 个长周期软件工程环境，其中评分器的拒绝可通过代码执行进行验证，并让一个 LLM 智能体负责输出不公平测试的精确集合：即在一种参考解决方案下能够通过、却错误地拒绝其他有效解决方案并给予零奖励的测试。每个不公平测试标签都由一个具体的有效解决方案作为支撑，该方案满足提示、代码库和领域约定，却无法通过该测试，且不依赖 LLM 评判提示或跨模型投票。在 26 个前沿 LLM 及其智能体框架的测试中，Claude Fable 5.2 (max) 达到 57.5% Pass@1，但每次审计成本为 $111（1.27M 输出 token），紧随其后的是 Claude Opus 5.5 (max)、Gemini 4 Neon (xhigh) 和 Gemini 4 Carbon (high)，Pass@1 分别为 45.0%、45.0% 和 43.3%（Pass@3 分别为 60.0%、52.5% 和 52.5%），七个模型在 23.3%--30.0% 之间，十五个模型在 10.8%--22.5% 之间（而始终输出空集的基线为 15.0%）。这些结果表明，即便是当今的前沿编码 LLM 也尚不能成为可靠的环境审计者，这促使我们随着 RSI 在各领域的扩展，开发明确的方法和训练来审计基准与训练环境。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

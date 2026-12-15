@@ -1,0 +1,26 @@
+{
+  "id": "20261215-track-action-model-repurposing-a-3d-poin-ae95da",
+  "url": "https://arxiv.org/abs/2612.22942",
+  "title_en": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+  "title_zh": "Track Action Model：将3D点跟踪器改造为可泛化的操作策略",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.22942",
+  "published": "2026-12-14T18:58:06Z",
+  "fetched_at": "2026-12-15T12:42:15Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "manipulation",
+    "3d-tracking",
+    "zero-shot-transfer",
+    "robot-policy",
+    "synthetic-data"
+  ],
+  "image": null,
+  "summary_en": "The paper presents Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker as a generalizable manipulation policy. Given a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and an action head reads these motion latents at task-relevant points to predict a full sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks involving occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Retaining dense track supervision during action learning improves both forecasting accuracy and task success.",
+  "summary_zh": "本文提出 Track Action Model（TAM），将预训练的视频扩散3D点跟踪器改造为可泛化的机器人操作策略。给定单帧 RGB-D 观测和指令，TAM 预测锚定于初始场景的稠密3D场景运动，其动作头在任务相关点上读取这些运动潜变量，从而预测完整的机器人位姿序列和夹爪指令。TAM 仅在合成数据上训练，即可零样本迁移到包含遮挡、干扰物和倾倒任务的真实场景，性能优于视频生成流水线和基于 VLM 的仿真训练策略。仅需十次演示，它就能学习新任务并适应所有基线均失败的布局；在动作学习过程中保留稠密跟踪监督可同时提升运动预测精度和任务成功率。",
+  "content_en": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.",
+  "content_zh": "我们提出 Track Action Model（TAM），它将预训练的视频扩散 3D 点跟踪器改造为操作策略。基于单次 RGB-D 观测和一条指令，TAM 预测锚定于初始场景的稠密 3D 场景运动，其动作头在任务相关点处读取这些运动潜变量，以预测完整的机器人位姿与夹爪指令序列。TAM 仅在合成数据上训练，却能零样本迁移至存在遮挡、干扰物和倾倒任务的真实世界任务，表现优于视频生成流程和基于模拟数据训练的 VLM 策略。仅需十次演示，它就能学习新任务并适应所有基线均失败的布局。在动作学习过程中保留稠密跟踪监督可同时提升预测准确性和任务成功率。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
