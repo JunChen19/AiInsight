@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-16T08:49:40Z",
+  "checked_at": "2026-12-16T10:17:11Z",
   "sources": {
     "OpenAI": {
       "in_window": 20,
-      "latest_published": "2026-12-15T18:00:00Z",
-      "unchanged_since": "2026-12-16T07:42:27Z",
+      "latest_published": "2026-12-16T00:00:00Z",
+      "unchanged_since": "2026-12-16T10:17:11Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
@@ -77,10 +77,10 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 25,
+      "consecutive_errors": 26,
       "error": "HTTP 429",
       "alerts": [
-        "连续 25 次采集异常",
+        "连续 26 次采集异常",
         "8 天未发现更新"
       ],
       "stages": {
@@ -421,39 +421,39 @@
       }
     },
     "HF nvidia": {
-      "in_window": 2,
-      "latest_published": "2026-12-14T20:39:12Z",
-      "unchanged_since": "2026-12-15T17:02:19Z",
+      "in_window": 3,
+      "latest_published": "2026-12-15T13:10:35Z",
+      "unchanged_since": "2026-12-16T10:17:11Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 2,
-        "初筛": 2
+        "去重": 3,
+        "初筛": 3
       }
     },
     "arXiv": {
-      "in_window": 301,
+      "in_window": 297,
       "latest_published": "2026-12-15T18:58:43Z",
       "unchanged_since": "2026-12-16T07:42:27Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 278,
-        "初筛": 278
+        "去重": 274,
+        "初筛": 274
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 143,
+      "in_window": 144,
       "latest_published": "2026-12-15T18:01:01Z",
       "unchanged_since": "2026-12-16T07:42:27Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 107,
-        "初筛": 103
+        "去重": 109,
+        "初筛": 105
       }
     }
   }
