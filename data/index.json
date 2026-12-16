@@ -1,5 +1,71 @@
 [
   {
+    "id": "20261216-lyria-4-evolving-music-generation-into-c-6df0d1",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "title_en": "Lyria 4: Evolving music generation into co-production",
+    "title_zh": "Lyria 4：将音乐生成演进为协同创作",
+    "source_name": "Google DeepMind",
+    "published": "2026-12-15T18:01:30Z",
+    "fetched_at": "2026-12-16T07:43:22Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "music-generation",
+      "model-release",
+      "audio-editing",
+      "gemini-api",
+      "synthid"
+    ],
+    "image": "images/20261216-lyria-4-evolving-music-generation-into-c-6df0d1.jpg",
+    "summary_en": "Google introduces Lyria 4, a new music generation model designed as a studio collaborator. It first analyzes audio into timestamped sections with instruments, tempo, styling, and lyrics, then creates a structured song plan before generating audio, enabling conversational steering and section-level edits. The model supports audio references such as uploaded stems, hummed melodies, and 5-to-20-second style clips, plus prompt-controlled stem editing, genre swaps, and covers that preserve vocals. It renders 48kHz audio up to five minutes, offers lyric translation across six languages while preserving vocal timbre and cadence, and carries SynthID watermarks. Lyria 4 is rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible Google AI Ultra subscribers, with private preview in Gemini for business.",
+    "summary_zh": "Google 推出新一代音乐生成模型 Lyria 4，定位为录音室协同创作工具。模型先对音频进行时间戳分段分析，识别乐器、速度（BPM）、风格和歌词，并在生成音频前规划结构化歌曲大纲，支持对话式引导和局部段落编辑。它支持上传单轨音频、哼唱旋律或 5 至 20 秒风格片段作为参考，并提供提示词控制的音轨编辑、曲风转换及保留人声的翻唱功能。模型输出 48kHz 音频，最长五分钟，支持英语、西班牙语、法语、意大利语、葡萄牙语和日语歌词翻译，同时保持歌手音色、旋律与节奏。所有生成或编辑音轨均嵌入 SynthID 音频水印。Lyria 4 已在 Google Flow Music、Gemini API、Google AI Studio 及面向符合条件的 Google AI Ultra 订阅者的 Gemini 应用中推出，并在 Gemini for business 中通过 API 提供私有预览。",
+    "norm_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
+  },
+  {
+    "id": "20261216-nvidia-kumo-labs-tabular-language-predic-ef4640",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "title_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "title_zh": "NVIDIA Kumo-Labs 表格语言预测模型：将表格上下文学习引入 LLM",
+    "source_name": "Hugging Face",
+    "published": "2026-12-15T18:00:53Z",
+    "fetched_at": "2026-12-16T07:43:40Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "tabular-data",
+      "llm",
+      "multimodal",
+      "model-release",
+      "in-context-learning"
+    ],
+    "image": "images/20261216-nvidia-kumo-labs-tabular-language-predic-ef4640.jpg",
+    "summary_en": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal LLM that combines a tabular foundation model (TFM) encoder, NVIDIA Kumo Tabular, with an LLM (Nemotron 3 Nano) to perform in-context learning on tabular data. A trained projector maps the TFM's representation of the query row into a handful of LLM tokens, keeping prompt length constant regardless of table size; a 71,000-row table would otherwise require over 21 million tokens. The model is trained on over 1 million synthetic examples generated from WorldSCM schemas with LLM-written descriptions, using LoRA fine-tuning for the TFM and LLM and full training for projectors and soft prompt tokens. On 31 classification datasets, TLP outperforms both components at low context sizes, improving AUROC by up to 22% over the TFM and 12% over the LLM, and achieves 15x faster inference than the LLM at the largest context size. Model weights are released on Hugging Face under the OpenMDW-1.1 license for commercial use, with code on GitHub.",
+    "summary_zh": "NVIDIA Kumo-Labs 表格语言预测模型（TLP）是一种多模态大语言模型，它将表格基础模型（TFM）编码器 NVIDIA Kumo Tabular 与 LLM（Nemotron 3 Nano）结合，实现对表格数据的上下文学习。一个训练好的投影器将 TFM 对查询行的表示映射为少量 LLM token，使提示长度不随表格行数增长；71,000 行的表格若转为文本将超过 2100 万 token。模型在超过 100 万个由 WorldSCM 模式生成、并附有 LLM 撰写描述的合成样本上训练，TFM 和 LLM 使用 LoRA 微调，投影器和软提示 token 全量训练。在 31 个分类数据集上，TLP 在低上下文行数时优于两个组件，AUROC 相比 TFM 最高提升 22%，相比 LLM 提升 12%，并在最大上下文规模下实现比 LLM 快 15 倍的推理。模型权重以 OpenMDW-1.1 许可证在 Hugging Face 开放（可商用），代码在 GitHub 发布。",
+    "norm_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+  },
+  {
+    "id": "20261216-looped-delta-n-gram-recitation-as-the-ad-39e46c",
+    "url": "https://arxiv.org/abs/2612.24932",
+    "title_en": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+    "title_zh": "Looped Delta N-gram：以复述作为前向写入 N-gram 记忆的寻址方式",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-15T17:26:17Z",
+    "fetched_at": "2026-12-16T07:43:58Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "memory",
+      "n-gram",
+      "model-release",
+      "llm",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "Looped Delta N-gram extends the Delta N-gram memory approach by using autoregressive generation itself as the memory address, closing the write-read loop. A frozen backbone encodes evidence in 128-token blocks and writes bounded vectors into normalized 1-3-gram rows under a frequency-scaled radial cap and a differentiable frequency-priced quadratic program with budget B. At question time, with no evidence in context, a recite-then-answer readout restates supporting facts; each generated token forms the next 1-3-gram address before decoder layer 2, pulling stored continuations into the residual stream. The paper formalizes the discounted least-squares write family, the budget's cross-row competition Jacobian, Bucket-Delta as bucket-local linear delta-attention, and a frozen expert-code fallback via binary cosine equivalence and a bivariate-normal surrogate. On frozen Qwen3-8B across 3,095 unseen questions, Mean-Slot answers 499/1,307 memory questions versus 21 closed-book and 916 full-context (53.4% of the full-context memory gain), outperforming direct readout by 17.5 pp and full context on two-hop bAbI QA2 (66.7% vs. 40.0%), with unwritten-text drift within check lines overall (0.0037 nats/token, 2.16% flips). Diagnostics reveal a single-write vs. 16-round overwrite trade-off (Bucket-Delta 95.8% vs. Mean-Slot 25.0%) and isolate a three-condition failure boundary on natural text (HotpotQA, LoCoMo, 35,000-write chain); on Qwen3.8-Flash-Next's native table the loop lifts memory answers from 38 closed-book to 135/1,307 (9.1% of the 1,065 net full-context gain), with weaker 2%-step writes, above-line drift (0.0211 / 5.89%), and replicated HotpotQA derailment (38 -> 29/97).",
+    "summary_zh": "Looped Delta N-gram 将自回归生成本身用作记忆地址，闭合了 Delta N-gram 的写入—读取回路。冻结的主干网络以 128 token 块编码证据，在频率缩放的径向上限与预算为 B 的可微频率定价二次规划下，将有界向量写入归一化的 1-3-gram 行。提问时上下文中不含证据， recite-then-answer 读出会复述支撑事实；每个生成 token 在解码器第 2 层之前形成下一个 1-3-gram 地址，将存储的续写拉入残差流。论文形式化了折扣最小二乘写入族、预算的跨行竞争雅可比、作为桶局部线性 delta-attention 的 Bucket-Delta，以及基于二元余弦等价与二元正态代理的冻结专家码回退机制。在冻结的 Qwen3-8B 上对 3,095 个未见问题，Mean-Slot 在 1,307 个记忆问题中答对 499 个，对比闭卷 21 个与全上下文 916 个（占全上下文记忆增益的 53.4%），比直接读出高 17.5 个百分点，并在两跳 bAbI QA2 上超过全上下文（66.7% vs. 40.0%），未写入文本漂移整体在检查线内（0.0037 nats/token，2.16% 翻转）。诊断揭示单次写入与 16 轮覆写的权衡（Bucket-Delta 95.8% vs. Mean-Slot 25.0%），并定位了自然文本上的三条件失效边界（HotpotQA、LoCoMo、35,000 次写入链）；在 Qwen3.8-Flash-Next 的原生表上，该回路将记忆答案从闭卷 38 提升至 135/1,307（占从 38 到 1,103 的 1,065 净全上下文增益的 9.1%），但 2% 步长写入较弱、漂移超线（0.0211 / 5.89%），并复现了 HotpotQA 脱轨（38 -> 29/97）。",
+    "norm_url": "https://arxiv.org/abs/2612.24932"
+  },
+  {
     "id": "20261215-nvidia-nemotron-3-5-decision-brings-fast-7356db",
     "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
     "title_en": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
@@ -20,6 +86,50 @@
     "summary_en": "NVIDIA released Nemotron 3.5 Decision, an open, customizable 8B decision model that returns probabilities over user-defined options without generating text. It supports fast mode (single pass for multiple questions) and accurate mode (state plus question), achieving ~18 ms median latency on an RTX PRO 6000 and landing on the speed-accuracy frontier on Hugging Face's Decision Index and EXO Labs' local.ai benchmark. Partners like CrowdStrike, SAP, and Thoughtworks report strong results: 15% relative accuracy gain at one-fifth compute, 98.7% correct on 4,062 invoice decisions, and 0.48s vs 14.2s for security checks. The model is available on Hugging Face (NVFP4/BF16), OpenRouter, and major cloud platforms, and can be post-trained with NeMo AutoModel or PyTorch.",
     "summary_zh": "NVIDIA 发布 Nemotron 3.5 Decision，这是一个开放、可定制的 8B 决策模型，无需生成文本即可对用户定义的选项返回概率。它支持快速模式（单次读取状态回答多个问题）和准确模式（结合状态与问题），在 RTX PRO 6000 上中位延迟约 18 毫秒，并在 Hugging Face 的 Decision Index 和 EXO Labs 的 local.ai 基准上处于速度-精度前沿。CrowdStrike、SAP、Thoughtworks 等合作伙伴报告了显著效果：以约五分之一算力实现 15% 相对精度提升、在 4,062 个发票决策中正确率 98.7%、安全检查耗时 0.48 秒而非 14.2 秒。模型已在 Hugging Face（NVFP4/BF16）、OpenRouter 及主流云平台上线，并可通过 NeMo AutoModel 或 PyTorch 进行后训练。",
     "norm_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
+  },
+  {
+    "id": "20261216-visualreasoninggym-adaptive-and-verifiab-dd1f81",
+    "url": "https://arxiv.org/abs/2612.24740",
+    "title_en": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+    "title_zh": "VisualReasoningGym：面向科学和自然图像组合推理的自适应可验证RLVR数据集",
+    "source_name": "arXiv",
+    "published": "2026-12-15T15:58:00Z",
+    "fetched_at": "2026-12-16T07:43:46Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rlvr",
+      "multimodal-reasoning",
+      "dataset",
+      "benchmark",
+      "rl"
+    ],
+    "image": null,
+    "summary_en": "The authors identify a limitation of static visual datasets for RLVR training of multimodal reasoning models: each image is tied to a fixed question that only provides learning signal for some models and only until mastery. They propose representing visual datasets as a generative process over images, annotations, and reasoning operations, generating questions at the policy's learning frontier during training and at increasing difficulty during evaluation. They instantiate this in VisualReasoningGym, a framework that repurposes existing datasets into adaptive, verifiable RLVR datasets by sampling atomic visual tasks per image and composing their answers via parametric reasoning programs such as algebraic expressions, recurrences, and combinatorials. Rollout feedback dynamically adjusts compositional difficulty. Evaluated as a benchmark, even the best of 7 frontier models completes 8 difficulty levels on only 71.4% of images; as on-policy RL training data, continuing RLVR from Qwen3-VL-8B raises held-out accuracy by +17.9 points and pass@5 compositional proficiency from 4.68 to 6.07 of 8 levels, with gains transferring to 11/14 external benchmarks and to Nemotron-Omni (+7.6 accuracy points).",
+    "summary_zh": "作者指出静态视觉数据集在RLVR训练多模态推理模型中的局限：每张图像绑定固定问题，仅对部分模型提供学习信号且掌握后即失效。他们提出将视觉数据集表示为图像、标注与推理操作的生成过程，训练时在策略学习前沿生成问题，评估时逐步提高难度直至模型失败。VisualReasoningGym框架据此将现有数据集改造为自适应、可验证的RLVR数据集：为每张图像采样原子视觉任务作为独立问题，并用参数化推理程序（如代数表达式、递推和组合运算）组合其答案，模型需自行回答视觉问题并对答案执行推理操作，rollout反馈动态调整组合难度。作为基准评估时，7个前沿模型中最佳者仅在71.4%的图像上完成8个难度级别；作为on-policy RL训练数据时，从Qwen3-VL-8B继续RLVR使留出准确率提升+17.9点，pass@5组合能力从4.68升至6.07（满分8级），增益迁移至11/14个外部基准及Nemotron-Omni（+7.6准确率点）。",
+    "norm_url": "https://arxiv.org/abs/2612.24740"
+  },
+  {
+    "id": "20261216-breaking-the-orchestration-monoculture-t-27ef32",
+    "url": "https://arxiv.org/abs/2612.24687",
+    "title_en": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+    "title_zh": "打破编排单一化：通过多编排强化学习训练可泛化的LLM智能体",
+    "source_name": "arXiv",
+    "published": "2026-12-15T15:35:16Z",
+    "fetched_at": "2026-12-16T07:43:51Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "llm-agents",
+      "orchestration",
+      "grpo",
+      "tool-use"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces Multi-Orchestration Reinforcement Learning (MORL), which jointly trains a shared LLM agent policy across a fixed pool of structurally diverse orchestrations (e.g., ReAct) using independent per-orchestration GRPO groups, rather than training under a single fixed orchestration. To address the drift in an orchestration's training value as policy capability grows, the authors propose D-MORL, which applies Discounted-UCB (D-UCB) to select a subset of orchestrations, reallocating rollout budget to currently valuable ones while keeping degraded or initially disadvantaged orchestrations recoverable via exploration. On seven Search QA benchmarks, MORL outperforms a rollout-matched single-orchestration baseline by 5.3 EM points on average, with OOD multi-hop gains of +7.8 on Bamboogle and +5.7 on MuSiQue. It also shows consistent improvements on ALFWorld and WebShop across model sizes and domains.",
+    "summary_zh": "该论文提出多编排强化学习（MORL），不再在单一固定编排（如ReAct）下训练，而是通过独立的按编排分组的GRPO组，在结构多样的编排池上联合训练共享的LLM智能体策略。针对编排的训练价值随策略能力增长而漂移的问题，作者进一步提出D-MORL，使用折扣UCB（D-UCB）高效选择编排子集，将rollout预算重新分配给当前有价值的编排，同时通过探索保持暂时退化或初始劣势编排的可恢复性。在七个Search QA基准上，MORL平均比rollout匹配的单编排基线高5.3个EM点，在OOD多跳集上提升显著（Bamboogle +7.8，MuSiQue +5.7）。在ALFWorld和WebShop上也取得一致提升，展示了跨模型规模和领域的强任务泛化性与编排适应性。",
+    "norm_url": "https://arxiv.org/abs/2612.24687"
   },
   {
     "id": "20261215-genmo-introduces-mochi-2-a-45b-world-mod-ec5f14",

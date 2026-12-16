@@ -1,0 +1,26 @@
+{
+  "id": "20261216-visualreasoninggym-adaptive-and-verifiab-dd1f81",
+  "url": "https://arxiv.org/abs/2612.24740",
+  "title_en": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+  "title_zh": "VisualReasoningGym：面向科学和自然图像组合推理的自适应可验证RLVR数据集",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.24740",
+  "published": "2026-12-15T15:58:00Z",
+  "fetched_at": "2026-12-16T07:43:46Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rlvr",
+    "multimodal-reasoning",
+    "dataset",
+    "benchmark",
+    "rl"
+  ],
+  "image": null,
+  "summary_en": "The authors identify a limitation of static visual datasets for RLVR training of multimodal reasoning models: each image is tied to a fixed question that only provides learning signal for some models and only until mastery. They propose representing visual datasets as a generative process over images, annotations, and reasoning operations, generating questions at the policy's learning frontier during training and at increasing difficulty during evaluation. They instantiate this in VisualReasoningGym, a framework that repurposes existing datasets into adaptive, verifiable RLVR datasets by sampling atomic visual tasks per image and composing their answers via parametric reasoning programs such as algebraic expressions, recurrences, and combinatorials. Rollout feedback dynamically adjusts compositional difficulty. Evaluated as a benchmark, even the best of 7 frontier models completes 8 difficulty levels on only 71.4% of images; as on-policy RL training data, continuing RLVR from Qwen3-VL-8B raises held-out accuracy by +17.9 points and pass@5 compositional proficiency from 4.68 to 6.07 of 8 levels, with gains transferring to 11/14 external benchmarks and to Nemotron-Omni (+7.6 accuracy points).",
+  "summary_zh": "作者指出静态视觉数据集在RLVR训练多模态推理模型中的局限：每张图像绑定固定问题，仅对部分模型提供学习信号且掌握后即失效。他们提出将视觉数据集表示为图像、标注与推理操作的生成过程，训练时在策略学习前沿生成问题，评估时逐步提高难度直至模型失败。VisualReasoningGym框架据此将现有数据集改造为自适应、可验证的RLVR数据集：为每张图像采样原子视觉任务作为独立问题，并用参数化推理程序（如代数表达式、递推和组合运算）组合其答案，模型需自行回答视觉问题并对答案执行推理操作，rollout反馈动态调整组合难度。作为基准评估时，7个前沿模型中最佳者仅在71.4%的图像上完成8个难度级别；作为on-policy RL训练数据时，从Qwen3-VL-8B继续RLVR使留出准确率提升+17.9点，pass@5组合能力从4.68升至6.07（满分8级），增益迁移至11/14个外部基准及Nemotron-Omni（+7.6准确率点）。",
+  "content_en": "We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal only for some models, and only until they master it. Yet the same images and their annotations can support questions that recover that signal and increase the complexity of the reasoning task. We argue that visual datasets should be represented as a generative process over images, annotations, and reasoning operations, with questions generated during training at the policy's learning frontier, and during evaluation at increasing difficulty until the model fails. We instantiate this vision in VisualReasoningGym, a framework that repurposes existing datasets into adaptive, verifiable RLVR datasets that connect perception to reasoning. It samples atomic visual tasks per image as individual questions and composes their answers using parametric reasoning programs, ranging from algebraic expressions and recurrences to combinatorials. The model must answer each visual question from the image and carry out the reasoning operation on its own answers to get the final answer. Rollout feedback adjusts compositional difficulty dynamically. We evaluate VisualReasoningGym as (1) a source of on-policy RL training data and (2) a benchmark to measure compositional proficiency. During evaluation, even the best of 7 frontier models completes 8 difficulty levels of our benchmark on only 71.4% of images. During training, continuing RLVR from Qwen3-VL-8B raises held-out accuracy by +17.9 points and pass@5 compositional proficiency from 4.68 to 6.07 of 8 levels (within the range of the frontier models evaluated zero-shot). The gains transfer to 11/14 external benchmarks and to another model family, Nemotron-Omni (+7.6 accuracy points).",
+  "content_zh": "我们通过实验确定了静态视觉数据集在用于 RLVR 训练多模态推理模型时的一个局限：每张图像都与一个固定问题绑定，而该问题仅对部分模型提供学习信号，且仅在模型掌握该问题之前有效。然而，相同的图像及其标注可以支撑能够恢复该信号并提高推理任务复杂度的问题。我们认为，视觉数据集应被表示为关于图像、标注和推理操作的生成过程，其中问题在训练期间于策略的学习前沿生成，在评估期间则不断提升难度直至模型失败。我们在 VisualReasoningGym 中实现了这一构想，该框架将现有数据集改造为自适应、可验证的 RLVR 数据集，将感知与推理连接起来。它为每张图像采样原子视觉任务作为独立问题，并使用参数化推理程序组合其答案，这些程序涵盖代数表达式、递推关系乃至组合运算。模型必须根据图像回答每个视觉问题，并对其自身答案执行推理操作以得到最终答案。Rollout 反馈会动态调整组合难度。我们从两个方面评估 VisualReasoningGym：(1) 作为 on-policy RL 训练数据的来源；(2) 作为衡量组合能力的基准。在评估期间，7 个前沿模型中表现最好的模型也仅能在 71.4% 的图像上完成我们基准的 8 个难度级别。在训练期间，从 Qwen3-VL-8B 继续 RLVR 使留出集准确率提升 +17.9 个点，并将 pass@5 组合能力从 4.68 提升至 8 个级别中的 6.07（处于零样本评估的前沿模型范围内）。这些增益可迁移至 11/14 个外部基准以及另一个模型家族 Nemotron-Omni（准确率提升 +7.6 个点）。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

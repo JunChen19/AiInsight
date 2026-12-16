@@ -1,0 +1,26 @@
+{
+  "id": "20261216-breaking-the-orchestration-monoculture-t-27ef32",
+  "url": "https://arxiv.org/abs/2612.24687",
+  "title_en": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+  "title_zh": "打破编排单一化：通过多编排强化学习训练可泛化的LLM智能体",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.24687",
+  "published": "2026-12-15T15:35:16Z",
+  "fetched_at": "2026-12-16T07:43:51Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "llm-agents",
+    "orchestration",
+    "grpo",
+    "tool-use"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Multi-Orchestration Reinforcement Learning (MORL), which jointly trains a shared LLM agent policy across a fixed pool of structurally diverse orchestrations (e.g., ReAct) using independent per-orchestration GRPO groups, rather than training under a single fixed orchestration. To address the drift in an orchestration's training value as policy capability grows, the authors propose D-MORL, which applies Discounted-UCB (D-UCB) to select a subset of orchestrations, reallocating rollout budget to currently valuable ones while keeping degraded or initially disadvantaged orchestrations recoverable via exploration. On seven Search QA benchmarks, MORL outperforms a rollout-matched single-orchestration baseline by 5.3 EM points on average, with OOD multi-hop gains of +7.8 on Bamboogle and +5.7 on MuSiQue. It also shows consistent improvements on ALFWorld and WebShop across model sizes and domains.",
+  "summary_zh": "该论文提出多编排强化学习（MORL），不再在单一固定编排（如ReAct）下训练，而是通过独立的按编排分组的GRPO组，在结构多样的编排池上联合训练共享的LLM智能体策略。针对编排的训练价值随策略能力增长而漂移的问题，作者进一步提出D-MORL，使用折扣UCB（D-UCB）高效选择编排子集，将rollout预算重新分配给当前有价值的编排，同时通过探索保持暂时退化或初始劣势编排的可恢复性。在七个Search QA基准上，MORL平均比rollout匹配的单编排基线高5.3个EM点，在OOD多跳集上提升显著（Bamboogle +7.8，MuSiQue +5.7）。在ALFWorld和WebShop上也取得一致提升，展示了跨模型规模和领域的强任务泛化性与编排适应性。",
+  "content_en": "Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct inductive biases in problem decomposition and tool use, yielding complementary task type specific strengths. This orchestration monoculture therefore prevents agents from learning jointly from diverse reasoning strategies and limits generalization across tasks. We therefore introduce Multi-Orchestration Reinforcement Learning (MORL), which jointly trains a shared policy over a fixed pool of structurally diverse orchestrations through independent per-orchestration GRPO groups. We further observe that the training value of an orchestration drifts as the policy's capability grows, so early winners may cap the long-run ceiling or even collapse, while complex orchestrations only pay off once the policy can exploit them. We further propose D-MORL, which uses Discounted-UCB (D-UCB) to efficiently select a subset of orchestrations. D-MORL reallocates rollout budget toward currently valuable orchestrations while keeping temporarily degraded or initially disadvantaged orchestrations recoverable through exploration. On seven Search QA benchmarks, MORL outperforms a rollout-matched single-orchestration baseline by 5.3 EM points on average, with notable gains on OOD multi-hop sets (+7.8 on Bamboogle, +5.7 on MuSiQue). It also achieves consistent improvements on ALFWorld and WebShop, demonstrating strong task generalizability and robust orchestration adaptability across model sizes and domains.",
+  "content_zh": "强化学习（RL）已成为在工具使用任务上训练基于 LLM 的智能体的主导范式，但现有工作大多在整个 RL 过程中采用单一固定的编排方式（如 ReAct）进行训练。编排并非中立的封装：它们在问题分解和工具使用上编码了不同的归纳偏置，从而产生互补的任务类型特定优势。这种编排单一化因此阻碍了智能体从多样化推理策略中联合学习，并限制了跨任务的泛化能力。为此，我们提出了多编排强化学习（MORL），它通过独立的按编排划分的 GRPO 组，在一个结构多样化的固定编排池上联合训练共享策略。我们进一步观察到，编排的训练价值会随着策略能力的增长而漂移，因此早期的优胜者可能限制长期上限甚至崩溃，而复杂编排只有在策略能够利用它们时才会产生回报。我们进一步提出了 D-MORL，它使用 Discounted-UCB（D-UCB）来高效选择编排子集。D-MORL 将 rollout 预算重新分配给当前有价值的编排，同时通过探索使暂时退化或初始处于劣势的编排保持可恢复。在七个 Search QA 基准上，MORL 平均比 rollout 匹配的单编排基线高出 5.3 个 EM 点，在 OOD 多跳数据集上提升显著（Bamboogle 上 +7.8，MuSiQue 上 +5.7）。它在 ALFWorld 和 WebShop 上也取得了一致改进，展现出强大的任务泛化能力和跨模型规模与领域的稳健编排适应性。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
