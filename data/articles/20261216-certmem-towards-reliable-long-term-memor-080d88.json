@@ -1,0 +1,26 @@
+{
+  "id": "20261216-certmem-towards-reliable-long-term-memor-080d88",
+  "url": "https://arxiv.org/abs/2612.24625",
+  "title_en": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+  "title_zh": "CertMem：通过确定答案实现LLM智能体的可靠长期记忆",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.24625",
+  "published": "2026-12-15T15:01:51Z",
+  "fetched_at": "2026-12-16T23:06:17Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "llm",
+    "agent-memory",
+    "certain-answers",
+    "inconsistent-databases",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "CertMem addresses the problem that existing LLM agent memories assume every conflict among remembered facts has a single winner, which fails when evidence only partially orders versions or when facts depend on changed facts. It adapts the notion of certain answers from inconsistent database theory: it stores LLM-extracted session facts as versions under key constraints, dependency rules, and deletions, orders them by a partial priority derived from source and valid time, and returns a value only if it holds in every preferred repair; otherwise it reports the answer is undetermined and why. Certain answers are sound, independent of write order, and computable in polynomial time for rooted path queries. Experiments on three benchmarks, two agent harnesses, and three LLM backbones show CertMem sharply reduces wrong answers under dependency changes, deletions, and partially ordered evidence, matches the strongest baselines on standard conflicts, and reads several times fewer tokens per question than full-context reading. Code and data are available at https://github.com/EonHao/CertMem.",
+  "summary_zh": "CertMem针对现有LLM智能体记忆的隐含假设——记忆事实间的冲突总有唯一胜者——在证据仅部分排序版本或事实依赖已变更事实时会失效的问题。它借鉴不一致数据库理论中的“确定答案”（certain answers）概念：将LLM从每次会话提取的事实作为版本存储，施加键约束、依赖规则和删除操作，并依据来源与有效时间推导出的偏序优先级排序；仅当某值在所有首选修复中均成立时才返回，否则报告答案未确定及原因。该记忆上的确定答案具有可靠性、与写入顺序无关，且对根路径查询可在多项式时间内计算。在三个基准、两个智能体框架和三个LLM骨干上的实验表明，CertMem在依赖变更、删除和部分有序证据下大幅减少错误答案，在标准冲突上匹配最强基线，且每题读取的token数比全上下文读取少数倍。代码和数据见 https://github.com/EonHao/CertMem。",
+  "content_en": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones, or resolve conflicts at read time into one value. We show that this assumption breaks whenever the evidence only partially orders the versions (a fact recorded late, an unverified report, an undated statement) or when a fact depends on another that has since changed; the memory then returns a confident but unsupported answer. To address this issue, we propose CertMem, a memory that answers with certain answers, a notion from the theory of inconsistent databases. Specifically, CertMem stores what an LLM extracts from each session as versions under key constraints, dependency rules and deletions, orders them by a partial priority derived from source and valid time, and returns a value only if it holds in every preferred repair of the memory; otherwise it reports that the answer is not determined and why. Certain answers over this memory are sound, independent of the order in which facts are written, and computable in polynomial time for rooted path queries. Extensive experiments on three benchmarks, two agent harnesses and three LLM backbones show that CertMem cuts wrong answers by a wide margin under dependency changes, deletions and partially ordered evidence, matches the strongest baselines on standard conflicts, and reads several times fewer tokens per question than full-context reading. Code and data are available at https://github.com/EonHao/CertMem.",
+  "content_zh": "长期记忆已成为 LLM 智能体的关键组成部分，这些智能体在数周的交互中与用户以及彼此协作。然而，现有的智能体记忆依赖一个隐含假设：记忆事实之间的每一处冲突都有唯一的胜出者——它们让模型挑选一个版本、用较新的条目覆盖较旧的条目，或在读取时将冲突解析为单一值。我们表明，只要证据仅对版本给出偏序（较晚记录的事实、未经核实的报告、未注明日期的陈述），或者某个事实依赖于另一个此后已发生变化的事实，这一假设就会失效；此时记忆会返回一个自信但缺乏依据的答案。为解决这一问题，我们提出 CertMem，一种以确定答案作答的记忆机制，该概念源自不一致数据库理论。具体而言，CertMem 将 LLM 从每次会话中提取的内容存储为受键约束、依赖规则和删除操作约束的版本，依据由来源和有效时间导出的偏序优先级对其进行排序，并且仅当某个值在记忆的所有首选修复中都成立时才返回该值；否则报告答案无法确定及其原因。该记忆上的确定答案是可靠的，与事实写入顺序无关，并且对于有根路径查询可在多项式时间内计算。在三个基准、两个智能体框架和三个 LLM 骨干模型上的大量实验表明，CertMem 在依赖变化、删除和偏序证据下大幅减少了错误答案，在标准冲突上与最强基线持平，并且每个问题读取的 token 数比全上下文读取少数倍。代码和数据可在 https://github.com/EonHao/CertMem 获取。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

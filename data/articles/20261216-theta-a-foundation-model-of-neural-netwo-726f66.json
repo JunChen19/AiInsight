@@ -1,0 +1,26 @@
+{
+  "id": "20261216-theta-a-foundation-model-of-neural-netwo-726f66",
+  "url": "https://arxiv.org/abs/2612.25075",
+  "title_en": "Theta: A Foundation Model of Neural Networks",
+  "title_zh": "Theta：神经网络的基础模型",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.25075",
+  "published": "2026-12-15T18:37:40Z",
+  "fetched_at": "2026-12-16T23:06:05Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "model-release",
+    "autoencoder",
+    "neural-network-weights",
+    "pretraining",
+    "latent-space"
+  ],
+  "image": null,
+  "summary_en": "Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters) that learns directly from neural network weights by encoding and decoding them. Each model is pretrained without labels on 170B weight tokens from 50,000 open-weight models curated from over 3.2 million Hugging Face models. Theta compresses arbitrary network weights 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Despite being pretrained only with a reconstruction objective, it exhibits out-of-the-box capabilities for embedding, reconstruction and refinement, and latent optimization. Larger Theta models perform better on most tasks, and at equal compute, scaling model size helps more than adding training tokens.",
+  "summary_zh": "Theta 是一系列 transformer 自编码器（200M、1B 和 3B 参数），通过直接编码和解码神经网络权重来从网络本身学习。每个模型均以无标签方式在 170B 权重 token 上预训练，这些 token 来自从 Hugging Face 超过 320 万个模型中筛选出的 50,000 个开放权重模型。Theta 可将任意网络的权重压缩 2 倍至平滑可微的潜在空间，并将潜在表示解码回可用的权重。尽管仅以重建目标预训练，它开箱即具备嵌入、重建与精炼以及潜在优化等能力。更大的 Theta 模型在多数任务上表现更好，且在同等计算量下，扩大模型规模比增加训练 token 更有效。",
+  "content_en": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pretrained with a reconstruction objective, it shows several capabilities out of the box: (i) Embedding, (ii) Reconstruction and refinement, and (iii) Latent optimization. Larger Theta models are better on most tasks, and at equal compute a larger model helps more than more training tokens.",
+  "content_zh": "如今的神经网络从文本、图像或代码中学习。我们推出 Theta，这是一个直接从神经网络自身学习的基础模型，通过直接对其权重进行编码和解码来实现。Theta 是一系列 transformer 自编码器（200M、1B 和 3B 参数），每个模型都在来自 50,000 个开放权重模型的 170B 权重 token 上以无标签方式进行预训练，这些模型是我们从 Hugging Face 上超过 320 万个模型的池中筛选出来的。它将任意网络的权重压缩 2x 到一个平滑、可微的潜在空间中，并将潜在表示解码回可用的权重。尽管 Theta 仅以重建目标进行预训练，但它开箱即展现出多项能力：(i) 嵌入，(ii) 重建与精炼，以及 (iii) 潜在优化。更大的 Theta 模型在大多数任务上表现更好，并且在同等计算量下，更大的模型比更多的训练 token 更有帮助。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

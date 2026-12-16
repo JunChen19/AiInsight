@@ -1,5 +1,93 @@
 [
   {
+    "id": "20261216-pushing-the-frontier-of-natural-conversa-513244",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "title_zh": "Gemini Live 1 与 Gemini Live Duplex 1：推进自然实时对话前沿",
+    "source_name": "Google DeepMind",
+    "published": "2026-12-16T20:03:38Z",
+    "fetched_at": "2026-12-16T23:04:38Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "full-duplex",
+      "voice-agent",
+      "benchmark",
+      "multimodal"
+    ],
+    "image": "images/20261216-pushing-the-frontier-of-natural-conversa-513244.jpg",
+    "summary_en": "Google introduced Gemini Live 1 and Gemini Live Duplex 1, both built on an upgraded Gemini 4 Live foundation with warmer voices and real-time video/screen understanding. Gemini Live 1 is a production-grade real-time dialogue model supporting 70+ languages and 2000+ voices, reaching 88.0% task completion on Tau-Bench 3.0 Voice (up from 79.2%). Gemini Live Duplex 1 is the first full-duplex model that can see, listen, and talk simultaneously, ranking #1 on the Artificial Analysis Speech-to-Speech Index and scoring 88.4% average on Full-Duplex-Bench v1.5. Both models support implicit context caching with a 95% discount on cached input tokens, and Google also released LiveAV-Bench to evaluate real-time audio-visual conversation. Both are available in Google AI Studio and via the Live Interactions API, with Gemini Live 1 rolling out in the Gemini app.",
+    "summary_zh": "Google 推出 Gemini Live 1 与 Gemini Live Duplex 1，两者均基于升级后的 Gemini 4 Live 基础，具备更温暖自然的语音和实时视频/屏幕理解能力。Gemini Live 1 是面向全球规模语音智能体的生产级实时对话模型，支持 70+ 语言和 2000+ 音色，在 Tau-Bench 3.0 Voice 上的任务完成率提升至 88.0%（此前为 79.2%）。Gemini Live Duplex 1 是首个可同时看、听、说的全双工模型，在 Artificial Analysis Speech-to-Speech Index 上排名第一，在 Full-Duplex-Bench v1.5 上取得 88.4% 的平均分。两款模型均支持隐式上下文缓存，缓存输入 token 享 95% 折扣；Google 还发布了 LiveAV-Bench 用于评估实时音视频对话。两者已在 Google AI Studio 和 Live Interactions API 中提供，Gemini Live 1 正在 Gemini 应用中逐步上线。",
+    "norm_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+  },
+  {
+    "id": "20261216-base-labs-releases-nibbling-inkling-2-sm-e08540",
+    "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+    "title_en": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+    "title_zh": "Base Labs 发布 Nibbling：基于 Inkling 2 Small 的推理效率优化模型，输出 token 减少 35%",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-16T02:12:42Z",
+    "fetched_at": "2026-12-16T23:04:51Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "rl",
+      "distillation",
+      "efficiency",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "Base Labs, the research arm of Baseten, has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small designed for output efficiency rather than new accuracy records. The base model is a 594B-parameter mixture-of-experts model with 17B active parameters, trained up to 262,144 tokens of context. Training used two stages: first, three specialist teachers were trained with GRPO and a linear length penalty; second, multi-teacher on-policy distillation (MOPD) merged them into one student that came within 1 point of its teachers at high effort (74.0 vs 74.7). On 15 unseen benchmarks, Nibbling scores 44.5 versus 45.0 for its base while using 65% of the output tokens, with gains on BrokenArXiv (+5.3 to 64.1) but losses on SWE-Atlas RF (-5.4 to 44.6). Weights are gated under a non-commercial research license.",
+    "summary_zh": "Baseten 旗下研究团队 Base Labs 发布了 Nibbling，这是对 Thinking Machines 的 Inkling 2 Small 进行后训练得到的版本，目标在于提升输出效率而非刷新准确率纪录。基座模型为 594B 参数的混合专家模型，激活参数 17B，训练上下文最高达 262,144 token。训练分两阶段：先用 GRPO 和线性长度惩罚训练三个专精教师模型，再通过多教师同策略蒸馏（MOPD）合并为一个学生模型，高推理强度下学生与教师差距在 1 分以内（74.0 对 74.7）。在 15 个未见基准上，Nibbling 得分为 44.5（基座为 45.0），但输出 token 仅为基座的 65%；其中 BrokenArXiv 提升 5.3 分至 64.1，SWE-Atlas RF 下降 5.4 分至 44.6。权重以非商业研究许可受限开放。",
+    "norm_url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model"
+  },
+  {
+    "id": "20261216-tokenizers-v1-0-0-faster-correct-everywh-588ba2",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "title_en": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "title_zh": "tokenizers v1.0.0：更快、更准、无处不在",
+    "source_name": "Hugging Face",
+    "published": "2026-12-16T00:00:00Z",
+    "fetched_at": "2026-12-16T23:05:44Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "tokenizers",
+      "model-release",
+      "simd",
+      "performance",
+      "huggingface"
+    ],
+    "image": "images/20261216-tokenizers-v1-0-0-faster-correct-everywh-588ba2.jpg",
+    "summary_en": "Hugging Face released tokenizers v1.0.0, claiming up to 50× faster encoding than v0.23 while producing identical token IDs in 99.99% of encodes across a parity survey of 3,611 tokenizers. The release replaces regex-based pre-tokenization with a SIMD bitstream splitter (bitcannon), uses PtrHash perfect hashing for vocabulary lookups, and adds SIMD first-byte scanning for added tokens. It ships WebAssembly bindings, precompiled wheels for 16 Python platforms, and reduces native library size by 2.1× and Llama 3 tokenizer memory from 27.1 MiB to 9.8 MiB. A training API and some 0.23 features are not yet ported, and transformers integration is still pending.",
+    "summary_zh": "Hugging Face 发布 tokenizers v1.0.0，宣称编码速度较 v0.23 最高提升 50 倍，并在对 3,611 个 tokenizer 的一致性调查中，99.99% 的编码产生完全相同的 token ID。该版本用 SIMD 位流分词器（bitcannon）替代正则引擎，采用 PtrHash 完美哈希进行词表查找，并为 added token 匹配加入 SIMD 首字节扫描。它提供 WebAssembly 绑定、覆盖 16 个 Python 平台的预编译 wheel，并将原生库体积缩小 2.1 倍、Llama 3 tokenizer 内存占用从 27.1 MiB 降至 9.8 MiB。训练 API 及部分 0.23 功能尚未移植，transformers 集成仍在进行中。",
+    "norm_url": "https://huggingface.co/blog/tokenizers-v1-release"
+  },
+  {
+    "id": "20261216-theta-a-foundation-model-of-neural-netwo-726f66",
+    "url": "https://arxiv.org/abs/2612.25075",
+    "title_en": "Theta: A Foundation Model of Neural Networks",
+    "title_zh": "Theta：神经网络的基础模型",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-15T18:37:40Z",
+    "fetched_at": "2026-12-16T23:06:05Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "model-release",
+      "autoencoder",
+      "neural-network-weights",
+      "pretraining",
+      "latent-space"
+    ],
+    "image": null,
+    "summary_en": "Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters) that learns directly from neural network weights by encoding and decoding them. Each model is pretrained without labels on 170B weight tokens from 50,000 open-weight models curated from over 3.2 million Hugging Face models. Theta compresses arbitrary network weights 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Despite being pretrained only with a reconstruction objective, it exhibits out-of-the-box capabilities for embedding, reconstruction and refinement, and latent optimization. Larger Theta models perform better on most tasks, and at equal compute, scaling model size helps more than adding training tokens.",
+    "summary_zh": "Theta 是一系列 transformer 自编码器（200M、1B 和 3B 参数），通过直接编码和解码神经网络权重来从网络本身学习。每个模型均以无标签方式在 170B 权重 token 上预训练，这些 token 来自从 Hugging Face 超过 320 万个模型中筛选出的 50,000 个开放权重模型。Theta 可将任意网络的权重压缩 2 倍至平滑可微的潜在空间，并将潜在表示解码回可用的权重。尽管仅以重建目标预训练，它开箱即具备嵌入、重建与精炼以及潜在优化等能力。更大的 Theta 模型在多数任务上表现更好，且在同等计算量下，扩大模型规模比增加训练 token 更有效。",
+    "norm_url": "https://arxiv.org/abs/2612.25075"
+  },
+  {
     "id": "20261216-lyria-4-evolving-music-generation-into-c-6df0d1",
     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
     "title_en": "Lyria 4: Evolving music generation into co-production",
@@ -132,6 +220,28 @@
     "norm_url": "https://arxiv.org/abs/2612.24687"
   },
   {
+    "id": "20261216-certmem-towards-reliable-long-term-memor-080d88",
+    "url": "https://arxiv.org/abs/2612.24625",
+    "title_en": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "title_zh": "CertMem：通过确定答案实现LLM智能体的可靠长期记忆",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-15T15:01:51Z",
+    "fetched_at": "2026-12-16T23:06:17Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "llm",
+      "agent-memory",
+      "certain-answers",
+      "inconsistent-databases",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "CertMem addresses the problem that existing LLM agent memories assume every conflict among remembered facts has a single winner, which fails when evidence only partially orders versions or when facts depend on changed facts. It adapts the notion of certain answers from inconsistent database theory: it stores LLM-extracted session facts as versions under key constraints, dependency rules, and deletions, orders them by a partial priority derived from source and valid time, and returns a value only if it holds in every preferred repair; otherwise it reports the answer is undetermined and why. Certain answers are sound, independent of write order, and computable in polynomial time for rooted path queries. Experiments on three benchmarks, two agent harnesses, and three LLM backbones show CertMem sharply reduces wrong answers under dependency changes, deletions, and partially ordered evidence, matches the strongest baselines on standard conflicts, and reads several times fewer tokens per question than full-context reading. Code and data are available at https://github.com/EonHao/CertMem.",
+    "summary_zh": "CertMem针对现有LLM智能体记忆的隐含假设——记忆事实间的冲突总有唯一胜者——在证据仅部分排序版本或事实依赖已变更事实时会失效的问题。它借鉴不一致数据库理论中的“确定答案”（certain answers）概念：将LLM从每次会话提取的事实作为版本存储，施加键约束、依赖规则和删除操作，并依据来源与有效时间推导出的偏序优先级排序；仅当某值在所有首选修复中均成立时才返回，否则报告答案未确定及原因。该记忆上的确定答案具有可靠性、与写入顺序无关，且对根路径查询可在多项式时间内计算。在三个基准、两个智能体框架和三个LLM骨干上的实验表明，CertMem在依赖变更、删除和部分有序证据下大幅减少错误答案，在标准冲突上匹配最强基线，且每题读取的token数比全上下文读取少数倍。代码和数据见 https://github.com/EonHao/CertMem。",
+    "norm_url": "https://arxiv.org/abs/2612.24625"
+  },
+  {
     "id": "20261215-genmo-introduces-mochi-2-a-45b-world-mod-ec5f14",
     "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
     "title_en": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
@@ -154,6 +264,72 @@
     "norm_url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control"
   },
   {
+    "id": "20261216-speco-unifying-draft-model-training-for-ae45b9",
+    "url": "https://arxiv.org/abs/2612.23918",
+    "title_en": "SpeCo: Unifying Draft Model Training for Speculative Decoding",
+    "title_zh": "SpeCo：统一投机解码的草稿模型训练框架",
+    "source_name": "arXiv",
+    "published": "2026-12-15T07:27:51Z",
+    "fetched_at": "2026-12-16T23:06:11Z",
+    "type": "paper",
+    "category": "performance",
+    "tags": [
+      "speculative-decoding",
+      "rl",
+      "draft-model",
+      "llm",
+      "framework"
+    ],
+    "image": null,
+    "summary_en": "SpeCo is a unified framework for training draft models used in speculative decoding, supporting both standalone pre-training and online co-training alongside iteratively updated reinforcement learning (RL) policies. For standalone training, it decouples target feature generation from drafter optimization through asynchronous execution and reference-based delivery; for online co-training, it reuses rollout responses and captures target features during existing old-policy computations to eliminate redundant forward passes. Acceptance-guided control, coordinated weight publication, and Bubble Time (overlapping drafter updates with rollout idle windows) reduce adaptation overhead in synchronous and asynchronous RL. Experiments with Qwen3-8B show rollout and end-to-end training-step speedups of 2.80x and 1.50x on GPUs, and 2.68x and 1.58x on NPUs, including all online adaptation costs. In standalone training, SpeCo matches mainstream acceptance lengths across two hardware platforms and five datasets, with modestly lower training step latency and reduced data waiting overhead. Code is released at https://github.com/verl-project/verl-SpeCo.",
+    "summary_zh": "SpeCo 是一个用于投机解码（speculative decoding）草稿模型训练的统一框架，同时支持独立预训练以及与迭代更新的强化学习（RL）策略进行在线协同训练。在独立训练中，它通过异步执行和基于引用的交付将目标特征生成与草稿模型优化解耦；在线协同训练中，它复用 rollout 响应并在现有旧策略计算过程中捕获目标特征，从而消除冗余前向计算。接受度引导控制、协调权重发布以及 Bubble Time（将草稿模型更新与 rollout 空闲窗口重叠）降低了同步与异步 RL 中的适配开销。基于 Qwen3-8B 的实验表明，SpeCo 在 GPU 上实现 rollout 与端到端训练步分别 2.80 倍和 1.50 倍加速，在 NPU 上分别为 2.68 倍和 1.58 倍，且包含全部在线适配成本。在独立训练中，SpeCo 在两个硬件平台和五个数据集上达到与主流方法相当的接受长度，同时训练步延迟略低、数据等待开销减少。代码已发布于 https://github.com/verl-project/verl-SpeCo。",
+    "norm_url": "https://arxiv.org/abs/2612.23918"
+  },
+  {
+    "id": "20261216-ca-val-can-language-models-themselves-pr-32286f",
+    "url": "https://arxiv.org/abs/2612.23691",
+    "title_en": "CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?",
+    "title_zh": "CA-VAL：语言模型自身能否提供可靠的步骤级信用分配信号？",
+    "source_name": "arXiv",
+    "published": "2026-12-15T04:08:12Z",
+    "fetched_at": "2026-12-16T23:05:49Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "credit-assignment",
+      "benchmark",
+      "llm",
+      "reasoning"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces CA-VAL, a benchmark for systematically evaluating self-derived credit assignment signals at the step level in reinforcement learning with verifiable rewards (RLVR). CA-VAL assesses each signal along two axes: whether it faithfully captures a step's oracle advantage (estimated via independent Monte Carlo rollouts) and whether it identifies mathematically erroneous reasoning steps. Across approximately 3,000 candidate steps from about 200 math problems and two models, existing self-derived signals—such as token entropy, on-policy self-distillation (OPSD), and answer-belief probes—perform poorly. On the primary OLMo-3-7B common evaluation set, the best signal achieves only 0.246 within-prefix correlation with the Monte Carlo advantage estimate and at most 54.5% balanced accuracy at predicting advantage direction, while specialized credit signals do no better than plain likelihood at detecting erroneous steps. The findings suggest that empirical gains of such methods may stem from mechanisms other than accurate credit assignment.",
+    "summary_zh": "本文提出 CA-VAL，一个用于系统评估可验证奖励强化学习（RLVR）中步骤级自生成信用分配信号的基准。CA-VAL 从两个互补维度评估每个信号：是否忠实捕捉步骤的 oracle 优势（通过独立蒙特卡洛 rollout 估计）以及是否能识别数学错误的推理步骤。在约 200 道数学题和两个模型产生的约 3,000 个候选步骤上，现有自生成信号（如 token 熵、on-policy self-distillation (OPSD) 和答案信念探针）在两个维度上均表现不佳。在主要的 OLMo-3-7B 公共评估集上，最佳信号与蒙特卡洛优势估计的 within-prefix 相关性仅为 0.246，预测优势方向的平衡准确率最高为 54.5%，而专用信用信号在检测错误步骤方面并不优于普通似然。这些发现表明，此类方法的经验增益可能源于准确信用分配之外的机制。",
+    "norm_url": "https://arxiv.org/abs/2612.23691"
+  },
+  {
+    "id": "20261216-memforage-learning-to-forage-in-structur-0e1853",
+    "url": "https://arxiv.org/abs/2612.23512",
+    "title_en": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+    "title_zh": "MemForage：通过强化学习在结构化记忆中学习觅食",
+    "source_name": "arXiv",
+    "published": "2026-12-15T00:55:26Z",
+    "fetched_at": "2026-12-16T23:05:54Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "agent",
+      "memory",
+      "dialogue-qa",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "MemForage is an end-to-end agent for long-horizon dialogue question answering, trained via reinforcement learning to learn adaptive multi-turn foraging strategies over structured memory. It combines a hierarchical episodic memory that preserves conversations without destructive compression, a multi-turn adaptive foraging agent whose search depth adjusts to question complexity, and a reward shaping mechanism with abstention penalty, redundancy penalty, and consolidation bonus for fine-grained credit assignment. The 7B-parameter MemForage achieves state-of-the-art performance on the LoCoMo benchmark, improving 4.84 F1 and 2.76 accuracy points over the strongest baseline, and its learned strategies transfer zero-shot to LongMemEval.",
+    "summary_zh": "MemForage 是一个面向长程对话问答的端到端智能体，通过强化学习训练，在结构化记忆上学习自适应多轮觅食策略。它结合了保留对话且无破坏性压缩的分层情景记忆、搜索深度随问题复杂度调整的多轮自适应觅食智能体，以及包含弃权惩罚、冗余惩罚和整合奖励的奖励塑形机制，以提供细粒度信用分配。7B 参数的 MemForage 在 LoCoMo 基准上达到最先进性能，相比最强基线提升 4.84 F1 和 2.76 准确率点，且学到的策略可零样本迁移至 LongMemEval。",
+    "norm_url": "https://arxiv.org/abs/2612.23512"
+  },
+  {
     "id": "20261215-phonon-gets-smaller-open-sourcing-three-34fbc5",
     "url": "https://huggingface.co/blog/phonon-small",
     "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
@@ -174,6 +350,28 @@
     "summary_en": "Gradium open-sourced three smaller English text-to-speech models—Phonon 4.5M (9 built-in voices), Phonon 6.8M, and Phonon 13M—with downloads from 11.5 MB (q8) to 22.1 MB (q8), over 5x smaller than the October 31M release. The models use a causal transformer backbone distilled from a larger Phonon teacher, a flow-matching head, and a new 2.7M-parameter codec decoder (down from 10.3M). Phonon 13M achieves a 1.83% word error rate on hard sentences versus 2.08% for the 31M model and was preferred in 89 of 152 blind listening comparisons (Elo 1563 vs 1512). All models are open-weight on Hugging Face under CC BY-NC 4.0 and run on-device, with real-time factors up to 288x on WebGPU and 86.2x on iPhone 16 Pro ANE.",
     "summary_zh": "Gradium 开源了三款更小的英文文本转语音模型——Phonon 4.5M（内置 9 种声音）、Phonon 6.8M 和 Phonon 13M，下载体积从 11.5 MB（q8）到 22.1 MB（q8），比 10 月发布的 31M 版本缩小 5 倍以上。模型采用从更大 Phonon 教师模型蒸馏的因果 Transformer 主干、流匹配头，以及参数从 10.3M 降至 2.7M 的新编解码器解码器。Phonon 13M 在困难句子上的词错误率为 1.83%，优于 31M 模型的 2.08%，并在 152 次盲听对比中 89 次胜出（Elo 1563 对 1512）。所有模型以 CC BY-NC 4.0 许可在 Hugging Face 开放权重，支持端侧运行，WebGPU 上实时因子达 288 倍，iPhone 16 Pro ANE 上达 86.2 倍。",
     "norm_url": "https://huggingface.co/blog/phonon-small"
+  },
+  {
+    "id": "20261216-efficiency-or-collapse-reward-shaping-fo-c6adaa",
+    "url": "https://arxiv.org/abs/2612.23441",
+    "title_en": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+    "title_zh": "效率还是崩溃？稀疏可验证奖励下GRPO中面向令牌高效数学推理的奖励塑形",
+    "source_name": "arXiv",
+    "published": "2026-12-14T23:21:48Z",
+    "fetched_at": "2026-12-16T23:06:00Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "grpo",
+      "reward-shaping",
+      "llm",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "This study investigates whether adding a length penalty to the reward in Group Relative Policy Optimization (GRPO) can shorten mathematical reasoning without hurting accuracy, and whether it matters which answers are penalized. Qwen2.5-0.5B-Instruct was trained on GSM8K under three reward variants: no length penalty, penalty on every answer, and penalty only on correct answers. On 500 held-out GSM8K test problems, penalizing only correct answers reduced output tokens by 26% (137 vs. 185) with similar accuracy (43.4% vs. 42.0% strict; 44.2% vs. 43.8% lenient). Penalizing every answer caused collapse: mean completion length fell from 191 to 6 tokens within ten steps, and the final model averaged 3 tokens with no reasoning, while lenient accuracy dropped from 37.2% to 3.0%. The authors attribute this to GRPO's group-relative comparison: early in training, correctness reward was zero for all samples, leaving the length term as the only varying signal. They also note that GRPO's measured gain over the untrained model depends strongly on answer formatting (42 points strict vs. 6.6 points lenient).",
+    "summary_zh": "本文研究在组相对策略优化（GRPO）的奖励中加入长度惩罚能否在不损害准确率的前提下缩短数学推理，并探讨惩罚哪些答案是否重要。研究在GSM8K上训练Qwen2.5-0.5B-Instruct，比较三种仅长度项不同的奖励：无长度惩罚、惩罚所有答案、仅惩罚正确答案。在500道未参与训练的GSM8K测试题上，仅惩罚正确答案的模型输出令牌数减少26%（137 vs. 185），准确率相近（严格评分43.4% vs. 42.0%；宽松评分44.2% vs. 43.8%）。惩罚所有答案则导致崩溃：前十个训练步内平均补全长度从191降至6个令牌，最终模型在测试集上平均仅3个令牌且无推理，宽松准确率从37.2%降至3.0%。作者认为这与GRPO的组内相对比较有关：训练早期所有样本的正确性奖励均为零，长度项成为唯一变化的信号。此外，GRPO相对未训练模型的增益强烈依赖答案格式（严格评分42分，宽松评分仅6.6分）。",
+    "norm_url": "https://arxiv.org/abs/2612.23441"
   },
   {
     "id": "20261215-track-action-model-repurposing-a-3d-poin-ae95da",

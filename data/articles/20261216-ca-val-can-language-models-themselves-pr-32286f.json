@@ -1,0 +1,26 @@
+{
+  "id": "20261216-ca-val-can-language-models-themselves-pr-32286f",
+  "url": "https://arxiv.org/abs/2612.23691",
+  "title_en": "CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?",
+  "title_zh": "CA-VAL：语言模型自身能否提供可靠的步骤级信用分配信号？",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.23691",
+  "published": "2026-12-15T04:08:12Z",
+  "fetched_at": "2026-12-16T23:05:49Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "credit-assignment",
+    "benchmark",
+    "llm",
+    "reasoning"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces CA-VAL, a benchmark for systematically evaluating self-derived credit assignment signals at the step level in reinforcement learning with verifiable rewards (RLVR). CA-VAL assesses each signal along two axes: whether it faithfully captures a step's oracle advantage (estimated via independent Monte Carlo rollouts) and whether it identifies mathematically erroneous reasoning steps. Across approximately 3,000 candidate steps from about 200 math problems and two models, existing self-derived signals—such as token entropy, on-policy self-distillation (OPSD), and answer-belief probes—perform poorly. On the primary OLMo-3-7B common evaluation set, the best signal achieves only 0.246 within-prefix correlation with the Monte Carlo advantage estimate and at most 54.5% balanced accuracy at predicting advantage direction, while specialized credit signals do no better than plain likelihood at detecting erroneous steps. The findings suggest that empirical gains of such methods may stem from mechanisms other than accurate credit assignment.",
+  "summary_zh": "本文提出 CA-VAL，一个用于系统评估可验证奖励强化学习（RLVR）中步骤级自生成信用分配信号的基准。CA-VAL 从两个互补维度评估每个信号：是否忠实捕捉步骤的 oracle 优势（通过独立蒙特卡洛 rollout 估计）以及是否能识别数学错误的推理步骤。在约 200 道数学题和两个模型产生的约 3,000 个候选步骤上，现有自生成信号（如 token 熵、on-policy self-distillation (OPSD) 和答案信念探针）在两个维度上均表现不佳。在主要的 OLMo-3-7B 公共评估集上，最佳信号与蒙特卡洛优势估计的 within-prefix 相关性仅为 0.246，预测优势方向的平衡准确率最高为 54.5%，而专用信用信号在检测错误步骤方面并不优于普通似然。这些发现表明，此类方法的经验增益可能源于准确信用分配之外的机制。",
+  "content_en": "While reinforcement learning with verifiable rewards (RLVR) has achieved remarkable success in language model reasoning, it still lacks fine-grained credit assignment. To bridge this gap, recent methods extract self-derived credit signals directly from the policy itself, such as token entropy, on-policy self-distillation (OPSD), and answer-belief probes, as training-free proxies for token- or step-level credit. Yet can signals derived from the model itself genuinely provide reliable credit assignment? To investigate this question, we introduce \\textsc{CA-VAL}, a benchmark for systematically evaluating self-derived credit signals at the step level. \\textsc{CA-VAL} evaluates each signal along two complementary axes: (i) whether it faithfully captures a step's oracle advantage (its contribution to final-answer success, estimated via independent Monte Carlo rollouts), and (ii) whether it identifies mathematically erroneous reasoning steps. Across $\\sim$3,000 candidate steps from $\\sim$200 math problems and two models, existing self-derived signals struggle on both fronts. On our primary OLMo-3-7B common evaluation set, even the best signal reaches a within-prefix correlation of only $0.246$ with the Monte Carlo advantage estimate and at most $54.5\\%$ balanced accuracy at predicting advantage direction, while specialized credit signals do no better than plain likelihood at catching erroneous steps. Taken together, our findings suggest that the empirical gains of such methods may stem from mechanisms other than accurate credit assignment.",
+  "content_zh": "尽管带可验证奖励的强化学习（RLVR）在语言模型推理中取得了显著成功，但它仍然缺乏细粒度的信用分配。为弥合这一差距，近期方法直接从策略本身提取自衍生信用信号，例如 token 熵、在线策略自蒸馏（OPSD）和答案信念探针，作为 token 级或步骤级信用的免训练代理。然而，模型自身衍生的信号能否真正提供可靠的信用分配？为探究这一问题，我们引入了 \\textsc{CA-VAL}，一个用于在步骤级别系统评估自衍生信用信号的基准。\\textsc{CA-VAL} 沿两个互补的维度评估每个信号：(i) 它是否忠实捕捉某一步的 oracle 优势（即该步对最终答案成功的贡献，通过独立的蒙特卡洛 rollout 估计），以及 (ii) 它是否能识别数学上错误的推理步骤。在来自约 200 道数学题和两个模型的约 3,000 个候选步骤上，现有的自衍生信号在这两方面都表现不佳。在我们主要的 OLMo-3-7B 通用评估集上，即使是最好的信号，其与蒙特卡洛优势估计的前缀内相关性也仅为 0.246，在预测优势方向上的平衡准确率最高仅为 54.5%，而专门的信用信号在捕捉错误步骤方面并不比普通似然更好。综上所述，我们的发现表明，此类方法的经验收益可能源于准确信用分配之外的机制。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

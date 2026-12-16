@@ -1,0 +1,26 @@
+{
+  "id": "20261216-speco-unifying-draft-model-training-for-ae45b9",
+  "url": "https://arxiv.org/abs/2612.23918",
+  "title_en": "SpeCo: Unifying Draft Model Training for Speculative Decoding",
+  "title_zh": "SpeCo：统一投机解码的草稿模型训练框架",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.23918",
+  "published": "2026-12-15T07:27:51Z",
+  "fetched_at": "2026-12-16T23:06:11Z",
+  "type": "paper",
+  "category": "performance",
+  "tags": [
+    "speculative-decoding",
+    "rl",
+    "draft-model",
+    "llm",
+    "framework"
+  ],
+  "image": null,
+  "summary_en": "SpeCo is a unified framework for training draft models used in speculative decoding, supporting both standalone pre-training and online co-training alongside iteratively updated reinforcement learning (RL) policies. For standalone training, it decouples target feature generation from drafter optimization through asynchronous execution and reference-based delivery; for online co-training, it reuses rollout responses and captures target features during existing old-policy computations to eliminate redundant forward passes. Acceptance-guided control, coordinated weight publication, and Bubble Time (overlapping drafter updates with rollout idle windows) reduce adaptation overhead in synchronous and asynchronous RL. Experiments with Qwen3-8B show rollout and end-to-end training-step speedups of 2.80x and 1.50x on GPUs, and 2.68x and 1.58x on NPUs, including all online adaptation costs. In standalone training, SpeCo matches mainstream acceptance lengths across two hardware platforms and five datasets, with modestly lower training step latency and reduced data waiting overhead. Code is released at https://github.com/verl-project/verl-SpeCo.",
+  "summary_zh": "SpeCo 是一个用于投机解码（speculative decoding）草稿模型训练的统一框架，同时支持独立预训练以及与迭代更新的强化学习（RL）策略进行在线协同训练。在独立训练中，它通过异步执行和基于引用的交付将目标特征生成与草稿模型优化解耦；在线协同训练中，它复用 rollout 响应并在现有旧策略计算过程中捕获目标特征，从而消除冗余前向计算。接受度引导控制、协调权重发布以及 Bubble Time（将草稿模型更新与 rollout 空闲窗口重叠）降低了同步与异步 RL 中的适配开销。基于 Qwen3-8B 的实验表明，SpeCo 在 GPU 上实现 rollout 与端到端训练步分别 2.80 倍和 1.50 倍加速，在 NPU 上分别为 2.68 倍和 1.58 倍，且包含全部在线适配成本。在独立训练中，SpeCo 在两个硬件平台和五个数据集上达到与主流方法相当的接受长度，同时训练步延迟略低、数据等待开销减少。代码已发布于 https://github.com/verl-project/verl-SpeCo。",
+  "content_en": "Speculative decoding accelerates large language model (LLM) inference and rollout-intensive workflows such as reinforcement learning (RL). However, newly released target models require standalone drafter training, while policy updates during RL may rapidly degrade fixed drafters. We introduce SpeCo, a unified framework supporting both standalone pre-training and online co-training alongside iteratively updated RL policies. For standalone training, SpeCo decouples target feature generation from drafter optimization via asynchronous execution and reference-based delivery. For online co-training, SpeCo reuses rollout responses and captures target features during existing old-policy computations, eliminating redundant forward passes. Furthermore, acceptance-guided control and coordinated weight publication minimize adaptation overhead across synchronous and asynchronous RL, while Bubble Time overlaps drafter updates with rollout idle windows. By reusing RL computation and hiding adaptation overhead, SpeCo accelerates RL training while producing an optimized drafter on the fly. Experiments with Qwen3-8B demonstrate that SpeCo achieves rollout and end-to-end training-step speedups of $2.80\\times$ and $1.50\\times$ on GPUs, and $2.68\\times$ and $1.58\\times$ on NPUs, respectively, including all online adaptation costs. In standalone training, SpeCo matches mainstream acceptance lengths across two hardware platforms and five datasets, while timing measurements further exhibit modestly lower training step latency and reduced data waiting overhead. Code is released at https://github.com/verl-project/verl-SpeCo.",
+  "content_zh": "投机解码可加速大语言模型（LLM）推理以及强化学习（RL）等 rollout 密集型工作流。然而，新发布的目标模型需要单独训练草稿模型，而 RL 过程中的策略更新可能会迅速使固定的草稿模型性能退化。我们提出 SpeCo，一个统一框架，既支持独立预训练，也支持与迭代更新的 RL 策略进行在线协同训练。对于独立训练，SpeCo 通过异步执行和基于引用的传递，将目标特征生成与草稿模型优化解耦。对于在线协同训练，SpeCo 复用 rollout 响应，并在现有旧策略计算过程中捕获目标特征，从而消除冗余的前向传播。此外，接受引导的控制和协调的权重发布可最大限度降低同步与异步 RL 中的适配开销，而 Bubble Time 则将草稿模型更新与 rollout 空闲窗口重叠。通过复用 RL 计算并隐藏适配开销，SpeCo 在加速 RL 训练的同时即时生成优化的草稿模型。基于 Qwen3-8B 的实验表明，SpeCo 在 GPU 上实现了 $2.80\\times$ 的 rollout 加速和 $1.50\\times$ 的端到端训练步加速，在 NPU 上分别实现了 $2.68\\times$ 和 $1.58\\times$ 的加速，且包含所有在线适配成本。在独立训练中，SpeCo 在两个硬件平台和五个数据集上达到了与主流方法相当的接受长度，同时计时测量进一步显示出略低的训练步延迟和更少的数据等待开销。代码已发布于 https://github.com/verl-project/verl-SpeCo。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
