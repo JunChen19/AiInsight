@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T00:36:58Z",
+  "checked_at": "2026-12-17T03:30:39Z",
   "sources": {
     "OpenAI": {
       "in_window": 19,
@@ -63,25 +63,25 @@
     },
     "MarkTechPost": {
       "in_window": 10,
-      "latest_published": "2026-12-16T15:27:54Z",
-      "unchanged_since": "2026-12-16T23:03:23Z",
+      "latest_published": "2026-12-17T02:26:09Z",
+      "unchanged_since": "2026-12-17T03:30:39Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 7,
-        "初筛": 5
+        "去重": 8,
+        "初筛": 6
       }
     },
     "VentureBeat AI": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 28,
+      "consecutive_errors": 29,
       "error": "HTTP 429",
       "alerts": [
-        "连续 28 次采集异常",
-        "8 天未发现更新"
+        "连续 29 次采集异常",
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -113,14 +113,14 @@
       }
     },
     "Simon Willison": {
-      "in_window": 25,
+      "in_window": 24,
       "latest_published": "2026-12-16T23:54:15Z",
       "unchanged_since": "2026-12-17T00:36:58Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 21,
+        "去重": 20,
         "初筛": 14
       }
     },
@@ -131,7 +131,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -193,7 +193,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -207,7 +207,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -233,7 +233,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -259,7 +259,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -273,7 +273,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -299,7 +299,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -313,7 +313,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -327,7 +327,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -341,7 +341,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -355,7 +355,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -369,7 +369,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -383,7 +383,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -397,7 +397,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -411,7 +411,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -431,27 +431,27 @@
       }
     },
     "arXiv": {
-      "in_window": 263,
-      "latest_published": "2026-12-15T18:58:43Z",
-      "unchanged_since": "2026-12-16T07:42:27Z",
+      "in_window": 284,
+      "latest_published": "2026-12-16T10:58:40Z",
+      "unchanged_since": "2026-12-17T03:30:39Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 241,
-        "初筛": 241
+        "去重": 262,
+        "初筛": 262
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 122,
-      "latest_published": "2026-12-15T18:38:29Z",
-      "unchanged_since": "2026-12-16T23:03:23Z",
+      "in_window": 126,
+      "latest_published": "2026-12-16T07:46:41Z",
+      "unchanged_since": "2026-12-17T03:30:39Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 90,
-        "初筛": 87
+        "去重": 94,
+        "初筛": 91
       }
     }
   }
