@@ -1,5 +1,137 @@
 [
   {
+    "id": "20261217-granite-switch-4-1-2-augmenting-frontier-5482f6",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "title_zh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+    "source_name": "Hugging Face",
+    "published": "2026-12-17T17:52:43Z",
+    "fetched_at": "2026-12-17T20:36:01Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "adapter",
+      "routing",
+      "mcp",
+      "agent"
+    ],
+    "image": "images/20261217-granite-switch-4-1-2-augmenting-frontier-5482f6.jpg",
+    "summary_en": "Granite Switch 4.1.2 updates the Decision adapter for Granite 4.1 8B and 30B with a new training objective that rewards ranking the correct option first and calibrated confidence, improving the Jev Decision Index from 53.8 to 67.6 (30B LoRA) and 48.2 to 64.4 (8B LoRA). It supports vLLM's /v1/systemone endpoint for calibrated multi-question probabilities and cache-reuse in live chat. In AskIBM, three composed adapters (quick-action, router, guardrail) added only ~3.5% model footprint and completed a full turn in 3.65s median versus 8.5s for Claude Sonnet 5 routing, matching Claude's answer-or-route decision 85% of the time on 1,000 unseen turns. A new MCP server exposes agent adapter functions (query clarification, answerability check, hallucination detection, citation generation) to any tool-calling model; on MT-RAG-UN, an agent using Granite Switch asked clarifying questions in 67 of 78 ambiguous conversations versus 31 alone.",
+    "summary_zh": "Granite Switch 4.1.2 针对 Granite 4.1 8B 和 30B 重新训练了 Decision 适配器，新训练目标奖励将正确选项排在首位并给出与模型实际置信度匹配的概率，使 Jev Decision Index 整体从 53.8 提升至 67.6（30B LoRA）、从 48.2 提升至 64.4（8B LoRA）。该版本支持 vLLM 新推出的 /v1/systemone 端点，可一次请求返回多个问题的校准概率，并支持在实时对话中利用缓存复用。在 AskIBM 中，三个组合适配器（快速操作、路由、护栏）仅增加约 3.5% 的模型体积，完整一轮中位耗时 3.65 秒，而 Claude Sonnet 5 仅路由调用就需 8.5 秒；在 1,000 个未见过的真实轮次上，路由适配器与 Claude 的“回答或路由”决策一致率达 85%。新增的 MCP 服务器将查询澄清、可回答性检查、幻觉检测和引用生成等代理适配器功能开放给任何具备工具调用能力的模型；在 MT-RAG-UN 基准上，使用 Granite Switch 的代理在 78 个模糊对话中有 67 个提出了澄清问题，而单独使用时仅为 31 个。",
+    "norm_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+  },
+  {
+    "id": "20261217-mistralai-nemochonk-flash-422b-a24b-prev-e0f2dd",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "title_en": "mistralai/NemoChonk-Flash-422B-A24B-Preview model weights released on Hugging Face",
+    "title_zh": "Mistral 发布 NemoChonk-Flash-422B-A24B-Preview 开放权重模型",
+    "source_name": "HF mistralai",
+    "published": "2026-12-17T16:29:36Z",
+    "fetched_at": "2026-12-17T20:35:22Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "moe",
+      "open-weights",
+      "agentic",
+      "coding"
+    ],
+    "image": "images/20261217-mistralai-nemochonk-flash-422b-a24b-prev-e0f2dd.jpg",
+    "summary_en": "Mistral AI released the NemoChonk-Flash-422B-A24B-Preview model weights on Hugging Face, a mixture-of-experts model with 422.1B total parameters and 24.1B active parameters, jointly pretrained with NVIDIA through the Nemotron Coalition. It supports a 1M-token context window, text and image input, and low/high/max reasoning effort, with particular strength in agentic and coding workloads. On Artificial Analysis Intelligence Index v5.0.2 it scores 40.4 (Max), close to DeepSeek V4.1 Flash's 40.6, and leads the preliminary Cyber Index v1 at 65.0. The model is released under the Mistral 5 Ecosystem Open-Weight License and is served via a Mistral-maintained vLLM fork with 3-token MTP speculative decoding.",
+    "summary_zh": "Mistral AI 在 Hugging Face 上发布了 NemoChonk-Flash-422B-A24B-Preview 模型权重，这是一个混合专家（MoE）模型，总参数 422.1B、激活参数 24.1B，与 NVIDIA 通过 Nemotron Coalition 联合预训练。模型支持 1M token 上下文窗口、文本与图像输入，以及 low/high/max 三档推理强度，在智能体（agentic）和编程任务上表现突出。在 Artificial Analysis Intelligence Index v5.0.2 上得分为 40.4（Max），接近 DeepSeek V4.1 Flash 的 40.6，并在初步的 Cyber Index v1 上以 65.0 领先。模型采用 Mistral 5 Ecosystem Open-Weight License 发布，通过 Mistral 维护的 vLLM 分支提供服务，并包含 3-token MTP 投机解码。",
+    "norm_url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  },
+  {
+    "id": "20261217-mistralai-nemochonk-nano-95b-a7b-preview-b329cb",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "title_en": "mistralai/NemoChonk-Nano-95B-A7B-Preview model weights released on Hugging Face",
+    "title_zh": "Mistral 发布 NemoChonk-Nano-95B-A7B-Preview 开放权重模型",
+    "source_name": "HF mistralai",
+    "published": "2026-12-17T16:29:35Z",
+    "fetched_at": "2026-12-17T20:35:44Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "moe",
+      "open-weights",
+      "multimodal",
+      "benchmark"
+    ],
+    "image": "images/20261217-mistralai-nemochonk-nano-95b-a7b-preview-b329cb.jpg",
+    "summary_en": "Mistral AI released NemoChonk-Nano-95B-A7B-Preview, a 95.2B-parameter mixture-of-experts model with 6.7B active parameters, on Hugging Face. It supports a 1M-token context window, multimodal text/image input, and tunable reasoning effort (low/high/max), and runs on a single H100 or H200 GPU at MXFP4 precision. The model was jointly pretrained with NVIDIA through the Nemotron Coalition on 21T tokens using a 70/30 two-phase curriculum, with 72 sublayers, 512 routed experts (top-10) plus a shared expert, shortcut MoE, multi-token prediction, and a GDP linear-attention hybrid. On Artificial Analysis Intelligence Index v5.0.2 it scores 35.7, outperforming larger open-weight models such as Inkling 2 Small (30.7) and Qwen3.8-Flash-Next (28.2), and leads the preliminary Cyber Index at 64.4. It is released under the Mistral 5 Ecosystem Open-Weight License.",
+    "summary_zh": "Mistral AI 在 Hugging Face 发布 NemoChonk-Nano-95B-A7B-Preview，这是一个总参数 95.2B、激活参数 6.7B 的混合专家（MoE）模型。它支持 100 万 token 上下文窗口、文本与图像多模态输入，以及可调推理强度（low/high/max），可在单张 H100 或 H200 GPU 上以 MXFP4 精度运行。该模型与 NVIDIA 通过 Nemotron Coalition 联合预训练，使用 21T token 的两阶段 70/30 数据课程，架构包含 72 个子层、512 个路由专家（top-10）加共享专家、shortcut MoE、多 token 预测和 GDP 线性注意力混合。在 Artificial Analysis Intelligence Index v5.0.2 上得分为 35.7，超过 Inkling 2 Small（30.7）和 Qwen3.8-Flash-Next（28.2）等更大开放权重模型，并在初步 Cyber Index 中以 64.4 领先。模型采用 Mistral 5 Ecosystem Open-Weight License 发布。",
+    "norm_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+    "id": "20261217-perplexity-releases-hydra-1-flash-a-321b-0e4fac",
+    "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+    "title_en": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+    "title_zh": "Perplexity 发布 Hydra 1 Flash：321B 开放权重研究模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-17T14:14:33Z",
+    "fetched_at": "2026-12-17T20:36:11Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "open-weight",
+      "mixture-of-experts",
+      "multi-agent",
+      "rl"
+    ],
+    "image": "images/20261217-perplexity-releases-hydra-1-flash-a-321b-0e4fac.jpg",
+    "summary_en": "Perplexity released Hydra 1 Flash, a 321B-parameter mixture-of-experts open-weight model for web research built on Z.ai's GLM-5.3-Flash. It activates 8 of 288 experts per token, supports a 1M-token context, and was trained by freezing the base model and applying rank-32 LoRA adapters with reinforcement learning only, using 1,000 NVIDIA GB300 GPUs for about 5 days over roughly 212B tokens. The model can operate as a single agent or as a team of peers that share a workspace, write search/fetch/filter programs, and message asynchronously, with rewards penalizing web-tool cost and modeled latency. On Vals AI's Legal Research Bench v2 it scored 55.77% (up 8.17 points over base) at $0.09 and 4m41s per task, and 63.52% on Finance Agent v2.1; self-reported WANDR scores rose from 65.5% with 1 agent to 80.6% with 4 and 87.3% with 16. Weights are MIT-licensed (about 328 GB in FP8) and the harness is Apache 2.0.",
+    "summary_zh": "Perplexity 发布了 Hydra 1 Flash，这是一个基于 Z.ai GLM-5.3-Flash 构建的 321B 参数混合专家（MoE）开放权重网络研究模型。它每个 token 激活 288 个专家中的 8 个，支持 1M token 上下文，训练时冻结基座模型，仅用强化学习训练 rank-32 LoRA 适配器，使用 1,000 块 NVIDIA GB300 GPU 约 5 天、约 212B token。模型可单智能体运行，也可作为共享工作区的多智能体团队（peer）异步协作，编写搜索/抓取/过滤程序，奖励会扣除网络工具成本与建模延迟。在 Vals AI 的 Legal Research Bench v2 上得分 55.77%（较基座提升 8.17 分），每任务成本 $0.09、耗时 4m41s；Finance Agent v2.1 得分 63.52%；自报 WANDR 基准从单智能体 65.5% 提升至 4 智能体 80.6%、16 智能体 87.3%。权重采用 MIT 许可（FP8 约 328 GB），框架为 Apache 2.0。",
+    "norm_url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model"
+  },
+  {
+    "id": "20261217-mistral-5-nano-and-flash-3bf131",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "title_en": "Mistral 5. Nano and Flash",
+    "title_zh": "Mistral 5 Nano 与 Flash 预览发布：超高效开放权重模型",
+    "source_name": "Mistral",
+    "published": "2026-12-17T12:00:06Z",
+    "fetched_at": "2026-12-17T20:35:53Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "open-weight",
+      "moe",
+      "mistral",
+      "efficiency"
+    ],
+    "image": "images/20261217-mistral-5-nano-and-flash-3bf131.jpg",
+    "summary_en": "Mistral AI has announced preview releases of Mistral 5 Nano and Mistral 5 Flash, two open-weight Mixture-of-Experts models developed with NVIDIA and the Nemotron Coalition. Nano has 95B total parameters with 7B active and runs on a single NVIDIA Hopper GPU, while Flash has 422B total parameters with 24B active and scores 40.4 on the Artificial Analysis Intelligence Index. Both models are available under the modified MIT Mistral Ecosystem Open-Weight 5 license, with API pricing of $0.21/$0.60 per million input/output tokens for Flash and $0.105/$0.30 for Nano. Mistral reports preliminary refusal rates of 97.7% to 100% on several cyber benchmarks and highlights strong agentic cyber defense performance.",
+    "summary_zh": "Mistral AI 宣布 Mistral 5 Nano 与 Mistral 5 Flash 预览版，这是与 NVIDIA 及 Nemotron Coalition 合作开发的开放权重混合专家（MoE）模型。Nano 总参数 95B、激活参数 7B，可在单张 NVIDIA Hopper GPU 上运行；Flash 总参数 422B、激活参数 24B，在 Artificial Analysis Intelligence Index 上得分 40.4。两款模型采用修改版 MIT 的 Mistral Ecosystem Open-Weight 5 许可，API 定价分别为 Flash 每百万输入/输出 token 0.21/0.60 美元、Nano 0.105/0.30 美元。Mistral 称其在多个网络安全基准上的初步拒绝率为 97.7% 至 100%，并强调其代理式网络防御能力。",
+    "norm_url": "https://mistral.ai/news/mistral-5"
+  },
+  {
+    "id": "20261217-perplexity-ai-releases-guardian-1-decide-992ed1",
+    "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+    "title_en": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+    "title_zh": "Perplexity AI 发布安全检测决策模型 Guardian 1 Decider",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-17T05:25:14Z",
+    "fetched_at": "2026-12-17T20:36:24Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "security",
+      "classification",
+      "moe",
+      "benchmark"
+    ],
+    "image": "images/20261217-perplexity-ai-releases-guardian-1-decide-992ed1.jpg",
+    "summary_en": "Perplexity AI has released Guardian 1 Decider, an API-only security detection model that scores logs, agent sessions, and tool calls against plain-English policies by returning a probability per question without generating text. It uses a Qwen4-35B-A3B mixture-of-experts backbone (35B total, 3B active) with a 262K-token context, branched attention, and sliding-window attention, running 4.5x faster than Decider v1.3 on 256K-token inputs. Perplexity reports 0.9229 AUPRC on its internal SecDetect benchmark and an average of 0.8136 across 48 external benchmarks, narrowly ahead of Claude Haiku 5.5 at 0.8120. It costs $0.02 per 1M input tokens with free output, but recall is only 34.4% at a 1% false-positive rate, so it is best paired with rules and triage. No Hugging Face weights or quantized builds were found as of December 16.",
+    "summary_zh": "Perplexity AI 发布仅通过 API 提供的安全检测决策模型 Guardian 1 Decider，它读取日志、智能体会话或工具调用，针对每个问题返回 0 到 1 的概率，且不生成文本。模型采用 Qwen4-35B-A3B 混合专家（MoE）骨干（总参数 35B、激活 3B），上下文 262K token，结合分支注意力与滑动窗口注意力，在 256K token 输入上比 Decider v1.3 快 4.5 倍。Perplexity 自报其在内部 SecDetect 基准上达到 0.9229 AUPRC，在 48 个外部基准上平均 0.8136，略高于 Claude Haiku 5.5 的 0.8120。输入价格为每 100 万 token 0.02 美元、输出免费，但在 1% 误报率下仅能召回 34.4% 的违规，需配合规则与人工分诊使用；截至 12 月 16 日未发现 Hugging Face 权重或量化版本。",
+    "norm_url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model"
+  },
+  {
     "id": "20261216-pushing-the-frontier-of-natural-conversa-513244",
     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
