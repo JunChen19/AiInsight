@@ -1,0 +1,26 @@
+{
+  "id": "20261218-evidrl-efficient-long-video-reinforcemen-a02931",
+  "url": "https://arxiv.org/abs/2612.29397",
+  "title_en": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+  "title_zh": "EVidRL：通过跨阶段执行编排实现高效长视频强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.29397",
+  "published": "2026-12-17T18:52:00Z",
+  "fetched_at": "2026-12-18T20:33:52Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "long-video",
+    "vision-language-model",
+    "execution-framework",
+    "kv-cache"
+  ],
+  "image": null,
+  "summary_en": "EVidRL is a redundancy-aware execution framework for long-video reinforcement learning (RL) with vision-language models. It addresses computational redundancy in group-based RL algorithms like GRPO, where multiple trajectories share visual prompts, by coordinating computation reuse across the RL pipeline. The framework introduces three techniques: distributed shared-prefix training tailored to compressed attention under context parallelism, cross-engine visual feature reuse between rollout and training, and prompt-affinity routing to improve visual feature and prefix KV cache reuse. On a 305B-scale DeepSeek-V4-Flash-Vision model across two experimental configurations, EVidRL achieves end-to-end speedups of 2.94x and 2.90x over a verl 0.9.1 baseline.",
+  "summary_zh": "EVidRL 是一个面向长视频强化学习（RL）的冗余感知执行框架，用于提升视觉语言模型的视觉理解能力。针对 GRPO 等基于组的 RL 算法中多条轨迹共享视觉提示所带来的计算冗余，该框架在整个 RL 流水线中协调计算复用。EVidRL 引入三项互补技术：适配上下文并行下压缩注意力的分布式共享前缀训练、rollout 与训练之间的跨引擎视觉特征复用，以及通过提示亲和路由提升视觉特征与前缀 KV 缓存复用。在 305B 规模的 DeepSeek-V4-Flash-Vision 模型上，两种实验配置下分别相对 verl 0.9.1 基线取得 2.94 倍和 2.90 倍的端到端加速。",
+  "content_en": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution framework that coordinates computation reuse throughout the RL pipeline. To this end, EVidRL introduces three complementary techniques: distributed shared-prefix training tailored to compressed attention under context parallelism; cross-engine visual feature reuse between rollout and training; and prompt-affinity routing to improve visual feature and prefix KV cache reuse. Long-horizon evaluations on a 305B-scale DeepSeek-V4-Flash-Vision model across two distinct experimental configurations demonstrate that EVidRL achieves end-to-end speedups of $2.94\\times$ and $2.90\\times$, respectively, over a verl 0.9.1 baseline.",
+  "content_zh": "长视频强化学习（RL）对于提升视觉语言模型在电影理解和视频问答等任务中的视觉理解能力至关重要。然而，GRPO 等基于组的 RL 算法会生成并优化多条共享相同视觉提示的轨迹，在执行各阶段造成大量计算冗余。现有系统缺乏一种统一的方法来在训练轨迹、执行引擎和推理副本之间复用计算。在本文中，我们提出 EVidRL，一个冗余感知的执行框架，可在整个 RL 流水线中协调计算复用。为此，EVidRL 引入了三项互补技术：针对上下文并行下压缩注意力定制的分布式共享前缀训练；rollout 与训练之间的跨引擎视觉特征复用；以及用于提升视觉特征和前缀 KV 缓存复用率的提示亲和路由。在 305B 规模的 DeepSeek-V4-Flash-Vision 模型上、跨两种不同实验配置的长时程评估表明，相较于 verl 0.9.1 基线，EVidRL 分别实现了 $2.94\\times$ 和 $2.90\\times$ 的端到端加速。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

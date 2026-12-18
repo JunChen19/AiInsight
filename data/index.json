@@ -1,5 +1,93 @@
 [
   {
+    "id": "20261218-run-any-inference-engine-in-its-own-cont-fbb7de",
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+    "title_en": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "title_zh": "NVIDIA Dynamo 1.8.0 推出 Sidecar 部署：推理引擎可在独立容器中运行",
+    "source_name": "NVIDIA Developer",
+    "published": "2026-12-18T17:00:00Z",
+    "fetched_at": "2026-12-18T20:33:37Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "nvidia-dynamo",
+      "inference-serving",
+      "sidecar",
+      "grpc",
+      "rust"
+    ],
+    "image": "images/20261218-run-any-inference-engine-in-its-own-cont-fbb7de.jpg",
+    "summary_en": "NVIDIA Dynamo 1.8.0 introduces a sidecar deployment option that runs inference engines unmodified in their own container, alongside a Rust sidecar that registers the engine with Dynamo and forwards requests over a public, versioned gRPC API. This replaces the tightly coupled in-process Python worker, enabling independent upgrades of Dynamo and engines, and moving request forwarding and token streaming to multithreaded Rust to avoid Python GIL bottlenecks. The sidecar adds about 2 ms of latency on a 200,000-token request (roughly 0.1% of a 2-second time to first token) and delivers 20% more tokens than the in-process backend at high concurrency on NVIDIA GB200 NVL72 in the AgentX benchmark. It supports vLLM, SGLang, and NVIDIA TensorRT-LLM via published gRPC contracts (vllm-proto, sglang-api-types, openengine).",
+    "summary_zh": "NVIDIA Dynamo 1.8.0 新增 sidecar 部署选项，使推理引擎无需修改即可在独立容器中运行，旁边的 Rust sidecar 负责向 Dynamo 注册引擎并通过公开、带版本号的 gRPC API 转发请求。这取代了紧耦合的进程内 Python worker，支持 Dynamo 与引擎独立升级，并将请求转发和 token 流式传输迁移到多线程 Rust 以规避 Python GIL 瓶颈。在 200,000 token 请求上，sidecar 仅增加约 2 ms 延迟（约为 2 秒首 token 时间的 0.1%）；在 NVIDIA GB200 NVL72 的 AgentX 基准测试中，高并发下比进程内后端多交付 20% 的 token。它通过已发布的 gRPC 契约（vllm-proto、sglang-api-types、openengine）支持 vLLM、SGLang 和 NVIDIA TensorRT-LLM。",
+    "norm_url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo"
+  },
+  {
+    "id": "20261218-google-deepmind-releases-embeddinggemma-a19fff",
+    "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+    "title_en": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+    "title_zh": "Google DeepMind 发布 EmbeddingGemma for Biomedicine 生物医学嵌入模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-18T14:43:28Z",
+    "fetched_at": "2026-12-18T20:33:48Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "embedding-model",
+      "multimodal",
+      "biomedical",
+      "open-weights"
+    ],
+    "image": "images/20261218-google-deepmind-releases-embeddinggemma-a19fff.jpg",
+    "summary_en": "Google DeepMind released EmbeddingGemma for Biomedicine, an open multimodal embedding model that maps medical images, clinical text, and single-cell gene expression into one shared 768-dimensional vector space. The 740M-parameter checkpoint has 440M active parameters for text and images (270M for text only), an 8,192-token context, and runs on NVIDIA L4/A100/H100, TPU v5e/v5p, Apple Silicon via MLX, or CPU, with on-device builds under 200 MB. In Google's self-reported evaluation it wins 32 of 33 primary biomedical benchmarks, including 98.49 Recall@5 on longitudinal FHIR EHR retrieval versus 62.19 for MedSigLIP, and 88.80 CheXpert zero-shot AUROC versus 87.17. It loses on VinDr-Mammo breast density (86.00 vs 87.10) and general MTEB (59.31 vs 61.36). With MedGemma 2 as generator, retrieval lifts longitudinal FHIR QA accuracy from 10.76 closed-book to 95.00 using top-5 records.",
+    "summary_zh": "Google DeepMind 发布 EmbeddingGemma for Biomedicine，这是一个面向健康 AI 开发者的开放多模态嵌入模型，可将医学影像、临床文本和单细胞基因表达映射到同一个 768 维向量空间。该检查点共 740M 参数，文本加图像激活 440M 参数（纯文本 270M），支持 8,192 token 上下文，可在 NVIDIA L4/A100/H100、TPU v5e/v5p、Apple Silicon（MLX）或 CPU 上运行，端侧版本小于 200 MB。在 Google 自报评测中，它在 33 项主要生物医学基准中赢得 32 项，包括纵向 FHIR EHR 检索 Recall@5 达 98.49（MedSigLIP 为 62.19），CheXpert 零样本 AUROC 为 88.80（MedSigLIP 为 87.17）。其弱项为 VinDr-Mammo 乳腺密度（86.00 对 87.10）和通用 MTEB（59.31 对 61.36）。搭配 MedGemma 2 生成器时，检索将纵向 FHIR 问答准确率从闭卷的 10.76 提升至使用前 5 条记录的 95.00。",
+    "norm_url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model"
+  },
+  {
+    "id": "20261218-introducing-gpt-live-1-2-with-full-duple-e451cf",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
+    "title_zh": "OpenAI 发布 GPT-Live-1.2：支持全双工视频的语音模型",
+    "source_name": "OpenAI",
+    "published": "2026-12-18T08:00:00Z",
+    "fetched_at": "2026-12-18T20:33:20Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "voice-model",
+      "full-duplex",
+      "video",
+      "openai"
+    ],
+    "image": "images/20261218-introducing-gpt-live-1-2-with-full-duple-e451cf.jpg",
+    "summary_en": "OpenAI released GPT-Live-1.2, its most intelligent and natural-sounding voice model, now with native full-duplex video support. The model can listen, speak, and see simultaneously, extending the full-duplex audio architecture of GPT-Live-1 to live video and screen sharing on iOS and Android. It is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, Codex, and Dots, while GPT-Live-1.2 Quip serves Free and Go users. The release adds 15 new voices in ChatGPT (41 total across 11 languages) and 10 new API voices (40 total), plus a new speech_eagerness parameter for controlling response pace. GPT-Live-1.2 scored higher than or tied every evaluated model on 4 of 5 video benchmarks and scored higher than every other model on 4 of 5 voice benchmarks.",
+    "summary_zh": "OpenAI 发布 GPT-Live-1.2，这是其迄今最智能、最自然的语音模型，原生支持全双工视频。该模型可同时听、说、看，将 GPT-Live-1 的全双工音频架构扩展至实时视频和屏幕共享，并已在 iOS 和 Android 的 ChatGPT 中上线。GPT-Live-1.2 现为 Plus、Pro、Business 和 Enterprise 用户在 ChatGPT、Codex 和 Dots 中的默认语音模型，GPT-Live-1.2 Quip 则面向 Free 和 Go 用户。ChatGPT 新增 15 种语音（共 41 种、覆盖 11 种语言），API 新增 10 种语音（共 40 种），并提供 speech_eagerness 参数控制响应节奏。在评估中，GPT-Live-1.2 在 5 项视频基准中的 4 项上得分高于或持平所有对比模型，在 5 项语音基准中的 4 项上得分高于所有其他模型。",
+    "norm_url": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+    "id": "20261218-evidrl-efficient-long-video-reinforcemen-a02931",
+    "url": "https://arxiv.org/abs/2612.29397",
+    "title_en": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+    "title_zh": "EVidRL：通过跨阶段执行编排实现高效长视频强化学习",
+    "source_name": "arXiv",
+    "published": "2026-12-17T18:52:00Z",
+    "fetched_at": "2026-12-18T20:33:52Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "long-video",
+      "vision-language-model",
+      "execution-framework",
+      "kv-cache"
+    ],
+    "image": null,
+    "summary_en": "EVidRL is a redundancy-aware execution framework for long-video reinforcement learning (RL) with vision-language models. It addresses computational redundancy in group-based RL algorithms like GRPO, where multiple trajectories share visual prompts, by coordinating computation reuse across the RL pipeline. The framework introduces three techniques: distributed shared-prefix training tailored to compressed attention under context parallelism, cross-engine visual feature reuse between rollout and training, and prompt-affinity routing to improve visual feature and prefix KV cache reuse. On a 305B-scale DeepSeek-V4-Flash-Vision model across two experimental configurations, EVidRL achieves end-to-end speedups of 2.94x and 2.90x over a verl 0.9.1 baseline.",
+    "summary_zh": "EVidRL 是一个面向长视频强化学习（RL）的冗余感知执行框架，用于提升视觉语言模型的视觉理解能力。针对 GRPO 等基于组的 RL 算法中多条轨迹共享视觉提示所带来的计算冗余，该框架在整个 RL 流水线中协调计算复用。EVidRL 引入三项互补技术：适配上下文并行下压缩注意力的分布式共享前缀训练、rollout 与训练之间的跨引擎视觉特征复用，以及通过提示亲和路由提升视觉特征与前缀 KV 缓存复用。在 305B 规模的 DeepSeek-V4-Flash-Vision 模型上，两种实验配置下分别相对 verl 0.9.1 基线取得 2.94 倍和 2.90 倍的端到端加速。",
+    "norm_url": "https://arxiv.org/abs/2612.29397"
+  },
+  {
     "id": "20261217-granite-switch-4-1-2-augmenting-frontier-5482f6",
     "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -132,6 +220,28 @@
     "norm_url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx"
   },
   {
+    "id": "20261218-apex-accuracy-projection-from-verifier-l-51b9c4",
+    "url": "https://arxiv.org/abs/2612.28864",
+    "title_en": "APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR",
+    "title_zh": "APEX：基于验证器标注经验的离线RLVR准确率投影方法",
+    "source_name": "arXiv",
+    "published": "2026-12-17T15:00:14Z",
+    "fetched_at": "2026-12-18T20:33:56Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rlvr",
+      "offline-rl",
+      "policy-projection",
+      "llm",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper identifies the policy target of offline RLVR as the accuracy-optimal reference projection, the zero-temperature limit of KL-regularized RLVR and the minimum-KL reference-supported policy with unit verifier accuracy. It formulates offline RLVR as a Bernoulli density-ratio problem where correct responses support the projected policy and incorrect responses identify reference mass to remove. APEX fits the KL reward-policy coordinate on logged reference rollouts using a binary correctness likelihood. Theoretical analysis establishes population policy consistency, an exact accuracy-gap identity, and a finite-sample bound scaling as 1/[Nq(1-q)] for group size N and correct-response fraction q, plus a bias-variance explanation for weighted and rejection-sampling SFT baselines. Experiments on ratio-stratified GSM8K and BigMath fine-tuning show the largest gains in groups containing both correct and incorrect responses, and APEX also outperforms offline baselines and online GRPO on Search-R1 multi-turn search and QA.",
+    "summary_zh": "该论文将离线RLVR的策略目标确定为准确率最优参考投影，即KL正则化RLVR的零温度极限，等价于具有单位验证器准确率的最小KL参考支持策略。它将离线RLVR形式化为伯努利密度比问题，其中正确回答支持投影策略，错误回答标识需移除的参考质量。APEX在记录的参考rollout上使用二元正确性似然拟合KL奖励-策略坐标。理论分析建立了总体策略一致性、精确准确率差距恒等式，以及针对组大小N和正确回答比例q的有限样本界1/[Nq(1-q)]，并为加权和拒绝采样SFT基线提供了偏差-方差解释。在按比例分层的GSM8K研究和BigMath微调中，APEX在同时包含正确和错误回答的组中增益最大，并在Search-R1多轮搜索与问答任务上优于离线基线和在线GRPO。",
+    "norm_url": "https://arxiv.org/abs/2612.28864"
+  },
+  {
     "id": "20261217-perplexity-releases-hydra-1-flash-a-321b-0e4fac",
     "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
     "title_en": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
@@ -174,6 +284,28 @@
     "summary_en": "Mistral AI has announced preview releases of Mistral 5 Nano and Mistral 5 Flash, two open-weight Mixture-of-Experts models developed with NVIDIA and the Nemotron Coalition. Nano has 95B total parameters with 7B active and runs on a single NVIDIA Hopper GPU, while Flash has 422B total parameters with 24B active and scores 40.4 on the Artificial Analysis Intelligence Index. Both models are available under the modified MIT Mistral Ecosystem Open-Weight 5 license, with API pricing of $0.21/$0.60 per million input/output tokens for Flash and $0.105/$0.30 for Nano. Mistral reports preliminary refusal rates of 97.7% to 100% on several cyber benchmarks and highlights strong agentic cyber defense performance.",
     "summary_zh": "Mistral AI 宣布 Mistral 5 Nano 与 Mistral 5 Flash 预览版，这是与 NVIDIA 及 Nemotron Coalition 合作开发的开放权重混合专家（MoE）模型。Nano 总参数 95B、激活参数 7B，可在单张 NVIDIA Hopper GPU 上运行；Flash 总参数 422B、激活参数 24B，在 Artificial Analysis Intelligence Index 上得分 40.4。两款模型采用修改版 MIT 的 Mistral Ecosystem Open-Weight 5 许可，API 定价分别为 Flash 每百万输入/输出 token 0.21/0.60 美元、Nano 0.105/0.30 美元。Mistral 称其在多个网络安全基准上的初步拒绝率为 97.7% 至 100%，并强调其代理式网络防御能力。",
     "norm_url": "https://mistral.ai/news/mistral-5"
+  },
+  {
+    "id": "20261218-vdra-value-dispersion-guided-rollout-all-48c350",
+    "url": "https://arxiv.org/abs/2612.28305",
+    "title_en": "VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization",
+    "title_zh": "VDRA：面向分段级策略优化的价值离散度引导 rollout 分配",
+    "source_name": "arXiv",
+    "published": "2026-12-17T10:02:03Z",
+    "fetched_at": "2026-12-18T20:33:59Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "rlvr",
+      "credit-assignment",
+      "llm",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper proposes VDRA, a Value Dispersion-Guided Rollout Allocation framework for segment-level reinforcement learning with verifiable rewards (RLVR). Unlike trajectory-level methods that give a single learning signal per response, VDRA performs finer-grained credit assignment by evaluating intermediate reasoning states while keeping verifier-grounded Monte Carlo estimation instead of learned process reward models. It redistributes a fixed budget of main rollouts according to prospective child-value dispersion, estimated before expansion via a lightweight short-horizon proxy, and weights each node by how its sampling error propagates to existing advantages through value backup. On mathematical reasoning benchmarks, VDRA improves macro-average accuracy over uniform segment-level allocation at 1.5B and 7B scales, and on Qwen3-1.7B it achieves the highest accuracy among five RLVR methods after 10 training GPU-hours.",
+    "summary_zh": "该论文提出 VDRA（价值离散度引导的 rollout 分配）框架，用于分段级可验证奖励强化学习（RLVR）。与仅对整条回复给出单一学习信号的轨迹级方法不同，VDRA 通过评估中间推理状态实现更细粒度的信用分配，同时保留基于验证器的蒙特卡洛估计，而非依赖学习到的过程奖励模型。VDRA 依据扩展前由轻量短视界代理估计的潜在子节点价值离散度，重新分配固定的主 rollout 预算，并通过价值回传按各节点采样误差对现有优势的传播程度进行加权。在数学推理基准上，VDRA 在 1.5B 和 7B 规模下相较均匀分段级分配提升了宏平均准确率；在 Qwen3-1.7B 上，经过 10 个训练 GPU 小时后，其在五种 RLVR 方法中取得最高准确率。",
+    "norm_url": "https://arxiv.org/abs/2612.28305"
   },
   {
     "id": "20261217-perplexity-ai-releases-guardian-1-decide-992ed1",
