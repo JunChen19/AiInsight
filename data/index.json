@@ -66,6 +66,72 @@
     "norm_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
+    "id": "20261218-where-to-split-large-models-across-gpu-n-d5973b",
+    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+    "title_en": "Where to split large models across GPU nodes, Part 1: Training",
+    "title_zh": "大型模型跨 GPU 节点切分指南（上）：训练篇",
+    "source_name": "AWS Machine Learning",
+    "published": "2026-12-17T16:07:20Z",
+    "fetched_at": "2026-12-18T02:43:57Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "distributed-training",
+      "nccl",
+      "efa",
+      "tensor-parallelism",
+      "gpu-networking"
+    ],
+    "image": "images/20261218-where-to-split-large-models-across-gpu-n-d5973b.jpg",
+    "summary_en": "This post presents a five-step, placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod (with Slurm on HyperPod or AWS ParallelCluster as alternatives), using p5en.48xlarge nodes with EFA. Internal tests on two p5en.48xlarge nodes showed that a poor layout cost 47% of throughput, and a silent fallback from EFA to TCP sockets cost 64% (27,795 vs 77,635 tokens/s). The key steps are verifying NCCL runs over EFA, reading network topology via node labels or the EC2 DescribeInstanceTopology API, keeping tensor parallelism inside a node while letting data and pipeline parallelism cross, ordering ranks to match topology, and scheduling for placement. Measurements on an 8-node EKS cluster showed 8-byte one-way latency of 9.3 µs within the same layer-3 network node versus 11.3 µs across layer-3 nodes, and splitting a TP 8 group across nodes lost 2% throughput at 4,096-token sequences but 24% at 8,192 tokens.",
+    "summary_zh": "本文给出面向 Amazon EKS 与 SageMaker HyperPod（Slurm 版 HyperPod 或 AWS ParallelCluster 为替代方案）的多节点训练五步工作流，使用带 EFA 的 p5en.48xlarge 节点。内部测试显示，在双 p5en.48xlarge 节点上，不当的并行布局损失 47% 吞吐量，而 EFA 静默回退到 TCP socket 损失 64%（27,795 对 77,635 tokens/s）。关键步骤包括：确认 NCCL 走 EFA、通过节点标签或 EC2 DescribeInstanceTopology API 读取网络拓扑、将张量并行限制在节点内而允许数据/流水线并行跨节点、按拓扑排序 rank，以及调度时保持节点邻近。在 8 节点 EKS 集群上测得，同一 layer-3 网络节点内 8 字节单向延迟为 9.3 µs，跨 layer-3 节点为 11.3 µs；将 TP 8 组跨节点拆分在 4,096 token 序列长度下损失 2% 吞吐量，在 8,192 token 下损失 24%。",
+    "norm_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training"
+  },
+  {
+    "id": "20261218-where-to-split-large-models-across-gpu-n-4865c8",
+    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+    "title_en": "Where to split large models across GPU nodes, Part 2: Inference",
+    "title_zh": "大型模型跨 GPU 节点切分指南（下）：推理",
+    "source_name": "AWS Machine Learning",
+    "published": "2026-12-17T16:07:06Z",
+    "fetched_at": "2026-12-18T02:44:33Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "inference",
+      "multi-node",
+      "vllm",
+      "expert-parallelism",
+      "disaggregated-serving"
+    ],
+    "image": "images/20261218-where-to-split-large-models-across-gpu-n-4865c8.jpg",
+    "summary_en": "This post presents a decision path for serving large language models across GPU nodes connected by Elastic Fabric Adapter (EFA), covering replication, pipeline/tensor parallelism, expert parallelism, and prefill-decode disaggregation. Using vLLM on p5en.48xlarge nodes (eight NVIDIA H200 GPUs, 1,128 GB per node) with DeepSeek-V3 and Kimi K2, it shows that if a model fits on one node, replicating it delivers 98% of the best two-node layout's output on half the GPUs, while splitting a TP 8 group across nodes slows every token by 16–34%. For models that don't fit, pipeline parallelism across nodes with tensor parallelism inside each node outperforms TP 16 by 1.4–1.6x output and 28–39% lower time per token. Expert parallelism across nodes via DeepEP V2 on EFA's GPU-initiated backend costs 3.4–3.9x more at decode-sized batches (128 tokens) than intra-node NVLink, and disaggregating prefill and decode with NIXL reduces time to first token by 26–34% and stabilizes time per token under long prompts.",
+    "summary_zh": "本文给出在通过 Elastic Fabric Adapter（EFA）互联的 GPU 节点上部署大语言模型的决策路径，涵盖复制、流水线/张量并行、专家并行以及 prefill-decode 分离。基于 p5en.48xlarge 节点（8 块 NVIDIA H200 GPU，每节点 1,128 GB）上的 vLLM，使用 DeepSeek-V3 与 Kimi K2 验证：若模型能放入单节点，复制部署可用一半 GPU 达到最佳双节点布局 98% 的输出，而将 TP 8 组跨节点拆分会使每个 token 慢 16–34%。模型放不下时，节点间流水线并行加节点内张量并行比 TP 16 输出高 1.4–1.6 倍、每 token 时间低 28–39%。通过 DeepEP V2 在 EFA 的 GPU 发起后端上跨节点运行专家并行，在解码规模批次（128 token）下通信耗时是节点内 NVLink 的 3.4–3.9 倍；用 NIXL 分离 prefill 与 decode 可将首 token 时间降低 26–34%，并在长提示下稳定每 token 时间。",
+    "norm_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference"
+  },
+  {
+    "id": "20261218-cut-diffusion-model-latency-on-rtx-gpus-397d9b",
+    "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+    "title_en": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "title_zh": "使用 Torch-TensorRT-RTX 降低 RTX GPU 上的扩散模型延迟",
+    "source_name": "NVIDIA Developer",
+    "published": "2026-12-17T16:00:00Z",
+    "fetched_at": "2026-12-18T02:44:54Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "diffusion-models",
+      "tensorrt",
+      "pytorch",
+      "inference-optimization",
+      "gpu"
+    ],
+    "image": "images/20261218-cut-diffusion-model-latency-on-rtx-gpus-397d9b.jpg",
+    "summary_en": "NVIDIA demonstrates a workflow to accelerate FP8 diffusion model inference on RTX GPUs using torch.export and Torch-TensorRT-RTX, integrated into Hugging Face Diffusers pipelines. The denoising transformer is exported and compiled ahead of time into a TensorRT RTX engine, requiring about 30 lines of TensorRT-specific code. On FLUX 3 Image Klein FP8, this achieves 1.73 seconds per 1024x1024 image versus 5.72 seconds in PyTorch eager (3.30x speedup) and 5.04 seconds with Inductor, while reducing peak GPU memory by 23% (17.3 GiB vs 22.4 GiB). FLUX.2 Klein 4B FP8 runs in 0.38 seconds compared to 1.23 seconds eager, and NVFP4 variants show 2.75x speedup over eager. The complete workflow ships as a Jupyter notebook in the TensorRT RTX open source demo repository with TensorRT-RTX 1.7 and 1.8.",
+    "summary_zh": "NVIDIA 展示了一种在 RTX GPU 上加速 FP8 扩散模型推理的工作流，使用 torch.export 和 Torch-TensorRT-RTX 编译，并集成到 Hugging Face Diffusers 管道中。去噪 transformer 被导出并提前编译为 TensorRT RTX 引擎，仅需约 30 行 TensorRT 相关代码。在 FLUX 3 Image Klein FP8 上，生成 1024x1024 图像耗时 1.73 秒，而 PyTorch eager 为 5.72 秒（3.30 倍加速），Inductor 为 5.04 秒，同时峰值 GPU 内存降低 23%（17.3 GiB 对比 22.4 GiB）。FLUX.2 Klein 4B FP8 耗时 0.38 秒，eager 为 1.23 秒；NVFP4 变体相对 eager 加速 2.75 倍。完整工作流以 Jupyter notebook 形式随 TensorRT-RTX 1.7 和 1.8 在 TensorRT RTX 开源演示仓库中发布。",
+    "norm_url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx"
+  },
+  {
     "id": "20261217-perplexity-releases-hydra-1-flash-a-321b-0e4fac",
     "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
     "title_en": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
