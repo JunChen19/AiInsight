@@ -1,5 +1,71 @@
 [
   {
+    "id": "20261219-meta-releases-muse-realtime-voice-speech-19c108",
+    "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+    "title_en": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+    "title_zh": "Meta 发布 Muse Realtime Voice：每分钟 0.02 美元的语音到语音模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-19T01:33:27Z",
+    "fetched_at": "2026-12-19T02:39:40Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "speech-to-speech",
+      "voice-agent",
+      "meta",
+      "benchmark"
+    ],
+    "image": "images/20261219-meta-releases-muse-realtime-voice-speech-19c108.jpg",
+    "summary_en": "Meta Superintelligence Labs released Muse Realtime Voice, a hosted speech-to-speech model for voice agents that delegates complex reasoning and tool use to a text backend while the conversation continues. It is available via the Meta Model API at $0.02 per minute, runs on Meta's Cosmos inference platform over WebSocket, and supports sessions up to 60 minutes. The model scores 87 on the Artificial Analysis Speech-to-Speech Index, 4 points behind Gemini Live Duplex 1, with 98.4% on Big Bench Audio but an 82.7% task success rate. It ships with 200+ preset voices and 11 verified languages out of 70+ trained, with no weights released.",
+    "summary_zh": "Meta Superintelligence Labs 发布了 Muse Realtime Voice，这是一个面向语音智能体的托管式语音到语音模型，可在对话进行的同时将复杂推理和工具调用委托给文本后端。该模型通过 Meta Model API 提供，价格为每分钟 0.02 美元，运行在 Meta 的 Cosmos 推理平台上，基于 WebSocket，单次会话最长 60 分钟。它在 Artificial Analysis 语音到语音指数上得分为 87，落后 Gemini Live Duplex 1 四分，Big Bench Audio 达到 98.4%，但任务成功率为 82.7%。模型提供 200 多种预设音色，训练覆盖 70 多种语言但仅验证了 11 种，且未开放权重。",
+    "norm_url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech"
+  },
+  {
+    "id": "20261219-nvidia-nemotron-labs-cascade-3-30b-a3b-m-92b328",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "title_en": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B model weights released on Hugging Face",
+    "title_zh": "NVIDIA 发布 Nemotron-Labs Cascade-3-30B-A3B 开放权重模型",
+    "source_name": "HF nvidia",
+    "published": "2026-12-18T23:14:08Z",
+    "fetched_at": "2026-12-19T02:39:31Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "moe",
+      "agentic-coding",
+      "llm",
+      "open-weights"
+    ],
+    "image": "images/20261219-nvidia-nemotron-labs-cascade-3-30b-a3b-m-92b328.jpg",
+    "summary_en": "NVIDIA released the open-weight Nemotron-Labs Cascade-3-30B-A3B, a 30B Mixture-of-Experts model with approximately 3B activated parameters, post-trained from NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16 under the OpenMDW 1.1 license. It is trained with Cascade RL and multi-domain on-policy distillation (MOPD) on nearly 1M environments and tasks spanning SWE, terminal use, front-end coding, cybersecurity, and 3D creation. The architecture uses 52 layers (23 Mamba, 23 MoE, 6 attention), 128 routed experts with 6 selected per token, 1 shared expert, 32 attention heads and 2 KV heads, a 131,072 vocabulary, and a 1,048,576-token context limit. Reported scores include 75.7 on SWE Verified, 85.3 on Terminal Bench 2.1, 55.6 on NL2Repo, 74.5 on CyberGym, 93.8 on AIME26, and 84.8 on GPQA-Diamond. It supports mini-swe-agent, Claude Code, OpenCode, and OpenHands, with vLLM serving instructions and a nano_v3 reasoning parser.",
+    "summary_zh": "NVIDIA 在 Hugging Face 发布开放权重模型 Nemotron-Labs-Cascade-3-30B-A3B，这是一个总参数约 30B、激活参数约 3B 的混合专家（MoE）模型，基于 NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16 后训练，采用 OpenMDW 1.1 许可。它使用 Cascade RL 与多域在线策略蒸馏（MOPD）训练，构建了覆盖软件工程（SWE）、终端使用、前端编码、网络安全和 3D 创作等领域的近 100 万个环境与任务。架构包含 52 层（23 层 Mamba、23 层 MoE、6 层注意力）、128 个路由专家（每 token 选 6 个）、1 个共享专家、32 个注意力头与 2 个 KV 头、131,072 词表，配置上下文上限为 1,048,576 token。基准成绩包括 SWE Verified 75.7、Terminal Bench 2.1 85.3、NL2Repo 55.6、CyberGym 74.5、AIME26 93.8 和 GPQA-Diamond 84.8。模型支持 mini-swe-agent、Claude Code、OpenCode 和 OpenHands，并提供 vLLM 部署说明与 nano_v3 推理解析器。",
+    "norm_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+  },
+  {
+    "id": "20261219-mathematical-proof-discovery-with-gemini-00a202",
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "title_en": "Mathematical proof discovery with Gemini",
+    "title_zh": "Gemini 助力数学证明发现：Cogentic 多智能体系统取得多项突破",
+    "source_name": "Google Research",
+    "published": "2026-12-18T19:40:00Z",
+    "fetched_at": "2026-12-19T02:39:57Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "multi-agent",
+      "theorem-proving",
+      "gemini",
+      "formal-verification",
+      "mathematics"
+    ],
+    "image": "images/20261219-mathematical-proof-discovery-with-gemini-00a202.jpg",
+    "summary_en": "Google Research's Cogentic team presents a multi-agent system, Cogentic, built with Gemini models (Gemini 4 Argon, Carbon, Neon) that automates proof discovery across mathematics and theoretical computer science. Starting from a problem statement, Cogentic coordinates specialized AI agents to discover, stress-test, refine, and formalize research-level proofs, with results verified by human experts or machine-checked in Lean 4. The system achieved milestones including proving the first new exact case of Cohen–Lenstra heuristics since 1971 (5-torsion average exactly 2), closing a theoretical proof gap for integer factoring (L_N[1/2] to L_N[1/3]), improving approximate Nash equilibrium from 1/3 to 1/5, proving Erdős–Hajnal for all paths, breaking the square-root barrier for the log-rank conjecture (√r to r^(1/2-ε)), and achieving polynomial sample compression for VC classes (O(d^2·2^d) to O(d^2 log^2 d)).",
+    "summary_zh": "Google Research 的 Cogentic 团队介绍了基于 Gemini 模型（Gemini 4 Argon、Carbon、Neon）构建的多智能体系统 Cogentic，该系统可自动发现数学与理论计算机科学中的研究级证明。Cogentic 从问题陈述出发，协调多个专用 AI 智能体进行发现、压力测试、精炼和形式化，结果经人类专家验证或在 Lean 4 中端到端机器检查。该系统取得了多项突破，包括证明自 1971 年以来 Cohen–Lenstra 启发式的首个新精确情形（5-挠平均恰为 2）、弥合整数分解的理论证明差距（L_N[1/2] 至 L_N[1/3]）、将近似纳什均衡从 1/3 改进至 1/5、证明所有路径的 Erdős–Hajnal 猜想、打破对数秩猜想的平方根壁垒（√r 至 r^(1/2-ε)），以及实现 VC 类的多项式样本压缩（O(d^2·2^d) 至 O(d^2 log^2 d)）。",
+    "norm_url": "https://research.google/blog/mathematical-proof-discovery-with-gemini"
+  },
+  {
     "id": "20261218-run-any-inference-engine-in-its-own-cont-fbb7de",
     "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
     "title_en": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
