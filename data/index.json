@@ -1,5 +1,49 @@
 [
   {
+    "id": "20261219-inworld-ai-releases-realtime-stt-1-5-58-b7aff6",
+    "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+    "title_en": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+    "title_zh": "Inworld AI 发布 Realtime STT-1.5：58 毫秒语音转文本，每小时 0.10 美元",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-19T18:34:00Z",
+    "fetched_at": "2026-12-19T19:51:17Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "speech-to-text",
+      "model-release",
+      "turn-detection",
+      "streaming-asr",
+      "voice-agents"
+    ],
+    "image": null,
+    "summary_en": "Inworld AI has released Realtime STT-1.5, a streaming speech-to-text model for voice agents, paired with SAVA, its open-source 25.5M-parameter turn detector. The model cuts conversational English WER by 34% (3.85% to 2.53%) and improves error rates across 8 English conditions and 28 languages, while transcribing 30 languages. It runs via Inworld's cloud API over WebSocket or REST, with about 58 ms to final transcript on Coval benchmarks, and is priced at $0.10 per audio hour on all self-serve plans. SAVA outputs speech-present and turn-ended probabilities per 40 ms frame, catching 48% of turn ends within 500 ms on AMI audio versus under 5% for a silence timeout.",
+    "summary_zh": "Inworld AI 发布 Realtime STT-1.5，这是一款面向语音代理的流式语音转文本模型，搭配其开源 25.5M 参数的 SAVA 轮次检测器。该模型将对话英语词错误率（WER）降低 34%（从 3.85% 降至 2.53%），在 8 种英语条件和 28 种语言上均有改善，支持 30 种语言转写。它通过 Inworld 云 API 以 WebSocket 或 REST 方式运行，在 Coval 基准上最终转写延迟约 58 毫秒，所有自助计划定价为每小时音频 0.10 美元。SAVA 每 40 毫秒帧输出语音存在和轮次结束两个概率，在 AMI 会议音频上 500 毫秒内捕获 48% 的轮次结束，而静音超时方案不足 5%。",
+    "norm_url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text"
+  },
+  {
+    "id": "20261219-liquid-ai-s-parattt-trains-7-3-faster-th-b68c58",
+    "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+    "title_en": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+    "title_zh": "Liquid AI 发布 ParaTTT：训练速度比 TTT-MLP 快 7.3 倍，召回能力更强",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-19T09:26:59Z",
+    "fetched_at": "2026-12-19T19:51:06Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "ttt",
+      "model-release",
+      "parallel-training",
+      "recurrent-models",
+      "benchmark"
+    ],
+    "image": "images/20261219-liquid-ai-s-parattt-trains-7-3-faster-th-b68c58.jpg",
+    "summary_en": "Liquid AI has released ParaTTT, a parallel training algorithm for test-time training (TTT) layers that use deep, nonlinear memories. ParaTTT iteratively refines the entire memory-update trajectory using chunkwise-parallel passes, with each refinement round comprising a forward pass through a 2-layer MLP memory, an exact gated-delta-rule readout, and a backward pass. Training and prompt processing use 2 rounds (N=2), while generation applies one exact memory update per token. On 340M and 1.3B research models trained on SlimPajama, ParaTTT achieves 7.3× higher training throughput than TTT-MLP (56,900 vs 7,800 tokens/s at 340M on 8 AMD MI325X GPUs) and beats Gated DeltaNet and Mamba-2 on SWDE and FDA recall benchmarks, though it still trails Transformers and is slower than linear layers. The MIT-licensed code, Triton kernels, and model configs are available in a repository built on Flash Linear Attention.",
+    "summary_zh": "Liquid AI 发布了 ParaTTT，一种用于深度非线性记忆的测试时训练（TTT）层的并行训练算法。ParaTTT 通过分块并行迭代精炼整个记忆更新轨迹，每轮精炼包含对 2 层 MLP 记忆的前向传播、精确的门控 delta 规则读出以及反向传播；训练和提示处理使用 2 轮（N=2），生成时每个 token 应用一次精确记忆更新。在 SlimPajama 上训练的 340M 和 1.3B 研究模型中，ParaTTT 的训练吞吐量比 TTT-MLP 高 7.3 倍（340M 模型在 8 块 AMD MI325X GPU 上为 56,900 对 7,800 tokens/s），并在 SWDE 和 FDA 召回基准上优于 Gated DeltaNet 和 Mamba-2，但仍落后于 Transformer，且速度慢于线性层。MIT 许可的代码、Triton 内核和模型配置已在基于 Flash Linear Attention 的仓库中提供。",
+    "norm_url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training"
+  },
+  {
     "id": "20261219-meta-releases-muse-realtime-voice-speech-19c108",
     "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
     "title_en": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
@@ -130,6 +174,28 @@
     "summary_en": "OpenAI released GPT-Live-1.2, its most intelligent and natural-sounding voice model, now with native full-duplex video support. The model can listen, speak, and see simultaneously, extending the full-duplex audio architecture of GPT-Live-1 to live video and screen sharing on iOS and Android. It is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, Codex, and Dots, while GPT-Live-1.2 Quip serves Free and Go users. The release adds 15 new voices in ChatGPT (41 total across 11 languages) and 10 new API voices (40 total), plus a new speech_eagerness parameter for controlling response pace. GPT-Live-1.2 scored higher than or tied every evaluated model on 4 of 5 video benchmarks and scored higher than every other model on 4 of 5 voice benchmarks.",
     "summary_zh": "OpenAI 发布 GPT-Live-1.2，这是其迄今最智能、最自然的语音模型，原生支持全双工视频。该模型可同时听、说、看，将 GPT-Live-1 的全双工音频架构扩展至实时视频和屏幕共享，并已在 iOS 和 Android 的 ChatGPT 中上线。GPT-Live-1.2 现为 Plus、Pro、Business 和 Enterprise 用户在 ChatGPT、Codex 和 Dots 中的默认语音模型，GPT-Live-1.2 Quip 则面向 Free 和 Go 用户。ChatGPT 新增 15 种语音（共 41 种、覆盖 11 种语言），API 新增 10 种语音（共 40 种），并提供 speech_eagerness 参数控制响应节奏。在评估中，GPT-Live-1.2 在 5 项视频基准中的 4 项上得分高于或持平所有对比模型，在 5 项语音基准中的 4 项上得分高于所有其他模型。",
     "norm_url": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+    "id": "20261219-from-better-models-to-faster-inference-w-a19638",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "title_en": "From better models to faster inference with Etched",
+    "title_zh": "OpenAI 与 Etched 合作：模型自动优化新硬件推理内核，28 小时达 97% roofline",
+    "source_name": "OpenAI",
+    "published": "2026-12-18T00:00:00Z",
+    "fetched_at": "2026-12-19T19:51:22Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "kernel-optimization",
+      "inference",
+      "hardware",
+      "openai",
+      "etched"
+    ],
+    "image": "images/20261219-from-better-models-to-faster-inference-w-a19638.jpg",
+    "summary_en": "OpenAI and Etched collaborated to show that OpenAI models can automatically develop and optimize inference software for an architecture absent from their training data. Given documentation for Etched's programming model and architecture, the models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours. They also improved prefill throughput per chip by 14.2% in 30 hours on an already optimized Kimi-K3 implementation, with cosine similarity above 0.999. For DeepSeek-V3.1 671B, decode performance improved by 27%, 49%, and 116% at concurrencies C=1, C=16, and C=256, respectively, and the Kimi KDA Decode kernel at concurrency 8 improved by 21.25% over an engineer-optimized baseline.",
+    "summary_zh": "OpenAI 与 Etched 合作展示，OpenAI 模型能够为训练数据中未包含的架构自动开发和优化推理软件。在获得 Etched 编程模型和架构文档后，模型创建了数值准确的 Kimi-K3 Gated MLA 内核，并在 28 小时内将其优化至 roofline 的 97%。在已由专家工程师和 AI 智能体优化的 Kimi-K3 实现上，模型在 30 小时内将每芯片 prefill 吞吐量提升 14.2%，输出余弦相似度高于 0.999。对于 DeepSeek-V3.1 671B，decode 性能在并发 C=1、C=16 和 C=256 下分别提升 27%、49% 和 116%；Kimi KDA Decode 内核在并发 8 下较工程师优化基线提升 21.25%。",
+    "norm_url": "https://openai.com/index/faster-inference-with-etched"
   },
   {
     "id": "20261218-evidrl-efficient-long-video-reinforcemen-a02931",

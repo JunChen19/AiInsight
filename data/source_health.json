@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T02:38:47Z",
+  "checked_at": "2026-12-19T19:50:23Z",
   "sources": {
     "OpenAI": {
       "in_window": 22,
@@ -11,10 +11,10 @@
       "stages": {
         "去重": 21,
         "初筛": 21,
-        "送审": 2,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "送审": 6,
+        "通过精筛": 1,
+        "入选": 1,
+        "入库": 1
       }
     },
     "Google DeepMind": {
@@ -43,7 +43,7 @@
       "stages": {
         "去重": 9,
         "初筛": 9,
-        "送审": 1,
+        "送审": 2,
         "通过精筛": 0,
         "入选": 0,
         "入库": 0
@@ -57,12 +57,12 @@
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 5,
-        "初筛": 5,
-        "送审": 3,
-        "通过精筛": 1,
-        "入选": 1,
-        "入库": 1
+        "去重": 4,
+        "初筛": 4,
+        "送审": 2,
+        "通过精筛": 0,
+        "入选": 0,
+        "入库": 0
       }
     },
     "Meta Newsroom": {
@@ -83,28 +83,28 @@
     },
     "MarkTechPost": {
       "in_window": 10,
-      "latest_published": "2026-12-19T01:33:27Z",
-      "unchanged_since": "2026-12-19T02:38:47Z",
+      "latest_published": "2026-12-19T19:11:05Z",
+      "unchanged_since": "2026-12-19T19:50:23Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
         "去重": 7,
-        "初筛": 6,
-        "送审": 2,
-        "通过精筛": 1,
-        "入选": 1,
-        "入库": 1
+        "初筛": 5,
+        "送审": 4,
+        "通过精筛": 2,
+        "入选": 2,
+        "入库": 2
       }
     },
     "VentureBeat AI": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 35,
+      "consecutive_errors": 36,
       "error": "HTTP 429",
       "alerts": [
-        "连续 35 次采集异常",
+        "连续 36 次采集异常",
         "11 天未发现更新"
       ],
       "stages": {
@@ -118,15 +118,15 @@
     },
     "The Verge AI": {
       "in_window": 10,
-      "latest_published": "2026-12-18T23:04:08Z",
-      "unchanged_since": "2026-12-19T02:38:47Z",
+      "latest_published": "2026-12-19T15:00:00Z",
+      "unchanged_since": "2026-12-19T19:50:23Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
         "去重": 10,
-        "初筛": 2,
-        "送审": 1,
+        "初筛": 3,
+        "送审": 2,
         "通过精筛": 0,
         "入选": 0,
         "入库": 0
@@ -222,7 +222,7 @@
       "stages": {
         "去重": 18,
         "初筛": 18,
-        "送审": 3,
+        "送审": 4,
         "通过精筛": 0,
         "入选": 0,
         "入库": 0
@@ -319,7 +319,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -543,31 +543,31 @@
       }
     },
     "HF nvidia": {
-      "in_window": 3,
+      "in_window": 2,
       "latest_published": "2026-12-18T23:14:08Z",
       "unchanged_since": "2026-12-19T02:38:47Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 3,
-        "初筛": 3,
-        "送审": 1,
-        "通过精筛": 1,
-        "入选": 1,
-        "入库": 1
+        "去重": 1,
+        "初筛": 1,
+        "送审": 0,
+        "通过精筛": 0,
+        "入选": 0,
+        "入库": 0
       }
     },
     "arXiv": {
-      "in_window": 272,
+      "in_window": 253,
       "latest_published": "2026-12-17T18:53:52Z",
       "unchanged_since": "2026-12-18T20:31:50Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 259,
-        "初筛": 259,
+        "去重": 240,
+        "初筛": 240,
         "送审": 0,
         "通过精筛": 0,
         "入选": 0,
@@ -575,15 +575,15 @@
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 144,
+      "in_window": 134,
       "latest_published": "2026-12-17T18:59:59Z",
       "unchanged_since": "2026-12-18T20:31:50Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 116,
-        "初筛": 111,
+        "去重": 106,
+        "初筛": 102,
         "送审": 0,
         "通过精筛": 0,
         "入选": 0,
