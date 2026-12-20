@@ -1,0 +1,26 @@
+{
+  "id": "20261220-tanppo-4-bit-reinforcement-learning-for-72eb39",
+  "url": "https://arxiv.org/abs/2612.20643",
+  "title_en": "TanPPO: 4-Bit Reinforcement Learning for Diffusion Models",
+  "title_zh": "TanPPO：面向扩散模型的4比特强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.20643",
+  "published": "2026-12-13T10:57:06Z",
+  "fetched_at": "2026-12-20T02:21:46Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "diffusion-models",
+    "quantization",
+    "policy-optimization",
+    "4-bit"
+  ],
+  "image": null,
+  "summary_en": "TanPPO introduces tangent policy optimization to enable 4-bit reinforcement learning for diffusion models, addressing failures of standard policy optimization when both rollout and training use 4-bit weights and activations. It measures policy updates via a first-order score projection in continuous adapter space, regularizes adapter outputs in the same forward pass, and shifts schedule weight toward earlier denoising steps. On the 7B Qwen-Image-2.1-Turbo model with physical NVFP4 kernels, TanPPO achieves +0.64 PickScore under BF16 evaluation and +0.76 under native FP4 evaluation, while accelerating rollouts by 2.55x, full training epochs by 1.88x, and inference by 2.05x over folded BF16; weighted FP4 PPO stalls at +0.05. Controlled experiments on SD3.5-Medium recover 96% of the BF16 PickScore gain where weighted FP4 PPO loses 2.26 points, and on Wan2.2-TI2V-5B video generation, native NVFP4 TanPPO improves aesthetic scores with 1.48x rollout and 1.32x epoch speedups.",
+  "summary_zh": "TanPPO 提出切线策略优化（tangent policy optimization），使扩散模型能够在4比特权重和激活下进行强化学习，解决了标准策略优化在 rollout 和训练前向均使用4比特时失效或停滞的问题。该方法在连续适配器空间中通过一阶分数投影（first-order score projection）衡量策略更新，在同一次前向传播中正则化适配器输出，并将调度权重向更早的去噪步骤偏移。在7B Qwen-Image-2.1-Turbo模型上使用物理NVFP4内核时，TanPPO在BF16评估下获得+0.64 PickScore、原生FP4评估下获得+0.76，同时相比折叠BF16将rollout加速2.55倍、完整训练epoch加速1.88倍、推理加速2.05倍；而加权FP4 PPO仅停滞在+0.05。在SD3.5-Medium的受控实验中，TanPPO恢复了96%的BF16 PickScore增益，而加权FP4 PPO损失2.26分；在Wan2.2-TI2V-5B视频生成上，原生NVFP4 TanPPO提升美学分数，并实现1.48倍rollout和1.32倍epoch加速。",
+  "content_en": "Four-bit inference makes diffusion models cheaper to run, yet ordinary policy optimization fails or stalls when rollout and training forwards both use four-bit weights and activations. Two mechanisms drive this failure: activation rounding turns small adapter updates into discontinuous prediction shifts, and the Gaussian policy concentrates gradient weight on late denoising steps where straight-through gradients agree least with higher precision. We introduce TanPPO, tangent policy optimization, which measures policy updates through a first-order score projection in continuous adapter space, regularizes adapter outputs in the same forward pass, and shifts schedule weight toward earlier denoising steps. On the 7B Qwen-Image-2.1-Turbo model running physical NVFP4 kernels with merged adapters, weighted FP4 PPO stalls on PickScore (+0.05), whereas TanPPO gains +0.64 under BF16 evaluation and +0.76 under native FP4 evaluation while accelerating rollouts by 2.55x, full training epochs by 1.88x, and inference by 2.05x over folded BF16; in matched SVDQuant evaluations on Qwen, TanPPO exceeds the BF16 reference (+0.74 vs. +0.63). Controlled experiments on SD3.5-Medium across PickScore, text recognition, and JPEG compressibility isolate the tangent estimator from schedule weighting and quantization format, recovering 96% of the BF16 PickScore gain where weighted FP4 PPO loses 2.26 points. Applied to Wan2.2-TI2V-5B video generation, native NVFP4 TanPPO improves aesthetic scores while accelerating rollouts by 1.48x and epochs by 1.32x where matched FP4 PPO degrades the model.",
+  "content_zh": "四比特推理使扩散模型的运行成本更低，但当 rollout 和训练前向传播都使用四比特权重与激活时，普通的策略优化会失败或停滞。有两个机制导致了这种失败：激活舍入会把小的适配器更新变成不连续的预测跳变，而高斯策略会把梯度权重集中在后期去噪步骤上，在这些步骤中直通梯度与更高精度的吻合度最低。我们提出了 TanPPO，即切线策略优化，它通过在连续适配器空间中的一阶分数投影来衡量策略更新，在同一次前向传播中对适配器输出进行正则化，并将调度权重向更早的去噪步骤偏移。在运行物理 NVFP4 内核并合并适配器的 7B Qwen-Image-2.1-Turbo 模型上，加权 FP4 PPO 在 PickScore 上停滞（+0.05），而 TanPPO 在 BF16 评估下获得 +0.64、在原生 FP4 评估下获得 +0.76，同时相比折叠 BF16，rollout 加速 2.55x、完整训练 epoch 加速 1.88x、推理加速 2.05x；在 Qwen 上匹配的 SVDQuant 评估中，TanPPO 超过了 BF16 参考（+0.74 对 +0.63）。在 SD3.5-Medium 上针对 PickScore、文本识别和 JPEG 可压缩性进行的受控实验，将切线估计器与调度加权和量化格式隔离开来，在加权 FP4 PPO 损失 2.26 分的情况下，恢复了 BF16 PickScore 增益的 96%。应用于 Wan2.2-TI2V-5B 视频生成时，原生 NVFP4 TanPPO 提升了美学分数，同时 rollout 加速 1.48x、epoch 加速 1.32x，而匹配的 FP4 PPO 则使模型退化。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

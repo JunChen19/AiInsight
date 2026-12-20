@@ -1,0 +1,26 @@
+{
+  "id": "20261220-decoupling-medical-llm-reasoning-with-ag-bc07d1",
+  "url": "https://arxiv.org/abs/2612.27998",
+  "title_en": "Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning",
+  "title_zh": "用 AgentTool 强化学习解耦医疗 LLM 推理",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.27998",
+  "published": "2026-12-17T06:16:22Z",
+  "fetched_at": "2026-12-20T02:22:04Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "medical-llm",
+    "reinforcement-learning",
+    "agent-tool",
+    "reasoning",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces a diagnostic framework that decomposes static medical QA into three operationally measured abilities—Knowledge (recognizing relevant facts), Recall (spontaneously retrieving them), and Inference (answering when knowledge is provided)—and instantiates it on MedQA, MedMCQA, and MMLU-Med across six LLMs. Recall tracks downstream accuracy most consistently, while recognized knowledge has a weaker or sometimes negative association with correctness; a within-question intervention shows higher-scoring model-generated recall improves accuracy by 2.4–6.5 points under matched knowledge-point counts. Motivated by these findings, the authors propose AgentTool RL, which treats parametric recall as an on-demand tool in an isolated context and applies separate group-wise objectives to reasoning and recall trajectories using final-answer correctness and length-regularized recall coverage. AgentTool RL raises mean measured recall and improves five-benchmark average accuracy over standard GRPO from 66.2% to 69.2% on Qwen3-8B and from 71.4% to 73.8% on Qwen3.5-9B, with matched-SFT and same-context controls supporting the contributions of recall-specific optimization and adaptive execution.",
+  "summary_zh": "该研究提出一个诊断框架，将静态医疗问答拆解为三项可操作测量的能力：知识（识别问题相关事实）、回忆（自发检索这些事实）和推理（在提供相关知识时作答），并在 MedQA、MedMCQA 和 MMLU-Med 上对六个 LLM 进行实例化。结果显示，回忆与下游准确率的一致性最强，而识别出的知识与正确性的关联较弱甚至有时为负；问题内干预表明，在匹配知识点数量时，得分更高的模型生成回忆可使答案准确率提升 2.4–6.5 个百分点。基于这些发现，作者提出 AgentTool RL，将参数化回忆作为在隔离上下文中按需运行的工具，并对推理轨迹和回忆轨迹分别采用分组目标，分别基于最终答案正确性和长度正则化的回忆覆盖率。AgentTool RL 提高了训练后的平均测量回忆，并将五基准平均准确率相对标准 GRPO 从 Qwen3-8B 的 66.2% 提升至 69.2%，从 Qwen3.5-9B 的 71.4% 提升至 73.8%；匹配 SFT 和同上下文对照支持了回忆特定优化与自适应执行的贡献。",
+  "content_en": "Large language models (LLMs) have achieved strong performance on medical question answering, yet single-number accuracy obscures where they fail. We introduce a diagnostic framework that decomposes static medical QA into three complementary, operationally measured abilities: Knowledge, recognition of question-relevant facts; Recall, spontaneous retrieval of those facts; and Inference, answering when relevant knowledge is provided. We instantiate this framework on MedQA, MedMCQA, and MMLU-Med. Across six LLMs, recall tracks downstream accuracy most consistently, whereas recognized knowledge has a weaker and sometimes negative association with correctness. A within-question intervention further shows that higher-scoring model-generated recall improves answer accuracy by 2.4-6.5 points over lower-scoring recall under matched knowledge-point counts. Standard GRPO, meanwhile, improves mainly medium- and high-recall questions in our setting. Motivated by these findings, we propose AgentTool RL, which makes parametric recall an on-demand tool running in an isolated context. Reasoning and recall trajectories receive separate group-wise objectives, using final-answer correctness and length-regularized recall coverage, respectively. AgentTool RL increases mean measured recall after training and improves five-benchmark average accuracy over standard GRPO from 66.2% to 69.2% on Qwen3-8B and from 71.4% to 73.8% on Qwen3.5-9B. Matched-SFT and same-context controls support the contribution of recall-specific optimization and adaptive execution.",
+  "content_zh": "大语言模型（LLM）在医学问答上已取得强劲表现，但单一数值的准确率掩盖了它们的失败之处。我们引入一个诊断框架，将静态医学问答分解为三种互补且可操作测量的能力：知识（Knowledge），即对与问题相关事实的识别；回忆（Recall），即对这些事实的自发检索；推理（Inference），即在提供相关知识时进行作答。我们在 MedQA、MedMCQA 和 MMLU-Med 上实例化了该框架。在六个 LLM 上，回忆与下游准确率的一致性最为稳定，而识别出的知识与正确性之间的关联较弱，有时甚至为负。一项问题内干预进一步表明，在匹配知识点数量的条件下，得分更高的模型生成回忆相比得分更低的回忆可将答案准确率提升 2.4-6.5 个百分点。与此同时，在我们的设定中，标准 GRPO 主要改善中等和高回忆度的问题。受这些发现启发，我们提出 AgentTool RL，将参数化回忆变为在隔离上下文中运行的按需工具。推理轨迹和回忆轨迹分别接受独立的组级目标，分别使用最终答案正确性和长度正则化的回忆覆盖率。AgentTool RL 在训练后提高了平均实测回忆，并将五基准平均准确率相比标准 GRPO 从 Qwen3-8B 上的 66.2% 提升至 69.2%，从 Qwen3.5-9B 上的 71.4% 提升至 73.8%。匹配 SFT 和同上下文对照支持了回忆特定优化与自适应执行的贡献。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

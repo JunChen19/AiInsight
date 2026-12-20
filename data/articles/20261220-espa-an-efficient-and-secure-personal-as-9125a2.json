@@ -1,0 +1,26 @@
+{
+  "id": "20261220-espa-an-efficient-and-secure-personal-as-9125a2",
+  "url": "https://arxiv.org/abs/2612.29160",
+  "title_en": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+  "title_zh": "ESPA：基于万亿参数模型的消费级设备高效安全个人助理",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.29160",
+  "published": "2026-12-17T17:08:15Z",
+  "fetched_at": "2026-12-20T02:21:55Z",
+  "type": "paper",
+  "category": "performance",
+  "tags": [
+    "on-device-ai",
+    "personal-assistant",
+    "model-release",
+    "inference-optimization",
+    "memory-hierarchy"
+  ],
+  "image": null,
+  "summary_en": "ESPA is an efficient and secure on-device personal assistant that runs trillion-parameter models on consumer laptops and phones. It leverages chunked input tokens and distributes model weights across the entire memory hierarchy, with co-optimization of computation and memory access, overlapping data movement with computation, and proactive cache reuse prediction. The system integrates three innovations: LUMI, a hierarchical expert caching engine enabling bit-exact inference for models exceeding device memory; Log-Structured Context for incremental cache reuse; and FusedSearch for consolidating multi-round retrieval into a single bounded operation. ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB memory, supporting models 2.1x and 16x larger than prior local systems, achieving up to 15x faster decoding than oMLX, reducing follow-up time-to-first-token from 3 s to below 0.1 s, and reducing retrieved text volume by 6.3x.",
+  "summary_zh": "ESPA 是一种高效且安全的端侧个人助理，可在消费级笔记本电脑和手机上运行万亿参数模型。其核心思路是通过分块输入 token 并将模型权重分布到整个内存层次结构，而非仅依赖传统大模型推理内存，从而提升本地设备的有效推理容量；同时协同优化计算与内存访问，重叠数据移动与计算，并主动预测缓存复用模式。ESPA 集成了三项创新：LUMI 分层专家缓存引擎，支持超出设备原生内存容量的模型进行位精确推理；Log-Structured Context 通过增量缓存复用消除冗余上下文处理；FusedSearch 将多轮信息检索合并为单次有界操作。ESPA 在配备 24 GB GPU 的笔记本上运行 1.6T 参数模型，在 12 GB 内存的手机上运行 748B 参数模型，分别支持比先前本地系统大 2.1 倍和 16 倍的模型；解码速度比 oMLX 快至多 15 倍，后续请求的首 token 时间从 3 秒降至 0.1 秒以下，返回给模型的检索文本量减少 6.3 倍。",
+  "content_en": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1$\\times$ and 16$\\times$ larger than prior local systems, respectively. It achieves up to 15$\\times$ faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3$\\times$. These results show that large-scale personal AI can run locally while users retain control of their data.",
+  "content_zh": "个人 AI 助手能够提升生产力，但云端推理引发了隐私担忧。在消费级笔记本电脑和手机上本地运行前沿模型仍然具有挑战性。我们的关键洞见是：通过分块输入 token 并将模型权重分布到整个内存层次结构中，而非仅依赖传统上为大模型推理分配的内存资源，可以大幅提升本地设备的有效推理容量。通过对计算与内存访问进行系统性的协同优化，将数据移动与计算重叠，并主动预测缓存复用模式，推理吞吐量可以进一步提升。基于这一洞见，我们推出 ESPA，一种高效且安全的端侧个人助手，它最大限度地减少整个智能体栈中的冗余数据移动，同时通过沙箱化执行强制实施用户授权的敏感个人数据访问。ESPA 集成了三项互补的创新：LUMI，一种分层专家缓存引擎，可为超出设备原生内存容量的模型实现位精确推理；Log-Structured Context，通过增量缓存复用消除冗余的上下文处理；以及 FusedSearch，将多轮信息检索整合为单次有界操作，同时降低上下文开销和数据移动。值得注意的是，ESPA 在一台配备 24 GB GPU 的笔记本电脑上运行 1.6T 参数模型，在一部配备 12 GB 内存的手机上运行 748B 参数模型，分别支持比先前本地系统大 2.1$\\times$ 和 16$\\times$ 的模型。其解码速度比 oMLX 最高快 15$\\times$，将后续首 token 时间从 3 s 降至 0.1 s 以下，并将返回给模型的检索文本量减少 6.3$\\times$。这些结果表明，大规模个人 AI 可以在本地运行，同时用户保留对其数据的控制权。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

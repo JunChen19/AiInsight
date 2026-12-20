@@ -1,0 +1,26 @@
+{
+  "id": "20261220-apriel-agent-preview-efficient-post-trai-980427",
+  "url": "https://arxiv.org/abs/2612.25636",
+  "title_en": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+  "title_zh": "Apriel Agent Preview：面向企业智能体的高效后训练",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.25636",
+  "published": "2026-12-15T23:44:14Z",
+  "fetched_at": "2026-12-20T02:21:51Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "model-release",
+    "post-training",
+    "agent",
+    "enterprise",
+    "open-weights"
+  ],
+  "image": null,
+  "summary_en": "Apriel Agent Preview is an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it using roughly 12,500 GPU-hours. The recipe emphasizes task selection and supervision signal quality: AutoSynthData generates verifiable problems targeting specific capability gaps, with controlled difficulty, and staged training builds harder, more specialized tasks on a shared foundation before distillation and merging combine specialist improvements. The model outperforms Gemma on single- and cross-application workflows, policy-governed customer service, knowledge-grounded technical support, and spreadsheet analysis, and surpasses both a peer-sized and a much larger Western open-weight model on workflow automation, enterprise operations, and customer service benchmarks while retaining Gemma's broader capabilities on control evaluations. Weights are released under the MIT license with an interactive playground.",
+  "summary_zh": "Apriel Agent Preview 是基于 google/gemma4-26B-A4B-it 后训练得到的开放权重企业智能体，训练预算约 12,500 GPU 小时。其方法聚焦任务选择与监督信号质量：AutoSynthData 生成针对特定能力缺口、难度可控的可验证问题，并通过分阶段训练让更难、更专门的任务建立在共享基础之上，再用蒸馏与模型合并整合各专家改进。该模型在单应用与跨应用工作流、策略约束客服、知识增强技术支持及电子表格分析上优于 Gemma，并在工作流自动化、企业运营和客服基准上超过一个同规模及一个更大的西方开放权重模型，同时在对照评估中保留 Gemma 的广泛能力。模型权重以 MIT 许可证发布，并提供交互式 playground。",
+  "content_en": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal. We use AutoSynthData, an agentic task generation pipeline that creates verifiable problems targeting specific capability gaps, prioritizing tasks with controlled difficulty to maximize the learnable signals. Using tasks with different difficulties, we stage training so that harder and more specialized tasks build on a shared foundation. Distillation and merging then combine specialist improvements into one model. Apriel Agent outperforms Gemma on single- and cross-application workflows, policy-governed customer service, knowledge-grounded technical support, and spreadsheet analysis. Across workflow automation, enterprise operations, and customer service benchmarks, it surpasses both a peer-sized and a much larger Western open-weight model while retaining Gemma's broader capabilities on control evaluations. We release the model weights under the MIT license alongside an interactive playground for testing Apriel Agent on enterprise applications.",
+  "content_zh": "我们推出 Apriel Agent Preview，这是一个基于 google/gemma4-26B-A4B-it 进行后训练的开源权重企业级智能体。我们的后训练方案在适度的计算预算（约 12,500 GPU-hours）下增强了企业场景性能，同时保留了基座模型更广泛的能力。我们的方法侧重于选择正确的任务并最大化其监督信号。我们使用 AutoSynthData，这是一个智能体任务生成流水线，可针对特定能力缺口创建可验证的问题，并优先选择难度受控的任务以最大化可学习信号。利用不同难度的任务，我们分阶段进行训练，使更难、更专门化的任务建立在共享基础之上。随后通过蒸馏与合并，将各专家模型的改进整合到一个模型中。Apriel Agent 在单应用和跨应用工作流、受策略约束的客户服务、基于知识的技术支持以及电子表格分析方面均优于 Gemma。在工作流自动化、企业运营和客户服务基准测试中，它超越了同等规模以及规模大得多的西方开源权重模型，同时在对照评估中保留了 Gemma 更广泛的能力。我们以 MIT 许可证发布模型权重，并提供一个交互式 playground，用于在企业应用中测试 Apriel Agent。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

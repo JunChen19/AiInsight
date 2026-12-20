@@ -1,0 +1,26 @@
+{
+  "id": "20261220-marl-cd-cooperative-multi-agent-reinforc-32194f",
+  "url": "https://arxiv.org/abs/2612.21466",
+  "title_en": "MARL-CD: Cooperative Multi-Agent Reinforcement Learning for Causal Discovery",
+  "title_zh": "MARL-CD：用于因果发现的多智能体强化学习框架",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.21466",
+  "published": "2026-12-14T04:28:41Z",
+  "fetched_at": "2026-12-20T02:22:09Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "multi-agent-rl",
+    "causal-discovery",
+    "dag",
+    "reinforcement-learning",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "MARL-CD is a cooperative multi-agent reinforcement learning framework that casts DAG discovery as a variable-level Markov game on the strict DAG manifold. It assigns one parameter-shared agent per variable with complete 1-step operators (Add, Delete, Reverse, No-Op), guaranteeing 100% acyclicity at every step via Two-Phase Conflict-Resolved DAG Coordination and exact reachability masking. The permutation-equivariant CTDE architecture combines observational priors, a Transformer encoder, and BidirectionalDynamicGCN, trained with MAPPO, Boltzmann elite warm-starts, topological macro-relocation, and GMM-rectified distillation. Across nine linear, nonlinear, and Sachs benchmarks over 50 seeds against 13 baselines, MARL-CD cuts SHD by 4x-14x over RL-BIC (3.6x-9.2x in full-budget audits at ~20x fewer evals), matches or outperforms CORL-2 on 8/9 benchmarks (up to 7.2x fewer evals), beats 2026 foundation models on 8/9 benchmarks (p<10^-7) with 100% valid DAGs, and outperforms ALIAS on 6/6 10-12 node and Sachs tasks under matched budgets.",
+  "summary_zh": "MARL-CD 是一个协作式多智能体强化学习框架，将 DAG 发现建模为严格 DAG 流形上的变量级马尔可夫博弈。它为每个变量分配一个参数共享的智能体，配备完整的单步算子（Add、Delete、Reverse、No-Op），通过两阶段冲突消解 DAG 协调和精确可达性掩码保证每一步 100% 无环。该框架采用置换等变的 CTDE 架构，结合观测先验、Transformer 编码器和 BidirectionalDynamicGCN，并使用 MAPPO、Boltzmann 精英热启动、拓扑宏重定位和 GMM 校正蒸馏进行训练。在九个线性、非线性和 Sachs 基准上，经过 50 个种子与 13 个基线对比，MARL-CD 相比 RL-BIC 将 SHD 降低 4x-14x（全预算审计中为 3.6x-9.2x，评估次数减少约 20x），在 8/9 个基准上匹配或超越 CORL-2（评估次数最多减少 7.2x），在 8/9 个基准上击败 2026 基础模型（p<10^-7）且 100% 生成有效 DAG，并在匹配预算下于 6/6 个 10-12 节点任务和 Sachs 任务上优于 ALIAS。",
+  "content_en": "Score-based causal discovery from observational data seeks a directed acyclic graph (DAG) minimizing a regularized goodness-of-fit score over a super-exponential search space. Existing single-agent reinforcement learning (RL) methods face sharp trade-offs: one-shot graph decoders (RL-BIC) suffer from $O(d^2)$ credit assignment and wasted cyclic evaluations; ordering-based policies (CORL) incur $O(d^3)$ autoregressive decoding over complete super-DAGs; and stateless continuous policy gradients (ALIAS) sacrifice data conditioning, node-level credit assignment, and matched-budget efficiency. We introduce MARL-CD, a cooperative multi-agent RL framework casting DAG discovery as a variable-level Markov game on the strict DAG manifold $\\mathbb{D}_d$. Assigning one parameter-shared agent per variable with complete 1-step operators (Add, Delete, Reverse, No-Op), MARL-CD guarantees 100% acyclicity at every step via Two-Phase Conflict-Resolved DAG Coordination, replaces soft matrix-exponential penalties with exact reachability masking, and enables node-level credit assignment via exact/counterfactual BIC decomposition and potential-inspired shaping. A permutation-equivariant, shared-graph CTDE architecture combining observational priors, a Transformer encoder, and BidirectionalDynamicGCN is trained with MAPPO, Boltzmann elite warm-starts, topological macro-relocation (OrdElite), and GMM-rectified distillation. Across nine linear ($d=12,30$), nonlinear (QR/GPR), and Sachs benchmarks over 50 seeds against 13 baselines from six paradigms, MARL-CD cuts SHD by 4x-14x over RL-BIC (3.6x-9.2x in full-budget audits at ~20x fewer evals), matches or outperforms CORL-2 on 8/9 benchmarks (up to 7.2x fewer evals), beats 2026 foundation models on 8/9 benchmarks ($p<10^{-7}$) with 100% valid DAGs, and outperforms ALIAS on 6/6 10-12 node and Sachs tasks under matched budgets.",
+  "content_zh": "基于分数的因果发现从观测数据中寻求一个有向无环图（DAG），在超指数搜索空间上最小化正则化拟合优度分数。现有的单智能体强化学习（RL）方法面临尖锐的权衡：一次性图解码器（RL-BIC）遭受 $O(d^2)$ 信用分配和浪费的循环评估；基于排序的策略（CORL）在完整超 DAG 上产生 $O(d^3)$ 自回归解码；无状态连续策略梯度（ALIAS）牺牲了数据条件化、节点级信用分配和匹配预算效率。我们提出 MARL-CD，一个协作多智能体 RL 框架，将 DAG 发现建模为严格 DAG 流形 $\\mathbb{D}_d$ 上的变量级马尔可夫博弈。为每个变量分配一个参数共享智能体并配备完整的 1 步算子（Add、Delete、Reverse、No-Op），MARL-CD 通过两阶段冲突消解 DAG 协调在每一步保证 100% 无环性，用精确可达性掩码替代软矩阵指数惩罚，并通过精确/反事实 BIC 分解和势函数启发的塑形实现节点级信用分配。一个置换等变、共享图的 CTDE 架构结合观测先验、Transformer 编码器和 BidirectionalDynamicGCN，使用 MAPPO、Boltzmann 精英热启动、拓扑宏重定位（OrdElite）和 GMM 校正蒸馏进行训练。在九个线性（$d=12,30$）、非线性（QR/GPR）和 Sachs 基准上，跨 50 个种子与来自六种范式的 13 个基线对比，MARL-CD 相比 RL-BIC 将 SHD 降低 4x-14x（在约 20x 更少评估的全预算审计中为 3.6x-9.2x），在 8/9 个基准上匹配或优于 CORL-2（最多减少 7.2x 评估），在 8/9 个基准上击败 2026 基础模型（$p<10^{-7}$）且 100% 有效 DAG，并在匹配预算下于 6/6 个 10-12 节点和 Sachs 任务上优于 ALIAS。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

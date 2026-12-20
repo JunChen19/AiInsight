@@ -242,6 +242,28 @@
     "norm_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
   },
   {
+    "id": "20261220-espa-an-efficient-and-secure-personal-as-9125a2",
+    "url": "https://arxiv.org/abs/2612.29160",
+    "title_en": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "title_zh": "ESPA：基于万亿参数模型的消费级设备高效安全个人助理",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-17T17:08:15Z",
+    "fetched_at": "2026-12-20T02:21:55Z",
+    "type": "paper",
+    "category": "performance",
+    "tags": [
+      "on-device-ai",
+      "personal-assistant",
+      "model-release",
+      "inference-optimization",
+      "memory-hierarchy"
+    ],
+    "image": null,
+    "summary_en": "ESPA is an efficient and secure on-device personal assistant that runs trillion-parameter models on consumer laptops and phones. It leverages chunked input tokens and distributes model weights across the entire memory hierarchy, with co-optimization of computation and memory access, overlapping data movement with computation, and proactive cache reuse prediction. The system integrates three innovations: LUMI, a hierarchical expert caching engine enabling bit-exact inference for models exceeding device memory; Log-Structured Context for incremental cache reuse; and FusedSearch for consolidating multi-round retrieval into a single bounded operation. ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB memory, supporting models 2.1x and 16x larger than prior local systems, achieving up to 15x faster decoding than oMLX, reducing follow-up time-to-first-token from 3 s to below 0.1 s, and reducing retrieved text volume by 6.3x.",
+    "summary_zh": "ESPA 是一种高效且安全的端侧个人助理，可在消费级笔记本电脑和手机上运行万亿参数模型。其核心思路是通过分块输入 token 并将模型权重分布到整个内存层次结构，而非仅依赖传统大模型推理内存，从而提升本地设备的有效推理容量；同时协同优化计算与内存访问，重叠数据移动与计算，并主动预测缓存复用模式。ESPA 集成了三项创新：LUMI 分层专家缓存引擎，支持超出设备原生内存容量的模型进行位精确推理；Log-Structured Context 通过增量缓存复用消除冗余上下文处理；FusedSearch 将多轮信息检索合并为单次有界操作。ESPA 在配备 24 GB GPU 的笔记本上运行 1.6T 参数模型，在 12 GB 内存的手机上运行 748B 参数模型，分别支持比先前本地系统大 2.1 倍和 16 倍的模型；解码速度比 oMLX 快至多 15 倍，后续请求的首 token 时间从 3 秒降至 0.1 秒以下，返回给模型的检索文本量减少 6.3 倍。",
+    "norm_url": "https://arxiv.org/abs/2612.29160"
+  },
+  {
     "id": "20261217-mistralai-nemochonk-flash-422b-a24b-prev-e0f2dd",
     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "title_en": "mistralai/NemoChonk-Flash-422B-A24B-Preview model weights released on Hugging Face",
@@ -396,6 +418,28 @@
     "norm_url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model"
   },
   {
+    "id": "20261220-roboforcing-streaming-action-conditioned-9acea2",
+    "url": "https://arxiv.org/abs/2612.28590",
+    "title_en": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+    "title_zh": "RoboForcing：跨具身形态的流式动作条件世界模型",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-17T13:00:36Z",
+    "fetched_at": "2026-12-20T02:21:59Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "world-model",
+      "video-generation",
+      "diffusion-transformer",
+      "mixture-of-experts",
+      "embodied-ai"
+    ],
+    "image": null,
+    "summary_en": "RoboForcing is a streaming action-conditioned video world model trained jointly on human and robot interaction videos. It represents both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses, enabling learning across diverse action spaces and camera configurations. The model is a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token, trained on 7,227 hours of video. For efficient streaming generation, it combines block-causal training with consistency distillation and optimizes the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. Across 99 held-out cases, the distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR, and on an egocentric human video benchmark it reduces median hand keypoint error by 67.4% and 69.4% compared to Cosmos3 Nano and Super, respectively.",
+    "summary_zh": "RoboForcing 是一个在人类与机器人交互视频上联合训练的流式动作条件视频世界模型。它通过逐帧相机位姿将手部和夹爪关键点投影到图像平面，把人类和机器人动作统一表示为 2D 轨迹，从而应对不同动作空间和相机配置带来的挑战。模型采用混合专家（MoE）扩散 Transformer，总参数 30B，每 token 激活参数 2.9B，在 7,227 小时视频上训练。为实现高效流式生成，它结合块因果训练与一致性蒸馏，并以更高保真度的双向模型作为目标分布，在自身 rollout 上优化生成器。在 99 个留出案例中，蒸馏后的 4 步生成器在 PSNR 上以中位数 0.45 dB 优于其 40 步因果教师模型；在以自我为中心的人类视频基准上，相比 Cosmos3 Nano 和 Super，中位手部关键点误差分别降低 67.4% 和 69.4%。",
+    "norm_url": "https://arxiv.org/abs/2612.28590"
+  },
+  {
     "id": "20261217-mistral-5-nano-and-flash-3bf131",
     "url": "https://mistral.ai/news/mistral-5/",
     "title_en": "Mistral 5. Nano and Flash",
@@ -438,6 +482,28 @@
     "summary_en": "The paper proposes VDRA, a Value Dispersion-Guided Rollout Allocation framework for segment-level reinforcement learning with verifiable rewards (RLVR). Unlike trajectory-level methods that give a single learning signal per response, VDRA performs finer-grained credit assignment by evaluating intermediate reasoning states while keeping verifier-grounded Monte Carlo estimation instead of learned process reward models. It redistributes a fixed budget of main rollouts according to prospective child-value dispersion, estimated before expansion via a lightweight short-horizon proxy, and weights each node by how its sampling error propagates to existing advantages through value backup. On mathematical reasoning benchmarks, VDRA improves macro-average accuracy over uniform segment-level allocation at 1.5B and 7B scales, and on Qwen3-1.7B it achieves the highest accuracy among five RLVR methods after 10 training GPU-hours.",
     "summary_zh": "该论文提出 VDRA（价值离散度引导的 rollout 分配）框架，用于分段级可验证奖励强化学习（RLVR）。与仅对整条回复给出单一学习信号的轨迹级方法不同，VDRA 通过评估中间推理状态实现更细粒度的信用分配，同时保留基于验证器的蒙特卡洛估计，而非依赖学习到的过程奖励模型。VDRA 依据扩展前由轻量短视界代理估计的潜在子节点价值离散度，重新分配固定的主 rollout 预算，并通过价值回传按各节点采样误差对现有优势的传播程度进行加权。在数学推理基准上，VDRA 在 1.5B 和 7B 规模下相较均匀分段级分配提升了宏平均准确率；在 Qwen3-1.7B 上，经过 10 个训练 GPU 小时后，其在五种 RLVR 方法中取得最高准确率。",
     "norm_url": "https://arxiv.org/abs/2612.28305"
+  },
+  {
+    "id": "20261220-decoupling-medical-llm-reasoning-with-ag-bc07d1",
+    "url": "https://arxiv.org/abs/2612.27998",
+    "title_en": "Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning",
+    "title_zh": "用 AgentTool 强化学习解耦医疗 LLM 推理",
+    "source_name": "arXiv",
+    "published": "2026-12-17T06:16:22Z",
+    "fetched_at": "2026-12-20T02:22:04Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "medical-llm",
+      "reinforcement-learning",
+      "agent-tool",
+      "reasoning",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces a diagnostic framework that decomposes static medical QA into three operationally measured abilities—Knowledge (recognizing relevant facts), Recall (spontaneously retrieving them), and Inference (answering when knowledge is provided)—and instantiates it on MedQA, MedMCQA, and MMLU-Med across six LLMs. Recall tracks downstream accuracy most consistently, while recognized knowledge has a weaker or sometimes negative association with correctness; a within-question intervention shows higher-scoring model-generated recall improves accuracy by 2.4–6.5 points under matched knowledge-point counts. Motivated by these findings, the authors propose AgentTool RL, which treats parametric recall as an on-demand tool in an isolated context and applies separate group-wise objectives to reasoning and recall trajectories using final-answer correctness and length-regularized recall coverage. AgentTool RL raises mean measured recall and improves five-benchmark average accuracy over standard GRPO from 66.2% to 69.2% on Qwen3-8B and from 71.4% to 73.8% on Qwen3.5-9B, with matched-SFT and same-context controls supporting the contributions of recall-specific optimization and adaptive execution.",
+    "summary_zh": "该研究提出一个诊断框架，将静态医疗问答拆解为三项可操作测量的能力：知识（识别问题相关事实）、回忆（自发检索这些事实）和推理（在提供相关知识时作答），并在 MedQA、MedMCQA 和 MMLU-Med 上对六个 LLM 进行实例化。结果显示，回忆与下游准确率的一致性最强，而识别出的知识与正确性的关联较弱甚至有时为负；问题内干预表明，在匹配知识点数量时，得分更高的模型生成回忆可使答案准确率提升 2.4–6.5 个百分点。基于这些发现，作者提出 AgentTool RL，将参数化回忆作为在隔离上下文中按需运行的工具，并对推理轨迹和回忆轨迹分别采用分组目标，分别基于最终答案正确性和长度正则化的回忆覆盖率。AgentTool RL 提高了训练后的平均测量回忆，并将五基准平均准确率相对标准 GRPO 从 Qwen3-8B 的 66.2% 提升至 69.2%，从 Qwen3.5-9B 的 71.4% 提升至 73.8%；匹配 SFT 和同上下文对照支持了回忆特定优化与自适应执行的贡献。",
+    "norm_url": "https://arxiv.org/abs/2612.27998"
   },
   {
     "id": "20261217-perplexity-ai-releases-guardian-1-decide-992ed1",
@@ -526,6 +592,28 @@
     "summary_en": "Hugging Face released tokenizers v1.0.0, claiming up to 50× faster encoding than v0.23 while producing identical token IDs in 99.99% of encodes across a parity survey of 3,611 tokenizers. The release replaces regex-based pre-tokenization with a SIMD bitstream splitter (bitcannon), uses PtrHash perfect hashing for vocabulary lookups, and adds SIMD first-byte scanning for added tokens. It ships WebAssembly bindings, precompiled wheels for 16 Python platforms, and reduces native library size by 2.1× and Llama 3 tokenizer memory from 27.1 MiB to 9.8 MiB. A training API and some 0.23 features are not yet ported, and transformers integration is still pending.",
     "summary_zh": "Hugging Face 发布 tokenizers v1.0.0，宣称编码速度较 v0.23 最高提升 50 倍，并在对 3,611 个 tokenizer 的一致性调查中，99.99% 的编码产生完全相同的 token ID。该版本用 SIMD 位流分词器（bitcannon）替代正则引擎，采用 PtrHash 完美哈希进行词表查找，并为 added token 匹配加入 SIMD 首字节扫描。它提供 WebAssembly 绑定、覆盖 16 个 Python 平台的预编译 wheel，并将原生库体积缩小 2.1 倍、Llama 3 tokenizer 内存占用从 27.1 MiB 降至 9.8 MiB。训练 API 及部分 0.23 功能尚未移植，transformers 集成仍在进行中。",
     "norm_url": "https://huggingface.co/blog/tokenizers-v1-release"
+  },
+  {
+    "id": "20261220-apriel-agent-preview-efficient-post-trai-980427",
+    "url": "https://arxiv.org/abs/2612.25636",
+    "title_en": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+    "title_zh": "Apriel Agent Preview：面向企业智能体的高效后训练",
+    "source_name": "arXiv",
+    "published": "2026-12-15T23:44:14Z",
+    "fetched_at": "2026-12-20T02:21:51Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "model-release",
+      "post-training",
+      "agent",
+      "enterprise",
+      "open-weights"
+    ],
+    "image": null,
+    "summary_en": "Apriel Agent Preview is an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it using roughly 12,500 GPU-hours. The recipe emphasizes task selection and supervision signal quality: AutoSynthData generates verifiable problems targeting specific capability gaps, with controlled difficulty, and staged training builds harder, more specialized tasks on a shared foundation before distillation and merging combine specialist improvements. The model outperforms Gemma on single- and cross-application workflows, policy-governed customer service, knowledge-grounded technical support, and spreadsheet analysis, and surpasses both a peer-sized and a much larger Western open-weight model on workflow automation, enterprise operations, and customer service benchmarks while retaining Gemma's broader capabilities on control evaluations. Weights are released under the MIT license with an interactive playground.",
+    "summary_zh": "Apriel Agent Preview 是基于 google/gemma4-26B-A4B-it 后训练得到的开放权重企业智能体，训练预算约 12,500 GPU 小时。其方法聚焦任务选择与监督信号质量：AutoSynthData 生成针对特定能力缺口、难度可控的可验证问题，并通过分阶段训练让更难、更专门的任务建立在共享基础之上，再用蒸馏与模型合并整合各专家改进。该模型在单应用与跨应用工作流、策略约束客服、知识增强技术支持及电子表格分析上优于 Gemma，并在工作流自动化、企业运营和客服基准上超过一个同规模及一个更大的西方开放权重模型，同时在对照评估中保留 Gemma 的广泛能力。模型权重以 MIT 许可证发布，并提供交互式 playground。",
+    "norm_url": "https://arxiv.org/abs/2612.25636"
   },
   {
     "id": "20261216-theta-a-foundation-model-of-neural-netwo-726f66",
@@ -1056,6 +1144,28 @@
     "norm_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
+    "id": "20261220-marl-cd-cooperative-multi-agent-reinforc-32194f",
+    "url": "https://arxiv.org/abs/2612.21466",
+    "title_en": "MARL-CD: Cooperative Multi-Agent Reinforcement Learning for Causal Discovery",
+    "title_zh": "MARL-CD：用于因果发现的多智能体强化学习框架",
+    "source_name": "arXiv",
+    "published": "2026-12-14T04:28:41Z",
+    "fetched_at": "2026-12-20T02:22:09Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "multi-agent-rl",
+      "causal-discovery",
+      "dag",
+      "reinforcement-learning",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "MARL-CD is a cooperative multi-agent reinforcement learning framework that casts DAG discovery as a variable-level Markov game on the strict DAG manifold. It assigns one parameter-shared agent per variable with complete 1-step operators (Add, Delete, Reverse, No-Op), guaranteeing 100% acyclicity at every step via Two-Phase Conflict-Resolved DAG Coordination and exact reachability masking. The permutation-equivariant CTDE architecture combines observational priors, a Transformer encoder, and BidirectionalDynamicGCN, trained with MAPPO, Boltzmann elite warm-starts, topological macro-relocation, and GMM-rectified distillation. Across nine linear, nonlinear, and Sachs benchmarks over 50 seeds against 13 baselines, MARL-CD cuts SHD by 4x-14x over RL-BIC (3.6x-9.2x in full-budget audits at ~20x fewer evals), matches or outperforms CORL-2 on 8/9 benchmarks (up to 7.2x fewer evals), beats 2026 foundation models on 8/9 benchmarks (p<10^-7) with 100% valid DAGs, and outperforms ALIAS on 6/6 10-12 node and Sachs tasks under matched budgets.",
+    "summary_zh": "MARL-CD 是一个协作式多智能体强化学习框架，将 DAG 发现建模为严格 DAG 流形上的变量级马尔可夫博弈。它为每个变量分配一个参数共享的智能体，配备完整的单步算子（Add、Delete、Reverse、No-Op），通过两阶段冲突消解 DAG 协调和精确可达性掩码保证每一步 100% 无环。该框架采用置换等变的 CTDE 架构，结合观测先验、Transformer 编码器和 BidirectionalDynamicGCN，并使用 MAPPO、Boltzmann 精英热启动、拓扑宏重定位和 GMM 校正蒸馏进行训练。在九个线性、非线性和 Sachs 基准上，经过 50 个种子与 13 个基线对比，MARL-CD 相比 RL-BIC 将 SHD 降低 4x-14x（全预算审计中为 3.6x-9.2x，评估次数减少约 20x），在 8/9 个基准上匹配或超越 CORL-2（评估次数最多减少 7.2x），在 8/9 个基准上击败 2026 基础模型（p<10^-7）且 100% 生成有效 DAG，并在匹配预算下于 6/6 个 10-12 节点任务和 Sachs 任务上优于 ALIAS。",
+    "norm_url": "https://arxiv.org/abs/2612.21466"
+  },
+  {
     "id": "20261214-aleph-alpha-releases-bienenelfe-mini-11-7cce3b",
     "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
     "title_en": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
@@ -1076,6 +1186,28 @@
     "summary_en": "Aleph Alpha released Bienenelfe-Mini, an open-weight English-German mixture-of-experts model with 11.9B total parameters but only 0.65B active per token, under Apache 2.0. It uses 50 MoE layers, each with 384 routed experts plus 1 shared expert, selecting 6 routed experts per token, and supports a native context of 262,144 tokens (extrapolating to about 1M). Trained from scratch on ~10T tokens with Muon and AdamW, followed by SFT and RL, it scores 65.5 overall on Aleph Alpha's suite, ahead of Qwen3.5 4B (59.4) but behind Inkling 2 Mini (77.5). The release includes FP8 and BF16 RL checkpoints, base/SFT repos, and GGUF quantizations, with FP8 weights fitting on a single GPU (~12.2 GB).",
     "summary_zh": "Aleph Alpha 发布了 Bienenelfe-Mini，这是一个开放权重的英德双语混合专家（MoE）模型，总参数 11.9B，但每个 token 仅激活 0.65B，采用 Apache 2.0 许可。模型包含 50 个 MoE 层，每层有 384 个路由专家和 1 个共享专家，每个 token 选择 6 个路由专家，原生上下文为 262,144 个 token（外推可达约 100 万）。训练从零开始，使用约 10T token，优化器为 Muon 和 AdamW，随后进行 SFT 和 RL。在 Aleph Alpha 自有的评测套件上总体得分为 65.5，领先 Qwen3.5 4B（59.4），但落后于 Inkling 2 Mini（77.5）。发布内容包括 FP8 和 BF16 的 RL 检查点、base/SFT 仓库以及 GGUF 量化版本，FP8 权重约 12.2 GB，可在单 GPU 上运行。",
     "norm_url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model"
+  },
+  {
+    "id": "20261220-tanppo-4-bit-reinforcement-learning-for-72eb39",
+    "url": "https://arxiv.org/abs/2612.20643",
+    "title_en": "TanPPO: 4-Bit Reinforcement Learning for Diffusion Models",
+    "title_zh": "TanPPO：面向扩散模型的4比特强化学习",
+    "source_name": "arXiv",
+    "published": "2026-12-13T10:57:06Z",
+    "fetched_at": "2026-12-20T02:21:46Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "diffusion-models",
+      "quantization",
+      "policy-optimization",
+      "4-bit"
+    ],
+    "image": null,
+    "summary_en": "TanPPO introduces tangent policy optimization to enable 4-bit reinforcement learning for diffusion models, addressing failures of standard policy optimization when both rollout and training use 4-bit weights and activations. It measures policy updates via a first-order score projection in continuous adapter space, regularizes adapter outputs in the same forward pass, and shifts schedule weight toward earlier denoising steps. On the 7B Qwen-Image-2.1-Turbo model with physical NVFP4 kernels, TanPPO achieves +0.64 PickScore under BF16 evaluation and +0.76 under native FP4 evaluation, while accelerating rollouts by 2.55x, full training epochs by 1.88x, and inference by 2.05x over folded BF16; weighted FP4 PPO stalls at +0.05. Controlled experiments on SD3.5-Medium recover 96% of the BF16 PickScore gain where weighted FP4 PPO loses 2.26 points, and on Wan2.2-TI2V-5B video generation, native NVFP4 TanPPO improves aesthetic scores with 1.48x rollout and 1.32x epoch speedups.",
+    "summary_zh": "TanPPO 提出切线策略优化（tangent policy optimization），使扩散模型能够在4比特权重和激活下进行强化学习，解决了标准策略优化在 rollout 和训练前向均使用4比特时失效或停滞的问题。该方法在连续适配器空间中通过一阶分数投影（first-order score projection）衡量策略更新，在同一次前向传播中正则化适配器输出，并将调度权重向更早的去噪步骤偏移。在7B Qwen-Image-2.1-Turbo模型上使用物理NVFP4内核时，TanPPO在BF16评估下获得+0.64 PickScore、原生FP4评估下获得+0.76，同时相比折叠BF16将rollout加速2.55倍、完整训练epoch加速1.88倍、推理加速2.05倍；而加权FP4 PPO仅停滞在+0.05。在SD3.5-Medium的受控实验中，TanPPO恢复了96%的BF16 PickScore增益，而加权FP4 PPO损失2.26分；在Wan2.2-TI2V-5B视频生成上，原生NVFP4 TanPPO提升美学分数，并实现1.48倍rollout和1.32倍epoch加速。",
+    "norm_url": "https://arxiv.org/abs/2612.20643"
   },
   {
     "id": "20261214-google-deepmind-releases-alphafold-kinom-2a79ca",

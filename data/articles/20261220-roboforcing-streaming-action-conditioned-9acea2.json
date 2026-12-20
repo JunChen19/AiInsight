@@ -1,0 +1,26 @@
+{
+  "id": "20261220-roboforcing-streaming-action-conditioned-9acea2",
+  "url": "https://arxiv.org/abs/2612.28590",
+  "title_en": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+  "title_zh": "RoboForcing：跨具身形态的流式动作条件世界模型",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.28590",
+  "published": "2026-12-17T13:00:36Z",
+  "fetched_at": "2026-12-20T02:21:59Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "world-model",
+    "video-generation",
+    "diffusion-transformer",
+    "mixture-of-experts",
+    "embodied-ai"
+  ],
+  "image": null,
+  "summary_en": "RoboForcing is a streaming action-conditioned video world model trained jointly on human and robot interaction videos. It represents both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses, enabling learning across diverse action spaces and camera configurations. The model is a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token, trained on 7,227 hours of video. For efficient streaming generation, it combines block-causal training with consistency distillation and optimizes the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. Across 99 held-out cases, the distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR, and on an egocentric human video benchmark it reduces median hand keypoint error by 67.4% and 69.4% compared to Cosmos3 Nano and Super, respectively.",
+  "summary_zh": "RoboForcing 是一个在人类与机器人交互视频上联合训练的流式动作条件视频世界模型。它通过逐帧相机位姿将手部和夹爪关键点投影到图像平面，把人类和机器人动作统一表示为 2D 轨迹，从而应对不同动作空间和相机配置带来的挑战。模型采用混合专家（MoE）扩散 Transformer，总参数 30B，每 token 激活参数 2.9B，在 7,227 小时视频上训练。为实现高效流式生成，它结合块因果训练与一致性蒸馏，并以更高保真度的双向模型作为目标分布，在自身 rollout 上优化生成器。在 99 个留出案例中，蒸馏后的 4 步生成器在 PSNR 上以中位数 0.45 dB 优于其 40 步因果教师模型；在以自我为中心的人类视频基准上，相比 Cosmos3 Nano 和 Super，中位手部关键点误差分别降低 67.4% 和 69.4%。",
+  "content_en": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses. We train a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token on 7,227 hours of videos. To enable efficient streaming generation, we combine block-causal training with consistency distillation, and further optimize the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. We evaluate video prediction across human and robot interactions and measure action controllability on an egocentric human video benchmark. Across 99 held-out cases spanning human and robot interactions, our distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR. On our benchmark for egocentric human video generation, RoboForcing outperforms Cosmos3 Nano and Super, reducing the median hand keypoint error by 67.4% and 69.4%, respectively.",
+  "content_zh": "面向具身 AI 的动作条件视频世界模型为模拟物理交互提供了一种有前景的方法。为支持策略学习、评估和规划等应用，这些模型需要从多样化的物理交互来源中学习，忠实遵循指令动作，并高效生成未来观测。然而，由于动作空间和相机配置的差异，从多样化来源中学习颇具挑战。我们提出 RoboForcing，这是一种在人类与机器人交互视频上联合训练的流式动作条件视频世界模型。我们通过使用逐帧相机位姿将手部和夹爪关键点投影到图像平面，将人类和机器人动作均表示为 2D 轨迹。我们在 7,227 小时的视频上训练了一个混合专家（MoE）扩散 transformer，总参数量为 30B，每个 token 的激活参数量为 2.9B。为实现高效的流式生成，我们将块因果训练与一致性蒸馏相结合，并进一步使用更高保真度的双向模型作为目标分布，在自身 rollout 上优化生成器。我们在人类与机器人交互上评估视频预测，并在一个第一人称人类视频基准上测量动作可控性。在涵盖人类与机器人交互的 99 个留出案例中，我们蒸馏得到的 4 步生成器在 PSNR 上以中位数 0.45 dB 优于其 40 步因果教师模型。在我们的第一人称人类视频生成基准上，RoboForcing 优于 Cosmos3 Nano 和 Super，将手部关键点误差中位数分别降低了 67.4% 和 69.4%。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
