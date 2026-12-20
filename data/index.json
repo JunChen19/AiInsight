@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261220-google-research-unveils-model-specialize-1bc579",
+    "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+    "title_en": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+    "title_zh": "Google Research 推出 Model Specializer，用于 Agentic LLM 微调",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-20T06:17:58Z",
+    "fetched_at": "2026-12-20T20:05:37Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "agentic-ai",
+      "fine-tuning",
+      "llm",
+      "model-release",
+      "benchmark"
+    ],
+    "image": "images/20261220-google-research-unveils-model-specialize-1bc579.jpg",
+    "summary_en": "Google Research has introduced Model Specializer, an experimental multi-agent system for agentic fine-tuning of LLMs on domain-specific data via natural language. The system uses a state-machine workflow with four roles—Processor, Researcher, Coder, and Auditor—where the Auditor cross-checks claimed metrics against sandbox execution receipts and can veto ungrounded results. It routes between supervised fine-tuning (SFT), automated prompt optimization (APO), and traditional ML baselines, keeping the untuned baseline if tuning does not help. In simulated experiments across 5 core tasks, held-out performance improved in 76% of runs, with average gains of +11.7 points on open-weight models and +7.5 points on API models; the largest gain was +29.37 points on Civil Comments toxicity after switching to macro-F1. The system is available only as a research preview in an isolated Google-run sandbox, with tested models including Gemma 3 4B IT, MedGemma 1.5 4B IT, and Gemini 3.1 Flash Lite.",
+    "summary_zh": "Google Research 推出了 Model Specializer，这是一个实验性的多智能体系统，可通过自然语言在领域数据上对 LLM 进行 agentic 微调。该系统采用状态机工作流，包含 Processor、Researcher、Coder 和 Auditor 四个角色；其中 Auditor 会将声称的指标与沙箱执行回执交叉核对，并可对无依据的结果行使否决权。系统在监督微调（SFT）、自动提示优化（APO）和传统 ML 基线之间进行路由，若微调无益则保留未调优基线。在 5 个核心任务的模拟实验中，76% 的运行在留出集上取得提升，开放权重模型平均提升 +11.7 分，API 模型平均提升 +7.5 分；最大提升为 Civil Comments 毒性任务在切换至 macro-F1 后的 +29.37 分。该系统目前仅以研究预览形式在 Google 运行的隔离沙箱中提供，测试模型包括 Gemma 3 4B IT、MedGemma 1.5 4B IT 和 Gemini 3.1 Flash Lite。",
+    "norm_url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning"
+  },
+  {
     "id": "20261219-inworld-ai-releases-realtime-stt-1-5-58-b7aff6",
     "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
     "title_en": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
