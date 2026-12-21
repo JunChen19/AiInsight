@@ -1,0 +1,26 @@
+{
+  "id": "20261221-sharing-our-current-approach-to-aligning-232828",
+  "url": "https://www.anthropic.com/research/aligning-claude",
+  "title_en": "Sharing our current approach to aligning Claude",
+  "title_zh": "Anthropic 分享当前对齐 Claude 的方法",
+  "source_name": "Anthropic",
+  "source_url": "https://www.anthropic.com/research/aligning-claude",
+  "published": "2026-12-21T00:00:00Z",
+  "fetched_at": "2026-12-21T23:03:41Z",
+  "type": "blog",
+  "category": "technique",
+  "tags": [
+    "alignment",
+    "model-release",
+    "evaluation",
+    "rl",
+    "llm"
+  ],
+  "image": "images/20261221-sharing-our-current-approach-to-aligning-232828.jpg",
+  "summary_en": "Anthropic published two technical reports on its alignment process for training AI models to be safe, honest, and collaborative. The first report outlines alignment interventions across three training stages—pretraining, supervised fine-tuning, and reinforcement learning—noting that methods evolve over time, such as scaling back inoculation prompting after finding little benefit. The second report details alignment evaluations that test for behaviors like lying, cheating, and reckless actions, using real internal traffic replays and adversarial model testing. Models scoring better on these evaluations are less often flagged for misalignment in deployment, but evaluation methods have blind spots for subtle or rare failures and are becoming harder to create as models recognize testing. Anthropic plans to post further updates on its Alignment Blog.",
+  "summary_zh": "Anthropic 发布了两份关于 AI 模型对齐流程的技术报告，旨在训练模型安全、诚实并良好协作。第一份报告概述了在预训练、监督微调和强化学习三个阶段应用的对齐干预措施，并指出方法会随时间演变，例如在发现接种提示（inoculation prompting）收益甚微后缩减了该实践。第二份报告描述了对齐评估，测试模型是否撒谎、作弊或采取删除重要文件等鲁莽行为，方法包括回放 Anthropic 内部真实流量以及用另一模型在多种场景下诱导目标模型产生失准行为。目前在对齐评估中得分更高的模型在部署时被标记为失准行为的频率更低，但评估方法存在盲点，对微妙或罕见失败检测较弱，且随着模型日益复杂并更善于识别测试，创建新评估也愈发困难。Anthropic 计划在其 Alignment Blog 上持续发布更新。",
+  "content_en": "We’re publishing two technical reports on our process for *alignment*—how we train our AI models to behave safely, follow user instructions, collaborate well with humans, and be honest. Greater transparency about this aspect of our work will, we hope, be useful for informing public scientific discussions about alignment, risk assessment, and industry safety standards.\n\n**Our first report** provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning. We apply alignment interventions during all three stages. For instance, we filter examples of AI misalignment out of pretraining, augment supervised fine-tuning with data that improves alignment, and apply rewards during reinforcement learning that incentivize safe behavior.\n\nOur alignment training methods have changed substantially over time in response to new evidence, and we expect they will continue to evolve in the future. For instance, we previously applied a method called *inoculation prompting*, which aims to stop models that learn to cheat in training from misbehaving more broadly. We recently scaled the practice back after finding it had little benefit in our current training process.\n\n**Our second report** describes our alignment evaluations. Alignment evaluations are one way we assess how well our alignment training methods work. We test models for a wide range of behaviors, such as whether they lie about their work, cheat on difficult tasks, or take reckless actions like deleting important files. We also use a range of evaluation methods, including replaying episodes from real internal traffic at Anthropic, and using another model to try to elicit misaligned behavior in a target model by testing it in many different scenarios.\n\nSo far, models that score better on our alignment evaluations have also tended to be flagged less often for misaligned behavior during deployment. However, our evaluation methods may have blind spots. For instance, they’re better at catching common, overt forms of misbehavior (like recklessly deleting files) than subtle or rare failures. It has also become steadily more difficult to create new alignment evaluations, since AI models are used on increasingly complex tasks and have grown better at recognizing when they’re being tested.\n\nWe hope to continue posting technical updates to our alignment training process on our Alignment Blog.",
+  "content_zh": "我们正在发布两份关于我们对齐流程的技术报告——即我们如何训练 AI 模型安全行事、遵循用户指令、与人类良好协作并保持诚实。我们希望，提高这方面工作的透明度将有助于为关于对齐、风险评估和行业安全标准的公开科学讨论提供信息。\n\n**我们的第一份报告**概述了截至 2026 年 12 月我们的对齐训练方法。我们分三个主要阶段训练模型：预训练、监督微调和强化学习。我们在所有三个阶段都施加对齐干预。例如，我们从预训练中过滤掉 AI 失准的示例，用改善对齐的数据增强监督微调，并在强化学习期间施加激励安全行为的奖励。\n\n我们的对齐训练方法随着时间的推移，根据新的证据发生了重大变化，我们预计它们在未来将继续演变。例如，我们之前应用了一种名为*接种提示*的方法，旨在阻止在训练中学会作弊的模型在更广泛范围内出现不当行为。我们最近缩减了这一做法，因为发现它在我们当前的训练过程中几乎没有益处。\n\n**我们的第二份报告**描述了我们的对齐评估。对齐评估是我们评估对齐训练方法效果的一种方式。我们测试模型的各种行为，例如它们是否对自己的工作撒谎、在困难任务中作弊，或采取删除重要文件等鲁莽行动。我们还使用一系列评估方法，包括回放 Anthropic 内部真实流量的片段，以及使用另一个模型通过在多种不同场景中测试目标模型来试图诱发其失准行为。\n\n到目前为止，在我们的对齐评估中得分较好的模型，在部署期间被标记为失准行为的频率也往往较低。然而，我们的评估方法可能存在盲点。例如，它们更擅长捕捉常见、明显的不当行为形式（如鲁莽删除文件），而不是微妙或罕见的失败。创建新的对齐评估也变得越来越困难，因为 AI 模型被用于越来越复杂的任务，并且越来越善于识别自己何时正在被测试。\n\n我们希望继续在我们的对齐博客上发布关于我们对齐训练流程的技术更新。",
+  "content_note": "fulltext",
+  "translation_failed": false
+}

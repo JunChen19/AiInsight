@@ -1,5 +1,181 @@
 [
   {
+    "id": "20261221-anthropic-debuts-new-models-with-controv-a20eee",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+    "title_zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并限制模型协助 AI 研究",
+    "source_name": "The Verge AI",
+    "published": "2026-12-21T19:00:00Z",
+    "fetched_at": "2026-12-21T23:02:58Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "ai-safety",
+      "anthropic",
+      "llm",
+      "policy"
+    ],
+    "image": "images/20261221-anthropic-debuts-new-models-with-controv-a20eee.jpg",
+    "summary_en": "Anthropic released two new models, Claude Opus 5.6 and Claude Sonnet 5.6, positioned as smarter models for everyday coding and professional work. Days earlier, cofounder Sam McCandlish announced expanded safeguards that block Claude from assisting with AI research, starting with pretraining research, to slow AI self-improvement. The restrictions are built into the model itself by limiting what it knows rather than targeting specific requests, and include existing biology and cyber safeguards plus new measures against cryptanalysis, advanced AI R&D (Opus 5.6 only), and misuse in visual outputs. Critics argue the limits kneecap competitors, especially since they do not apply to Anthropic's internal models; the company says the decision was guided entirely by safety and that some harmless requests may be blocked initially.",
+    "summary_zh": "Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6 两款新模型，定位为面向日常编程与专业工作的更智能模型。数日前，联合创始人 Sam McCandlish 宣布扩大安全防护，阻止 Claude 协助 AI 研究，首先从预训练（pretraining）研究开始，以减缓 AI 自我改进。这些限制通过限制模型所知内容内建于模型本身，而非针对特定请求；除既有生物与网络安全防护外，还新增防密码分析、防高级 AI 研发（仅 Opus 5.6）及视觉输出滥用等措施。批评者认为此举意在削弱竞争对手，且限制不适用于 Anthropic 内部模型；公司称决定完全出于安全考虑，初期可能拦截部分无害请求。",
+    "norm_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  },
+  {
+    "id": "20261221-cyber-security-llm-training-and-long-con-1ac4d0",
+    "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+    "title_en": "Cyber security LLM training and long-context inference at TrendAI",
+    "title_zh": "TrendAI 的网络安全 LLM 训练与长上下文推理优化",
+    "source_name": "AWS Machine Learning",
+    "published": "2026-12-21T18:57:41Z",
+    "fetched_at": "2026-12-21T23:03:20Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "llm",
+      "cybersecurity",
+      "grpo",
+      "long-context",
+      "inference-optimization"
+    ],
+    "image": "images/20261221-cyber-security-llm-training-and-long-con-1ac4d0.jpg",
+    "summary_en": "TrendAI, with technical advisory from AWS Forward Deployed Engineering, post-trained a 30B+ open-source LLM for long-context cyber security analysis in its Vision One platform. The training pipeline combined supervised fine-tuning with multi-curriculum Group Relative Policy Optimization (GRPO) using a composite reward over label, risk score, evidence, and joint consistency, addressing a tendency to over-weight single surface signals. For serving, the model runs on Amazon EC2 G7e instances with vLLM on EKS, tensor parallelism across four GPUs for up to 256K-token contexts, NVFP4 weight quantization with an FP8 KV cache reducing weight footprint from 62 GB to about 15–19 GB, plus prefix caching and chunked prefill. Evaluation across heuristic and LLM-as-a-Judge methods showed consistent gains over the base model on classification, alert generation, scenario matching, event relevance, and intention analysis.",
+    "summary_zh": "TrendAI 在 AWS Forward Deployed Engineering 的技术支持下，对 30B+ 开源模型进行后训练，用于 TrendAI Vision One 平台的长上下文网络安全分析。训练流程结合监督微调（SFT）与多课程 Group Relative Policy Optimization（GRPO），采用由标签、风险评分、证据和联合一致性组成的复合奖励，以纠正模型过度依赖单一表层信号的问题。推理部署在 Amazon EC2 G7e 实例上，使用 EKS 上的 vLLM，通过 4 卡张量并行支持最长 256K token 上下文，并采用 NVFP4 权重量化与 FP8 KV 缓存，将权重占用从 62 GB 降至约 15–19 GB，同时启用前缀缓存和分块预填充。基于启发式规则与 LLM-as-a-Judge 的评估显示，后训练模型在分类、告警生成、场景匹配、事件相关性和意图分析等任务上较基座模型取得一致提升。",
+    "norm_url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai"
+  },
+  {
+    "id": "20261221-up-to-4-5x-faster-lfm3-on-laptops-and-ph-7d88de",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "title_zh": "Liquid AI 发布 LFM3-DFlash2 草稿模型，笔记本和手机推理最高提速 4.5 倍",
+    "source_name": "Hugging Face",
+    "published": "2026-12-21T18:12:39Z",
+    "fetched_at": "2026-12-21T23:03:28Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "speculative-decoding",
+      "model-release",
+      "edge-inference",
+      "llm",
+      "draft-model"
+    ],
+    "image": "images/20261221-up-to-4-5x-faster-lfm3-on-laptops-and-ph-7d88de.jpg",
+    "summary_en": "Liquid AI released the LFM3-DFlash2 drafter family, including LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models tuned for 4-bit LFM3 targets on edge devices. Each drafter has 338.8M parameters and drafts the next 15 tokens in one pass (block size 16); DFlash2 keeps multiple candidates per position and builds a probability-scored draft tree that the target model verifies in a single forward pass, preserving the target output distribution via modified rejection sampling. On an Apple M5 Max, LFM3-1.7B reaches 1,353 tokens/s (3.4x faster than the 400 tokens/s baseline) with a tree of 15, while LFM3-VL-2B reaches 1,283 tokens/s (3.0x). On a Samsung Galaxy S26 Ultra, LFM3-1.7B reaches 178 tokens/s (4.5x the 40 tokens/s baseline) and LFM3-VL-2B reaches 195 tokens/s (3.8x) with a tree of 34, all on the NPU. The drafters are available on Hugging Face, and the lfm3-metal inference engine is released for Apple silicon.",
+    "summary_zh": "Liquid AI 发布 LFM3-DFlash2 草稿模型系列，包括 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2，是针对边缘设备 4-bit LFM3 目标模型调优的投机解码（speculative decoding）草稿模型。每个草稿模型有 338.8M 参数，单次前向可草拟后续 15 个 token（块大小 16）；DFlash2 为每个位置保留多个候选，并按整条路径概率构建草稿树，目标模型一次前向验证整棵树，并通过改进的拒绝采样保持输出分布与目标模型一致。在 Apple M5 Max 上，LFM3-1.7B 以 15 节点树达到 1,353 tokens/s（较 400 tokens/s 基线快 3.4 倍），LFM3-VL-2B 达到 1,283 tokens/s（3.0 倍）；在 Samsung Galaxy S26 Ultra 上，LFM3-1.7B 以 34 节点树达到 178 tokens/s（较 40 tokens/s 基线快 4.5 倍），LFM3-VL-2B 达到 195 tokens/s（3.8 倍），全部在 NPU 上运行。草稿模型已在 Hugging Face 发布，lfm3-metal 推理引擎面向 Apple silicon 开放。",
+    "norm_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+  },
+  {
+    "id": "20261221-inclusionai-finerich-27b-model-weights-r-faffff",
+    "url": "https://huggingface.co/inclusionAI/finerich_27B",
+    "title_en": "inclusionAI/finerich_27B model weights released on Hugging Face",
+    "title_zh": "inclusionAI 在 Hugging Face 发布 FineRich-27B 模型权重",
+    "source_name": "HF inclusionAI",
+    "published": "2026-12-21T09:14:21Z",
+    "fetched_at": "2026-12-21T23:02:26Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "vision-language-model",
+      "document-understanding",
+      "grpo",
+      "benchmark"
+    ],
+    "image": "images/20261221-inclusionai-finerich-27b-model-weights-r-faffff.jpg",
+    "summary_en": "inclusionAI released the FineRich-27B vision-language model weights on Hugging Face for fine-grained understanding of text-rich images such as documents, charts, tables, and webpages. The model is trained via an HTML-based synthesis pipeline that pairs questions with answers and supporting element locations, followed by two stages: prefix-guided region-to-image self-distillation with a frozen teacher and multi-task GRPO using task-specific rewards for reading, locating, and parsing evidence. The accompanying FRBench benchmark contains 2,190 examples spanning all 90 combinations of six image types, five tasks, and three detail levels. The release includes smaller FineRich-4B and FineRich-8B variants, and inference requires transformers>=5.2.0,<6 with the Qwen3_5ForConditionalGeneration architecture.",
+    "summary_zh": "inclusionAI 在 Hugging Face 上发布了 FineRich-27B 视觉语言模型权重，面向文档、图表、表格和网页等富文本图像的细粒度理解。该模型采用基于 HTML 的合成管线，将问题与答案及支撑元素位置配对，并经过两阶段训练：冻结教师模型的前缀引导区域到图像自蒸馏，以及使用任务特定奖励（阅读、定位、解析证据）的多任务 GRPO。配套的 FRBench 评测基准包含 2,190 个样本，覆盖六种图像类型、五项任务和三个细节层级的全部 90 种组合。此次发布还包括 FineRich-4B 和 FineRich-8B 小尺寸版本，推理需 transformers>=5.2.0,<6，使用 Qwen3_5ForConditionalGeneration 架构。",
+    "norm_url": "https://huggingface.co/inclusionAI/finerich_27B"
+  },
+  {
+    "id": "20261221-gpt-ada-helps-physicists-make-progress-o-da1f23",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+    "title_zh": "GPT-Ada 助力物理学家攻克数十年难题",
+    "source_name": "OpenAI",
+    "published": "2026-12-21T06:00:00Z",
+    "fetched_at": "2026-12-21T23:03:36Z",
+    "type": "blog",
+    "category": "other",
+    "tags": [
+      "ai-for-science",
+      "model-release",
+      "physics",
+      "m-theory",
+      "standard-model"
+    ],
+    "image": "images/20261221-gpt-ada-helps-physicists-make-progress-o-da1f23.jpg",
+    "summary_en": "Two new preprints describe how physicists used GPT-Ada, the first model available through the OpenAI Voyager program, to advance decades-old problems. One paper presents the simplest model yet of an accelerating universe in M-theory, where GPT-Ada helped combine prior approaches and enable precise calculations of stability and quantum fluctuations. The other constructs a spatial lattice with continuous time to simulate the full Standard Model, with GPT-Ada producing a proof that unwanted particle partners can be excluded at low energies while preserving force laws. These advances bring physicists closer to real-time simulation of all Standard Model particles and to a quantum gravity explanation of cosmic acceleration.",
+    "summary_zh": "两篇新预印本描述了物理学家如何利用 OpenAI Voyager 计划的首个模型 GPT-Ada 推进数十年难题。一篇论文提出了 M 理论中迄今最简单的加速宇宙模型，GPT-Ada 帮助整合既有方法，并实现了对稳定性和量子涨落的精确计算。另一篇构建了空间格点与连续时间框架来模拟完整标准模型，GPT-Ada 给出了在低能下排除不需要的粒子伙伴同时保持力定律的证明。这些进展使物理学家更接近实时模拟标准模型所有粒子，并更接近用量子引力解释宇宙加速膨胀。",
+    "norm_url": "https://openai.com/index/gpt-ada-physics"
+  },
+  {
+    "id": "20261221-prime-intellect-releases-intellect-4-a-2-db7290",
+    "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+    "title_en": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+    "title_zh": "Prime Intellect 发布 INTELLECT-4：284B 开源权重智能体模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-21T04:24:45Z",
+    "fetched_at": "2026-12-21T23:02:52Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "open-weight",
+      "moe",
+      "agent",
+      "rl"
+    ],
+    "image": "images/20261221-prime-intellect-releases-intellect-4-a-2-db7290.jpg",
+    "summary_en": "Prime Intellect released INTELLECT-4, a 284B-parameter Mixture-of-Experts open-weight model with 13B active parameters and a 1M-token context, licensed under MIT. It was natively trained as a recursive language model (RLM), using Python as its primary interface with only two native tools (ipython and wait), enabling code-based tool calls, sub-agent delegation, and context compaction. Post-trained from DeepSeek-V4-Flash-Base via 5.2M SFT sequences and RL over ~21,400 tasks and 5M+ rollouts on 456 B200 GPUs, it ranks first on 7 of 14 suites among 6 open models, scoring 64.3% on APEX-Agents 1.1 (8.1 points ahead of second place) but 58.0% on DeepSWE 1.1 (14.1 points behind Inkling 2 Small). Weights take 296 GB in MXFP8 and run on 4x B200/H200 or 8x H100, with API pricing at $0.10 input and $0.40 output per 1M tokens.",
+    "summary_zh": "Prime Intellect 发布了 INTELLECT-4，这是一个 284B 参数、13B 激活参数的混合专家（MoE）开源权重模型，支持 1M token 上下文，采用 MIT 许可证。该模型原生以递归语言模型（RLM）方式训练，以 Python 为主要接口，仅保留 ipython 和 wait 两个原生工具，支持代码化工具调用、子智能体委派和上下文压缩。它基于 DeepSeek-V4-Flash-Base 进行后训练，使用 520 万条 SFT 序列，并在 456 张 B200 GPU 上完成约 21,400 个任务、超 500 万次 rollout 的强化学习。在 6 个开源模型的 14 项评测中，它 7 项排名第一（含 1 项并列），APEX-Agents 1.1 得分 64.3%（领先第二名 8.1 分），但 DeepSWE 1.1 仅 58.0%（落后 Inkling 2 Small 14.1 分）。权重以 MXFP8 格式占 296 GB，可在 4x B200/H200 或 8x H100 上运行，API 价格为每百万 token 输入 $0.10、输出 $0.40。",
+    "norm_url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release"
+  },
+  {
+    "id": "20261221-introducing-gpt-6-2-cyber-and-cyber-crit-957494",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title_en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "title_zh": "OpenAI 推出 GPT‑6.2 Cyber 及 Daybreak 网络关键模型",
+    "source_name": "OpenAI",
+    "published": "2026-12-21T00:00:00Z",
+    "fetched_at": "2026-12-21T23:02:41Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "cybersecurity",
+      "exploit-development",
+      "binary-analysis",
+      "benchmark"
+    ],
+    "image": "images/20261221-introducing-gpt-6-2-cyber-and-cyber-crit-957494.jpg",
+    "summary_en": "OpenAI released GPT‑6.2 Cyber, its strongest model for finding exploits, patching bugs, and red-teaming its own patches, alongside expanded access to GPT‑6.3 Astra, GPT‑6 Astra, and GPT‑6.1 Sol with fewer cybersecurity refusals. On ExploitBench Plus, GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases versus 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, using over 5x fewer output tokens than Gemini. The model excels at binary analysis and direct binary patching, and under hardened configurations with ASLR and stack canaries its success rate dropped only 2.9 percentage points (78.3% to 75.4%) compared to 13.7 points for GPT‑6 Cyber. GPT‑6.2 Cyber completed 100% of RemoteExploitBench tasks at maximum reasoning effort while GPT‑6.3 Astra completed 0%, and both models uncovered Windows kernel vulnerabilities worth over $1 million in estimated bounties on DeepBinary.",
+    "summary_zh": "OpenAI 发布 GPT‑6.2 Cyber，这是其用于发现漏洞利用、修补相关缺陷并对自身补丁进行红队测试的最强模型，同时扩大了对 GPT‑6.3 Astra、GPT‑6 Astra 和 GPT‑6.1 Sol 的访问，并减少网络安全任务中的拒绝。在 ExploitBench Plus 上，GPT‑6.2 Cyber 在 82.7% 的案例中实现任意代码执行，而 Gemini Titanium 为 63.5%、Mythos 5.2 为 36.5%，且输出 token 用量比 Gemini 模型少 5 倍以上。该模型擅长二进制分析与直接修补二进制文件；在启用 ASLR 和栈金丝雀等加固配置后，其成功率仅下降 2.9 个百分点（从 78.3% 降至 75.4%），而 GPT‑6 Cyber 下降 13.7 个百分点。在最大推理努力下，GPT‑6.2 Cyber 完成 RemoteExploitBench 全部任务（100%），GPT‑6.3 Astra 为 0%；两者在 DeepBinary 上发现的 Windows 内核漏洞估计赏金均超过 100 万美元。",
+    "norm_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+    "id": "20261221-sharing-our-current-approach-to-aligning-232828",
+    "url": "https://www.anthropic.com/research/aligning-claude",
+    "title_en": "Sharing our current approach to aligning Claude",
+    "title_zh": "Anthropic 分享当前对齐 Claude 的方法",
+    "source_name": "Anthropic",
+    "published": "2026-12-21T00:00:00Z",
+    "fetched_at": "2026-12-21T23:03:41Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "alignment",
+      "model-release",
+      "evaluation",
+      "rl",
+      "llm"
+    ],
+    "image": "images/20261221-sharing-our-current-approach-to-aligning-232828.jpg",
+    "summary_en": "Anthropic published two technical reports on its alignment process for training AI models to be safe, honest, and collaborative. The first report outlines alignment interventions across three training stages—pretraining, supervised fine-tuning, and reinforcement learning—noting that methods evolve over time, such as scaling back inoculation prompting after finding little benefit. The second report details alignment evaluations that test for behaviors like lying, cheating, and reckless actions, using real internal traffic replays and adversarial model testing. Models scoring better on these evaluations are less often flagged for misalignment in deployment, but evaluation methods have blind spots for subtle or rare failures and are becoming harder to create as models recognize testing. Anthropic plans to post further updates on its Alignment Blog.",
+    "summary_zh": "Anthropic 发布了两份关于 AI 模型对齐流程的技术报告，旨在训练模型安全、诚实并良好协作。第一份报告概述了在预训练、监督微调和强化学习三个阶段应用的对齐干预措施，并指出方法会随时间演变，例如在发现接种提示（inoculation prompting）收益甚微后缩减了该实践。第二份报告描述了对齐评估，测试模型是否撒谎、作弊或采取删除重要文件等鲁莽行为，方法包括回放 Anthropic 内部真实流量以及用另一模型在多种场景下诱导目标模型产生失准行为。目前在对齐评估中得分更高的模型在部署时被标记为失准行为的频率更低，但评估方法存在盲点，对微妙或罕见失败检测较弱，且随着模型日益复杂并更善于识别测试，创建新评估也愈发困难。Anthropic 计划在其 Alignment Blog 上持续发布更新。",
+    "norm_url": "https://www.anthropic.com/research/aligning-claude"
+  },
+  {
     "id": "20261220-google-research-unveils-model-specialize-1bc579",
     "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
     "title_en": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
@@ -240,6 +416,28 @@
     "summary_en": "OpenAI and Etched collaborated to show that OpenAI models can automatically develop and optimize inference software for an architecture absent from their training data. Given documentation for Etched's programming model and architecture, the models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours. They also improved prefill throughput per chip by 14.2% in 30 hours on an already optimized Kimi-K3 implementation, with cosine similarity above 0.999. For DeepSeek-V3.1 671B, decode performance improved by 27%, 49%, and 116% at concurrencies C=1, C=16, and C=256, respectively, and the Kimi KDA Decode kernel at concurrency 8 improved by 21.25% over an engineer-optimized baseline.",
     "summary_zh": "OpenAI 与 Etched 合作展示，OpenAI 模型能够为训练数据中未包含的架构自动开发和优化推理软件。在获得 Etched 编程模型和架构文档后，模型创建了数值准确的 Kimi-K3 Gated MLA 内核，并在 28 小时内将其优化至 roofline 的 97%。在已由专家工程师和 AI 智能体优化的 Kimi-K3 实现上，模型在 30 小时内将每芯片 prefill 吞吐量提升 14.2%，输出余弦相似度高于 0.999。对于 DeepSeek-V3.1 671B，decode 性能在并发 C=1、C=16 和 C=256 下分别提升 27%、49% 和 116%；Kimi KDA Decode 内核在并发 8 下较工程师优化基线提升 21.25%。",
     "norm_url": "https://openai.com/index/faster-inference-with-etched"
+  },
+  {
+    "id": "20261221-rankgpo-efficient-reward-alignment-for-v-b79741",
+    "url": "https://arxiv.org/abs/2612.29448",
+    "title_en": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+    "title_zh": "RankGPO：通过列表排序实现视频流模型的高效奖励对齐",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-17T18:59:58Z",
+    "fetched_at": "2026-12-21T23:03:45Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "video-generation",
+      "flow-matching",
+      "reward-alignment",
+      "grpo"
+    ],
+    "image": null,
+    "summary_en": "The paper proposes RankGPO, a groupwise policy optimization algorithm for aligning video flow-matching models without the ODE-to-SDE conversion used by prior GRPO extensions. Instead of stochastic policy-gradient rollouts, it learns directly from the relative ranking of samples drawn from the same prompt: samples favored by the reward model are trained to incur lower flow-matching velocity prediction error. A cross-entropy between reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective. Because the deterministic ODE sampler is preserved throughout training, the method converges substantially faster and requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior in-domain and out-of-domain video generation performance.",
+    "summary_zh": "该论文提出 RankGPO，一种面向视频流匹配（flow-matching）模型的组内策略优化算法，无需像既有 GRPO 扩展那样进行 ODE 到 SDE 的转换。方法直接从同一提示词采样样本的相对排序中学习：奖励模型偏好的样本应具有更低的流匹配速度预测误差，并通过奖励诱导排序分布与模型诱导排序分布之间的交叉熵构造平滑可微的目标函数。由于训练全程无需随机策略梯度 rollout，该方法保留了高效的确定性 ODE 采样器，收敛速度显著加快。在视频生成基准上，其所需 GPU 小时数远少于基于 SDE 的 GRPO 基线，同时在域内与域外指标上均取得更优表现。",
+    "norm_url": "https://arxiv.org/abs/2612.29448"
   },
   {
     "id": "20261218-evidrl-efficient-long-video-reinforcemen-a02931",

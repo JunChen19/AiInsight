@@ -1,0 +1,26 @@
+{
+  "id": "20261221-rankgpo-efficient-reward-alignment-for-v-b79741",
+  "url": "https://arxiv.org/abs/2612.29448",
+  "title_en": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+  "title_zh": "RankGPO：通过列表排序实现视频流模型的高效奖励对齐",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.29448",
+  "published": "2026-12-17T18:59:58Z",
+  "fetched_at": "2026-12-21T23:03:45Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "video-generation",
+    "flow-matching",
+    "reward-alignment",
+    "grpo"
+  ],
+  "image": null,
+  "summary_en": "The paper proposes RankGPO, a groupwise policy optimization algorithm for aligning video flow-matching models without the ODE-to-SDE conversion used by prior GRPO extensions. Instead of stochastic policy-gradient rollouts, it learns directly from the relative ranking of samples drawn from the same prompt: samples favored by the reward model are trained to incur lower flow-matching velocity prediction error. A cross-entropy between reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective. Because the deterministic ODE sampler is preserved throughout training, the method converges substantially faster and requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior in-domain and out-of-domain video generation performance.",
+  "summary_zh": "该论文提出 RankGPO，一种面向视频流匹配（flow-matching）模型的组内策略优化算法，无需像既有 GRPO 扩展那样进行 ODE 到 SDE 的转换。方法直接从同一提示词采样样本的相对排序中学习：奖励模型偏好的样本应具有更低的流匹配速度预测误差，并通过奖励诱导排序分布与模型诱导排序分布之间的交叉熵构造平滑可微的目标函数。由于训练全程无需随机策略梯度 rollout，该方法保留了高效的确定性 ODE 采样器，收敛速度显著加快。在视频生成基准上，其所需 GPU 小时数远少于基于 SDE 的 GRPO 基线，同时在域内与域外指标上均取得更优表现。",
+  "content_en": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior performance on both in-domain and out-of-domain metrics.",
+  "content_zh": "组相对策略优化（GRPO）在大型语言模型对齐方面取得了显著进展，但将其扩展到视频扩散模型仍是一个严峻的瓶颈。最高效的视频采样器是基于确定性 ODE 生成过程的流匹配模型，而这种确定性从根本上与 GRPO 的策略梯度框架所需的随机采样相冲突。现有工作通过 ODE 到 SDE 的转换来弥合这一差距，将确定性 ODE 转换为等效的 SDE 以注入 GRPO 所需的噪声，但由此得到的采样器效率低下且收敛缓慢。我们提出了一种组式策略优化算法，直接从同一提示所采样样本之间的相对排序中学习。直观地说，模型被训练来进行排序：奖励模型偏好的样本应产生更低的流匹配速度预测误差，而每个组上由奖励诱导的排序分布与由模型诱导的排序分布之间的交叉熵提供了一个平滑、可微的目标来强制实现这一点。由于该方法不需要随机策略梯度 rollout，它在整个训练过程中保留了高效的确定性 ODE 采样器，从而显著加快收敛速度。在视频生成基准上，与基于 SDE 的 GRPO 基线相比，该方法所需的 GPU 小时数远少得多，同时在域内和域外指标上均取得了更优的性能。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
