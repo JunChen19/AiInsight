@@ -1,0 +1,26 @@
+{
+  "id": "20261221-causal-parallel-decoding-distillation-fo-d17891",
+  "url": "https://arxiv.org/abs/2612.27215",
+  "title_en": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+  "title_zh": "Causal Parallel Decoding Distillation：面向少步自回归视频生成的因果并行解码蒸馏",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.27215",
+  "published": "2026-12-16T18:58:10Z",
+  "fetched_at": "2026-12-21T02:39:36Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "video-generation",
+    "distillation",
+    "autoregressive",
+    "diffusion-model",
+    "kv-cache"
+  ],
+  "image": null,
+  "summary_en": "This paper introduces Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework for few-step autoregressive video diffusion models that generate frames chunk by chunk conditioned on a KV cache. Unlike prior methods that rely on additional distillation stages and trade diversity for quality, Causal PDD matches both the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound attention cost over long horizons while preserving distant details, it adds a learnable KV compressor and selector that compress older frames and retrieve relevant history. The method achieves state-of-the-art performance and long-horizon consistency in real time across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation.",
+  "summary_zh": "本文提出 Causal Parallel Decoding Distillation（Causal PDD），一种单阶段蒸馏框架，用于基于 KV 缓存逐块生成帧的少步自回归视频扩散模型。与依赖额外蒸馏阶段并以牺牲样本多样性换取质量的方法不同，Causal PDD 同时匹配因果教师的块级轨迹和双向教师的窗口级分布。为在长时程下限制注意力开销并保留远处细节，该方法引入可学习的 KV 压缩器与选择器，对旧帧进行压缩并检索相关历史。在文本到视频、带视角回访的相机控制图像到视频以及深度条件视频到视频生成任务上，该方法实现了实时条件下的最先进性能与长时程一致性。",
+  "content_en": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
+  "content_zh": "自回归少步视频扩散模型通过逐块生成帧，并以先前帧的键值（KV）缓存为条件，从而实现低延迟流式生成。然而，这种因果生成在长时间跨度下可能遭遇视觉漂移和较大的上下文需求。现有方法虽尝试通过匹配预训练教师在自展开上的分布来缓解误差累积，但它们依赖额外的蒸馏阶段，并以牺牲样本多样性换取质量。为解决这些问题，我们提出因果并行解码蒸馏（Causal PDD），这是一个单阶段蒸馏框架，通过匹配因果教师的逐块轨迹和双向教师的逐窗口分布，实现更优的质量与多样性。为在长时间跨度下限制注意力开销同时保留远处细节，我们引入可学习的 KV 压缩器与选择器，用于压缩较旧的帧并检索相关历史。在文本到视频、带视角重访的相机控制图像到视频，以及深度条件视频到视频生成中，我们的方法实现了最先进的性能和实时长时程一致性。项目页面：https://research.nvidia.com/labs/genair/causal-pdd",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

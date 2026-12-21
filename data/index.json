@@ -198,6 +198,28 @@
     "norm_url": "https://openai.com/index/introducing-gpt-live-1-2"
   },
   {
+    "id": "20261221-thinking-fast-when-you-have-no-time-trai-7dbd5f",
+    "url": "https://arxiv.org/abs/2612.29871",
+    "title_en": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+    "title_zh": "时间紧迫下的快速思考：在时间约束下训练推理LLM",
+    "source_name": "arXiv",
+    "published": "2026-12-18T01:54:19Z",
+    "fetched_at": "2026-12-21T02:39:24Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "reasoning",
+      "llm",
+      "ppo",
+      "efficiency"
+    ],
+    "image": null,
+    "summary_en": "This work investigates whether shorter chain-of-thought (CoT) responses can emerge implicitly from a training environment that groups multiple questions into a single prompt under a shared response token budget, without any explicit length penalty. The authors construct GSM8K-Quiz, Math-Quiz, and SVAMP-Quiz by grouping five questions per prompt and train Qwen2.5-Math-1.5B-Instruct with PPO on GSM8K-Quiz and Math-Quiz. Under shared budgets, quiz-trained policies use about 50% fewer tokens on GSM8K-Quiz and 35% fewer on Math-Quiz than the base instruct model with comparable accuracy. On standard single-question GSM8K evaluation, they use 9-10% fewer tokens than PPO policies trained on single questions, also with comparable accuracy. The results show that implicit time pressure in the training environment can induce compute-efficient reasoning strategies.",
+    "summary_zh": "本文研究是否可以通过将多个问题分组到单个提示中并共享响应token预算的训练环境，隐式地产生更短的思维链（CoT）响应，而无需任何显式的长度惩罚。作者通过将五个问题分组构建了GSM8K-Quiz、Math-Quiz和SVAMP-Quiz，并使用PPO在GSM8K-Quiz和Math-Quiz上训练Qwen2.5-Math-1.5B-Instruct。在共享预算下，quiz训练的PPO策略在GSM8K-Quiz上比基础指令模型少用约50%的token，在Math-Quiz上少用35%，准确率相当。在标准单问题GSM8K测试集上，它们比单问题训练的PPO策略少用9-10%的token，准确率同样相当。结果表明，训练环境中的隐式时间压力足以诱导计算高效的推理策略。",
+    "norm_url": "https://arxiv.org/abs/2612.29871"
+  },
+  {
     "id": "20261219-from-better-models-to-faster-inference-w-a19638",
     "url": "https://openai.com/index/faster-inference-with-etched",
     "title_en": "From better models to faster inference with Etched",
@@ -570,6 +592,72 @@
     "summary_en": "Google introduced Gemini Live 1 and Gemini Live Duplex 1, both built on an upgraded Gemini 4 Live foundation with warmer voices and real-time video/screen understanding. Gemini Live 1 is a production-grade real-time dialogue model supporting 70+ languages and 2000+ voices, reaching 88.0% task completion on Tau-Bench 3.0 Voice (up from 79.2%). Gemini Live Duplex 1 is the first full-duplex model that can see, listen, and talk simultaneously, ranking #1 on the Artificial Analysis Speech-to-Speech Index and scoring 88.4% average on Full-Duplex-Bench v1.5. Both models support implicit context caching with a 95% discount on cached input tokens, and Google also released LiveAV-Bench to evaluate real-time audio-visual conversation. Both are available in Google AI Studio and via the Live Interactions API, with Gemini Live 1 rolling out in the Gemini app.",
     "summary_zh": "Google 推出 Gemini Live 1 与 Gemini Live Duplex 1，两者均基于升级后的 Gemini 4 Live 基础，具备更温暖自然的语音和实时视频/屏幕理解能力。Gemini Live 1 是面向全球规模语音智能体的生产级实时对话模型，支持 70+ 语言和 2000+ 音色，在 Tau-Bench 3.0 Voice 上的任务完成率提升至 88.0%（此前为 79.2%）。Gemini Live Duplex 1 是首个可同时看、听、说的全双工模型，在 Artificial Analysis Speech-to-Speech Index 上排名第一，在 Full-Duplex-Bench v1.5 上取得 88.4% 的平均分。两款模型均支持隐式上下文缓存，缓存输入 token 享 95% 折扣；Google 还发布了 LiveAV-Bench 用于评估实时音视频对话。两者已在 Google AI Studio 和 Live Interactions API 中提供，Gemini Live 1 正在 Gemini 应用中逐步上线。",
     "norm_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+  },
+  {
+    "id": "20261221-causal-parallel-decoding-distillation-fo-d17891",
+    "url": "https://arxiv.org/abs/2612.27215",
+    "title_en": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "title_zh": "Causal Parallel Decoding Distillation：面向少步自回归视频生成的因果并行解码蒸馏",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-16T18:58:10Z",
+    "fetched_at": "2026-12-21T02:39:36Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "video-generation",
+      "distillation",
+      "autoregressive",
+      "diffusion-model",
+      "kv-cache"
+    ],
+    "image": null,
+    "summary_en": "This paper introduces Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework for few-step autoregressive video diffusion models that generate frames chunk by chunk conditioned on a KV cache. Unlike prior methods that rely on additional distillation stages and trade diversity for quality, Causal PDD matches both the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound attention cost over long horizons while preserving distant details, it adds a learnable KV compressor and selector that compress older frames and retrieve relevant history. The method achieves state-of-the-art performance and long-horizon consistency in real time across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation.",
+    "summary_zh": "本文提出 Causal Parallel Decoding Distillation（Causal PDD），一种单阶段蒸馏框架，用于基于 KV 缓存逐块生成帧的少步自回归视频扩散模型。与依赖额外蒸馏阶段并以牺牲样本多样性换取质量的方法不同，Causal PDD 同时匹配因果教师的块级轨迹和双向教师的窗口级分布。为在长时程下限制注意力开销并保留远处细节，该方法引入可学习的 KV 压缩器与选择器，对旧帧进行压缩并检索相关历史。在文本到视频、带视角回访的相机控制图像到视频以及深度条件视频到视频生成任务上，该方法实现了实时条件下的最先进性能与长时程一致性。",
+    "norm_url": "https://arxiv.org/abs/2612.27215"
+  },
+  {
+    "id": "20261221-fieldforge-a-pretraining-and-post-traini-52c1bb",
+    "url": "https://arxiv.org/abs/2612.26436",
+    "title_en": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+    "title_zh": "FieldForge：基于流的晶体生成预训练与后训练框架",
+    "source_name": "arXiv",
+    "published": "2026-12-16T12:00:58Z",
+    "fetched_at": "2026-12-21T02:39:42Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "crystal-generation",
+      "flow-matching",
+      "reinforcement-learning",
+      "pretraining",
+      "materials-discovery"
+    ],
+    "image": null,
+    "summary_en": "FieldForge is a flow-based training framework that unifies pretraining, supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching while respecting crystal geometry, and SFT adapts the generative distribution through controlled data selection. RL uses a GRPO-inspired critic-free policy update to refine the same velocity field with stability, novelty, and diversity rewards, where stability is estimated by an interatomic potential. On the MP-20 track of LeMat-GenBench, the pretrained model achieves state-of-the-art stable-unique-novel (SUN) and metastable-unique-novel (MSUN) rates, and SFT followed by RL further improves performance on MP-20 and Alex-MP-20. Generated crystals match 55 ICSD-linked Materials Project entries absent from MP-20, and property calculations identify three candidates with promising mechanical, dielectric, or electronic transport properties.",
+    "summary_zh": "FieldForge 是一个基于流的训练框架，在单一晶体生成器中统一了预训练（PT）、监督微调（SFT）和强化学习（RL）。预训练将支持可变原子数的 Transformer 与流匹配（flow matching）相结合，并在生成过程中保持晶体几何约束；SFT 通过受控数据选择调整预训练生成分布，为 RL 做准备。RL 采用受 GRPO 启发的无 critic 策略更新，利用稳定性、新颖性和多样性奖励优化同一速度场，其中稳定性由原子间势函数估计。在 LeMat-GenBench 的 MP-20 赛道上，预训练模型取得了最先进的稳定-唯一-新颖（SUN）和亚稳-唯一-新颖（MSUN）率，SFT 后接 RL 进一步提升了在 MP-20 和 Alex-MP-20 上的生成性能。生成的晶体匹配了 55 个未出现在 MP-20 中的 ICSD 关联 Materials Project 条目，性质计算识别出三个在力学、介电或电子输运性质方面有前景的候选材料。",
+    "norm_url": "https://arxiv.org/abs/2612.26436"
+  },
+  {
+    "id": "20261221-beyond-trial-and-error-a-paradigm-shift-15de4a",
+    "url": "https://arxiv.org/abs/2612.25958",
+    "title_en": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "title_zh": "PixVerse-Omni：原生2K 90秒视频生成，迈向可靠的全模态视频生成",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-16T06:01:25Z",
+    "fetched_at": "2026-12-21T02:39:48Z",
+    "type": "paper",
+    "category": "model-release",
+    "tags": [
+      "video-generation",
+      "multimodal",
+      "sparse-attention",
+      "moe",
+      "model-release"
+    ],
+    "image": null,
+    "summary_en": "PixVerse-Omni is introduced as the first video model to natively generate 90-second videos at 2K resolution using a single backbone for text, image, and multimodal reference generation and editing without task- or modality-specific routing. Its Omni-One architecture runs on the OmniCore engine, using Flow-Adaptive Sparse Attention to manage over one million spatiotemporal tokens, Pix-MoE for per-token expert selection, and a dual-branch design that preserves local detail and global coherence at up to 99% attention sparsity. A co-designed inference stack with hardware-native sparse kernels, NVFP4 expert execution, and overlapped sequence parallelism reduces serving compute cost by about 60% versus full precision while maintaining audiovisual quality. The model supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. On the December 15, 2026 Artificial Analysis leaderboards (listed as PixVerse V7), it ranks first in both text-to-video tracks and top two across all four video tracks, and it ranks first on all six dimensions of the new V-Pitfalls benchmark for physical plausibility and causal event progression.",
+    "summary_zh": "PixVerse-Omni 被介绍为首个原生支持 2K 分辨率、90 秒视频生成的视频模型，单一骨干网络即可完成文本、图像及多模态参考的生成与编辑，无需按任务或模态路由到专用模型。其 Omni-One 多模态架构运行于 OmniCore 计算引擎，采用 Flow-Adaptive Sparse Attention 控制超百万时空 token 的信息交换，Pix-MoE 为每个视觉 token 选择专家，双分支设计在最高 99% 视频注意力稀疏度下兼顾局部细节与全局连贯性。协同设计的推理栈集成硬件原生稀疏核、统计校准的 NVFP4 专家执行与重叠序列并行，在保持视听质量的同时将服务计算成本较全精度基线降低约 60%。模型支持最多 40 个镜头与亚秒级时间控制，可接受最多 30 张图像、5 段视频和 5 段音频作为参考。在 2026 年 12 月 15 日的 Artificial Analysis 榜单（列为 PixVerse V7）上，其在两个文生视频赛道均排名第一，并在全部四个视频赛道中位列前二；在新提出的 V-Pitfalls 物理合理性与因果事件进展评测中，其六个维度均排名第一。",
+    "norm_url": "https://arxiv.org/abs/2612.25958"
   },
   {
     "id": "20261216-base-labs-releases-nibbling-inkling-2-sm-e08540",
@@ -968,6 +1056,28 @@
     "norm_url": "https://arxiv.org/abs/2612.22942"
   },
   {
+    "id": "20261221-can-text-llms-directly-read-and-write-au-e15552",
+    "url": "https://arxiv.org/abs/2612.22854",
+    "title_en": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+    "title_zh": "文本LLM能直接读写音频吗？前沿模型跨域听觉能力评测",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-14T18:26:56Z",
+    "fetched_at": "2026-12-21T02:39:53Z",
+    "type": "paper",
+    "category": "performance",
+    "tags": [
+      "llm",
+      "benchmark",
+      "audio",
+      "spectrogram",
+      "multimodal"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces AudioGram, a benchmark of 618 cases across 12 tasks spanning speech, general audio, and music, to test whether frontier LLMs can read spectrograms and write executable programs that synthesize sound through a unified text-only interface without extra training or specialized audio models. Automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT-6.3 Astra leads in both generation and understanding. The study finds domain-dependent asymmetries: most models perform better at speech synthesis than speech transcription, while the opposite holds for music, revealing a gap between acoustic modeling and semantic content recovery. Further experiments show specialized renderers improve acoustic quality but can compromise content fidelity, higher-resolution spectrogram images underperform numerical spectrograms, and native audio improves speech perception at the expense of fine-grained acoustic sensitivity.",
+    "summary_zh": "该论文提出 AudioGram 基准，包含语音、通用音频和音乐三大领域共 12 项任务的 618 个案例，用于检验前沿 LLM 能否通过统一的纯文本接口读取频谱图并编写可执行程序来合成声音，且推理时无需额外训练或专用音频模型。自动评估对理解任务采用人工验证标注，对生成任务则结合专用音频评估器与基于评分标准的评判，分别衡量感知质量和指令遵循度。在 23 个前沿 LLM 中，GPT-6.3 Astra 在生成和理解两方面均领先。研究发现读写能力存在领域相关的不对称性：绝大多数模型在语音合成上优于语音转写，而音乐领域则相反，揭示出 LLM 具备有前景的声学建模能力但难以恢复语义内容。进一步实验表明，专用渲染器可提升声学质量但可能损害内容保真度；更高分辨率的频谱图图像表现反而不如数值频谱图；原生音频虽改善语音感知，却牺牲了细粒度声学敏感性。",
+    "norm_url": "https://arxiv.org/abs/2612.22854"
+  },
+  {
     "id": "20261215-does-prof-fix-what-it-claims-a-diagnosti-89aafd",
     "url": "https://arxiv.org/abs/2612.22800",
     "title_en": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
@@ -1144,6 +1254,50 @@
     "norm_url": "https://arxiv.org/abs/2612.22670"
   },
   {
+    "id": "20261221-hidream-video-advancing-physical-and-cau-0180a6",
+    "url": "https://arxiv.org/abs/2612.22396",
+    "title_en": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "title_zh": "HiDream Video：从原生生成到智能体化、可编程与交互式世界的物理与因果智能",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-14T14:53:51Z",
+    "fetched_at": "2026-12-21T02:39:57Z",
+    "type": "paper",
+    "category": "model-release",
+    "tags": [
+      "video-generation",
+      "model-release",
+      "causal-reasoning",
+      "world-model",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "HiDream Video introduces two complementary model series, HiDream-O1-Video and HiDream-A1, targeting faithful physical dynamics and causal consequences in video generation. HiDream-O1-Video learns event coherence via multi-level causal binding across structure, distribution, and preference, including event orchestration, native text-video-audio generation with synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5-20 second generation at 1080p and ranks first on VBench with a Total Score of 89.74, while HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo) in Artificial Analysis's Image-to-Video arena. HiDream-A1 extends this to agentic, programmable, and interactive worlds, where a coding agent constructs executable environments and modifies entity states, physical parameters, and behavior rules, with successive interventions updating a persistent world state. Semantic rollouts guide video diffusion and entity-grounded World Memory supports visual continuity, and a new API World Bench evaluates physical consistency, causal response, and counterfactual behavior across 38 task families and 1,064 episodes.",
+    "summary_zh": "HiDream Video 推出 HiDream-O1-Video 与 HiDream-A1 两个互补模型系列，旨在提升视频生成中的物理动态与因果后果保真度。HiDream-O1-Video 通过结构、分布与偏好层面的多级因果绑定学习事件连贯性，涵盖事件编排、同步视听监督下的原生文本-视频-音频生成，以及多模态奖励的扩散强化学习；它支持内容自适应的 5-20 秒 1080p 生成，在 VBench 榜单以 89.74 总分排名第一，其 1.1 版本在 Artificial Analysis 图生视频竞技场中无音频排名第四（1131 Elo）、有音频排名第九（1129 Elo）。HiDream-A1 将同一目标扩展至智能体化、可编程与交互式世界：编码智能体构建可执行环境并修改实体状态、物理参数与行为规则，连续干预更新持久世界状态；语义 rollout 引导视频扩散，基于实体的 World Memory 支持视觉连续性。研究还构建了新的 API World Bench，在 38 个任务族、1064 个回合中评估视频生成的物理一致性、因果响应与反事实行为。",
+    "norm_url": "https://arxiv.org/abs/2612.22396"
+  },
+  {
+    "id": "20261221-nanbeige4-3-3b-effective-on-policy-disti-4b8195",
+    "url": "https://arxiv.org/abs/2612.22025",
+    "title_en": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+    "title_zh": "Nanbeige4.3-3B：面向强紧凑智能体的高效在线策略蒸馏",
+    "source_name": "arXiv",
+    "published": "2026-12-14T11:28:51Z",
+    "fetched_at": "2026-12-21T02:39:30Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "on-policy-distillation",
+      "model-release",
+      "agentic-ai",
+      "compact-model",
+      "rl"
+    ],
+    "image": null,
+    "summary_en": "Nanbeige4.3-3B is a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters, designed for strong agentic and reasoning capabilities. Building on Nanbeige4.2-3B, it uses Nanbeige4.3-33B as a teacher and introduces On-Policy Distillation (OPD) between supervised fine-tuning (SFT) and reinforcement learning (RL). The OPD objective combines dense token-level supervision on student-generated turns with response-level reward weighting, focusing distillation on responses where the student has more to learn from the teacher. A data curation pipeline preserves task diversity while upsampling critical decisions, challenging turns, and student errors, and filtering out turns with unreliable teacher supervision or limited improvement room. Across 41 benchmarks covering coding, tool use, professional office work, deep search, and complex reasoning, Nanbeige4.3-3B outperforms all ≤4B baselines by a wide margin and leads larger 9B and 15B models overall, with robust agentic performance across all nine tested benchmark-harness combinations.",
+    "summary_zh": "Nanbeige4.3-3B 是一个基于 Looped Transformer 架构的紧凑模型，仅有 3B 非嵌入参数，具备强大的智能体与推理能力。该模型在 Nanbeige4.2-3B 基础上，使用 Nanbeige4.3-33B 作为教师模型，并在监督微调（SFT）与强化学习（RL）之间引入在线策略蒸馏（OPD）。OPD 目标结合了学生生成轮次上的密集 token 级监督与响应级奖励加权，将蒸馏集中在学生更能从教师处学习的响应上。其数据整理流程在保持任务多样性的同时，对关键决策、挑战性轮次和学生错误进行上采样，并过滤掉教师监督不可靠或提升空间有限的轮次。在涵盖编码、工具使用、专业办公、深度搜索和复杂推理的 41 个基准上，Nanbeige4.3-3B 大幅超越所有 ≤4B 基线，并在整体上领先更大的 9B 和 15B 模型；其智能体性能在全部九个测试的基准-框架组合中均表现稳健。",
+    "norm_url": "https://arxiv.org/abs/2612.22025"
+  },
+  {
     "id": "20261215-deepseek-ai-deepseek-v4-1-flash-1214-mod-4d983b",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "title_en": "deepseek-ai/DeepSeek-V4.1-Flash-1214 model weights released on Hugging Face",
@@ -1164,6 +1318,28 @@
     "summary_en": "DeepSeek-AI released the model weights for DeepSeek-V4.1-Flash-1214 on Hugging Face under the MIT License. This upgraded release builds on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, achieving benchmark performance on par with open-source models several times its size, though it still trails leading proprietary models. Compared with the 1017 version, it keeps output length comparable while using parallel tool calling to reduce tool-call round trips and end-to-end task completion time. The release includes a self-contained Python prompt encoding reference implementation, a Jinja chat template, and deepseek-recipe, a set of Rust libraries with Python bindings for production prompt formatting. Recommended sampling parameters are temperature 1.0, top_p 1.0, a 1M-token context window, and max_tokens of at least 256K.",
     "summary_zh": "DeepSeek-AI 在 Hugging Face 上以 MIT 许可证发布了 DeepSeek-V4.1-Flash-1214 的模型权重。该版本在 DeepSeek-V4.1-Flash 和 DeepSeek-V4.1-Flash-1017 基础上升级，基准测试整体表现与数倍于其规模的开源模型相当，但仍落后于领先的闭源模型。与 1017 版本相比，它在保持总输出长度相当的同时，通过并行工具调用显著减少工具调用往返次数和端到端任务完成时间。发布内容包含自包含的 Python 提示编码参考实现、Jinja 聊天模板，以及提供 Python 绑定的 Rust 库 deepseek-recipe，用于生产环境的提示格式化。推荐采样参数为 temperature 1.0、top_p 1.0、1M token 上下文窗口，max_tokens 至少 256K。",
     "norm_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+    "id": "20261221-thanks-for-failing-better-test-time-sear-c9d47e",
+    "url": "https://arxiv.org/abs/2612.21487",
+    "title_en": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+    "title_zh": "FLEx：利用失败尝试改进测试时搜索的免训练对比解码算法",
+    "source_name": "arXiv",
+    "published": "2026-12-14T04:53:26Z",
+    "fetched_at": "2026-12-21T02:40:02Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "test-time-scaling",
+      "contrastive-decoding",
+      "llm",
+      "benchmark",
+      "rejection-sampling"
+    ],
+    "image": null,
+    "summary_en": "The paper studies test-time scaling (TTS) methods that combine independent and sequential sampling for LLM evaluation and post-training. It proposes Failure Logit Extrapolation (FLEx), a simple, training-free contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks and eight models from 4B to 235B parameters, FLEx improves solve@8 by 3.3pp over independent sampling and 11.5pp over sequential sampling on average. On four math benchmarks, it increases answer diversity by 5.9pp (7.3pp on problems all three methods fail), with gains growing as more failed attempts are retained and more sampling budget is provided. FLEx also benefits rejection sampling in post-training, yielding higher downstream accuracy than independently sampled trajectories.",
+    "summary_zh": "本文研究测试时扩展（TTS）中独立采样与顺序采样的组合方法，并提出免训练的对比解码算法 Failure Logit Extrapolation（FLEx），通过外推独立采样与顺序采样生成的 token 级 logits 差异来改进搜索。在六个数学、代码和指令遵循基准及 4B 至 235B 参数的八个模型上，FLEx 平均将 solve@8 较独立采样提升 3.3 个百分点，较顺序采样提升 11.5 个百分点。在四个数学基准上，其答案多样性（唯一答案比例）提升 5.9 个百分点；在三种方法均失败的问题上，多样性优势扩大至 7.3 个百分点。随着上下文中保留更多失败尝试和采样预算增加，增益持续扩大。FLEx 还可直接用于后训练中的拒绝采样，收集的轨迹带来更高的下游准确率。",
+    "norm_url": "https://arxiv.org/abs/2612.21487"
   },
   {
     "id": "20261220-marl-cd-cooperative-multi-agent-reinforc-32194f",

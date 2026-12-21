@@ -1,0 +1,26 @@
+{
+  "id": "20261221-beyond-trial-and-error-a-paradigm-shift-15de4a",
+  "url": "https://arxiv.org/abs/2612.25958",
+  "title_en": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+  "title_zh": "PixVerse-Omni：原生2K 90秒视频生成，迈向可靠的全模态视频生成",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.25958",
+  "published": "2026-12-16T06:01:25Z",
+  "fetched_at": "2026-12-21T02:39:48Z",
+  "type": "paper",
+  "category": "model-release",
+  "tags": [
+    "video-generation",
+    "multimodal",
+    "sparse-attention",
+    "moe",
+    "model-release"
+  ],
+  "image": null,
+  "summary_en": "PixVerse-Omni is introduced as the first video model to natively generate 90-second videos at 2K resolution using a single backbone for text, image, and multimodal reference generation and editing without task- or modality-specific routing. Its Omni-One architecture runs on the OmniCore engine, using Flow-Adaptive Sparse Attention to manage over one million spatiotemporal tokens, Pix-MoE for per-token expert selection, and a dual-branch design that preserves local detail and global coherence at up to 99% attention sparsity. A co-designed inference stack with hardware-native sparse kernels, NVFP4 expert execution, and overlapped sequence parallelism reduces serving compute cost by about 60% versus full precision while maintaining audiovisual quality. The model supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. On the December 15, 2026 Artificial Analysis leaderboards (listed as PixVerse V7), it ranks first in both text-to-video tracks and top two across all four video tracks, and it ranks first on all six dimensions of the new V-Pitfalls benchmark for physical plausibility and causal event progression.",
+  "summary_zh": "PixVerse-Omni 被介绍为首个原生支持 2K 分辨率、90 秒视频生成的视频模型，单一骨干网络即可完成文本、图像及多模态参考的生成与编辑，无需按任务或模态路由到专用模型。其 Omni-One 多模态架构运行于 OmniCore 计算引擎，采用 Flow-Adaptive Sparse Attention 控制超百万时空 token 的信息交换，Pix-MoE 为每个视觉 token 选择专家，双分支设计在最高 99% 视频注意力稀疏度下兼顾局部细节与全局连贯性。协同设计的推理栈集成硬件原生稀疏核、统计校准的 NVFP4 专家执行与重叠序列并行，在保持视听质量的同时将服务计算成本较全精度基线降低约 60%。模型支持最多 40 个镜头与亚秒级时间控制，可接受最多 30 张图像、5 段视频和 5 段音频作为参考。在 2026 年 12 月 15 日的 Artificial Analysis 榜单（列为 PixVerse V7）上，其在两个文生视频赛道均排名第一，并在全部四个视频赛道中位列前二；在新提出的 V-Pitfalls 物理合理性与因果事件进展评测中，其六个维度均排名第一。",
+  "content_en": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinematic and commercial creation. On the December 15, 2026 Artificial Analysis leaderboards, PixVerse-Omni, listed as PixVerse V7, ranks first in both text-to-video tracks and in the top two across all four video tracks. We introduce V-Pitfalls to evaluate physical plausibility and causal event progression. PixVerse-Omni ranks first on all six V-Pitfalls dimensions under the three-judge aggregate and achieves the highest overall score in the reported RBench comparison.",
+  "content_zh": "我们推出 PixVerse-Omni，据我们所知，这是全球首个原生支持生成 90 秒 2K 分辨率视频的视频模型。单一骨干网络即可支持基于文本、图像和多模态参考的生成与编辑，无需按任务或模态路由至独立的专用模型。我们的多模态架构 PixVerse Omni-One 运行于 OmniCore 计算引擎之上。对于超过一百万个 token 的时空上下文，Flow-Adaptive Sparse Attention 控制哪些 token 之间交换信息，而 Pix-MoE 则为每个视觉 token 选择专家。双分支设计在视频注意力稀疏度高达 99% 的情况下仍能保持局部细节与全局连贯性。渐进式多模态训练提升了组合控制能力、感知保真度和偏好对齐。协同设计的推理栈集成了硬件原生稀疏内核、经统计校准的 NVFP4 专家执行以及重叠式序列并行，在保持视听质量的同时，将服务计算成本相对全精度基线降低约 60%。PixVerse-Omni 支持多达 40 个镜头，具备亚秒级时间控制能力，并可接受多达 30 张图像、5 个视频片段和 5 个音频片段作为参考。这些控制能力将精细的指令遵循、角色与产品一致性、文本渲染以及带多语言语音的联合视听生成相结合，适用于影视与商业创作。在 2026 年 12 月 15 日的 Artificial Analysis 排行榜上，以 PixVerse V7 列出的 PixVerse-Omni 在两个文生视频赛道均排名第一，并在全部四个视频赛道中均位列前二。我们推出 V-Pitfalls 以评估物理合理性与因果事件演进。在三评委聚合下，PixVerse-Omni 在 V-Pitfalls 全部六个维度上均排名第一，并在所报告的 RBench 对比中取得最高总分。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

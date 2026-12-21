@@ -1,0 +1,26 @@
+{
+  "id": "20261221-nanbeige4-3-3b-effective-on-policy-disti-4b8195",
+  "url": "https://arxiv.org/abs/2612.22025",
+  "title_en": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+  "title_zh": "Nanbeige4.3-3B：面向强紧凑智能体的高效在线策略蒸馏",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.22025",
+  "published": "2026-12-14T11:28:51Z",
+  "fetched_at": "2026-12-21T02:39:30Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "on-policy-distillation",
+    "model-release",
+    "agentic-ai",
+    "compact-model",
+    "rl"
+  ],
+  "image": null,
+  "summary_en": "Nanbeige4.3-3B is a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters, designed for strong agentic and reasoning capabilities. Building on Nanbeige4.2-3B, it uses Nanbeige4.3-33B as a teacher and introduces On-Policy Distillation (OPD) between supervised fine-tuning (SFT) and reinforcement learning (RL). The OPD objective combines dense token-level supervision on student-generated turns with response-level reward weighting, focusing distillation on responses where the student has more to learn from the teacher. A data curation pipeline preserves task diversity while upsampling critical decisions, challenging turns, and student errors, and filtering out turns with unreliable teacher supervision or limited improvement room. Across 41 benchmarks covering coding, tool use, professional office work, deep search, and complex reasoning, Nanbeige4.3-3B outperforms all ≤4B baselines by a wide margin and leads larger 9B and 15B models overall, with robust agentic performance across all nine tested benchmark-harness combinations.",
+  "summary_zh": "Nanbeige4.3-3B 是一个基于 Looped Transformer 架构的紧凑模型，仅有 3B 非嵌入参数，具备强大的智能体与推理能力。该模型在 Nanbeige4.2-3B 基础上，使用 Nanbeige4.3-33B 作为教师模型，并在监督微调（SFT）与强化学习（RL）之间引入在线策略蒸馏（OPD）。OPD 目标结合了学生生成轮次上的密集 token 级监督与响应级奖励加权，将蒸馏集中在学生更能从教师处学习的响应上。其数据整理流程在保持任务多样性的同时，对关键决策、挑战性轮次和学生错误进行上采样，并过滤掉教师监督不可靠或提升空间有限的轮次。在涵盖编码、工具使用、专业办公、深度搜索和复杂推理的 41 个基准上，Nanbeige4.3-3B 大幅超越所有 ≤4B 基线，并在整体上领先更大的 9B 和 15B 模型；其智能体性能在全部九个测试的基准-框架组合中均表现稳健。",
+  "content_en": "We present Nanbeige4.3-3B, a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters that delivers strong agentic and reasoning capabilities. Building on Nanbeige4.2-3B, we use Nanbeige4.3-33B as the teacher to strengthen the compact model's ability to handle long-horizon interactions. To bridge the teacher--student capability gap, we introduce On-Policy Distillation (OPD) between supervised fine-tuning (SFT) and reinforcement learning (RL). The objective combines dense token-level supervision on student-generated turns with response-level reward weighting, concentrating distillation on responses where the student has more to learn from the teacher. Our data curation pipeline preserves task diversity while upsampling critical decisions, challenging turns, and student errors, and filtering out turns with unreliable teacher supervision or limited room for improvement. Experiments show that our OPD method delivers substantial standalone gains and supports further improvements through subsequent RL. Across 41 benchmarks spanning coding, tool use, professional office work, deep search, and complex reasoning, Nanbeige4.3-3B outperforms all $\\le$4B baselines by a wide margin and takes the overall lead over larger 9B and 15B models. Its agentic performance is robust across diverse harnesses, leading the compared models in all nine tested benchmark--harness combinations. Even in fast, non-thinking mode, it outperforms similarly sized models with thinking enabled on the evaluated agentic tasks. These results demonstrate strong agentic capabilities at a compact parameter scale, supporting both reasoning-intensive and fast interactive workflows.",
+  "content_zh": "我们推出 Nanbeige4.3-3B，这是一个基于 Looped Transformer 架构构建的紧凑模型，仅有 3B 非嵌入参数，却具备强大的智能体与推理能力。在 Nanbeige4.2-3B 的基础上，我们使用 Nanbeige4.3-33B 作为教师模型，以增强该紧凑模型处理长程交互的能力。为弥合教师—学生之间的能力差距，我们在监督微调（SFT）与强化学习（RL）之间引入了同策略蒸馏（On-Policy Distillation，OPD）。其目标函数结合了对学生生成轮次的密集 token 级监督与响应级奖励加权，将蒸馏集中在学生更能从教师处获益的响应上。我们的数据整理流程在保持任务多样性的同时，对关键决策、具有挑战性的轮次和学生错误进行上采样，并过滤掉教师监督不可靠或提升空间有限的轮次。实验表明，我们的 OPD 方法能够带来显著的独立增益，并支持通过后续 RL 进一步提升。在涵盖编程、工具使用、专业办公、深度搜索和复杂推理的 41 个基准上，Nanbeige4.3-3B 大幅超越所有 $\\le$4B 基线模型，并在总体上领先于更大的 9B 和 15B 模型。其智能体性能在多种评测框架下均表现稳健，在全部九种测试的基准—框架组合中均领先于对比模型。即使在快速、非思考模式下，它在所评估的智能体任务上也优于同等规模且开启思考模式的模型。这些结果表明，该模型在紧凑参数规模下具备强大的智能体能力，可同时支持推理密集型与快速交互式工作流。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

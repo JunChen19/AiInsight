@@ -1,0 +1,26 @@
+{
+  "id": "20261221-thanks-for-failing-better-test-time-sear-c9d47e",
+  "url": "https://arxiv.org/abs/2612.21487",
+  "title_en": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+  "title_zh": "FLEx：利用失败尝试改进测试时搜索的免训练对比解码算法",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.21487",
+  "published": "2026-12-14T04:53:26Z",
+  "fetched_at": "2026-12-21T02:40:02Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "test-time-scaling",
+    "contrastive-decoding",
+    "llm",
+    "benchmark",
+    "rejection-sampling"
+  ],
+  "image": null,
+  "summary_en": "The paper studies test-time scaling (TTS) methods that combine independent and sequential sampling for LLM evaluation and post-training. It proposes Failure Logit Extrapolation (FLEx), a simple, training-free contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks and eight models from 4B to 235B parameters, FLEx improves solve@8 by 3.3pp over independent sampling and 11.5pp over sequential sampling on average. On four math benchmarks, it increases answer diversity by 5.9pp (7.3pp on problems all three methods fail), with gains growing as more failed attempts are retained and more sampling budget is provided. FLEx also benefits rejection sampling in post-training, yielding higher downstream accuracy than independently sampled trajectories.",
+  "summary_zh": "本文研究测试时扩展（TTS）中独立采样与顺序采样的组合方法，并提出免训练的对比解码算法 Failure Logit Extrapolation（FLEx），通过外推独立采样与顺序采样生成的 token 级 logits 差异来改进搜索。在六个数学、代码和指令遵循基准及 4B 至 235B 参数的八个模型上，FLEx 平均将 solve@8 较独立采样提升 3.3 个百分点，较顺序采样提升 11.5 个百分点。在四个数学基准上，其答案多样性（唯一答案比例）提升 5.9 个百分点；在三种方法均失败的问题上，多样性优势扩大至 7.3 个百分点。随着上下文中保留更多失败尝试和采样预算增加，增益持续扩大。FLEx 还可直接用于后训练中的拒绝采样，收集的轨迹带来更高的下游准确率。",
+  "content_en": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/",
+  "content_zh": "测试时扩展（TTS）方法对于 LLM 评估和后训练流程都至关重要。它们不仅提升推理时的准确率，还支持拒绝采样以及用于强化学习的搜索或验证器引导的轨迹生成。在 rollout 生成方面，TTS 方法通常包含两个基本操作：从共享上下文进行独立采样，以及基于先前尝试进行顺序采样。近期研究发现，独立采样往往优于顺序采样，但我们观察到这两种基本操作各有所长、相互竞争。独立采样能探索更多样化的解，但无法利用先前的失败。顺序修正依赖先前的失败，但多样性下降，且常常陷入失败的推理之中。我们系统地研究了四种结合独立采样与顺序采样策略预测结果的方法。我们提出 Failure Logit Extrapolation（FLEx），一种简单、免训练的对比解码算法，它外推独立生成与顺序生成的 token 级 logits 之间的差异。在六个数学、编程和指令遵循基准上，以及从 4B 到 235B 参数的八个模型中，FLEx 相比独立采样将 solve@8 平均提升 3.3pp，相比顺序采样平均提升 11.5pp。在四个数学基准上，它还将答案多样性（以唯一答案的比例衡量）提升了 5.9pp；在三种方法均无法解决的问题上，这一多样性优势扩大到 7.3pp。随着其上下文中保留更多失败尝试以及提供更多采样预算，其增益持续增加。最后，FLEx 可直接惠及后训练流程。当用于拒绝采样时，FLEx 收集的轨迹比独立采样的轨迹带来更高的下游准确率。项目页面：https://zwcolin.github.io/flex/",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

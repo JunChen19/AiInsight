@@ -1,0 +1,26 @@
+{
+  "id": "20261221-can-text-llms-directly-read-and-write-au-e15552",
+  "url": "https://arxiv.org/abs/2612.22854",
+  "title_en": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+  "title_zh": "文本LLM能直接读写音频吗？前沿模型跨域听觉能力评测",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.22854",
+  "published": "2026-12-14T18:26:56Z",
+  "fetched_at": "2026-12-21T02:39:53Z",
+  "type": "paper",
+  "category": "performance",
+  "tags": [
+    "llm",
+    "benchmark",
+    "audio",
+    "spectrogram",
+    "multimodal"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces AudioGram, a benchmark of 618 cases across 12 tasks spanning speech, general audio, and music, to test whether frontier LLMs can read spectrograms and write executable programs that synthesize sound through a unified text-only interface without extra training or specialized audio models. Automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT-6.3 Astra leads in both generation and understanding. The study finds domain-dependent asymmetries: most models perform better at speech synthesis than speech transcription, while the opposite holds for music, revealing a gap between acoustic modeling and semantic content recovery. Further experiments show specialized renderers improve acoustic quality but can compromise content fidelity, higher-resolution spectrogram images underperform numerical spectrograms, and native audio improves speech perception at the expense of fine-grained acoustic sensitivity.",
+  "summary_zh": "该论文提出 AudioGram 基准，包含语音、通用音频和音乐三大领域共 12 项任务的 618 个案例，用于检验前沿 LLM 能否通过统一的纯文本接口读取频谱图并编写可执行程序来合成声音，且推理时无需额外训练或专用音频模型。自动评估对理解任务采用人工验证标注，对生成任务则结合专用音频评估器与基于评分标准的评判，分别衡量感知质量和指令遵循度。在 23 个前沿 LLM 中，GPT-6.3 Astra 在生成和理解两方面均领先。研究发现读写能力存在领域相关的不对称性：绝大多数模型在语音合成上优于语音转写，而音乐领域则相反，揭示出 LLM 具备有前景的声学建模能力但难以恢复语义内容。进一步实验表明，专用渲染器可提升声学质量但可能损害内容保真度；更高分辨率的频谱图图像表现反而不如数值频谱图；原生音频虽改善语音感知，却牺牲了细粒度声学敏感性。",
+  "content_en": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT~6.3 Astra leads in both generation and understanding. We observe domain-dependent asymmetries in reading and writing sound. The vast majority of models perform better at speech synthesis than at speech transcription, while the opposite trend emerges in music. These asymmetries reveal a broader capability gap: LLMs exhibit promising acoustic modeling abilities yet struggle to recover semantic content. Further experiments reveal that specialized renderers improve acoustic quality but can compromise content fidelity. Surprisingly, higher-resolution spectrogram images underperform numerical spectrograms, while native audio improves speech perception at the expense of fine-grained acoustic sensitivity. Our findings highlight the need for more general and balanced auditory intelligence in LLMs.",
+  "content_zh": "前沿大型语言模型（LLM）拥有丰富的声学知识，但它们真的能读写声音吗？我们推出 AudioGram，一个涵盖语音、通用音频和音乐 12 项任务、共 618 个案例的基准。通过统一的纯文本接口，LLM 无需额外训练或在推理时使用专门的音频模型，即可读取频谱图并编写可执行程序来合成声音。我们的自动化评估使用经人工验证的标注进行评估理解，并结合专业音频评估器与基于评分标准的评判，分别评估感知质量和指令遵循度。在 23 个前沿 LLM 中，GPT~6.3 Astra 在生成和理解两方面均领先。我们观察到读写声音方面存在依赖领域的不对称性。绝大多数模型在语音合成上的表现优于语音转写，而在音乐领域则呈现相反趋势。这些不对称性揭示了一个更广泛的能力差距：LLM 展现出有前景的声学建模能力，却难以恢复语义内容。进一步实验表明，专用渲染器可提升声学质量，但可能损害内容保真度。令人意外的是，更高分辨率的频谱图图像表现不如数值频谱图，而原生音频提升了语音感知，却以牺牲细粒度声学敏感性为代价。我们的发现凸显了 LLM 需要更通用、更均衡的听觉智能。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

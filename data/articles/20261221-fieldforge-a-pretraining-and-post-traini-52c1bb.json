@@ -1,0 +1,26 @@
+{
+  "id": "20261221-fieldforge-a-pretraining-and-post-traini-52c1bb",
+  "url": "https://arxiv.org/abs/2612.26436",
+  "title_en": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+  "title_zh": "FieldForge：基于流的晶体生成预训练与后训练框架",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.26436",
+  "published": "2026-12-16T12:00:58Z",
+  "fetched_at": "2026-12-21T02:39:42Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "crystal-generation",
+    "flow-matching",
+    "reinforcement-learning",
+    "pretraining",
+    "materials-discovery"
+  ],
+  "image": null,
+  "summary_en": "FieldForge is a flow-based training framework that unifies pretraining, supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching while respecting crystal geometry, and SFT adapts the generative distribution through controlled data selection. RL uses a GRPO-inspired critic-free policy update to refine the same velocity field with stability, novelty, and diversity rewards, where stability is estimated by an interatomic potential. On the MP-20 track of LeMat-GenBench, the pretrained model achieves state-of-the-art stable-unique-novel (SUN) and metastable-unique-novel (MSUN) rates, and SFT followed by RL further improves performance on MP-20 and Alex-MP-20. Generated crystals match 55 ICSD-linked Materials Project entries absent from MP-20, and property calculations identify three candidates with promising mechanical, dielectric, or electronic transport properties.",
+  "summary_zh": "FieldForge 是一个基于流的训练框架，在单一晶体生成器中统一了预训练（PT）、监督微调（SFT）和强化学习（RL）。预训练将支持可变原子数的 Transformer 与流匹配（flow matching）相结合，并在生成过程中保持晶体几何约束；SFT 通过受控数据选择调整预训练生成分布，为 RL 做准备。RL 采用受 GRPO 启发的无 critic 策略更新，利用稳定性、新颖性和多样性奖励优化同一速度场，其中稳定性由原子间势函数估计。在 LeMat-GenBench 的 MP-20 赛道上，预训练模型取得了最先进的稳定-唯一-新颖（SUN）和亚稳-唯一-新颖（MSUN）率，SFT 后接 RL 进一步提升了在 MP-20 和 Alex-MP-20 上的生成性能。生成的晶体匹配了 55 个未出现在 MP-20 中的 ICSD 关联 Materials Project 条目，性质计算识别出三个在力学、介电或电子输运性质方面有前景的候选材料。",
+  "content_en": "Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training structures. RL uses a GRPO-inspired critic-free policy update to refine the same velocity field using stability, novelty, and diversity rewards, with stability estimates provided by an interatomic potential. On the MP-20 track of LeMat-GenBench, the pretrained FieldForge model achieves state-of-the-art stable-unique-novel (SUN) and metastable-unique-novel (MSUN) rates, combining thermodynamic quality with uniqueness and novelty. SFT followed by RL further improves generation performance on both MP-20 and Alex-MP-20, demonstrating the effectiveness of the complete training framework. Generated crystals match 55 ICSD-linked Materials Project entries absent from MP-20. Property calculations identify three candidates with promising mechanical, dielectric, or electronic transport properties.",
+  "content_zh": "在保持新颖性的同时生成热力学上具有竞争力的晶体，仍然是材料发现领域的一项核心挑战。为应对这一挑战，我们提出了 FieldForge，这是一个基于流的训练框架，将预训练（PT）、监督微调（SFT）和强化学习（RL）统一在单个晶体生成器中。预训练将支持可变原子数的 Transformer 与流匹配相结合，并在整个生成过程中遵循晶体几何结构。随后，SFT 通过受控的数据选择来调整预训练的生成分布，为 RL 做好准备，且不引入额外的训练结构。RL 采用受 GRPO 启发的无评论家策略更新，利用稳定性、新颖性和多样性奖励来优化同一速度场，其中稳定性估计由原子间势提供。在 LeMat-GenBench 的 MP-20 赛道上，预训练的 FieldForge 模型取得了最先进的稳定-唯一-新颖（SUN）率和亚稳-唯一-新颖（MSUN）率，将热力学质量与唯一性和新颖性结合起来。SFT 后再进行 RL 进一步提升了在 MP-20 和 Alex-MP-20 上的生成性能，证明了完整训练框架的有效性。生成的晶体与 55 个未出现在 MP-20 中的 ICSD 关联 Materials Project 条目相匹配。性质计算识别出三个在力学、介电或电子输运性质方面具有前景的候选材料。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

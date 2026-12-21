@@ -1,0 +1,26 @@
+{
+  "id": "20261221-thinking-fast-when-you-have-no-time-trai-7dbd5f",
+  "url": "https://arxiv.org/abs/2612.29871",
+  "title_en": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+  "title_zh": "时间紧迫下的快速思考：在时间约束下训练推理LLM",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.29871",
+  "published": "2026-12-18T01:54:19Z",
+  "fetched_at": "2026-12-21T02:39:24Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "reasoning",
+    "llm",
+    "ppo",
+    "efficiency"
+  ],
+  "image": null,
+  "summary_en": "This work investigates whether shorter chain-of-thought (CoT) responses can emerge implicitly from a training environment that groups multiple questions into a single prompt under a shared response token budget, without any explicit length penalty. The authors construct GSM8K-Quiz, Math-Quiz, and SVAMP-Quiz by grouping five questions per prompt and train Qwen2.5-Math-1.5B-Instruct with PPO on GSM8K-Quiz and Math-Quiz. Under shared budgets, quiz-trained policies use about 50% fewer tokens on GSM8K-Quiz and 35% fewer on Math-Quiz than the base instruct model with comparable accuracy. On standard single-question GSM8K evaluation, they use 9-10% fewer tokens than PPO policies trained on single questions, also with comparable accuracy. The results show that implicit time pressure in the training environment can induce compute-efficient reasoning strategies.",
+  "summary_zh": "本文研究是否可以通过将多个问题分组到单个提示中并共享响应token预算的训练环境，隐式地产生更短的思维链（CoT）响应，而无需任何显式的长度惩罚。作者通过将五个问题分组构建了GSM8K-Quiz、Math-Quiz和SVAMP-Quiz，并使用PPO在GSM8K-Quiz和Math-Quiz上训练Qwen2.5-Math-1.5B-Instruct。在共享预算下，quiz训练的PPO策略在GSM8K-Quiz上比基础指令模型少用约50%的token，在Math-Quiz上少用35%，准确率相当。在标准单问题GSM8K测试集上，它们比单问题训练的PPO策略少用9-10%的token，准确率同样相当。结果表明，训练环境中的隐式时间压力足以诱导计算高效的推理策略。",
+  "content_en": "Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length penalties, early-exit mechanisms, or distilled shorter traces that constrain output length. In this work, we hypothesize that shorter responses can emerge implicitly from the structure of the training environment by grouping multiple questions into a single prompt together under a shared response budget (measured in response tokens) without any explicit length-based objective. We test this hypothesis by post-training language models using reinforcement learning to solve multi-question quizzes. We construct GSM8K-Quiz, Math-Quiz, and SVAMP-Quiz by grouping questions from established datasets into five-question prompts. Crucially, the budget is not uniformly enforced for each question, so the policy is free to spend more reasoning on harder questions and less on easier ones without any explicit difficulty supervision. We train Qwen2.5-Math-1.5B-Instruct with proximal policy optimization (PPO), separately on GSM8K-Quiz and Math-Quiz. In quiz evaluation, under shared response budgets, the quiz-trained PPO policies use about 50% fewer tokens than the base instruct model on GSM8K-Quiz and 35% fewer on Math-Quiz, with comparable accuracy. In standard single-question evaluation, the efficiency gains persist: on the GSM8K test set, quiz-trained policies use 9-10% fewer tokens than PPO policies trained on single questions, again with comparable accuracy. Our results demonstrate that training in an environment with implicit time pressure can be sufficient to induce compute-efficient reasoning strategies. Code is available at https://github.com/Devesh-Maheshwari/quiz-rl.",
+  "content_zh": "推理语言模型通过生成长思维链（CoT）轨迹来实现高准确率，但这些轨迹主导了推理成本。先前的工作使用显式机制来降低这一成本，例如长度惩罚、提前退出机制，或约束输出长度的蒸馏短轨迹。在本工作中，我们假设：通过将多个问题归组到单个提示中，并在共享响应预算（以响应 token 数衡量）下进行训练，且不设任何显式的基于长度的目标，更短的响应可以从训练环境的结构中隐式地涌现出来。我们通过使用强化学习对语言模型进行后训练来求解多问题测验，以此检验该假设。我们通过将既有数据集中的问题归组为五问题提示，构建了 GSM8K-Quiz、Math-Quiz 和 SVAMP-Quiz。关键在于，预算并非对每个问题均匀强制执行，因此策略可以自由地在较难的问题上投入更多推理、在较容易的问题上投入更少推理，而无需任何显式的难度监督。我们使用近端策略优化（PPO）分别基于 GSM8K-Quiz 和 Math-Quiz 训练 Qwen2.5-Math-1.5B-Instruct。在测验评估中，在共享响应预算下，经测验训练的 PPO 策略在 GSM8K-Quiz 上使用的 token 数比基础 instruct 模型少约 50%，在 Math-Quiz 上少 35%，而准确率相当。在标准的单问题评估中，效率提升依然存在：在 GSM8K 测试集上，经测验训练的策略比基于单问题训练的 PPO 策略使用的 token 数少 9-10%，准确率同样相当。我们的结果表明，在具有隐式时间压力的环境中进行训练，足以诱导出计算高效的推理策略。代码见 https://github.com/Devesh-Maheshwari/quiz-rl。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
