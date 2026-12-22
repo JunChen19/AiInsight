@@ -1,0 +1,26 @@
+{
+  "id": "20261222-hydra-scaling-multi-agent-reinforcement-652138",
+  "url": "https://arxiv.org/abs/2612.35149",
+  "title_en": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+  "title_zh": "Hydra：面向研究任务的可扩展多智能体强化学习系统",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.35149",
+  "published": "2026-12-21T16:32:31Z",
+  "fetched_at": "2026-12-22T21:29:35Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "multi-agent",
+    "reinforcement-learning",
+    "llm",
+    "web-research",
+    "scaling"
+  ],
+  "image": null,
+  "summary_en": "This paper introduces Hydra, a scalable asynchronous multi-agent reinforcement learning (RL) system for open-ended web research. Starting from a 321B-parameter GLM-5.3-Flash base model, teams of agents perform web searches, parse pages in a code-execution sandbox, and coordinate via direct peer messaging, trained on a web curriculum of tasks verified against retrieved sources. Hydra advances the quality-cost Pareto frontier on WANDR, DSQA-300, and BrowseComp-300, and independent Vals AI evaluation shows generalization to unseen domains, reaching the Pareto frontier on Legal Research Bench v2 and ranking first among open-weight models with substantial cost savings. The work also reports scaling insights: a trained low-effort model can outperform the untrained base at max effort; a joint latency and tool cost penalty reduces runtime and induces emergent organizational behavior; pricing web tools and tokens on one scale while filtering tied rollout groups prevents cost penalties from truncating deep research; and at larger token budgets, one policy trained across reasoning efforts outperforms separate per-effort policies.",
+  "summary_zh": "本文提出 Hydra，一个面向开放式网络研究的可扩展异步多智能体强化学习（RL）系统。系统从 321B 参数的 GLM-5.3-Flash 基座模型出发，智能体团队在代码执行沙箱中执行网络搜索与页面解析，并通过直接点对点消息协作，在基于检索网页来源验证的开放式任务课程上进行大规模异步 RL 训练。Hydra 在 WANDR、DSQA-300 和 BrowseComp-300 等研究基准上显著推进了质量-成本帕累托前沿；Vals AI 的独立评估显示其可泛化至金融、法律等未见领域，在 Legal Research Bench v2 上达到帕累托前沿，在开放权重模型中排名第一并大幅节省成本。研究还揭示了标准文本推理配方未覆盖的扩展规律：训练后的低努力模型可超越未训练基座的最大努力表现；联合延迟与工具成本惩罚可缩短多智能体运行时间并随 RL 训练规模涌现组织行为；将网络工具与模型 token 统一计价并过滤平局 rollout 组可避免深度研究被成本惩罚截断；在更大总 token 预算下，跨推理努力训练单一策略优于为每种努力单独训练策略。",
+  "content_en": "Open-ended research is the next frontier for reasoning agents. On the live web, agents must navigate ambiguity, weigh conflicting evidence, and deeply investigate under tight cost and latency constraints. This paper introduces Hydra, a scalable asynchronous multi-agent reinforcement learning (RL) system for research. Teams of agents run web searches and parse pages in a code-execution sandbox and coordinate through direct peer messaging. Starting from a 321B-parameter GLM-5.3-Flash base model, Hydra is trained on a web curriculum of open-ended tasks verified directly against retrieved web sources, with large-scale asynchronous RL. Hydra substantially advances the quality-cost Pareto frontier across research benchmarks, including WANDR, DSQA-300, and BrowseComp-300. Independent evaluation from Vals AI also shows generalization to research tasks in unseen domains such as finance and law, with Hydra reaching the Pareto frontier on Legal Research Bench v2, ranking first among open-weight models while providing substantial cost savings. Scaling RL for research additionally reveals key insights that standard text-reasoning recipes miss: (i) a trained low-effort model can outperform the untrained base model at max effort; (ii) a joint latency and tool cost penalty reduces multi-agent runtime and leads to emergent organizational behavior as RL training scales; (iii) pricing web tools and model tokens on one scale while filtering tied rollout groups keeps deep research from being cut short by cost penalties; and (iv) at larger total token budgets, one policy trained across reasoning efforts outperforms a separate policy for each effort.",
+  "content_zh": "开放式研究是推理智能体的下一个前沿领域。在实时网络上，智能体必须在严格的成本与延迟约束下应对歧义、权衡相互矛盾的证据并开展深入调查。本文介绍 Hydra，一个面向研究的可扩展异步多智能体强化学习（RL）系统。智能体团队在代码执行沙箱中执行网络搜索并解析页面，并通过直接的点对点消息传递进行协调。Hydra 以 321B 参数的 GLM-5.3-Flash 基础模型为起点，在开放式任务的网络课程上通过大规模异步 RL 进行训练，这些任务直接依据检索到的网络来源进行验证。Hydra 在 WANDR、DSQA-300 和 BrowseComp-300 等研究基准上大幅推进了质量-成本帕累托前沿。来自 Vals AI 的独立评估还表明，Hydra 可泛化到金融和法律等未见领域的研究任务，在 Legal Research Bench v2 上达到帕累托前沿，在开放权重模型中排名第一，同时显著节省成本。为研究扩展 RL 还揭示了标准文本推理方案所忽略的关键洞见：(i) 经过训练的低投入模型可以胜过未训练基础模型的最大投入表现；(ii) 联合的延迟与工具成本惩罚可减少多智能体运行时间，并随着 RL 训练规模扩大而催生涌现式组织行为；(iii) 将网络工具与模型 token 按同一尺度定价，同时过滤并列的 rollout 组，可避免深度研究因成本惩罚而被过早截断；以及 (iv) 在更大的总 token 预算下，一个跨推理投入训练的策略优于为每种投入分别训练的策略。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "20261222-quoting-artificial-analysis-708ce7",
+  "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+  "title_en": "Quoting Artificial Analysis",
+  "title_zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 登顶 Artificial Analysis 智能指数",
+  "source_name": "Simon Willison",
+  "source_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+  "published": "2026-12-21T23:59:32Z",
+  "fetched_at": "2026-12-22T21:29:00Z",
+  "type": "blog",
+  "category": "model-release",
+  "tags": [
+    "model-release",
+    "llm",
+    "benchmark",
+    "anthropic"
+  ],
+  "image": null,
+  "summary_en": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the cost per task compared with Fable 5.2. Opus 5.6 (max) scores 65 on the index, up 3 points from the previous top scorer Fable 5.2 and up 10 points from Opus 5.5. The model performs strongly across effort levels: Opus 5.6 (low) scores 59, exceeding Opus 5.5 (max) at 55.",
+  "summary_zh": "Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6，其中 Opus 5.6 以不到 Fable 5.2 一半的单任务成本（Cost per Task）登顶 Artificial Analysis 智能指数（Intelligence Index）。Opus 5.6（max）在该指数上得分 65，较此前榜首 Fable 5.2 提升 3 分，较 Opus 5.5 提升 10 分。该模型在各推理强度档位均表现强劲：Opus 5.6（low）得分 59，高于 Opus 5.5（max）的 55。",
+  "content_en": "21st December 2026\n\n> Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\n>\n> Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).\n\n## Recent articles\n\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+  "content_zh": "2026年12月21日\n\n> Anthropic 已发布 Claude Opus 5.6 和 Claude Sonnet 5.6，其中 Opus 5.6 在 Artificial Analysis Intelligence Index 上夺得第 1 名，其每任务成本不到 Fable 5.2 的一半\n>\n> Claude Opus 5.6 (max) 在 Intelligence Index 上得分 65，比此前最高分者 Fable 5.2 高 3 分，比 Opus 5.5 高 10 分。它在每个 effort 级别上都表现出色：Opus 5.6 (low) 的得分高于 Opus 5.5 (max)（59 对 55）。\n\n## 近期文章\n\n- Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 愿意让它们为你工作 - 2026年12月21日\n- GPT-6.3 Astra 在视频创作和 3D 建模方面非常强悍 - 2026年12月13日\n- dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库 - 2026年12月9日\n- 一个通过 Cohere Transcribe 2 运行实时转录的 Web 应用 - 2026年12月7日",
+  "content_note": "fulltext",
+  "translation_failed": false
+}

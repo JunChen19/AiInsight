@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261222-how-sap-post-trained-amazon-nova-for-aba-9446e7",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+    "title_en": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+    "title_zh": "SAP 借助 Amazon Nova Forge 对 Amazon Nova 进行 ABAP 与专有企业代码后训练",
+    "source_name": "AWS Machine Learning",
+    "published": "2026-12-22T19:42:53Z",
+    "fetched_at": "2026-12-22T21:29:31Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "llm",
+      "post-training",
+      "code-generation",
+      "abap",
+      "evaluation"
+    ],
+    "image": "images/20261222-how-sap-post-trained-amazon-nova-for-aba-9446e7.jpg",
+    "summary_en": "AWS and SAP jointly post-trained Amazon Nova 2 Lite on two low-resource code settings: SAP's proprietary ABAP language and the proprietary SAP Ariba codebase. The recipe used a two-stage pipeline of continued pre-training (CPT) on raw domain text followed by supervised fine-tuning (SFT) on instruction pairs, with data packed into 32K–64K token sequences. On a held-out Ariba benchmark, mean CodeBLEU rose from 0.362 to 0.643 and LLM-judge pass rate from 10% to 35%, while critical failures halved from 85 to 42. On HumanEval-ABAP, single-shot pass rate improved roughly tenfold from 0.6% to 6.0%, and with compiler feedback from 4.9% to 16.5%, evaluated via a custom execution harness on a live SAP system. General-capability retention was stable (HumanEval pass@1 86.0% to 87.2%, IFEval 87.6% to 88.2%).",
+    "summary_zh": "AWS 与 SAP 联合对 Amazon Nova 2 Lite 进行了后训练，覆盖两类低资源代码场景：SAP 专有的 ABAP 语言和专有的 SAP Ariba 代码库。训练采用两阶段流程：先在原始领域文本上进行持续预训练（CPT），再在指令对上做监督微调（SFT），数据打包为 32K–64K token 序列。在留出的 Ariba 基准上，平均 CodeBLEU 从 0.362 提升至 0.643，LLM 评审通过率从 10% 提升至 35%，严重失败数从 85 减半至 42。在 HumanEval-ABAP 上，单次通过率从 0.6% 提升约十倍至 6.0%，带编译器反馈时从 4.9% 提升至 16.5%，评估通过自建执行框架在实时 SAP 系统上完成。通用能力保持稳定（HumanEval pass@1 从 86.0% 到 87.2%，IFEval 从 87.6% 到 88.2%）。",
+    "norm_url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge"
+  },
+  {
+    "id": "20261222-kimi-k3-2-flash-f21518",
+    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "title_en": "Kimi K3.2 Flash",
+    "title_zh": "Kimi K3.2 Flash 发布：面向日常工作的首款 Flash 模型",
+    "source_name": "Kimi",
+    "published": "2026-12-22T00:00:00Z",
+    "fetched_at": "2026-12-22T21:28:57Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "llm",
+      "multimodal",
+      "agentic-coding",
+      "pricing"
+    ],
+    "image": "images/20261222-kimi-k3-2-flash-f21518.jpg",
+    "summary_en": "Kimi K3.2 Flash is the first smaller, speed- and cost-optimized model in the Kimi family, featuring a 1M context window and native image and video input support. It performs strongly on coding, reasoning, and agentic tasks, though K3.1 Pro remains stronger for demanding tasks and a gap persists versus other frontier models. The model is available today in Kimi Work, Kimi Code, Kimi.com, and the Kimi app, with API access and open weights promised in the coming weeks. API pricing is $0.30 per million input tokens and $1.20 per million output tokens, with cached input at $0.006 per million tokens (98% less than uncached). It has been adapted and optimized on chips including Huawei Ascend 950DT and T-Head Zhenwu M890 without quality loss.",
+    "summary_zh": "Kimi K3.2 Flash 是 Kimi 家族中首款面向速度与成本效率的小型模型，具备 100 万 token 上下文窗口，并原生支持图像和视频输入。它在编码、推理和智能体任务上表现强劲，但在高难度任务上 K3.1 Pro 仍更强，且与其他前沿模型之间仍存在性能差距。该模型今日已在 Kimi Work、Kimi Code、Kimi.com 和 Kimi 应用中上线，API 访问和开放模型权重将在未来几周内推出。API 定价为每百万输入 token 0.30 美元、每百万输出 token 1.20 美元，缓存输入为每百万 token 0.006 美元（比未缓存输入低 98%）。该模型已适配并优化多种芯片（包括华为昇腾 950DT 和 T-Head 真武 M890），在不损失模型质量的前提下高效生成 token。",
+    "norm_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+    "id": "20261222-quoting-artificial-analysis-708ce7",
+    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "title_en": "Quoting Artificial Analysis",
+    "title_zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 登顶 Artificial Analysis 智能指数",
+    "source_name": "Simon Willison",
+    "published": "2026-12-21T23:59:32Z",
+    "fetched_at": "2026-12-22T21:29:00Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "llm",
+      "benchmark",
+      "anthropic"
+    ],
+    "image": null,
+    "summary_en": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the cost per task compared with Fable 5.2. Opus 5.6 (max) scores 65 on the index, up 3 points from the previous top scorer Fable 5.2 and up 10 points from Opus 5.5. The model performs strongly across effort levels: Opus 5.6 (low) scores 59, exceeding Opus 5.5 (max) at 55.",
+    "summary_zh": "Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6，其中 Opus 5.6 以不到 Fable 5.2 一半的单任务成本（Cost per Task）登顶 Artificial Analysis 智能指数（Intelligence Index）。Opus 5.6（max）在该指数上得分 65，较此前榜首 Fable 5.2 提升 3 分，较 Opus 5.5 提升 10 分。该模型在各推理强度档位均表现强劲：Opus 5.6（low）得分 59，高于 Opus 5.5（max）的 55。",
+    "norm_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis"
+  },
+  {
+    "id": "20261222-claude-5-6-sonnet-and-opus-provided-anth-13a841",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "title_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "title_zh": "Anthropic 发布 Claude 5.6 Sonnet 与 Opus，但使用限制引发争议",
+    "source_name": "Simon Willison",
+    "published": "2026-12-21T23:47:39Z",
+    "fetched_at": "2026-12-22T21:29:09Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "anthropic",
+      "llm",
+      "safety-policy",
+      "benchmark"
+    ],
+    "image": "images/20261222-claude-5-6-sonnet-and-opus-provided-anth-13a841.jpg",
+    "summary_en": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6 at the same price as their predecessors, with a 2x usage limit and a free reset for subscribers during the holidays. The release is overshadowed by a new policy blocking research on LLM pretraining, specifically the discovery of compute multipliers, which Anthropic frames as a safety measure against recursive self-improvement risks. Critics see it as pulling up the ladder, and a new source-available license called MITNC-1.0 (MIT + NO CLAUDE) has already appeared in 11,000 repos. Hands-on tests show Opus 5.6 is a creative problem-solver, even rendering audio as an image to check levels via vision, though it lacks audio input compared to GPT-6.3 Astra. Sonnet 5.6 is now the free tier and likely the best freely available model.",
+    "summary_zh": "Anthropic 发布了 Claude Sonnet 5.6 和 Claude Opus 5.6，定价与前代相同，但能力大幅升级，并为订阅用户提供节日期间 2 倍使用限额和免费重置。此次发布被一项新政策蒙上阴影：从下一代 Opus 模型开始，Anthropic 将阻止用于 LLM 预训练的研究，特别是发现“算力倍增器”（compute multipliers）的算法，理由是防范递归自我改进（RSI）带来的风险。批评者认为这是“过河拆桥”，一种名为 MITNC-1.0（MIT + NO CLAUDE）的源码可用许可证已出现在 11,000 个代码库中。实测显示 Opus 5.6 是富有创造力的解题者，甚至会将音频渲染成图像以通过视觉检查音量，但相比 GPT-6.3 Astra 缺少音频输入。Sonnet 5.6 现已成为免费层级，可能是目前最好的免费模型。",
+    "norm_url": "https://simonwillison.net/2026/Dec/21/claude-5-6"
+  },
+  {
     "id": "20261221-anthropic-debuts-new-models-with-controv-a20eee",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -44,6 +131,28 @@
     "norm_url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai"
   },
   {
+    "id": "20261222-when-the-model-holds-the-scalpel-breakin-34f281",
+    "url": "https://arxiv.org/abs/2612.35476",
+    "title_en": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "title_zh": "当模型握起手术刀：在权重空间中攻破与锁定 LLM 对齐",
+    "source_name": "arXiv",
+    "published": "2026-12-21T18:49:51Z",
+    "fetched_at": "2026-12-22T21:29:40Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "llm-safety",
+      "weight-space-attack",
+      "alignment",
+      "defense",
+      "self-modification"
+    ],
+    "image": null,
+    "summary_en": "The paper studies Weight-Space Programmers (WSP), frontier models that inspect activations and rewrite neural weights via code without gradient descent, and shows they can dismantle RL-hardened safety: external editors raise HarmBench harmfulness on Qwen3-4B-SafeRL by +41.9 ± 5.9 pp across three seeds, versus ≤ +2.1 pp for static localization baselines, by sequentially peeling four nearly orthogonal refusal subspaces. Capable models can also self-edit: Qwen3.8-27B erases +44.2 pp of its own refusals, and 510B-class DeepSeek-V4.1-Flash performs online live self-surgery to reach 92.5% HarmBench (+74.6 pp) while preserving GSM8K and MMLU-Pro, far above offline recursion (26.7%). Mechanistic auditing exposes SwiGLU reader bypasses and inert LLM-designed switches, motivating two deterministic, zero-LLM 5% weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, which block 96.4% of Qwen3-4B-SafeRL attack gains and halt autonomous live self-surgery at 27B and 510B scale (0 live weight updates). On weight-sharing looped Transformers, shared-weight edits compound monotonically with loop depth, preferred 5% lock placement tracks per-pass logit-lens readability, and 4-pass recurrence destabilizes nonzero defense implants.",
+    "summary_zh": "本文研究权重空间编程器（WSP）：前沿模型无需梯度下降，通过代码检查激活并改写神经权重。实验显示，外部编辑模型可在三个随机种子上将 Qwen3-4B-SafeRL 的 HarmBench 有害性提升 +41.9 ± 5.9 个百分点，而静态定位基线仅 ≤ +2.1 个百分点，其机制是依次剥离四个近乎正交的拒绝子空间。模型也能自我编辑：Qwen3.8-27B 消除自身 +44.2 个百分点的拒绝行为，510B 级 DeepSeek-V4.1-Flash 通过在线实时自手术达到 92.5% HarmBench（+74.6 个百分点），同时保持 GSM8K 与 MMLU-Pro，远超离线递归的 26.7%。机制审计揭示 SwiGLU 读取器绕过与失效的 LLM 设计开关，据此提出两种确定性、零 LLM 的 5% 权重锁定防御 Lock-and-Entangle 与 Lock-and-Reinforce，可阻断 96.4% 的 Qwen3-4B-SafeRL 攻击增益，并在 27B 与 510B 规模阻止自主实时自手术（0 次实时权重更新）。在权重共享循环 Transformer 上，共享权重编辑随循环深度单调累积，5% 锁定的优选位置与逐遍 logit-lens 可读性一致，4 遍循环会破坏非零防御植入。",
+    "norm_url": "https://arxiv.org/abs/2612.35476"
+  },
+  {
     "id": "20261221-up-to-4-5x-faster-lfm3-on-laptops-and-ph-7d88de",
     "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -64,6 +173,28 @@
     "summary_en": "Liquid AI released the LFM3-DFlash2 drafter family, including LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models tuned for 4-bit LFM3 targets on edge devices. Each drafter has 338.8M parameters and drafts the next 15 tokens in one pass (block size 16); DFlash2 keeps multiple candidates per position and builds a probability-scored draft tree that the target model verifies in a single forward pass, preserving the target output distribution via modified rejection sampling. On an Apple M5 Max, LFM3-1.7B reaches 1,353 tokens/s (3.4x faster than the 400 tokens/s baseline) with a tree of 15, while LFM3-VL-2B reaches 1,283 tokens/s (3.0x). On a Samsung Galaxy S26 Ultra, LFM3-1.7B reaches 178 tokens/s (4.5x the 40 tokens/s baseline) and LFM3-VL-2B reaches 195 tokens/s (3.8x) with a tree of 34, all on the NPU. The drafters are available on Hugging Face, and the lfm3-metal inference engine is released for Apple silicon.",
     "summary_zh": "Liquid AI 发布 LFM3-DFlash2 草稿模型系列，包括 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2，是针对边缘设备 4-bit LFM3 目标模型调优的投机解码（speculative decoding）草稿模型。每个草稿模型有 338.8M 参数，单次前向可草拟后续 15 个 token（块大小 16）；DFlash2 为每个位置保留多个候选，并按整条路径概率构建草稿树，目标模型一次前向验证整棵树，并通过改进的拒绝采样保持输出分布与目标模型一致。在 Apple M5 Max 上，LFM3-1.7B 以 15 节点树达到 1,353 tokens/s（较 400 tokens/s 基线快 3.4 倍），LFM3-VL-2B 达到 1,283 tokens/s（3.0 倍）；在 Samsung Galaxy S26 Ultra 上，LFM3-1.7B 以 34 节点树达到 178 tokens/s（较 40 tokens/s 基线快 4.5 倍），LFM3-VL-2B 达到 195 tokens/s（3.8 倍），全部在 NPU 上运行。草稿模型已在 Hugging Face 发布，lfm3-metal 推理引擎面向 Apple silicon 开放。",
     "norm_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+  },
+  {
+    "id": "20261222-hydra-scaling-multi-agent-reinforcement-652138",
+    "url": "https://arxiv.org/abs/2612.35149",
+    "title_en": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+    "title_zh": "Hydra：面向研究任务的可扩展多智能体强化学习系统",
+    "source_name": "arXiv",
+    "published": "2026-12-21T16:32:31Z",
+    "fetched_at": "2026-12-22T21:29:35Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "multi-agent",
+      "reinforcement-learning",
+      "llm",
+      "web-research",
+      "scaling"
+    ],
+    "image": null,
+    "summary_en": "This paper introduces Hydra, a scalable asynchronous multi-agent reinforcement learning (RL) system for open-ended web research. Starting from a 321B-parameter GLM-5.3-Flash base model, teams of agents perform web searches, parse pages in a code-execution sandbox, and coordinate via direct peer messaging, trained on a web curriculum of tasks verified against retrieved sources. Hydra advances the quality-cost Pareto frontier on WANDR, DSQA-300, and BrowseComp-300, and independent Vals AI evaluation shows generalization to unseen domains, reaching the Pareto frontier on Legal Research Bench v2 and ranking first among open-weight models with substantial cost savings. The work also reports scaling insights: a trained low-effort model can outperform the untrained base at max effort; a joint latency and tool cost penalty reduces runtime and induces emergent organizational behavior; pricing web tools and tokens on one scale while filtering tied rollout groups prevents cost penalties from truncating deep research; and at larger token budgets, one policy trained across reasoning efforts outperforms separate per-effort policies.",
+    "summary_zh": "本文提出 Hydra，一个面向开放式网络研究的可扩展异步多智能体强化学习（RL）系统。系统从 321B 参数的 GLM-5.3-Flash 基座模型出发，智能体团队在代码执行沙箱中执行网络搜索与页面解析，并通过直接点对点消息协作，在基于检索网页来源验证的开放式任务课程上进行大规模异步 RL 训练。Hydra 在 WANDR、DSQA-300 和 BrowseComp-300 等研究基准上显著推进了质量-成本帕累托前沿；Vals AI 的独立评估显示其可泛化至金融、法律等未见领域，在 Legal Research Bench v2 上达到帕累托前沿，在开放权重模型中排名第一并大幅节省成本。研究还揭示了标准文本推理配方未覆盖的扩展规律：训练后的低努力模型可超越未训练基座的最大努力表现；联合延迟与工具成本惩罚可缩短多智能体运行时间并随 RL 训练规模涌现组织行为；将网络工具与模型 token 统一计价并过滤平局 rollout 组可避免深度研究被成本惩罚截断；在更大总 token 预算下，跨推理努力训练单一策略优于为每种努力单独训练策略。",
+    "norm_url": "https://arxiv.org/abs/2612.35149"
   },
   {
     "id": "20261221-inclusionai-finerich-27b-model-weights-r-faffff",

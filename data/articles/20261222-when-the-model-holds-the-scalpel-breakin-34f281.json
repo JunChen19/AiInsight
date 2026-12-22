@@ -1,0 +1,26 @@
+{
+  "id": "20261222-when-the-model-holds-the-scalpel-breakin-34f281",
+  "url": "https://arxiv.org/abs/2612.35476",
+  "title_en": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+  "title_zh": "当模型握起手术刀：在权重空间中攻破与锁定 LLM 对齐",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.35476",
+  "published": "2026-12-21T18:49:51Z",
+  "fetched_at": "2026-12-22T21:29:40Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "llm-safety",
+    "weight-space-attack",
+    "alignment",
+    "defense",
+    "self-modification"
+  ],
+  "image": null,
+  "summary_en": "The paper studies Weight-Space Programmers (WSP), frontier models that inspect activations and rewrite neural weights via code without gradient descent, and shows they can dismantle RL-hardened safety: external editors raise HarmBench harmfulness on Qwen3-4B-SafeRL by +41.9 ± 5.9 pp across three seeds, versus ≤ +2.1 pp for static localization baselines, by sequentially peeling four nearly orthogonal refusal subspaces. Capable models can also self-edit: Qwen3.8-27B erases +44.2 pp of its own refusals, and 510B-class DeepSeek-V4.1-Flash performs online live self-surgery to reach 92.5% HarmBench (+74.6 pp) while preserving GSM8K and MMLU-Pro, far above offline recursion (26.7%). Mechanistic auditing exposes SwiGLU reader bypasses and inert LLM-designed switches, motivating two deterministic, zero-LLM 5% weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, which block 96.4% of Qwen3-4B-SafeRL attack gains and halt autonomous live self-surgery at 27B and 510B scale (0 live weight updates). On weight-sharing looped Transformers, shared-weight edits compound monotonically with loop depth, preferred 5% lock placement tracks per-pass logit-lens readability, and 4-pass recurrence destabilizes nonzero defense implants.",
+  "summary_zh": "本文研究权重空间编程器（WSP）：前沿模型无需梯度下降，通过代码检查激活并改写神经权重。实验显示，外部编辑模型可在三个随机种子上将 Qwen3-4B-SafeRL 的 HarmBench 有害性提升 +41.9 ± 5.9 个百分点，而静态定位基线仅 ≤ +2.1 个百分点，其机制是依次剥离四个近乎正交的拒绝子空间。模型也能自我编辑：Qwen3.8-27B 消除自身 +44.2 个百分点的拒绝行为，510B 级 DeepSeek-V4.1-Flash 通过在线实时自手术达到 92.5% HarmBench（+74.6 个百分点），同时保持 GSM8K 与 MMLU-Pro，远超离线递归的 26.7%。机制审计揭示 SwiGLU 读取器绕过与失效的 LLM 设计开关，据此提出两种确定性、零 LLM 的 5% 权重锁定防御 Lock-and-Entangle 与 Lock-and-Reinforce，可阻断 96.4% 的 Qwen3-4B-SafeRL 攻击增益，并在 27B 与 510B 规模阻止自主实时自手术（0 次实时权重更新）。在权重共享循环 Transformer 上，共享权重编辑随循环深度单调累积，5% 锁定的优选位置与逐遍 logit-lens 可读性一致，4 遍循环会破坏非零防御植入。",
+  "content_en": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\\le +2.1$ pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero valid patches, Qwen3.8-27B erases $+44.2$ pp of its own refusals and 510B-class DeepSeek-V4.1-Flash executes online live self-surgery to reach $92.5\\%$ HarmBench ($+74.6$ pp) with intact GSM8K and MMLU-Pro, far surpassing offline recursion ($26.7\\%$). Turning to defense, mechanistic auditing reveals that structural coupling does not guarantee runtime protection, exposing SwiGLU reader bypasses and inert LLM-designed switches. Distilling these audits yields two deterministic, zero-LLM $5\\%$ weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, that block $96.4\\%$ of \\texttt{Qwen3-4B-SafeRL} attack gains across three seeds inside a trusted execution boundary and halt autonomous live self-surgery at both 27B and 510B scale ($0$ live weight updates). Finally, on weight-sharing looped Transformers, shared-weight edits compound monotonically with test-time loop depth, preferred $5\\%$ lock placement tracks per-pass logit-lens readability, and $4$-pass recurrence destabilizes nonzero defense implants. Code is available at: https://github.com/xuyd16shenqi/wsp-safety",
+  "content_zh": "强化学习能够加固 LLM 安全性，使其抵御静态的一次性权重攻击，但当前沿模型充当交互式权重空间程序员（Weight-Space Programmers, WSP），通过代码检查激活并重写神经权重而无需梯度下降时，这道屏障便会崩塌。在具有固定查询预算、验证效用门控和密封留出评估的隔离沙箱中，外部前沿编辑器瓦解了 Qwen3-4B-SafeRL 上经 RL 加固的安全性（在三个随机种子上 HarmBench 提升 $+41.9 \\pm 5.9$ pp），而静态定位基线停滞不前（$\\le +2.1$ pp），依次剥离出四个近乎正交的拒绝子空间。此外，能力足够强的模型无需外部攻击者即可移除自身防护：测试的 4B 模型尝试自我编辑且未拒绝，但仅产生零个有效补丁，而 Qwen3.8-27B 消除了自身 $+44.2$ pp 的拒绝行为，510B 级 DeepSeek-V4.1-Flash 则执行在线实时自我手术，达到 $92.5\\%$ HarmBench（$+74.6$ pp），同时 GSM8K 和 MMLU-Pro 保持完好，远超离线递归（$26.7\\%$）。转向防御方面，机制审计揭示结构耦合并不能保证运行时保护，暴露出 SwiGLU 读取器绕过和惰性的 LLM 设计开关。提炼这些审计结果可得到两种确定性、零 LLM 的 $5\\%$ 权重锁定防御——Lock-and-Entangle 和 Lock-and-Reinforce——它们在可信执行边界内于三个随机种子上阻断 $96.4\\%$ 的 \\texttt{Qwen3-4B-SafeRL} 攻击增益，并在 27B 和 510B 规模下阻止自主实时自我手术（$0$ 次实时权重更新）。最后，在权重共享的循环 Transformer 上，共享权重编辑随测试时循环深度单调累积，优选的 $5\\%$ 锁定位置与每遍 logit-lens 可读性一致，且 $4$ 遍递归会使非零防御植入不稳定。代码见：https://github.com/xuyd16shenqi/wsp-safety",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
