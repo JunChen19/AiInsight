@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261222-zuora-closes-the-agent-optimization-loop-3c69c9",
+    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+    "title_en": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+    "title_zh": "Zuora 利用生产轨迹与 Amazon Bedrock AgentCore、SageMaker AI 完成智能体优化闭环",
+    "source_name": "AWS Machine Learning",
+    "published": "2026-12-22T23:26:22Z",
+    "fetched_at": "2026-12-22T23:32:43Z",
+    "type": "blog",
+    "category": "rl",
+    "tags": [
+      "agentic-rl",
+      "model-release",
+      "prompt-optimization",
+      "reinforcement-learning",
+      "amazon-bedrock"
+    ],
+    "image": "images/20261222-zuora-closes-the-agent-optimization-loop-3c69c9.jpg",
+    "summary_en": "Zuora improved its Customer Reliability Engineering (CRE) agent on the open-weight Qwen3.6-27B model without human-labeled data, using production traces from Amazon Bedrock AgentCore observability. The workflow had three steps: building a replayable mock environment from about 6,000 production sessions (preserving roughly 85% of the production agent's P2 incident patterns), optimizing the system prompt via AgentCore optimization recommendations with a code-based evaluator, and fine-tuning the model with multi-turn reinforcement learning in Amazon SageMaker AI using 3,098 training tasks and a Lambda reward function. P2 incident recall rose from 55.6% to 95.7% in offline evaluation and from 45.3% to 93.3% in online production evaluation. Prompt optimization alone raised offline recall to 74.2%, RL alone to 92.5%, and combining both to 95.7%. Data stayed within Zuora's AWS data boundary and was not shared with the model provider or used to train foundation models.",
+    "summary_zh": "Zuora 在无人工标注数据的情况下，利用 Amazon Bedrock AgentCore 可观测性中的生产轨迹，将开源权重模型 Qwen3.6-27B 优化为可用的客户可靠性工程（CRE）智能体。流程分三步：基于约 6,000 条生产会话构建可回放模拟环境（保留约 85% 的生产智能体 P2 事件模式）；通过 AgentCore 优化建议配合代码评估器自动优化系统提示词；在 Amazon SageMaker AI 中使用 3,098 个训练任务和 Lambda 奖励函数进行多轮强化学习（RL）微调。P2 事件召回率在离线评估中从 55.6% 提升至 95.7%，在线生产评估中从 45.3% 提升至 93.3%。单独提示词优化使离线召回率达到 74.2%，单独 RL 达到 92.5%，两者结合达到 95.7%。数据始终留在 Zuora 的 AWS 数据边界内，未与模型提供商共享，也未用于训练基础模型。",
+    "norm_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai"
+  },
+  {
     "id": "20261222-how-sap-post-trained-amazon-nova-for-aba-9446e7",
     "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
     "title_en": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
@@ -20,6 +42,50 @@
     "summary_en": "AWS and SAP jointly post-trained Amazon Nova 2 Lite on two low-resource code settings: SAP's proprietary ABAP language and the proprietary SAP Ariba codebase. The recipe used a two-stage pipeline of continued pre-training (CPT) on raw domain text followed by supervised fine-tuning (SFT) on instruction pairs, with data packed into 32K–64K token sequences. On a held-out Ariba benchmark, mean CodeBLEU rose from 0.362 to 0.643 and LLM-judge pass rate from 10% to 35%, while critical failures halved from 85 to 42. On HumanEval-ABAP, single-shot pass rate improved roughly tenfold from 0.6% to 6.0%, and with compiler feedback from 4.9% to 16.5%, evaluated via a custom execution harness on a live SAP system. General-capability retention was stable (HumanEval pass@1 86.0% to 87.2%, IFEval 87.6% to 88.2%).",
     "summary_zh": "AWS 与 SAP 联合对 Amazon Nova 2 Lite 进行了后训练，覆盖两类低资源代码场景：SAP 专有的 ABAP 语言和专有的 SAP Ariba 代码库。训练采用两阶段流程：先在原始领域文本上进行持续预训练（CPT），再在指令对上做监督微调（SFT），数据打包为 32K–64K token 序列。在留出的 Ariba 基准上，平均 CodeBLEU 从 0.362 提升至 0.643，LLM 评审通过率从 10% 提升至 35%，严重失败数从 85 减半至 42。在 HumanEval-ABAP 上，单次通过率从 0.6% 提升约十倍至 6.0%，带编译器反馈时从 4.9% 提升至 16.5%，评估通过自建执行框架在实时 SAP 系统上完成。通用能力保持稳定（HumanEval pass@1 从 86.0% 到 87.2%，IFEval 从 87.6% 到 88.2%）。",
     "norm_url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge"
+  },
+  {
+    "id": "20261222-the-new-chatgpt-for-financial-services-g-84e64b",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "title_zh": "ChatGPT for Financial Services 升级：搭载 GPT-6.3 Astra 强化金融推理与搜索",
+    "source_name": "OpenAI",
+    "published": "2026-12-22T19:00:00Z",
+    "fetched_at": "2026-12-22T23:32:58Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "financial-services",
+      "search",
+      "benchmark",
+      "enterprise"
+    ],
+    "image": "images/20261222-the-new-chatgpt-for-financial-services-g-84e64b.jpg",
+    "summary_en": "OpenAI released an update to ChatGPT for Financial Services built on GPT-6.3 Astra, which was trained for stronger financial reasoning and more effective use of financial search tools. On 56 internal investment banking tasks, GPT-6.3 Astra scored 50.9% on average versus 46.8% for Claude Fable 5.2, at roughly 70% lower cost per task. A new financial search index, built on the same infrastructure as ChatGPT web search, improved GPT-6.3 Astra scores on FrontierFinance and Vals AI's Finance Agent v2.1 at all five reasoning effort levels tested. The update adds Company Screeners, Email with ChatGPT, shared history across Excel/Word/PowerPoint add-ins, Earnings Calls & Live Events, and new datasets from LSEG I/B/E/S and Grata Intelligence. Enterprise controls include role-based access, separate workspaces for information barriers, and options for data storage and model inference locations.",
+    "summary_zh": "OpenAI 发布 ChatGPT for Financial Services 更新，底层采用 GPT-6.3 Astra，该模型针对更强的金融推理与判断能力以及更有效地使用金融搜索工具进行了训练。在 56 项内部投行任务评测中，GPT-6.3 Astra 平均得分 50.9%，高于 Claude Fable 5.2 的 46.8%，且每项任务成本约低 70%。新的金融搜索索引基于 ChatGPT 网页搜索的同一基础设施构建，使 GPT-6.3 Astra 在 FrontierFinance 和 Vals AI 的 Finance Agent v2.1 两个外部基准上、所测试的全部五个推理强度级别均取得更高分数。此次更新新增 Company Screeners、Email with ChatGPT、Excel/Word/PowerPoint 插件共享历史、Earnings Calls & Live Events，以及来自 LSEG I/B/E/S 和 Grata Intelligence 的新数据集。企业控制包括基于角色的访问权限、用于信息隔离的独立工作区，以及数据存储和模型推理位置的选择。",
+    "norm_url": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  {
+    "id": "20261222-mistral-discovery-frontier-ai-in-the-han-8997f4",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "title_zh": "Mistral 成立 Discovery 研究团队：推动开放前沿 AI 赋能科学发现",
+    "source_name": "Mistral",
+    "published": "2026-12-22T12:00:42Z",
+    "fetched_at": "2026-12-22T23:33:16Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "ai-for-science",
+      "open-weights",
+      "llm",
+      "benchmark"
+    ],
+    "image": "images/20261222-mistral-discovery-frontier-ai-in-the-han-8997f4.jpg",
+    "summary_en": "Mistral AI has launched Mistral Discovery, a research team of about a dozen domain scientists, AI researchers, and engineers focused on applying open, frontier AI to fundamental science. The team is developing physics-aware transformer architectures for quantum matter (arXiv:2612.08449, arXiv:2612.15105), ML-powered simulation tools, and scientific reasoning workflows. Mistral 5 Flash and Nano lead open-weight models on CritPt and RiemannBench, with Flash scoring a perfect 42/42 on IMO for under $1 versus $51 for Claude Fable 5, and Nano solving 11 of 12 Putnam problems. Partnerships with CNRS, INRIA, CERN, ASML, and Samsung support open datasets, specialized physical models, and industrial applications such as Crashtral for crash deformation prediction.",
+    "summary_zh": "Mistral AI 成立 Mistral Discovery 研究团队，由约十余名领域科学家、AI 研究员和工程师组成，致力于将开放前沿 AI 应用于基础科学研究。团队正在开发面向量子物质的物理感知 Transformer 架构（arXiv:2612.08449、arXiv:2612.15105）、ML 驱动的模拟工具以及科学推理工作流。Mistral 5 Flash 和 Nano 在 CritPt 与 RiemannBench 上领先开放权重模型，其中 Flash 在 IMO 上以不到 1 美元的成本取得 42/42 满分（Claude Fable 5 为 51 美元），Nano 解出 Putnam 竞赛 12 题中的 11 题。团队还与 CNRS、INRIA、CERN、ASML 和三星合作，推动开放数据集、专用物理模型及工业应用（如预测车辆碰撞形变的 Crashtral）。",
+    "norm_url": "https://mistral.ai/news/mistral-discovery"
   },
   {
     "id": "20261222-kimi-k3-2-flash-f21518",
