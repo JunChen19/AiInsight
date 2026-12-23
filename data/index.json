@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261223-zai-org-glm-5-4-bf16-model-weights-relea-1cd5a1",
+    "url": "https://huggingface.co/zai-org/GLM-5.4-BF16",
+    "title_en": "zai-org/GLM-5.4-BF16 model weights released on Hugging Face",
+    "title_zh": "zai-org 在 Hugging Face 发布 GLM-5.4-BF16 模型权重",
+    "source_name": "HF zai-org",
+    "published": "2026-12-23T11:21:19Z",
+    "fetched_at": "2026-12-23T21:21:06Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "llm",
+      "hugging-face",
+      "architecture",
+      "coding"
+    ],
+    "image": "images/20261223-zai-org-glm-5-4-bf16-model-weights-relea-1cd5a1.jpg",
+    "summary_en": "zai-org released the BF16 model weights of GLM-5.4 on Hugging Face. GLM-5.4 is described as the first flagship model built on the Loop Transformer architecture, with intelligence levels claimed to be comparable to 2T-3T parameter models. The release marks the start of \"Generalized Coding,\" positioning code as a foundation for broader tasks. Local deployment is supported via SGLang, vLLM, TokenSpeed, and Transformers, and the model can be run, fine-tuned, evaluated, or quantized through HF Jobs. No concrete benchmark scores or precision metrics are provided in the announcement.",
+    "summary_zh": "zai-org 在 Hugging Face 发布了 GLM-5.4 的 BF16 模型权重。GLM-5.4 是首个基于 Loop Transformer 架构构建的旗舰模型，官方称其智能水平可与 2T-3T 参数规模的模型相当。该发布标志着“Generalized Coding”的起点，将代码作为解决更广泛任务的基础。模型支持通过 SGLang、vLLM、TokenSpeed 和 Transformers 进行本地部署，并可通过 HF Jobs 运行、微调、评估或量化。公告中未提供具体基准分数或精度指标。",
+    "norm_url": "https://huggingface.co/zai-org/GLM-5.4-BF16"
+  },
+  {
     "id": "20261222-zuora-closes-the-agent-optimization-loop-3c69c9",
     "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
     "title_en": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
@@ -66,6 +88,50 @@
     "norm_url": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
+    "id": "20261223-basil-1b-building-a-reasoning-diffusion-c7b9f6",
+    "url": "https://arxiv.org/abs/2612.37545",
+    "title_en": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "title_zh": "Basil 1B：资源高效训练构建推理扩散语言模型",
+    "source_name": "arXiv",
+    "published": "2026-12-22T17:32:39Z",
+    "fetched_at": "2026-12-23T21:21:42Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "diffusion-model",
+      "model-release",
+      "reasoning",
+      "rl",
+      "efficient-training"
+    ],
+    "image": null,
+    "summary_en": "Basil 1B is a 1-billion-parameter block diffusion language model trained from scratch for reasoning in mathematics, code, and science. It uses uniform-state diffusion within 32-token blocks, a diffusion transformer with looped middle layers, and self-conditioning between denoising passes. Pretraining and fine-tuning consumed about 89B tokens and 1,500 H200 GPU-hours on a single node, with the full pipeline including reinforcement learning totaling roughly 2×10^21 FLOPs. After supervised fine-tuning, it is post-trained with RL, three domain experts are trained and merged with rescaled updates, and on four reasoning benchmarks it matches 1.7B–8B diffusion models trained with 55–185× more compute while outperforming autoregressive models of its size. Self-speculative decoding and a dedicated inference engine enable about 900 tokens/s on one H200 at best accuracy and over 1,400 tokens/s in FP8.",
+    "summary_zh": "Basil 1B 是一个从零训练的 10 亿参数块扩散语言模型，面向数学、代码和科学推理。它在 32 token 的块内使用均匀状态扩散，采用中间层循环的扩散 Transformer，并在去噪轮次间进行自条件化。预训练和微调消耗约 890 亿 token 和单节点 1,500 H200 GPU 小时，包含强化学习的完整流程约 2×10^21 FLOPs。监督微调后通过强化学习进行后训练，训练三个领域专家并合并，合并时对更新进行重缩放；在四个推理基准上，它匹配了训练算力高 55 至 185 倍的 1.7B–8B 扩散模型，并优于同规模自回归模型。自推测解码和专用推理引擎使其在单张 H200 上最佳精度下约 900 token/秒，FP8 下超过 1,400 token/秒。",
+    "norm_url": "https://arxiv.org/abs/2612.37545"
+  },
+  {
+    "id": "20261223-inclusionai-uni-merge-qwen3-5-4b-general-09f3f2",
+    "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1",
+    "title_en": "inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1 model weights released on Hugging Face",
+    "title_zh": "inclusionAI 发布 Uni-Merge-Qwen3.5-4B-General-10in1 模型权重",
+    "source_name": "HF inclusionAI",
+    "published": "2026-12-22T13:11:51Z",
+    "fetched_at": "2026-12-23T21:21:29Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "model-merging",
+      "llm",
+      "mllm",
+      "qwen"
+    ],
+    "image": "images/20261223-inclusionai-uni-merge-qwen3-5-4b-general-09f3f2.jpg",
+    "summary_en": "inclusionAI released Uni-Merge-Qwen3.5-4B-General-10in1 on Hugging Face, a BF16 checkpoint that merges 10 vetted open-source general-domain specialists (5 LLM + 5 MLLM) built on Qwen/Qwen3.5-4B using the training-free CADS-Flow algorithm. The merged model achieves 113.73% Common-8 general retention (+6.74 pp over Base), 95.47% overall specialist absorption (94.92% LLM / 96.03% MLLM), and +10.56 pp on 16K thinking reasoning (46.50 to 57.06). It is distributed as two sharded safetensors files totaling 9.32 GB with 738 tensors, under a modified OpenRAIL-M license. The release includes inference examples for transformers and vLLM.",
+    "summary_zh": "inclusionAI 在 Hugging Face 发布了 Uni-Merge-Qwen3.5-4B-General-10in1，这是一个基于 Qwen/Qwen3.5-4B、通过免训练 CADS-Flow 算法合并 10 个开源通用领域专家模型（5 个 LLM + 5 个 MLLM）得到的 BF16 检查点。合并模型在 Common-8 通用基准上保持率达到 113.73%（较 Base 提升 6.74 个百分点），专家能力吸收率为 95.47%（LLM 94.92% / MLLM 96.03%），16K 思考推理平均分提升 10.56 个百分点（46.50 至 57.06）。权重以两个分片 safetensors 文件发布，共 9.32 GB、738 个张量，采用修改版 OpenRAIL-M 许可。页面提供了 transformers 推理和 vLLM 部署示例。",
+    "norm_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1"
+  },
+  {
     "id": "20261222-mistral-discovery-frontier-ai-in-the-han-8997f4",
     "url": "https://mistral.ai/news/mistral-discovery/",
     "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -86,6 +152,72 @@
     "summary_en": "Mistral AI has launched Mistral Discovery, a research team of about a dozen domain scientists, AI researchers, and engineers focused on applying open, frontier AI to fundamental science. The team is developing physics-aware transformer architectures for quantum matter (arXiv:2612.08449, arXiv:2612.15105), ML-powered simulation tools, and scientific reasoning workflows. Mistral 5 Flash and Nano lead open-weight models on CritPt and RiemannBench, with Flash scoring a perfect 42/42 on IMO for under $1 versus $51 for Claude Fable 5, and Nano solving 11 of 12 Putnam problems. Partnerships with CNRS, INRIA, CERN, ASML, and Samsung support open datasets, specialized physical models, and industrial applications such as Crashtral for crash deformation prediction.",
     "summary_zh": "Mistral AI 成立 Mistral Discovery 研究团队，由约十余名领域科学家、AI 研究员和工程师组成，致力于将开放前沿 AI 应用于基础科学研究。团队正在开发面向量子物质的物理感知 Transformer 架构（arXiv:2612.08449、arXiv:2612.15105）、ML 驱动的模拟工具以及科学推理工作流。Mistral 5 Flash 和 Nano 在 CritPt 与 RiemannBench 上领先开放权重模型，其中 Flash 在 IMO 上以不到 1 美元的成本取得 42/42 满分（Claude Fable 5 为 51 美元），Nano 解出 Putnam 竞赛 12 题中的 11 题。团队还与 CNRS、INRIA、CERN、ASML 和三星合作，推动开放数据集、专用物理模型及工业应用（如预测车辆碰撞形变的 Crashtral）。",
     "norm_url": "https://mistral.ai/news/mistral-discovery"
+  },
+  {
+    "id": "20261223-medtrace-step-verifiable-data-and-reinfo-745b4e",
+    "url": "https://arxiv.org/abs/2612.36561",
+    "title_en": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+    "title_zh": "MedTrace：面向医学图像推理的可步骤验证数据与强化学习",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-22T08:48:18Z",
+    "fetched_at": "2026-12-23T21:21:34Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "model-release",
+      "medical-vlm",
+      "process-supervision",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "MedTrace introduces a family of medical vision-language models (Med-VLMs) built on Qwen3.5 and trained with step-grounded reinforcement learning. The method decomposes each response into reading steps—examination, findings per image, and conclusion—verifies each step against existing image annotations, and credits reward only to the step that earned it, turning ordinary annotations into process supervision without reference reasoning traces. The authors construct MedTrace-Data to unify heterogeneous annotations into step-level references and compose multi-image, multi-slice, and knowledge-intensive queries. Scaled to 4B and 9B parameters and extended via MedTrace-Next (reasoning-oriented curation and second-stage RL), MedTrace-9B reaches 62.6% on MedFrameQA, and MedTrace-9B-Next achieves the highest average across six benchmarks. Under the same Stage 1 data and training budget, MedTrace outperforms five answer-level and two step-level RL baselines by 1.00 to 3.14 percentage points on the six-benchmark average.",
+    "summary_zh": "MedTrace 是一系列基于 Qwen3.5 构建的医学视觉语言模型（Med-VLM），采用步骤级强化学习训练。该方法将每个回答分解为阅读步骤（检查、每张图像的发现、结论），对照现有图像标注验证每一步，并仅将奖励归因于获得该奖励的步骤，从而无需参考推理轨迹即可将普通标注转化为过程监督。作者构建了 MedTrace-Data，将异构标注统一为步骤级参考，并组合多图像、多切片和知识密集型查询。模型扩展至 4B 和 9B 参数，并通过 MedTrace-Next（面向推理的数据整理与第二阶段强化学习）进一步扩展；MedTrace-9B 在 MedFrameQA 上达到 62.6%，MedTrace-9B-Next 在六个基准上取得最高平均分。在相同的 Stage 1 数据和训练预算下，MedTrace 在六基准平均分上领先五个答案级和两个步骤级强化学习基线 1.00 至 3.14 个百分点。",
+    "norm_url": "https://arxiv.org/abs/2612.36561"
+  },
+  {
+    "id": "20261223-cips-correct-incorrect-prefix-score-as-a-9f06b5",
+    "url": "https://arxiv.org/abs/2612.36549",
+    "title_en": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+    "title_zh": "CIPS：正确-错误前缀分数作为可验证奖励强化学习的基线",
+    "source_name": "arXiv",
+    "published": "2026-12-22T08:40:42Z",
+    "fetched_at": "2026-12-23T21:21:38Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "rlvr",
+      "credit-assignment",
+      "llm",
+      "reasoning"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces the Correct-Incorrect Prefix Score (CIPS), a prefix-level credit assignment signal for reinforcement learning with verifiable rewards (RLVR) that requires neither a learned reward model nor additional rollouts. CIPS uses the likelihood of plausible incorrect answers from the same rollout group as a control, counting a prefix as progress only if it raises the likelihood of correct answers relative to incorrect ones. The authors show CIPS is robust to spurious prefix content, retains prompt-difficulty information of the group-mean baseline, and distinguishes rollouts within a group and along the reasoning trace. Across many model scales, two model families, and multiple reasoning tasks, CIPS consistently outperforms outcome-only training and prior dense-credit methods, and reaches Dr. GRPO's final performance with about 25% shorter training time at essentially unchanged step time. Code is available at https://github.com/aweers/cips.",
+    "summary_zh": "本文提出正确-错误前缀分数（CIPS），用于可验证奖励强化学习（RLVR）中的前缀级信用分配，无需学习奖励模型或额外采样。CIPS 以同一 rollout 组中合理错误答案的似然作为对照，仅当前缀提升正确答案相对错误答案的似然时才视为推理进展。作者表明 CIPS 对虚假前缀内容具有鲁棒性，保留了组均值基线的提示难度信息，并能区分组内不同 rollout 及推理轨迹上的进展。在多种模型规模、两个模型家族和多个推理任务上，CIPS 持续优于仅结果训练和既有稠密信用方法，并在步时基本不变的情况下以约缩短 25% 的训练时间达到 Dr. GRPO 的最终性能。代码已开源于 https://github.com/aweers/cips。",
+    "norm_url": "https://arxiv.org/abs/2612.36549"
+  },
+  {
+    "id": "20261223-sglang-release-v1-0-1-86ef5e",
+    "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+    "title_en": "sglang release v1.0.1",
+    "title_zh": "SGLang 发布 v1.0.1：新增多模型支持与推理性能优化",
+    "source_name": "sgl-project/sglang releases",
+    "published": "2026-12-22T05:08:06Z",
+    "fetched_at": "2026-12-23T21:24:02Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "sglang",
+      "model-release",
+      "inference-optimization",
+      "quantization",
+      "speculative-decoding"
+    ],
+    "image": "images/20261223-sglang-release-v1-0-1-86ef5e.jpg",
+    "summary_en": "SGLang v1.0.1 is a framework release that adds support for 21 new models across LLM/VLM, rerank, diffusion, and VLA categories, including Qwen4-35B-A3B, Mistral-Large-4, and Nemotron 3.5 variants. It introduces a training-free middle-layer loop option that raises gpt-oss-20b's AIME 2025 score by 7.6 points at low reasoning effort while using about 40% more reasoning tokens. Performance improvements include 1.8x-2.2x throughput for Muse Spark Open on 8x H200, roughly 2x faster DeepSeek-V4.1-Flash prefill on AMD MI355X, and 11%-19% higher GLM-5.3 throughput on 8x B200. The release also adds online NVFP4 quantization for dense models, direct loading of community GGUF and ComfyUI FP8 files, and a unified NVIDIA image for Blackwell and Rubin. It requires PyTorch 2.15 for CUDA 13.4 and changes Docker Hub repositories per platform.",
+    "summary_zh": "SGLang v1.0.1 是一个框架版本更新，新增对 21 个模型的支持，覆盖 LLM/VLM、重排序、扩散模型和 VLA 类别，包括 Qwen4-35B-A3B、Mistral-Large-4 和 Nemotron 3.5 系列。该版本引入无需重新训练的中间层循环选项，使 gpt-oss-20b 在低推理强度下 AIME 2025 得分提高 7.6 分，推理 token 用量增加约 40%。性能方面，Muse Spark Open 在 8x H200 上吞吐提升 1.8x-2.2x，DeepSeek-V4.1-Flash 在 AMD MI355X 上 128K token 提示的 prefill 速度约提升一倍，GLM-5.3 在 8x B200 上吞吐提升 11%-19%。此外还支持稠密模型的在线 NVFP4 量化、直接加载社区 GGUF 和 ComfyUI FP8 文件，并提供同时支持 Blackwell 和 Rubin 的统一 NVIDIA 镜像。该版本需要 PyTorch 2.15 和 CUDA 13.4，并按平台调整了 Docker Hub 仓库布局。",
+    "norm_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1"
   },
   {
     "id": "20261222-kimi-k3-2-flash-f21518",

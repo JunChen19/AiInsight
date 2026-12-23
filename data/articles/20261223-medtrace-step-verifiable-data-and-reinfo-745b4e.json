@@ -1,0 +1,26 @@
+{
+  "id": "20261223-medtrace-step-verifiable-data-and-reinfo-745b4e",
+  "url": "https://arxiv.org/abs/2612.36561",
+  "title_en": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+  "title_zh": "MedTrace：面向医学图像推理的可步骤验证数据与强化学习",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.36561",
+  "published": "2026-12-22T08:48:18Z",
+  "fetched_at": "2026-12-23T21:21:34Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "model-release",
+    "medical-vlm",
+    "process-supervision",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "MedTrace introduces a family of medical vision-language models (Med-VLMs) built on Qwen3.5 and trained with step-grounded reinforcement learning. The method decomposes each response into reading steps—examination, findings per image, and conclusion—verifies each step against existing image annotations, and credits reward only to the step that earned it, turning ordinary annotations into process supervision without reference reasoning traces. The authors construct MedTrace-Data to unify heterogeneous annotations into step-level references and compose multi-image, multi-slice, and knowledge-intensive queries. Scaled to 4B and 9B parameters and extended via MedTrace-Next (reasoning-oriented curation and second-stage RL), MedTrace-9B reaches 62.6% on MedFrameQA, and MedTrace-9B-Next achieves the highest average across six benchmarks. Under the same Stage 1 data and training budget, MedTrace outperforms five answer-level and two step-level RL baselines by 1.00 to 3.14 percentage points on the six-benchmark average.",
+  "summary_zh": "MedTrace 是一系列基于 Qwen3.5 构建的医学视觉语言模型（Med-VLM），采用步骤级强化学习训练。该方法将每个回答分解为阅读步骤（检查、每张图像的发现、结论），对照现有图像标注验证每一步，并仅将奖励归因于获得该奖励的步骤，从而无需参考推理轨迹即可将普通标注转化为过程监督。作者构建了 MedTrace-Data，将异构标注统一为步骤级参考，并组合多图像、多切片和知识密集型查询。模型扩展至 4B 和 9B 参数，并通过 MedTrace-Next（面向推理的数据整理与第二阶段强化学习）进一步扩展；MedTrace-9B 在 MedFrameQA 上达到 62.6%，MedTrace-9B-Next 在六个基准上取得最高平均分。在相同的 Stage 1 数据和训练预算下，MedTrace 在六基准平均分上领先五个答案级和两个步骤级强化学习基线 1.00 至 3.14 个百分点。",
+  "content_en": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, verify each step against existing image annotations, and credit the resulting reward only to the step that earned it, turning ordinary annotations into process supervision without reference reasoning traces. Existing annotations, however, are scattered across heterogeneous formats and rarely cover multi-image questions. We therefore construct MedTrace-Data, which unifies them into step-level references and composes multi-image, multi-slice, and knowledge-intensive queries whose references are known by construction. Scaled to 4B and 9B and extended via MedTrace-Next (reasoning-oriented curation and second-stage RL), our models excel across single- and multi-image regimes: \\textbf{MedTrace-9B} reaches 62.6\\% on MedFrameQA, while MedTrace-9B-Next achieves the highest average across six benchmarks. Under the same Stage~1 data and training budget, MedTrace leads five answer-level and two step-level RL baselines by 1.00 to 3.14 percentage points on the six-benchmark average.",
+  "content_zh": "带有可验证奖励的强化学习（RLVR）已推动了医学视觉语言模型（Med-VLMs）的发展，然而仅基于结果的监督使中间视觉推理过程无法得到验证。可靠的诊断要求在得出结论之前具备严谨的临床轨迹；将这一多步骤过程压缩为单一标量奖励，会使正确答案掩盖严重的视觉幻觉，同时使错误无法追溯。在本工作中，我们提出了 MedTrace，这是一系列基于 Qwen3.5 构建、通过步骤锚定强化学习训练的 Med-VLMs。具体而言，我们将每个回答分解为阅读步骤，从每张图像的检查与发现到最终结论，依据现有图像标注对每个步骤进行验证，并将由此产生的奖励仅归因于赢得该奖励的步骤，从而将普通标注转化为过程监督，而无需参考推理轨迹。然而，现有标注分散于异构格式中，且很少覆盖多图像问题。因此，我们构建了 MedTrace-Data，将其统一为步骤级参考，并组合出多图像、多切片和知识密集型查询，这些查询的参考由构造方式确定。扩展至 4B 和 9B 规模，并通过 MedTrace-Next（面向推理的数据整理与第二阶段 RL）进一步扩展后，我们的模型在单图像和多图像场景中均表现出色：\\textbf{MedTrace-9B} 在 MedFrameQA 上达到 62.6\\%，而 MedTrace-9B-Next 在六个基准上取得最高平均值。在相同的 Stage~1 数据和训练预算下，MedTrace 在六基准平均值上领先五个答案级和两个步骤级 RL 基线 1.00 至 3.14 个百分点。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

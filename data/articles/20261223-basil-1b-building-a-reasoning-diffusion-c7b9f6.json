@@ -1,0 +1,26 @@
+{
+  "id": "20261223-basil-1b-building-a-reasoning-diffusion-c7b9f6",
+  "url": "https://arxiv.org/abs/2612.37545",
+  "title_en": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+  "title_zh": "Basil 1B：资源高效训练构建推理扩散语言模型",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.37545",
+  "published": "2026-12-22T17:32:39Z",
+  "fetched_at": "2026-12-23T21:21:42Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "diffusion-model",
+    "model-release",
+    "reasoning",
+    "rl",
+    "efficient-training"
+  ],
+  "image": null,
+  "summary_en": "Basil 1B is a 1-billion-parameter block diffusion language model trained from scratch for reasoning in mathematics, code, and science. It uses uniform-state diffusion within 32-token blocks, a diffusion transformer with looped middle layers, and self-conditioning between denoising passes. Pretraining and fine-tuning consumed about 89B tokens and 1,500 H200 GPU-hours on a single node, with the full pipeline including reinforcement learning totaling roughly 2×10^21 FLOPs. After supervised fine-tuning, it is post-trained with RL, three domain experts are trained and merged with rescaled updates, and on four reasoning benchmarks it matches 1.7B–8B diffusion models trained with 55–185× more compute while outperforming autoregressive models of its size. Self-speculative decoding and a dedicated inference engine enable about 900 tokens/s on one H200 at best accuracy and over 1,400 tokens/s in FP8.",
+  "summary_zh": "Basil 1B 是一个从零训练的 10 亿参数块扩散语言模型，面向数学、代码和科学推理。它在 32 token 的块内使用均匀状态扩散，采用中间层循环的扩散 Transformer，并在去噪轮次间进行自条件化。预训练和微调消耗约 890 亿 token 和单节点 1,500 H200 GPU 小时，包含强化学习的完整流程约 2×10^21 FLOPs。监督微调后通过强化学习进行后训练，训练三个领域专家并合并，合并时对更新进行重缩放；在四个推理基准上，它匹配了训练算力高 55 至 185 倍的 1.7B–8B 扩散模型，并优于同规模自回归模型。自推测解码和专用推理引擎使其在单张 H200 上最佳精度下约 900 token/秒，FP8 下超过 1,400 token/秒。",
+  "content_en": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about $2\\times10^{21}$ FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component.",
+  "content_zh": "我们推出 Basil 1B，这是一个十亿参数的块扩散语言模型，从零开始训练，用于数学、代码和科学推理。预训练和微调使用了约 89B tokens 和单个节点上 1,500 H200 GPU-hours，整个流程（包括强化学习）约 $2\\times10^{21}$ FLOPs，远低于我们估计的对比模型。Basil 在 32 tokens 的块内使用均匀状态扩散，采用中间层循环的扩散 transformer，并在去噪过程之间进行自条件化。经过监督微调后，我们使用强化学习对其进行后训练，训练三个领域专家并将其合并，对每次合并更新进行重新缩放，使求和不会破坏模型。在四个推理基准上，Basil 与使用 55 到 185 倍更多计算训练的 1.7B 到 8B 参数扩散模型相当，并优于同等规模的自回归模型。自推测解码器和专用推理引擎使其每次前向传播可提交多个 tokens：在单个 H200 上以最佳准确率生成约 900 tokens per second，在 FP8 下超过 1,400。我们描述了完整配方：训练混合数据、每个阶段的成本，以及每个组件的作用。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
