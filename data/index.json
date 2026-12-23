@@ -88,6 +88,28 @@
     "norm_url": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
+    "id": "20261223-focal-credit-assignment-for-ultra-long-h-7fce8c",
+    "url": "https://arxiv.org/abs/2612.37570",
+    "title_en": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "title_zh": "FocalRL：面向超长时程智能体强化学习的焦点信用分配",
+    "source_name": "arXiv",
+    "published": "2026-12-22T17:42:52Z",
+    "fetched_at": "2026-12-23T23:31:18Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "credit-assignment",
+      "agentic-rl",
+      "llm",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper addresses credit assignment in long-horizon LLM agent training with outcome-based RL, where GRPO assigns identical trajectory-level advantages to all actions. Through policy-gradient analysis, the authors identify two mismatch sources: value shifts inherited from preceding history and stochasticity in subsequent interactions, and empirically show sharp value changes concentrate at a small fraction of actions. They propose FocalRL, which uses an LLM-based locator to find consequential errors in failed trajectories and generate repair rubrics, then restores the state before each error and samples bounded local continuations scored against those rubrics. These rubric-scored local groups are combined with outcome-scored full-trajectory groups for policy optimization. FocalRL outperforms GRPO and most related methods under the same rollout budget on BrowseComp, GAIA, and SWE-bench Verified, and a deep research agent built on Qwen3.5-9B reaches 57.9% accuracy on BrowseComp, a new state-of-the-art among sub-10B models.",
+    "summary_zh": "该论文针对基于结果的长时程 LLM 智能体强化学习中的信用分配难题：GRPO 对轨迹内所有动作赋予相同的轨迹级优势值。作者通过策略梯度分析指出，这种轨迹级优势与理想动作级信用之间存在两类失配来源——继承自前序历史的价值偏移，以及后续交互中的随机性；实证分析还发现，剧烈的价值变化集中在少数动作上。为此提出 FocalRL，利用基于 LLM 的定位器识别失败轨迹中的关键错误并生成修复评分标准（rubric），随后恢复到每个错误之前的交互状态并采样有界的局部续写，再按 rubric 评分。这些 rubric 评分的局部组与按结果评分的完整轨迹组共同用于策略优化。在相同 rollout 预算下，FocalRL 在 BrowseComp、GAIA 和 SWE-bench Verified 等代表性智能体搜索与编码基准上优于 GRPO 及多数相关方法；基于 Qwen3.5-9B 构建的深度研究智能体在 BrowseComp 上达到 57.9% 准确率，创下 10B 以下模型的新 SOTA。",
+    "norm_url": "https://arxiv.org/abs/2612.37570"
+  },
+  {
     "id": "20261223-basil-1b-building-a-reasoning-diffusion-c7b9f6",
     "url": "https://arxiv.org/abs/2612.37545",
     "title_en": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
@@ -218,6 +240,50 @@
     "summary_en": "SGLang v1.0.1 is a framework release that adds support for 21 new models across LLM/VLM, rerank, diffusion, and VLA categories, including Qwen4-35B-A3B, Mistral-Large-4, and Nemotron 3.5 variants. It introduces a training-free middle-layer loop option that raises gpt-oss-20b's AIME 2025 score by 7.6 points at low reasoning effort while using about 40% more reasoning tokens. Performance improvements include 1.8x-2.2x throughput for Muse Spark Open on 8x H200, roughly 2x faster DeepSeek-V4.1-Flash prefill on AMD MI355X, and 11%-19% higher GLM-5.3 throughput on 8x B200. The release also adds online NVFP4 quantization for dense models, direct loading of community GGUF and ComfyUI FP8 files, and a unified NVIDIA image for Blackwell and Rubin. It requires PyTorch 2.15 for CUDA 13.4 and changes Docker Hub repositories per platform.",
     "summary_zh": "SGLang v1.0.1 是一个框架版本更新，新增对 21 个模型的支持，覆盖 LLM/VLM、重排序、扩散模型和 VLA 类别，包括 Qwen4-35B-A3B、Mistral-Large-4 和 Nemotron 3.5 系列。该版本引入无需重新训练的中间层循环选项，使 gpt-oss-20b 在低推理强度下 AIME 2025 得分提高 7.6 分，推理 token 用量增加约 40%。性能方面，Muse Spark Open 在 8x H200 上吞吐提升 1.8x-2.2x，DeepSeek-V4.1-Flash 在 AMD MI355X 上 128K token 提示的 prefill 速度约提升一倍，GLM-5.3 在 8x B200 上吞吐提升 11%-19%。此外还支持稠密模型的在线 NVFP4 量化、直接加载社区 GGUF 和 ComfyUI FP8 文件，并提供同时支持 Blackwell 和 Rubin 的统一 NVIDIA 镜像。该版本需要 PyTorch 2.15 和 CUDA 13.4，并按平台调整了 Docker Hub 仓库布局。",
     "norm_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1"
+  },
+  {
+    "id": "20261223-rlpgr-reinforcement-learning-from-depend-cb2675",
+    "url": "https://arxiv.org/abs/2612.36261",
+    "title_en": "RLPgR: Reinforcement Learning from Dependency-Aware Progress Rewards",
+    "title_zh": "RLPgR：基于依赖感知进度奖励的强化学习",
+    "source_name": "arXiv",
+    "published": "2026-12-22T04:34:13Z",
+    "fetched_at": "2026-12-23T23:31:23Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "credit-assignment",
+      "grpo",
+      "progress-dependency-grap",
+      "math-reasoning"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces RLPgR, a method that addresses the uniform-broadcast failure mode of group-relative policy optimization (GRPO) by rescaling the group-relative advantage using a Progress Dependency Graph (PDG). Each rollout is parsed into a PDG where nodes represent milestone-level units with locally validatable artifacts and edges capture dependencies. RLPgR applies a small, bounded, sign-preserving rescaling factor at the node level, preserving outcome-governed rollout direction while improving credit assignment without reward-hacking drift. To reduce PDG construction cost, an open Qwen3-8B progress annotator is trained, amortizing a one-time proprietary bootstrap. Across five math reasoning benchmarks and multiple model families/sizes, RLPgR is competitive with strong outcome-RL and process-RL baselines, with controlled studies confirming gains stem from structured credit assignment.",
+    "summary_zh": "本文提出 RLPgR，通过依赖感知的进度依赖图（PDG）对 GRPO 的组相对优势进行重缩放，以解决其“均匀广播”失效模式。每个 rollout 被解析为 PDG，节点将连续步骤分组为具有局部可验证产物的里程碑级单元，边表示依赖关系。RLPgR 在节点级别应用一个小的、有界的、保号的重缩放因子，在保持结果导向的 rollout 方向的同时，使每步更新更好地反映其依赖角色，避免密集过程奖励的奖励黑客漂移。为降低 PDG 构建成本，训练了一个开放的 Qwen3-8B 进度标注器，摊销一次性专有引导成本。在五个数学推理基准和多个模型家族/规模上，RLPgR 与强结果 RL 和过程 RL 基线具有竞争力，三项对照研究证实增益来自结构化信用分配而非偶然调参。",
+    "norm_url": "https://arxiv.org/abs/2612.36261"
+  },
+  {
+    "id": "20261223-confucius4-t3po-simultaneous-translation-385380",
+    "url": "https://arxiv.org/abs/2612.36232",
+    "title_en": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+    "title_zh": "Confucius4-T3PO：基于帕累托策略优化的同声传译模型",
+    "source_name": "arXiv",
+    "published": "2026-12-22T03:51:00Z",
+    "fetched_at": "2026-12-23T23:31:28Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "simultaneous-translation",
+      "model-release",
+      "rl",
+      "llm",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "Confucius4-T3PO is a text-to-text simultaneous machine translation (SiMT) model trained via a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator, combining latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives and uses a Satisficing Pareto Advantage (SPA) that prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences. Built on Qwen2.5-14B-Instruct, the model achieves 86.95 COMET at a mean source-segment length of 4.50 words on ACL 60/60 English-Chinese, and 85.65 COMET at 2.82 words in its low-latency setting. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality-latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. The model is released at https://github.com/netease-youdao/Confucius4-T3PO.",
+    "summary_zh": "Confucius4-T3PO 是一个通过两阶段流程训练的文本到文本同声传译（SiMT）模型。第一阶段，句子级迭代束搜索分割（SIBS）以目标模型自身作为翻译器构建分段对齐数据，结合延迟引导的分割采样、软语言权重和以全文翻译质量评分的迭代束搜索，为流式冷启动提供模型对齐的监督。第二阶段，前沿感知轨迹 GRPO（FAT-GRPO）在采样轨迹中增加共享前缀的替代路径，并采用满足性帕累托优势（SPA），优先考虑质量感知的帕累托排名并调节排名内的延迟偏好。基于 Qwen2.5-14B-Instruct，该模型在 ACL 60/60 英中任务上以平均源段长 4.50 词达到 86.95 COMET，低延迟设置下以 2.82 词达到 85.65 COMET。在 RealSI、newstest2021 和 CoVoST 2 上的评估进一步刻画了其质量-延迟权衡，训练对比显示其前沿推进优于标量奖励 GRPO 基线。模型已发布于 https://github.com/netease-youdao/Confucius4-T3PO。",
+    "norm_url": "https://arxiv.org/abs/2612.36232"
   },
   {
     "id": "20261222-kimi-k3-2-flash-f21518",

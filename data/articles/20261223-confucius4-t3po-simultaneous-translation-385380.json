@@ -1,0 +1,26 @@
+{
+  "id": "20261223-confucius4-t3po-simultaneous-translation-385380",
+  "url": "https://arxiv.org/abs/2612.36232",
+  "title_en": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+  "title_zh": "Confucius4-T3PO：基于帕累托策略优化的同声传译模型",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.36232",
+  "published": "2026-12-22T03:51:00Z",
+  "fetched_at": "2026-12-23T23:31:28Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "simultaneous-translation",
+    "model-release",
+    "rl",
+    "llm",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "Confucius4-T3PO is a text-to-text simultaneous machine translation (SiMT) model trained via a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator, combining latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives and uses a Satisficing Pareto Advantage (SPA) that prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences. Built on Qwen2.5-14B-Instruct, the model achieves 86.95 COMET at a mean source-segment length of 4.50 words on ACL 60/60 English-Chinese, and 85.65 COMET at 2.82 words in its low-latency setting. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality-latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. The model is released at https://github.com/netease-youdao/Confucius4-T3PO.",
+  "summary_zh": "Confucius4-T3PO 是一个通过两阶段流程训练的文本到文本同声传译（SiMT）模型。第一阶段，句子级迭代束搜索分割（SIBS）以目标模型自身作为翻译器构建分段对齐数据，结合延迟引导的分割采样、软语言权重和以全文翻译质量评分的迭代束搜索，为流式冷启动提供模型对齐的监督。第二阶段，前沿感知轨迹 GRPO（FAT-GRPO）在采样轨迹中增加共享前缀的替代路径，并采用满足性帕累托优势（SPA），优先考虑质量感知的帕累托排名并调节排名内的延迟偏好。基于 Qwen2.5-14B-Instruct，该模型在 ACL 60/60 英中任务上以平均源段长 4.50 词达到 86.95 COMET，低延迟设置下以 2.82 词达到 85.65 COMET。在 RealSI、newstest2021 和 CoVoST 2 上的评估进一步刻画了其质量-延迟权衡，训练对比显示其前沿推进优于标量奖励 GRPO 基线。模型已发布于 https://github.com/netease-youdao/Confucius4-T3PO。",
+  "content_en": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
+  "content_zh": "同声机器翻译（SiMT）必须在每一步通过不可撤销的 READ/WRITE 决策，在翻译质量与延迟之间取得平衡。将大语言模型适配到这一场景，既需要合适的流式监督，也需要对相互冲突的目标进行有效优化。我们提出 Confucius4-T3PO，这是一个通过两阶段流水线训练的文本到文本 SiMT 模型。首先，句子级迭代束搜索分割（SIBS）以目标模型自身作为翻译器构建分段对齐数据。它结合延迟引导的分段采样与软语言权重，以及由全文翻译质量评分的迭代束搜索，为流式冷启动提供与模型对齐的监督。其次，前沿感知轨迹 GRPO（FAT-GRPO）为采样的 rollout 增补共享前缀的备选轨迹，以探索更早或更晚的提交时机。其满意帕累托优势（SPA）优先考虑质量感知的帕累托排名，并调节同排名内的延迟偏好，而非按固定权重的标量奖励对所有轨迹排序。这鼓励探索质量—延迟权衡，同时抑制低质量、低延迟的捷径。基于 Qwen2.5-14B-Instruct 构建，我们的模型在 ACL 60/60 英—中上以平均源段长度 4.50 词达到 86.95 COMET；其低延迟设置在 2.82 词时达到 85.65 COMET。在 RealSI、newstest2021 和 CoVoST 2 上的评估进一步刻画了其质量—延迟权衡，训练对比表明其前沿推进程度优于标量奖励 GRPO 基线。我们在 https://github.com/netease-youdao/Confucius4-T3PO 发布该模型。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

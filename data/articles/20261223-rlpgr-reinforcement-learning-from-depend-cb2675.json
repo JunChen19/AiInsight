@@ -1,0 +1,26 @@
+{
+  "id": "20261223-rlpgr-reinforcement-learning-from-depend-cb2675",
+  "url": "https://arxiv.org/abs/2612.36261",
+  "title_en": "RLPgR: Reinforcement Learning from Dependency-Aware Progress Rewards",
+  "title_zh": "RLPgR：基于依赖感知进度奖励的强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.36261",
+  "published": "2026-12-22T04:34:13Z",
+  "fetched_at": "2026-12-23T23:31:23Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "credit-assignment",
+    "grpo",
+    "progress-dependency-grap",
+    "math-reasoning"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces RLPgR, a method that addresses the uniform-broadcast failure mode of group-relative policy optimization (GRPO) by rescaling the group-relative advantage using a Progress Dependency Graph (PDG). Each rollout is parsed into a PDG where nodes represent milestone-level units with locally validatable artifacts and edges capture dependencies. RLPgR applies a small, bounded, sign-preserving rescaling factor at the node level, preserving outcome-governed rollout direction while improving credit assignment without reward-hacking drift. To reduce PDG construction cost, an open Qwen3-8B progress annotator is trained, amortizing a one-time proprietary bootstrap. Across five math reasoning benchmarks and multiple model families/sizes, RLPgR is competitive with strong outcome-RL and process-RL baselines, with controlled studies confirming gains stem from structured credit assignment.",
+  "summary_zh": "本文提出 RLPgR，通过依赖感知的进度依赖图（PDG）对 GRPO 的组相对优势进行重缩放，以解决其“均匀广播”失效模式。每个 rollout 被解析为 PDG，节点将连续步骤分组为具有局部可验证产物的里程碑级单元，边表示依赖关系。RLPgR 在节点级别应用一个小的、有界的、保号的重缩放因子，在保持结果导向的 rollout 方向的同时，使每步更新更好地反映其依赖角色，避免密集过程奖励的奖励黑客漂移。为降低 PDG 构建成本，训练了一个开放的 Qwen3-8B 进度标注器，摊销一次性专有引导成本。在五个数学推理基准和多个模型家族/规模上，RLPgR 与强结果 RL 和过程 RL 基线具有竞争力，三项对照研究证实增益来自结构化信用分配而非偶然调参。",
+  "content_en": "Group-relative policy optimization (GRPO) provides a stable recipe for outcome-based RL on language model reasoning, but its credit assignment is coarse: it broadcasts a single trajectory advantage to every token, regardless of how individual steps contribute to the outcome. We call this the uniform-broadcast failure mode and address it with RLPgR, a dependency-aware rescaling of the existing GRPO advantage. RLPgR parses each rollout into a Progress Dependency Graph (PDG), where each node groups a contiguous span of steps into a milestone-level unit with a locally validatable artifact, and directed edges connect a node to the artifacts it depends on. Using the PDG, RLPgR rescales the group-relative advantage by a small, bounded, sign-preserving factor at the node level. This preserves the outcome-governed rollout direction while each step's update better reflects its dependency role, avoiding the reward-hacking drift of densely shaped process rewards. To reduce PDG construction cost, we train an open Qwen3-8B progress annotator amortizing a one-time proprietary bootstrap. Across model families and sizes on five math reasoning benchmarks, RLPgR is competitive with strong outcome-RL and process-RL baselines. Three controlled studies (scaling-strength sensitivity, segment-level baselines, and PDG label perturbation) support the view that the gain comes from structured credit assignment rather than incidental tuning.",
+  "content_zh": "群体相对策略优化（GRPO）为基于结果的语言模型推理强化学习提供了一套稳定的方案，但其信用分配较为粗糙：它将单一轨迹优势广播到每一个 token，而不考虑各个步骤对结果的贡献。我们称这一现象为均匀广播失效模式，并用 RLPgR 加以解决——它是对现有 GRPO 优势的依赖感知重缩放。RLPgR 将每次 rollout 解析为进度依赖图（PDG），其中每个节点将一段连续的步骤归组为一个里程碑级单元，并附带一个可局部验证的产物，有向边将节点连接到其所依赖的产物。借助 PDG，RLPgR 在节点层面以一个小的、有界的、保持符号的因子对群体相对优势进行重缩放。这保留了由结果主导的 rollout 方向，同时每个步骤的更新能更好地反映其依赖角色，避免了密集过程奖励所带来的奖励黑客漂移。为降低 PDG 构建成本，我们训练了一个开放的 Qwen3-8B 进度标注器，以摊销一次性的专有引导成本。在五个数学推理基准上，跨模型家族与规模，RLPgR 与强结果强化学习和过程强化学习基线相比具有竞争力。三项对照研究（缩放强度敏感性、片段级基线和 PDG 标签扰动）支持这一观点：增益来自结构化的信用分配，而非偶然的调参。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
