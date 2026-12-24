@@ -1,0 +1,26 @@
+{
+  "id": "20261224-diversity-preserving-rlvr-via-informatio-cc441e",
+  "url": "https://arxiv.org/abs/2612.38168",
+  "title_en": "Diversity-Preserving RLVR via Information Projection",
+  "title_zh": "通过信息投影实现保持多样性的RLVR",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.38168",
+  "published": "2026-12-23T02:08:22Z",
+  "fetched_at": "2026-12-24T21:19:45Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "rlvr",
+    "policy-optimization",
+    "diversity",
+    "information-projection"
+  ],
+  "image": null,
+  "summary_en": "The paper addresses over-sharpening in Reinforcement Learning with Verifiable Rewards (RLVR), such as GRPO, which reduces solution diversity. It proposes β-Bregman Policy Optimization (βBPO), a family of representation-based policy updates derived from information-projection dynamics under β-Bregman divergences, using divergence from the base policy as a proxy for diversity loss. In a tabular model, the authors characterize the projection flow and prove it minimizes the corresponding divergence at every attained reward level. Experiments on Hyper-Grid and HypoSpace show βBPO attains reward-maximizing policies while preserving diversity among high-reward actions. On mathematical reasoning, βBPO maintains competitive Pass@1, improves Pass@k at large sampling budgets, and achieves the KL-divergence-accuracy Pareto frontier.",
+  "summary_zh": "本文针对可验证奖励强化学习（RLVR，如GRPO）中的过度锐化问题，提出通过信息投影来保持基础模型的响应多样性。作者提出β-Bregman策略优化（βBPO），这是一类基于表示的策略更新方法，源于β-Bregman散度下的信息投影动力学，并以与基础策略的散度作为多样性损失的代理。在表格模型中，作者刻画了投影流并证明其在每个达到的奖励水平上最小化与基础策略的相应散度。在Hyper-Grid任务和HypoSpace基准上的实验表明，βBPO在获得奖励最大化策略的同时保持了高奖励动作间的多样性。在数学推理上的大量实验进一步显示，βBPO在保持有竞争力的Pass@1的同时，在大采样预算下提升了Pass@k，并达到了KL散度-准确率的帕累托前沿。",
+  "content_en": "Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models. Although GRPO improves reasoning accuracy, it can also over-sharpen model output distributions, suppressing alternative correct responses and reducing solution diversity. We mitigate this issue through information projection, seeking the policy that best preserves the response diversity of the base model at a target expected reward. Divergence from the base policy serves as a proxy for diversity loss. To this end, we propose $β$-Bregman Policy Optimization ($β$BPO), a family of representation-based policy updates derived from information-projection dynamics under $β$-Bregman divergences. In a tabular model, we characterize the resulting projection flow and prove that it minimizes the corresponding divergence from the base policy at every attained reward level. Experiments on the Hyper-Grid task and HypoSpace benchmark illustrate that $β$BPO attains a reward-maximizing policy while preserving diversity among high-reward actions. Extensive experiments on mathematical reasoning further show that $β$BPO maintains competitive Pass@1 while improving Pass@$k$ at large sampling budgets, and achieves the $KL$-divergence-accuracy Pareto frontier, supporting information projection as a principled framework for mitigating over-sharpening during RLVR.",
+  "content_zh": "以 Group Relative Policy Optimization（GRPO）为代表的可验证奖励强化学习（Reinforcement Learning with Verifiable Rewards，RLVR）被广泛用于现代生成模型的后期训练。尽管 GRPO 提高了推理准确率，但它也会过度锐化模型输出分布，抑制其他正确答案并降低解的多样性。我们通过信息投影来缓解这一问题，即在目标期望奖励下寻求最能保留基础模型响应多样性的策略。与基础策略的散度可作为多样性损失的代理指标。为此，我们提出 $β$-Bregman Policy Optimization（$β$BPO），这是一族基于表示的策略更新方法，源自 $β$-Bregman 散度下的信息投影动力学。在表格模型中，我们刻画了由此产生的投影流，并证明其在每个达到的奖励水平上都最小化了与基础策略的相应散度。在 Hyper-Grid 任务和 HypoSpace 基准上的实验表明，$β$BPO 在实现奖励最大化策略的同时，保留了高奖励动作之间的多样性。在数学推理上的大量实验进一步表明，$β$BPO 在保持有竞争力的 Pass@1 的同时，在大采样预算下提高了 Pass@$k$，并达到了 $KL$-散度-准确率 Pareto 前沿，支持将信息投影作为缓解 RLVR 过程中过度锐化的原则性框架。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

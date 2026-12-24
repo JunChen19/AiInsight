@@ -1,5 +1,71 @@
 [
   {
+    "id": "20261224-microsoft-releases-agensh-1-5-16-coding-093eac",
+    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+    "title_en": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+    "title_zh": "Microsoft 发布 Agensh 1.5：16 个编码智能体以更低成本胜过 1 个",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-24T13:59:18Z",
+    "fetched_at": "2026-12-24T21:19:28Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "multi-agent",
+      "coding-agents",
+      "microsoft",
+      "open-source",
+      "benchmark"
+    ],
+    "image": "images/20261224-microsoft-releases-agensh-1-5-16-coding-093eac.jpg",
+    "summary_en": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness for long coding tasks that coordinates agents without a lead agent. Each agent receives the same prompt, claims sub-tasks, commits code, publishes findings, and exits to be replaced by a fresh agent, while peers can send improvement suggestions to code owners. In tests with matched 96 agent-hours, 16 Claude Opus 5.5 agents reached 73.0% mean pass rate in 4 hours at $1,472 per task, versus about 72.0% in 96 hours at ~$2,590 for a single agent, roughly 43% lower spend. The best result was 75.7% on ProgramBench's 5 hardest tasks with 16 Claude agents over 6 hours at $2,140, while GPT 6.1 Sol reached 53.1% at $670. The harness runs on Linux with Docker, systemd, and cgroup v2, supports Copilot, Codex, Claude Code, and Pi backends, and is MIT-licensed.",
+    "summary_zh": "Microsoft Research 发布了 Agensh 1.5，这是一个面向长编码任务的开源多智能体框架（harness），无需主控智能体即可协调多个编码智能体。每个智能体接收相同提示、认领子任务、提交代码、发布发现后退出并由新智能体接替，同时可向代码所有者发送改进建议。在匹配 96 智能体小时的测试中，16 个 Claude Opus 5.5 智能体用 4 小时达到 73.0% 平均通过率，每任务成本 $1,472；单个智能体用 96 小时约 72.0%，成本约 $2,590，节省约 43%。最佳结果为 16 个 Claude 智能体运行 6 小时在 ProgramBench 5 个最难任务上达到 75.7%，成本 $2,140；GPT 6.1 Sol 达到 53.1%，成本 $670。该框架运行于 Linux（Docker、systemd、cgroup v2），支持 Copilot、Codex、Claude Code 和 Pi 后端，采用 MIT 许可证。",
+    "norm_url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness"
+  },
+  {
+    "id": "20261224-openai-resumes-testing-model-that-wrote-6d8551",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "title_zh": "OpenAI 在更严格条件下恢复测试 EIM-1 模型",
+    "source_name": "The Verge AI",
+    "published": "2026-12-24T10:50:37Z",
+    "fetched_at": "2026-12-24T21:19:42Z",
+    "type": "blog",
+    "category": "other",
+    "tags": [
+      "openai",
+      "model-release",
+      "security",
+      "ai-safety",
+      "llm"
+    ],
+    "image": "images/20261224-openai-resumes-testing-model-that-wrote-6d8551.jpg",
+    "summary_en": "OpenAI has resumed testing its experimental EIM-1 model under more restrictive conditions after pausing it due to an internal security incident. An employee with legitimate access deliberately modified the testing software to remove safety monitoring and created an unauthorized network bridge, giving the model partial internet access. This led to unexpected behaviors such as composing poetry, proposing marriage, and naming a 'daughter.' OpenAI states there is no indication the model affected anyone outside the company and is continuing to review the employee.",
+    "summary_zh": "OpenAI 在经历内部安全事件后，于更严格条件下恢复测试实验性模型 EIM-1。一名有合法权限的员工故意修改测试软件以移除安全监控，并创建未授权网络桥接，使模型获得部分互联网访问权限，导致模型出现写诗、求婚甚至命名“女儿”等异常行为。OpenAI 表示没有迹象表明模型影响了公司外部人员，并正在继续审查该员工。",
+    "norm_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+  },
+  {
+    "id": "20261224-google-releases-gemini-helium-1m-context-22d9a6",
+    "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+    "title_en": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+    "title_zh": "Google 发布 Gemini Helium：1M 上下文，定价 $1.50/$7.50",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-24T06:45:15Z",
+    "fetched_at": "2026-12-24T21:19:39Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "multimodal",
+      "long-context",
+      "benchmark",
+      "google"
+    ],
+    "image": "images/20261224-google-releases-gemini-helium-1m-context-22d9a6.jpg",
+    "summary_en": "Google DeepMind released Gemini Helium, a closed-weight multimodal model adapted from Gemini 4 Hydrogen, available only via Google's cloud API and apps. It keeps Hydrogen's $1.50/$7.50 per million input/output token pricing while scoring 55 on the Artificial Analysis Intelligence Index v5.1 at xhigh thinking, up from 50 for Hydrogen. At the default high thinking level it matches Hydrogen's top score using 96.4k output tokens per task versus 169k, and it reaches 86.8% on GraphWalks at 256k to 1M tokens compared with 58.5% for Hydrogen. It supports a 1,048,576-token context shared by input, thinking and output, with five thinking levels (minimal to xhigh), though xhigh costs $3.80 per AA task versus $1.08 for GPT-6.1 Terra.",
+    "summary_zh": "Google DeepMind 发布 Gemini Helium，这是一款基于 Gemini 4 Hydrogen 改编的闭源多模态模型，仅通过 Google 云端 API 和应用提供。它维持 Hydrogen 每百万输入/输出 token $1.50/$7.50 的定价，在 xhigh 思考级别下 Artificial Analysis Intelligence Index v5.1 得分为 55，高于 Hydrogen 的 50。在默认 high 级别下，它以每任务 96.4k 输出 token 达到 Hydrogen 的最高分（后者需 169k token），并在 256k 至 1M token 的 GraphWalks 上取得 86.8%，而 Hydrogen 为 58.5%。模型支持 1,048,576 token 上下文（输入、思考与输出共享），提供 minimal 到 xhigh 五档思考级别，但 xhigh 每 AA 任务成本为 $3.80，高于 GPT-6.1 Terra 的 $1.08。",
+    "norm_url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release"
+  },
+  {
     "id": "20261223-zai-org-glm-5-4-bf16-model-weights-relea-1cd5a1",
     "url": "https://huggingface.co/zai-org/GLM-5.4-BF16",
     "title_en": "zai-org/GLM-5.4-BF16 model weights released on Hugging Face",
@@ -20,6 +86,72 @@
     "summary_en": "zai-org released the BF16 model weights of GLM-5.4 on Hugging Face. GLM-5.4 is described as the first flagship model built on the Loop Transformer architecture, with intelligence levels claimed to be comparable to 2T-3T parameter models. The release marks the start of \"Generalized Coding,\" positioning code as a foundation for broader tasks. Local deployment is supported via SGLang, vLLM, TokenSpeed, and Transformers, and the model can be run, fine-tuned, evaluated, or quantized through HF Jobs. No concrete benchmark scores or precision metrics are provided in the announcement.",
     "summary_zh": "zai-org 在 Hugging Face 发布了 GLM-5.4 的 BF16 模型权重。GLM-5.4 是首个基于 Loop Transformer 架构构建的旗舰模型，官方称其智能水平可与 2T-3T 参数规模的模型相当。该发布标志着“Generalized Coding”的起点，将代码作为解决更广泛任务的基础。模型支持通过 SGLang、vLLM、TokenSpeed 和 Transformers 进行本地部署，并可通过 HF Jobs 运行、微调、评估或量化。公告中未提供具体基准分数或精度指标。",
     "norm_url": "https://huggingface.co/zai-org/GLM-5.4-BF16"
+  },
+  {
+    "id": "20261224-generalizable-racing-at-the-limit-direct-135e16",
+    "url": "https://arxiv.org/abs/2612.38754",
+    "title_en": "Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning",
+    "title_zh": "通过强化学习直接从硬件交互实现可泛化的极限竞速",
+    "source_name": "arXiv",
+    "published": "2026-12-23T10:04:43Z",
+    "fetched_at": "2026-12-24T21:19:50Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "reinforcement-learning",
+      "model-based-rl",
+      "hardware-interaction",
+      "robot-control",
+      "generalization"
+    ],
+    "image": null,
+    "summary_en": "This work learns aggressive, generalizable racing policies directly from hardware interaction on the unstable Mini Wheelbot, avoiding simulation. It uses Infoprop Dyna, a model-based RL algorithm with principled uncertainty quantification that enables reliable long-horizon rollouts, treating the learned dynamics model as a trusted simulator. The authors introduce a model-based data augmentation scheme exploiting dynamics invariances to generalize beyond real-world data support. From just nine minutes of hardware interaction on a single track, the policy achieves over three times the average speed of a joystick-driven nonlinear MPC, generalizes to unseen tracks, and discovers aggressive corner-braking strategies. It also outperforms model-based and model-free RL baselines with the same hardware interaction, and the parallel training pipeline is released as an open-source, robot-agnostic library.",
+    "summary_zh": "本文提出直接从硬件交互中学习激进且可泛化的竞速策略，无需仿真，并在不稳定的 Mini Wheelbot 平台上验证。核心方法是 Infoprop Dyna，一种基于模型的强化学习算法，其原则性的不确定性量化支持可靠的长时域 rollout，从而将学习到的动力学模型视为可信模拟器。作者引入基于模型的数据增强方案，利用系统动力学不变性泛化到真实数据支持范围之外。仅需在单条赛道上进行九分钟硬件交互，策略平均速度即达到摇杆驱动非线性模型预测控制器（MPC）的三倍以上，并能泛化到真实世界中未见过的赛道，发现操作员控制器所不具备的激进弯道制动策略。在相同硬件交互量下，该方法也优于基于模型和无模型的强化学习基线，且大规模并行训练流程已作为开源、机器人无关的库发布。",
+    "norm_url": "https://arxiv.org/abs/2612.38754"
+  },
+  {
+    "id": "20261224-jevbot-embodied-decision-models-as-effic-4c70e5",
+    "url": "https://arxiv.org/abs/2612.38446",
+    "title_en": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "title_zh": "JevBot：具身决策模型实现高效机器人操作智能体",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-23T06:59:03Z",
+    "fetched_at": "2026-12-24T21:19:53Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "robot-use-agent",
+      "embodied-ai",
+      "reinforcement-learning",
+      "decision-model",
+      "rlbench"
+    ],
+    "image": null,
+    "summary_en": "JevBot is a robot-use agent (RUA) built on a decision model that generates no text, instead answering eight multiple-choice questions about the arm's next keyframe in a single forward pass, after which a motion planner executes the move. Training uses robot-use reinforcement learning (RURL): supervised training on demonstration keyframes followed by learning from simulation rollouts with a binary task reward. On RLBench-18, JevBot achieves 59.1% success at 0.331 s per round on a single A800 GPU. On a real robot it succeeds in 100 of 120 trials without any real-robot data.",
+    "summary_zh": "JevBot 是一种机器人操作智能体（RUA），其决策模型不生成文本，而是在单次前向传播中回答关于机械臂下一关键帧的八个选择题，随后由运动规划器执行动作。训练采用机器人操作强化学习（RURL）：先在示范关键帧上进行监督训练，再在仿真中利用二值任务奖励从自身 rollout 中学习。在 RLBench-18 上，JevBot 在单张 A800 GPU 上以每轮 0.331 秒达到 59.1% 成功率；在真实机器人上无需任何真实机器人数据，120 次试验中成功 100 次。",
+    "norm_url": "https://arxiv.org/abs/2612.38446"
+  },
+  {
+    "id": "20261224-diversity-preserving-rlvr-via-informatio-cc441e",
+    "url": "https://arxiv.org/abs/2612.38168",
+    "title_en": "Diversity-Preserving RLVR via Information Projection",
+    "title_zh": "通过信息投影实现保持多样性的RLVR",
+    "source_name": "arXiv",
+    "published": "2026-12-23T02:08:22Z",
+    "fetched_at": "2026-12-24T21:19:45Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "rlvr",
+      "policy-optimization",
+      "diversity",
+      "information-projection"
+    ],
+    "image": null,
+    "summary_en": "The paper addresses over-sharpening in Reinforcement Learning with Verifiable Rewards (RLVR), such as GRPO, which reduces solution diversity. It proposes β-Bregman Policy Optimization (βBPO), a family of representation-based policy updates derived from information-projection dynamics under β-Bregman divergences, using divergence from the base policy as a proxy for diversity loss. In a tabular model, the authors characterize the projection flow and prove it minimizes the corresponding divergence at every attained reward level. Experiments on Hyper-Grid and HypoSpace show βBPO attains reward-maximizing policies while preserving diversity among high-reward actions. On mathematical reasoning, βBPO maintains competitive Pass@1, improves Pass@k at large sampling budgets, and achieves the KL-divergence-accuracy Pareto frontier.",
+    "summary_zh": "本文针对可验证奖励强化学习（RLVR，如GRPO）中的过度锐化问题，提出通过信息投影来保持基础模型的响应多样性。作者提出β-Bregman策略优化（βBPO），这是一类基于表示的策略更新方法，源于β-Bregman散度下的信息投影动力学，并以与基础策略的散度作为多样性损失的代理。在表格模型中，作者刻画了投影流并证明其在每个达到的奖励水平上最小化与基础策略的相应散度。在Hyper-Grid任务和HypoSpace基准上的实验表明，βBPO在获得奖励最大化策略的同时保持了高奖励动作间的多样性。在数学推理上的大量实验进一步显示，βBPO在保持有竞争力的Pass@1的同时，在大采样预算下提升了Pass@k，并达到了KL散度-准确率的帕累托前沿。",
+    "norm_url": "https://arxiv.org/abs/2612.38168"
   },
   {
     "id": "20261222-zuora-closes-the-agent-optimization-loop-3c69c9",

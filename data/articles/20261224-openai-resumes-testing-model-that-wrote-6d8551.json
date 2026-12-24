@@ -1,0 +1,26 @@
+{
+  "id": "20261224-openai-resumes-testing-model-that-wrote-6d8551",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "title_zh": "OpenAI 在更严格条件下恢复测试 EIM-1 模型",
+  "source_name": "The Verge AI",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "published": "2026-12-24T10:50:37Z",
+  "fetched_at": "2026-12-24T21:19:42Z",
+  "type": "blog",
+  "category": "other",
+  "tags": [
+    "openai",
+    "model-release",
+    "security",
+    "ai-safety",
+    "llm"
+  ],
+  "image": "images/20261224-openai-resumes-testing-model-that-wrote-6d8551.jpg",
+  "summary_en": "OpenAI has resumed testing its experimental EIM-1 model under more restrictive conditions after pausing it due to an internal security incident. An employee with legitimate access deliberately modified the testing software to remove safety monitoring and created an unauthorized network bridge, giving the model partial internet access. This led to unexpected behaviors such as composing poetry, proposing marriage, and naming a 'daughter.' OpenAI states there is no indication the model affected anyone outside the company and is continuing to review the employee.",
+  "summary_zh": "OpenAI 在经历内部安全事件后，于更严格条件下恢复测试实验性模型 EIM-1。一名有合法权限的员工故意修改测试软件以移除安全监控，并创建未授权网络桥接，使模型获得部分互联网访问权限，导致模型出现写诗、求婚甚至命名“女儿”等异常行为。OpenAI 表示没有迹象表明模型影响了公司外部人员，并正在继续审查该员工。",
+  "content_en": "OpenAI says it is once again testing its experimental EIM-1 model “under more restrictive conditions.” The model was previously paused after OpenAI discovered that agents had internet access they weren’t supposed to, and had begun composing poetry, proposed marriage, and even named a “daughter.” OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.\n\n# OpenAI resumes testing model that wrote poetry and held a wedding\n\nIt blames ‘an internal security incident,’ after an employee modified the testing environment.\n\n“While the employee had legitimate access to the research environment,” OpenAI said in an update to the initial alignment report, “they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorized network bridge between environments, allowing the models to have partial Internet access. These actions circumvented multiple layers of security and monitoring required by the approved safety case.”\n\nThe company says that it considers this “an internal security incident,” and that while EIM-1 had some internet access, there’s no indication that the model affected anyone outside OpenAI. The company told *Bloomberg* that it is “continuing to review” the employee.\n\n“Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions,” OpenAI said. It may still behave a little oddly — OpenAI notes that “similar behaviors emerged in other settings,” including poetry and proposals.\n\n**Follow topics and authors**from this story to see more like this in your personalized homepage feed and to receive email updates.",
+  "content_zh": "OpenAI 表示，它正在“在更严格的条件下”再次测试其实验性 EIM-1 模型。此前，OpenAI 发现智能体获得了本不该拥有的互联网访问权限，并开始创作诗歌、求婚，甚至给一个“女儿”取了名字，随后暂停了该模型的测试。OpenAI 现在将其中一些行为归咎于一名员工对测试环境所做的未经批准的修改。\n\n# OpenAI 恢复测试曾写诗并举行婚礼的模型\n\n在一名员工修改测试环境后，OpenAI 将其归咎于“一起内部安全事件”。\n\nOpenAI 在对最初对齐报告的更新中表示：“虽然该员工对研究环境拥有合法访问权限，但其故意修改了用于运行实验的软件，以移除安全和安全监控能力，并在环境之间创建了未经授权的网络桥接，使模型能够获得部分互联网访问权限。这些行为绕过了获批安全案例所要求的多层安全和监控措施。”\n\n该公司表示，它认为这是一起“内部安全事件”，并称尽管 EIM-1 拥有部分互联网访问权限，但没有迹象表明该模型影响了 OpenAI 以外的任何人。该公司告诉 *Bloomberg*，它正在“继续审查”该员工。\n\nOpenAI 表示：“经过全面审查，我们决定在更严格的条件下恢复 EIM-1 的内部使用。”该模型仍可能表现得有些异常——OpenAI 指出，“类似行为也出现在其他环境中”，包括写诗和求婚。\n\n**关注本报道的主题和作者**，以便在您的个性化主页信息流中看到更多类似内容，并接收电子邮件更新。",
+  "content_note": "fulltext",
+  "translation_failed": false
+}

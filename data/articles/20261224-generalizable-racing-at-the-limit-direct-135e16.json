@@ -1,0 +1,26 @@
+{
+  "id": "20261224-generalizable-racing-at-the-limit-direct-135e16",
+  "url": "https://arxiv.org/abs/2612.38754",
+  "title_en": "Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning",
+  "title_zh": "通过强化学习直接从硬件交互实现可泛化的极限竞速",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.38754",
+  "published": "2026-12-23T10:04:43Z",
+  "fetched_at": "2026-12-24T21:19:50Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reinforcement-learning",
+    "model-based-rl",
+    "hardware-interaction",
+    "robot-control",
+    "generalization"
+  ],
+  "image": null,
+  "summary_en": "This work learns aggressive, generalizable racing policies directly from hardware interaction on the unstable Mini Wheelbot, avoiding simulation. It uses Infoprop Dyna, a model-based RL algorithm with principled uncertainty quantification that enables reliable long-horizon rollouts, treating the learned dynamics model as a trusted simulator. The authors introduce a model-based data augmentation scheme exploiting dynamics invariances to generalize beyond real-world data support. From just nine minutes of hardware interaction on a single track, the policy achieves over three times the average speed of a joystick-driven nonlinear MPC, generalizes to unseen tracks, and discovers aggressive corner-braking strategies. It also outperforms model-based and model-free RL baselines with the same hardware interaction, and the parallel training pipeline is released as an open-source, robot-agnostic library.",
+  "summary_zh": "本文提出直接从硬件交互中学习激进且可泛化的竞速策略，无需仿真，并在不稳定的 Mini Wheelbot 平台上验证。核心方法是 Infoprop Dyna，一种基于模型的强化学习算法，其原则性的不确定性量化支持可靠的长时域 rollout，从而将学习到的动力学模型视为可信模拟器。作者引入基于模型的数据增强方案，利用系统动力学不变性泛化到真实数据支持范围之外。仅需在单条赛道上进行九分钟硬件交互，策略平均速度即达到摇杆驱动非线性模型预测控制器（MPC）的三倍以上，并能泛化到真实世界中未见过的赛道，发现操作员控制器所不具备的激进弯道制动策略。在相同硬件交互量下，该方法也优于基于模型和无模型的强化学习基线，且大规模并行训练流程已作为开源、机器人无关的库发布。",
+  "content_en": "Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits. Most RL approaches train policies in randomized simulation and deploy them on hardware. However, doing so requires substantial engineering to design accurate simulators and domain randomization strategies that capture complex near-limit dynamics. In this work, we instead learn aggressive, generalizable racing directly from hardware interaction on a challenging, unstable platform, the Mini Wheelbot. Central to our approach is Infoprop Dyna, a recent model-based RL algorithm whose principled uncertainty quantification yields reliable long-horizon rollouts. This enables us to treat the learned dynamics model as a trusted simulator. Therefore, we can readily adopt strategies from the sim-to-real playbook, such as task context randomization and large-scale parallelization. We introduce a model-based data augmentation scheme that exploits the system's dynamics invariances to generalize beyond the strict support of real-world data. From just nine minutes of hardware interaction on a single track, we achieve more than three times the average speed of a joystick-driven nonlinear model predictive controller. The learned policy generalizes to tracks never seen in the real world, discovering aggressive corner-braking strategies absent from this operator-driven controller. It also outperforms model-based and model-free RL baselines given the same amount of hardware interaction. We release our large-scale parallel training pipeline as an open-source, robot-agnostic library, along with training and evaluation videos: https://github.com/dsubhasish09/Infoprop-JAX.",
+  "content_zh": "强化学习（RL）是一种将敏捷机器人推向性能极限的常用方法。大多数 RL 方法在随机化仿真中训练策略，并将其部署到硬件上。然而，这样做需要大量工程工作来设计精确的仿真器和域随机化策略，以捕捉复杂的近极限动力学。在本工作中，我们转而直接在具有挑战性且不稳定的平台 Mini Wheelbot 上通过硬件交互学习激进且可泛化的竞速策略。我们方法的核心是 Infoprop Dyna，一种近期提出的基于模型的 RL 算法，其有原则的不确定性量化能够产生可靠的长时域 rollout。这使我们能够将学习到的动力学模型视为可信的仿真器。因此，我们可以轻松采用 sim-to-real 方法体系中的策略，例如任务上下文随机化和大规模并行化。我们提出了一种基于模型的数据增强方案，利用系统的动力学不变性来泛化到真实世界数据的严格支撑集之外。仅通过在单条赛道上的九分钟硬件交互，我们就达到了摇杆驱动的非线性模型预测控制器平均速度的三倍以上。学习到的策略能够泛化到真实世界中从未见过的赛道，并发现了该操作员驱动控制器所不具备的激进弯道制动策略。在相同硬件交互量下，它同样优于基于模型和无模型的 RL 基线。我们将大规模并行训练流水线作为开源、机器人无关的库发布，并附上训练与评估视频：https://github.com/dsubhasish09/Infoprop-JAX。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
