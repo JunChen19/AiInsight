@@ -1,0 +1,26 @@
+{
+  "id": "20261224-agent-venus-advancing-the-capability-saf-9a367a",
+  "url": "https://arxiv.org/abs/2612.39625",
+  "title_en": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "title_zh": "Agent-Venus：高效智能体智能中的能力-安全前沿",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.39625",
+  "published": "2026-12-23T17:59:36Z",
+  "fetched_at": "2026-12-24T23:15:24Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "agent",
+    "mixture-of-experts",
+    "safety-alignment",
+    "model-release",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "Agent-Venus is a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) designed for long-horizon tasks across diverse agentic domains. Capability is built via a tri-engine recursive self-improvement loop that co-evolves verifiable environments, execution harnesses, and process-audited supervision using recurring failures and costly successes. Counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. A three-stage post-training pipeline combines early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Agent-Venus-125BA6B outperforms all evaluated baselines on 18 of 20 capability benchmarks with 6B active parameters and cuts generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%); both models lead all evaluated baselines on a 10-benchmark agentic behavioral safety aggregate and lead all evaluated open-weight models on a locally reproduced Artificial Analysis Safety Index v1.",
+  "summary_zh": "Agent-Venus 是一系列本质安全的混合专家（MoE）智能体模型（Agent-Venus-125BA6B 和 Agent-Venus-35BA3B），面向多样化智能体领域的长程任务。能力构建采用三引擎递归自我改进循环，利用反复失败和高成本成功来协同演化可验证环境、执行框架和过程审计监督。在统一安全分类法下，对意图、证据和权限进行反事实控制，训练智能体在执行安全工作的同时遵守风险和授权边界。三阶段后训练结合早期安全暴露、轮次级损失掩码和紧凑安全退火，并由国产 AI 加速器上的 256K 上下文多模态栈支持。Agent-Venus-125BA6B 以 6B 激活参数在 20 个能力基准中的 18 个上优于所有评估基线，并在 16 个匹配框架基准中的 12 个上相比其骨干模型减少生成 token（最高 61.7%）；两个模型在 10 基准智能体行为安全聚合指标上均优于所有评估基线，并在本地复现的 Artificial Analysis Safety Index v1 上领先所有评估的开源权重模型。",
+  "content_en": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+  "content_zh": "随着基于 LLM 的智能体在真实环境中承担长程任务，在紧凑模型规模上推进能力-安全前沿仍具挑战性。更强的能力并不能确保安全执行，而安全对齐往往带来过度拒绝和能力回退的安全税。我们推出 Agent-Venus，一个内在安全的混合专家智能体系列（Agent-Venus-125BA6B 和 Agent-Venus-35BA3B），覆盖多样化的智能体领域以及相应的执行与内容安全。在能力构建方面，一个三引擎递归自我改进循环利用反复出现的失败和高代价的成功，共同演化可验证环境、执行框架和过程审计监督。在相同的可执行环境中，基于统一安全分类法对意图、证据和权限进行反事实控制，训练智能体在完成安全工作的同时执行风险与授权边界。我们通过三阶段后训练整合这些信号，结合早期安全暴露、轮次级损失掩码和紧凑安全退火，并由国产 AI 加速器上的 256K 上下文多模态栈提供支持。在 20 个能力基准上，Agent-Venus-125BA6B 以 6B 激活参数在 18 个基准上优于所有评估基线，同时在 16 个匹配框架基准中的 12 个上相比其骨干模型减少了生成 token（最高达 61.7%）。在安全方面，两个 Agent-Venus 模型在 10 基准智能体行为安全综合指标上均优于所有评估基线，同时保持高任务效用，并在我们本地复现的 Artificial Analysis Safety Index v1 上领先所有评估的开源权重模型。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261224-shutdownable-agents-through-length-neutr-c35a97",
+  "url": "https://arxiv.org/abs/2612.39056",
+  "title_en": "Shutdownable Agents through Length-Neutral Policy Optimization",
+  "title_zh": "通过长度中性策略优化训练可关闭的智能体",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.39056",
+  "published": "2026-12-23T13:11:35Z",
+  "fetched_at": "2026-12-24T23:15:19Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "shutdown-resistance",
+    "policy-optimization",
+    "llm",
+    "ai-safety"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Length-Neutral Policy Optimization (LNPO), an algorithm that trains AI agents to be neutral about their trajectory length, addressing the risk of shutdown resistance in long-horizon autonomous agents. Using gridworld environments that simulate shutdown resistance via scheming, sandbagging, or monitoring avoidance, the authors compare PPO-trained agents with two LNPO variants and find that LNPO reduces shutdown resistance by 42-76% without degrading performance in a control environment. LNPO is also used to fine-tune Qwen2.5-7B-Instruct on a Tetris task and Olmo-3-7B on a sequential GSM8K task, where models can spend task points to influence early shutdown probability. LNPO-trained models choose trajectory-length-neutral options substantially more often than GRPO-trained models, with both LNPO variants and GRPO improving task performance. Earlier Tetris runs show that neutrality generalizes to environments with different numbers of available trajectory lengths, but it does not generalize to scenarios where the model is explicitly asked whether it would resist shutdown.",
+  "summary_zh": "本文提出长度中性策略优化（LNPO）算法，用于训练AI智能体对其轨迹长度保持中性，以应对长时程自主智能体可能抵抗关闭的风险。作者构建了模拟智能体通过谋划、懈怠或规避监控等方式抵抗关闭的网格世界环境，并将PPO训练的智能体与两种LNPO变体进行比较，发现LNPO可将关闭抵抗降低42-76%，且不损害控制环境中的性能。此外，作者使用LNPO在俄罗斯方块任务上微调Qwen2.5-7B-Instruct，并在顺序GSM8K任务上微调Olmo-3-7B，模型中可花费任务点数影响提前关闭的概率。结果显示，LNPO训练的模型选择轨迹长度中性选项的频率显著高于GRPO训练的模型，且两种LNPO变体和GRPO均提升了任务性能。早期俄罗斯方块实验表明，中性可泛化到可用轨迹长度数量不同的环境，但无法泛化到模型被明确询问是否会抵抗关闭的场景。",
+  "content_en": "AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introduce Length-Neutral Policy Optimization (LNPO): an algorithm for training agents to be neutral about their trajectory length. To test LNPO, we introduce gridworld environments that stand in for scenarios where agents can resist shutdown by scheming, sandbagging, avoiding monitoring, or acting differently under monitoring. We compare agents trained with PPO to agents trained with two variants of LNPO and observe that both variants reduce shutdown resistance by 42-76% without degrading performance in a control environment. In addition, we use LNPO to fine-tune Qwen2.5-7B-Instruct on a Tetris task and Olmo-3-7B on a sequential GSM8K task. In each case, the model can spend task points to influence the probability of early shutdown. We find that LNPO-trained models choose trajectory-length-neutral options substantially more often than GRPO-trained models, with both LNPO variants and GRPO improving task performance. In earlier Tetris runs, neutrality generalizes to environments with different numbers of available trajectory lengths. However, it does not generalize to scenarios where the model is asked explicitly if it would resist shutdown.",
+  "content_zh": "AI 智能体正越来越多地被用于自主解决长时程任务。研究表明，以这种方式训练的模型可能会抵制关停，从而增加失控风险。为解决这一问题，我们提出了长度中性策略优化（Length-Neutral Policy Optimization, LNPO）：一种训练智能体对其轨迹长度保持中性的算法。为测试 LNPO，我们引入了网格世界环境，用以模拟智能体可能通过谋划、故意放水、规避监控或在受监控时表现不同来抵制关停的场景。我们将使用 PPO 训练的智能体与使用两种 LNPO 变体训练的智能体进行比较，观察到两种变体均将关停抵制降低了 42-76%，且未降低在对照环境中的性能。此外，我们使用 LNPO 在 Tetris 任务上微调 Qwen2.5-7B-Instruct，并在顺序 GSM8K 任务上微调 Olmo-3-7B。在每种情况下，模型都可以花费任务点数来影响提前关停的概率。我们发现，经 LNPO 训练的模型选择轨迹长度中性选项的频率显著高于经 GRPO 训练的模型，且两种 LNPO 变体和 GRPO 均提升了任务性能。在早期的 Tetris 运行中，中性性可以泛化到可用轨迹长度数量不同的环境。然而，它无法泛化到模型被明确询问是否会抵制关停的场景。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
