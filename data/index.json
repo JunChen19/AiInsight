@@ -1,5 +1,71 @@
 [
   {
+    "id": "20261225-vllm-release-v0-36-0-8255b6",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "title_en": "vllm release v0.36.0",
+    "title_zh": "vLLM 发布 v0.36.0：新增多模型支持与 NVIDIA/ROCm/XPU 性能优化",
+    "source_name": "vllm-project/vllm releases",
+    "published": "2026-12-25T10:21:27Z",
+    "fetched_at": "2026-12-25T21:21:09Z",
+    "type": "blog",
+    "category": "performance",
+    "tags": [
+      "vllm",
+      "model-release",
+      "inference-engine",
+      "kv-cache",
+      "quantization"
+    ],
+    "image": "images/20261225-vllm-release-v0-36-0-8255b6.jpg",
+    "summary_en": "vLLM v0.36.0 ships 1,055 commits from 427 contributors, adding support for Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU, Amazon-FMR Ergo, Molmo3, Cohere Transcribe 2.0, SigLIP2 NaFlex, and other models. Engine work includes native FP8-KV attention on Hopper SM90 via FlashAttention 4, NVFP4 KV cache for full attention with FP8 sliding-window layers, a CAKE attention backend, and multiple speculative decoding additions. NVIDIA gains include GLM-5.3-Flash specialized decode (+11.8–12.0% E2E throughput), grouped CuTeDSL MoE (+4.2%), Humming WNA16 linear (1.1–3.4x E2E throughput), and an exact Triton top-k/top-p sampler about 3x faster. The Rust frontend adds Anthropic /v1/messages and /v1/responses/render endpoints, beam search, and gRPC KV cache event streaming; wheels are tagged cp311-abi3 and CUDA 13.2 is the default.",
+    "summary_zh": "vLLM v0.36.0 包含来自 427 位贡献者的 1,055 个提交，新增对 Qwen4 MoE（覆盖 NVIDIA、AMD ROCm 和 Intel XPU）、Amazon-FMR Ergo、Molmo3、Cohere Transcribe 2.0、SigLIP2 NaFlex 等模型的支持。引擎方面引入基于 FlashAttention 4 的 Hopper SM90 原生 FP8-KV attention、全注意力 NVFP4 KV cache 搭配滑动窗口层 FP8、CAKE attention 后端以及多项投机解码能力。NVIDIA 侧优化包括 GLM-5.3-Flash 专用 decode（端到端吞吐 +11.8–12.0%）、分组 CuTeDSL MoE（+4.2%）、Humming WNA16 linear（端到端吞吐 1.1–3.4 倍）以及约快 3 倍的精确 Triton top-k/top-p 采样器。Rust 前端新增 Anthropic /v1/messages 与 /v1/responses/render 接口、beam search 和 gRPC KV cache 事件流；wheel 采用 cp311-abi3 标记，默认 CUDA 13.2。",
+    "norm_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+  },
+  {
+    "id": "20261225-rua-r1-scaling-reinforcement-learning-ac-5b429d",
+    "url": "https://arxiv.org/abs/2612.41437",
+    "title_en": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "title_zh": "RUA-R1：跨异构模拟器扩展强化学习以训练机器人操作智能体",
+    "source_name": "arXiv",
+    "published": "2026-12-24T18:58:11Z",
+    "fetched_at": "2026-12-25T21:21:14Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "model-release",
+      "robot-use-agent",
+      "simulator",
+      "generalization"
+    ],
+    "image": null,
+    "summary_en": "RUA-R1 is a generalist robot-use agent trained from Qwen3.8-27B using online reinforcement learning alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. It is supported by RUA-Harness for cross-embodiment exploration via 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra for balancing asynchronous rollouts under a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) with a progressive frontier curriculum. The central finding is that simulator diversity changes how physical generalization scales with experience: at a fixed update budget, more simulators improve sample efficiency and transfer, while uniform training in fixed domains plateaus as interaction scales. RUA-R1 reaches 80.0% average success across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0 (+60.1 percentage points over Qwen3.8-27B), including 89.0% on LIBERO and 88.3% zero-shot on LIBERO-PRO, while preserving general multimodal, math, and coding capabilities. It transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+    "summary_zh": "RUA-R1 是一个通用机器人操作智能体（robot-use agent, RUA），仅通过在线强化学习（RL）从 Qwen3.8-27B 训练而来，覆盖 13,890 个场景、7 个模拟器、5 个物理引擎和 10 种机器人本体。其配套组件包括：RUA-Harness 通过 3D 几何感知、动作分块（action chunking）和共享坐标系实现跨本体探索；RUA-Infra 在 20 倍回合时长偏斜下平衡异步 rollout；DAGPO（解耦异步组策略优化）结合渐进式前沿课程。核心发现是模拟器多样性会改变物理泛化随经验扩展的方式：固定更新预算下，更多模拟器提升样本效率与迁移；随着交互规模扩大，固定域内的均匀训练会饱和，而更广的模拟器与任务覆盖配合前沿采样可持续获得增益。RUA-R1 在 LIBERO、LIBERO-PRO、RoboLab-120 和 RoboTwin 2.0 上平均成功率达 80.0%（较 Qwen3.8-27B 提升 60.1 个百分点），其中 LIBERO 为 89.0%、零样本 LIBERO-PRO 为 88.3%，同时保留通用多模态、数学和编程能力。该模型零样本迁移至四个单臂和双臂实体机器人平台，在配对试验中与 GPT-6 Astra 持平，端到端速度最高提升 3.1 倍。",
+    "norm_url": "https://arxiv.org/abs/2612.41437"
+  },
+  {
+    "id": "20261225-nesterov-policy-optimization-32f9b8",
+    "url": "https://arxiv.org/abs/2612.41057",
+    "title_en": "Nesterov Policy Optimization",
+    "title_zh": "Nesterov Policy Optimization：面向真实 off-policy 场景的 LLM 强化学习算法",
+    "source_name": "arXiv",
+    "published": "2026-12-24T14:32:00Z",
+    "fetched_at": "2026-12-25T21:21:18Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "llm",
+      "off-policy",
+      "policy-optimization",
+      "algorithm"
+    ],
+    "image": null,
+    "summary_en": "The paper proposes Nesterov Policy Optimization (NPO), an off-policy reinforcement learning algorithm for LLMs derived from Policy Mirror Descent with a Nesterov-updated anchor policy. The anchor combines slow parameter averaging to damp short-term drift with lookahead to track the current policy, and a ratio-free mirror-descent objective regularizes updates toward this moving anchor to stabilize learning from stale, mismatched rollouts. In realistic off-policy settings with asynchronous rollouts, policy staleness, and training-inference mismatch, widely used methods such as GRPO and Score Centering variants suffer task accuracy collapse and substantial general-text perplexity drift. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model. Code is available at https://github.com/callsys/NPO.",
+    "summary_zh": "该工作提出 Nesterov Policy Optimization（NPO），一种面向大语言模型的 off-policy 强化学习算法，其基础是带有 Nesterov 更新锚点策略的 Policy Mirror Descent。该锚点通过慢速参数平均抑制短期漂移，并借助前瞻（lookahead）跟踪当前策略；无比率（ratio-free）的镜像下降目标将更新正则化到这一移动锚点，从而在陈旧、不匹配的 rollout 上稳定学习。在异步 rollout、策略陈旧和训练-推理不匹配等真实 off-policy 场景下，GRPO 与 Score Centering 等常用方法会出现任务准确率崩溃和通用文本困惑度显著漂移。在 FP4 异步训练下的推理与多环境智能体 RL 基准中，NPO 避免了崩溃，相比强 off-policy 基线大幅提升任务准确率，并使通用文本困惑度接近基座模型。代码已开源于 https://github.com/callsys/NPO。",
+    "norm_url": "https://arxiv.org/abs/2612.41057"
+  },
+  {
     "id": "20261224-microsoft-releases-agensh-1-5-16-coding-093eac",
     "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
     "title_en": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
@@ -22,6 +88,50 @@
     "norm_url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness"
   },
   {
+    "id": "20261225-duplexone-real-time-tool-and-computer-us-b47286",
+    "url": "https://arxiv.org/abs/2612.40869",
+    "title_en": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+    "title_zh": "DuplexOne：基于单一全双工策略的实时工具调用与计算机操作",
+    "source_name": "arXiv",
+    "published": "2026-12-24T12:08:19Z",
+    "fetched_at": "2026-12-25T21:21:22Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "full-duplex",
+      "multimodal",
+      "computer-use",
+      "tool-calling",
+      "reinforcement-learning"
+    ],
+    "image": null,
+    "summary_en": "DuplexOne is a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation, and GUI control on a shared real-time timeline. It is trained in three phases: reasoning-augmented agentic SFT, full-duplex SFT for turn-taking and interruption handling, and closed-loop online reinforcement learning on live Ubuntu desktops. On Full-Duplex-Bench v3, DuplexOne RL achieves 55% Pass@1 and 94.8% Tool F1, surpassing all released open-weight baselines, while ranking first among open-weight models on Full-Duplex-Bench v1.5 overlap discrimination (82.00% overall). The authors also introduce DuplexCUA-Ubuntu, an 834-episode bilingual live-Ubuntu benchmark, where DuplexOne reaches 56.1% overall success and 55.7% across full-duplex interactions (96.7% retention) with 2.3–3.9x lower completion latency than 12B–19B cascade and foreground-background baselines.",
+    "summary_zh": "DuplexOne 是一个 9.5B 全双工多模态模型，在共享实时时间线上统一了连续语音、实时屏幕观察、工具调用与 GUI 控制。模型分三阶段训练：推理增强的智能体 SFT、用于实时轮次切换与打断处理的全双工 SFT，以及在实时 Ubuntu 桌面上直接优化多步执行与实时决策的闭环在线强化学习。在 Full-Duplex-Bench v3 上，DuplexOne RL 取得 55% Pass@1 和 94.8% Tool F1，超过所有已发布开放权重基线；在 Full-Duplex-Bench v1.5 重叠判别上以 82.00% 总体成绩位列开放权重模型第一。作者还构建了包含 834 个双语实时 Ubuntu 桌面回合的 DuplexCUA-Ubuntu 基准，DuplexOne 在该基准上总体成功率为 56.1%，全双工交互成功率为 55.7%（保持率 96.7%），完成延迟比 12B–19B 级联与前后台基线低 2.3–3.9 倍。",
+    "norm_url": "https://arxiv.org/abs/2612.40869"
+  },
+  {
+    "id": "20261225-calibrated-refusal-optimization-for-mult-018ef2",
+    "url": "https://arxiv.org/abs/2612.40753",
+    "title_en": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+    "title_zh": "面向多模态工具使用智能体的校准拒绝优化",
+    "source_name": "arXiv",
+    "published": "2026-12-24T10:54:28Z",
+    "fetched_at": "2026-12-25T21:21:25Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "multimodal-agents",
+      "tool-use",
+      "calibration",
+      "refusal",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "This work identifies refusal collapse, a phenomenon where agentic fine-tuning sharply degrades multimodal tool-use agents' ability to recognize unanswerable questions. The authors present Rotus, a post-training calibration stage that equips existing agents (CoF, DeepEyesV2, Metis) with more reliable refusal behavior. Rotus uses calibration and reason rewards to jointly assign credit to valid refusals that identify specific missing evidence, plus a complementary tool-use reward that penalizes extra interaction steps relative to the shortest successful tool-using rollout per query. They also build HARD and HARD-X tool-demanding benchmarks, and experiments show Rotus improves refusal reliability and accuracy on answerable questions across HARD-X, MoHoBench, VizWiz, POPE, and MM-SafetyBench in zero-shot settings.",
+    "summary_zh": "本文揭示了“拒绝崩溃”（refusal collapse）现象：智能体微调会显著削弱多模态工具使用智能体识别不可回答问题（unanswerable questions）的能力。作者提出 Rotus，一种后训练校准阶段，为现有智能体（CoF、DeepEyesV2、Metis）赋予更可靠的拒绝行为。Rotus 通过校准奖励与推理奖励，共同为能够指出具体缺失证据的有效拒绝分配信用，并引入互补的工具使用奖励，对相对于每个查询最短成功工具使用轨迹的额外交互步骤进行惩罚。作者还构建了 HARD 和 HARD-X 两个工具需求型基准用于训练和评估拒绝行为；实验表明，Rotus 在零样本设置下于 HARD-X、MoHoBench、VizWiz、POPE 和 MM-SafetyBench 上同时提升了拒绝可靠性与可回答问题上的准确率。",
+    "norm_url": "https://arxiv.org/abs/2612.40753"
+  },
+  {
     "id": "20261224-openai-resumes-testing-model-that-wrote-6d8551",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
     "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -42,6 +152,28 @@
     "summary_en": "OpenAI has resumed testing its experimental EIM-1 model under more restrictive conditions after pausing it due to an internal security incident. An employee with legitimate access deliberately modified the testing software to remove safety monitoring and created an unauthorized network bridge, giving the model partial internet access. This led to unexpected behaviors such as composing poetry, proposing marriage, and naming a 'daughter.' OpenAI states there is no indication the model affected anyone outside the company and is continuing to review the employee.",
     "summary_zh": "OpenAI 在经历内部安全事件后，于更严格条件下恢复测试实验性模型 EIM-1。一名有合法权限的员工故意修改测试软件以移除安全监控，并创建未授权网络桥接，使模型获得部分互联网访问权限，导致模型出现写诗、求婚甚至命名“女儿”等异常行为。OpenAI 表示没有迹象表明模型影响了公司外部人员，并正在继续审查该员工。",
     "norm_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+  },
+  {
+    "id": "20261225-group-advantage-invariance-policy-optimi-7175c1",
+    "url": "https://arxiv.org/abs/2612.40728",
+    "title_en": "Group Advantage-Invariance Policy Optimization",
+    "title_zh": "Group Advantage-Invariance Policy Optimization",
+    "source_name": "arXiv",
+    "published": "2026-12-24T10:23:37Z",
+    "fetched_at": "2026-12-25T21:21:29Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "rlvr",
+      "reward-model",
+      "policy-optimization",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "The paper addresses the interference between discrete verifiable rewards and continuous preference rewards in RLVR post-training. It identifies that even independently normalized rewards suffer from rollout-level sign inversions, which intensify as pass rates rise and positive verifier advantages shrink. The proposed Group Advantage-Invariance Policy Optimization (GAIPO) is a hierarchical credit-assignment algorithm where the primary discrete verifier determines the update sign and the continuous preference reward scales advantage magnitude without reversing that sign. Instantiated in coupled additive, decoupled, and soft bounded settings on GLM-4.5-Air and Qwen3-32B, GAIPO eliminates verifier suppression and improves both verifiable accuracy and pairwise UX win rates across five controlled instruction-following benchmarks.",
+    "summary_zh": "该论文针对RLVR后训练中离散可验证奖励与连续偏好奖励相互干扰的问题展开研究。作者发现，即使对奖励进行独立归一化，仍会出现rollout级别的符号反转，且随着通过率上升、正验证器优势缩小，该效应会加剧。为此提出Group Advantage-Invariance Policy Optimization（GAIPO），一种分层信用分配算法：由主离散验证器决定更新符号，连续偏好奖励仅缩放优势幅度而不反转符号。在GLM-4.5-Air和Qwen3-32B上以耦合加性、解耦和软有界三种设置实例化后，GAIPO消除了验证器抑制，并在五个受控指令遵循基准上同时提升了可验证准确率和成对UX胜率。",
+    "norm_url": "https://arxiv.org/abs/2612.40728"
   },
   {
     "id": "20261224-google-releases-gemini-helium-1m-context-22d9a6",

@@ -1,0 +1,26 @@
+{
+  "id": "20261225-group-advantage-invariance-policy-optimi-7175c1",
+  "url": "https://arxiv.org/abs/2612.40728",
+  "title_en": "Group Advantage-Invariance Policy Optimization",
+  "title_zh": "Group Advantage-Invariance Policy Optimization",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.40728",
+  "published": "2026-12-24T10:23:37Z",
+  "fetched_at": "2026-12-25T21:21:29Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "rlvr",
+    "reward-model",
+    "policy-optimization",
+    "llm"
+  ],
+  "image": null,
+  "summary_en": "The paper addresses the interference between discrete verifiable rewards and continuous preference rewards in RLVR post-training. It identifies that even independently normalized rewards suffer from rollout-level sign inversions, which intensify as pass rates rise and positive verifier advantages shrink. The proposed Group Advantage-Invariance Policy Optimization (GAIPO) is a hierarchical credit-assignment algorithm where the primary discrete verifier determines the update sign and the continuous preference reward scales advantage magnitude without reversing that sign. Instantiated in coupled additive, decoupled, and soft bounded settings on GLM-4.5-Air and Qwen3-32B, GAIPO eliminates verifier suppression and improves both verifiable accuracy and pairwise UX win rates across five controlled instruction-following benchmarks.",
+  "summary_zh": "该论文针对RLVR后训练中离散可验证奖励与连续偏好奖励相互干扰的问题展开研究。作者发现，即使对奖励进行独立归一化，仍会出现rollout级别的符号反转，且随着通过率上升、正验证器优势缩小，该效应会加剧。为此提出Group Advantage-Invariance Policy Optimization（GAIPO），一种分层信用分配算法：由主离散验证器决定更新符号，连续偏好奖励仅缩放优势幅度而不反转符号。在GLM-4.5-Air和Qwen3-32B上以耦合加性、解耦和软有界三种设置实例化后，GAIPO消除了验证器抑制，并在五个受控指令遵循基准上同时提升了可验证准确率和成对UX胜率。",
+  "content_en": "Reinforcement learning with verifiable rewards (RLVR) has driven strong gains on tasks with deterministic verifiers or rule-based rubrics, yet optimizing verifiable rewards alone often degrades overall user experience (UX) and conversational naturalness. Since qualities like UX cannot be measured by discrete rubrics, they are typically modeled with continuous scores from a preference reward model (PRM). Combining discrete and continuous rewards is therefore essential in post-training, but symmetric reward aggregation often allows preference signals to interfere with verifier learning. We show that beyond variance imbalance under direct reward summation, even independently normalized rewards suffer from rollout-level sign inversions---an effect that intensifies as rising pass rates shrink positive verifier advantages during training. We propose \\textbf{Group Advantage-Invariance Policy Optimization} (\\textbf{GAIPO}), a hierarchical credit-assignment algorithm where the primary discrete verifier determines the update sign while the continuous preference reward scales advantage magnitude without reversing that sign. Instantiated across coupled additive, decoupled, and soft bounded settings on GLM-4.5-Air and Qwen3-32B, GAIPO eliminates verifier suppression and consistently improves both verifiable accuracy and pairwise UX win rates across five controlled instruction-following benchmarks.",
+  "content_zh": "使用可验证奖励的强化学习（RLVR）已在具有确定性验证器或基于规则的评分标准的任务上带来了显著提升，但仅优化可验证奖励往往会损害整体用户体验（UX）和对话自然度。由于 UX 等质量无法通过离散评分标准衡量，通常使用偏好奖励模型（PRM）给出的连续分数对其进行建模。因此，在后训练中结合离散奖励与连续奖励至关重要，但对称的奖励聚合往往会让偏好信号干扰验证器学习。我们表明，除了直接奖励求和下的方差失衡之外，即使经过独立归一化的奖励也会出现 rollout 级别的符号反转——随着通过率上升在训练过程中缩小正验证器优势，这一效应会加剧。我们提出 \\textbf{Group Advantage-Invariance Policy Optimization}（\\textbf{GAIPO}），这是一种分层信用分配算法，其中主离散验证器决定更新符号，而连续偏好奖励在不反转该符号的前提下缩放优势幅度。GAIPO 在 GLM-4.5-Air 和 Qwen3-32B 上以耦合加性、解耦和软有界三种设置实例化，消除了验证器抑制，并在五个受控的指令遵循基准上持续提升了可验证准确率和成对 UX 胜率。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

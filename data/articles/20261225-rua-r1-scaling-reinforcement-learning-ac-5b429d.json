@@ -1,0 +1,26 @@
+{
+  "id": "20261225-rua-r1-scaling-reinforcement-learning-ac-5b429d",
+  "url": "https://arxiv.org/abs/2612.41437",
+  "title_en": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+  "title_zh": "RUA-R1：跨异构模拟器扩展强化学习以训练机器人操作智能体",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.41437",
+  "published": "2026-12-24T18:58:11Z",
+  "fetched_at": "2026-12-25T21:21:14Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "model-release",
+    "robot-use-agent",
+    "simulator",
+    "generalization"
+  ],
+  "image": null,
+  "summary_en": "RUA-R1 is a generalist robot-use agent trained from Qwen3.8-27B using online reinforcement learning alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. It is supported by RUA-Harness for cross-embodiment exploration via 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra for balancing asynchronous rollouts under a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) with a progressive frontier curriculum. The central finding is that simulator diversity changes how physical generalization scales with experience: at a fixed update budget, more simulators improve sample efficiency and transfer, while uniform training in fixed domains plateaus as interaction scales. RUA-R1 reaches 80.0% average success across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0 (+60.1 percentage points over Qwen3.8-27B), including 89.0% on LIBERO and 88.3% zero-shot on LIBERO-PRO, while preserving general multimodal, math, and coding capabilities. It transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+  "summary_zh": "RUA-R1 是一个通用机器人操作智能体（robot-use agent, RUA），仅通过在线强化学习（RL）从 Qwen3.8-27B 训练而来，覆盖 13,890 个场景、7 个模拟器、5 个物理引擎和 10 种机器人本体。其配套组件包括：RUA-Harness 通过 3D 几何感知、动作分块（action chunking）和共享坐标系实现跨本体探索；RUA-Infra 在 20 倍回合时长偏斜下平衡异步 rollout；DAGPO（解耦异步组策略优化）结合渐进式前沿课程。核心发现是模拟器多样性会改变物理泛化随经验扩展的方式：固定更新预算下，更多模拟器提升样本效率与迁移；随着交互规模扩大，固定域内的均匀训练会饱和，而更广的模拟器与任务覆盖配合前沿采样可持续获得增益。RUA-R1 在 LIBERO、LIBERO-PRO、RoboLab-120 和 RoboTwin 2.0 上平均成功率达 80.0%（较 Qwen3.8-27B 提升 60.1 个百分点），其中 LIBERO 为 89.0%、零样本 LIBERO-PRO 为 88.3%，同时保留通用多模态、数学和编程能力。该模型零样本迁移至四个单臂和双臂实体机器人平台，在配对试验中与 GPT-6 Astra 持平，端到端速度最高提升 3.1 倍。",
+  "content_en": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+  "content_zh": "机器人使用智能体（RUA）的最新进展表明，视觉语言模型可以通过在线强化学习（RL）学习操作技能，而无需昂贵的教师示范。然而，在单一模拟器内扩展任务仍然共享同一个物理模型；跨模拟器训练会引入外观、动力学和具身形态方面的差异，这会使探索和训练复杂化，但能够提升泛化能力。我们提出 RUA-R1，这是一个通用 RUA，仅通过在线 RL 从 Qwen3.8-27B 训练而来，覆盖 13,890 个场景，横跨七个模拟器、五种物理引擎和十种机器人具身形态。为支持这一规模的学习，RUA-Harness 通过 3D 几何感知、动作分块和共享坐标系实现跨具身探索；RUA-Infra 在存在 20x 回合时长偏斜的情况下平衡异步 rollout；DAGPO（Decoupled Asynchronous Group Policy Optimization，解耦异步组策略优化）将异步优化与渐进式前沿课程相结合。我们的核心发现是，模拟器多样性会改变物理泛化随经验扩展的方式。在固定更新预算下，使用更多模拟器训练可提升样本效率和迁移能力。随着交互规模扩大，在固定领域中进行均匀训练会趋于平台期，而将更广泛的模拟器和任务覆盖与前沿采样相结合，则能在未见过的扰动、模拟器和具身形态上持续获得增益。在 LIBERO、LIBERO-PRO、RoboLab-120 和 RoboTwin 2.0 上，RUA-R1 达到 80.0% 的平均成功率（较 Qwen3.8-27B 提升 60.1 个百分点），在 LIBERO 上达到 89.0%，在零样本 LIBERO-PRO 上达到 88.3%，同时保持通用的多模态、数学和编程能力。RUA-R1 可零样本迁移至四个单臂和双臂物理机器人平台，在配对试验中与 GPT-6 Astra 持平，端到端速度提升最高达 3.1x。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

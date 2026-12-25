@@ -1,0 +1,26 @@
+{
+  "id": "20261225-duplexone-real-time-tool-and-computer-us-b47286",
+  "url": "https://arxiv.org/abs/2612.40869",
+  "title_en": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+  "title_zh": "DuplexOne：基于单一全双工策略的实时工具调用与计算机操作",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.40869",
+  "published": "2026-12-24T12:08:19Z",
+  "fetched_at": "2026-12-25T21:21:22Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "full-duplex",
+    "multimodal",
+    "computer-use",
+    "tool-calling",
+    "reinforcement-learning"
+  ],
+  "image": null,
+  "summary_en": "DuplexOne is a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation, and GUI control on a shared real-time timeline. It is trained in three phases: reasoning-augmented agentic SFT, full-duplex SFT for turn-taking and interruption handling, and closed-loop online reinforcement learning on live Ubuntu desktops. On Full-Duplex-Bench v3, DuplexOne RL achieves 55% Pass@1 and 94.8% Tool F1, surpassing all released open-weight baselines, while ranking first among open-weight models on Full-Duplex-Bench v1.5 overlap discrimination (82.00% overall). The authors also introduce DuplexCUA-Ubuntu, an 834-episode bilingual live-Ubuntu benchmark, where DuplexOne reaches 56.1% overall success and 55.7% across full-duplex interactions (96.7% retention) with 2.3–3.9x lower completion latency than 12B–19B cascade and foreground-background baselines.",
+  "summary_zh": "DuplexOne 是一个 9.5B 全双工多模态模型，在共享实时时间线上统一了连续语音、实时屏幕观察、工具调用与 GUI 控制。模型分三阶段训练：推理增强的智能体 SFT、用于实时轮次切换与打断处理的全双工 SFT，以及在实时 Ubuntu 桌面上直接优化多步执行与实时决策的闭环在线强化学习。在 Full-Duplex-Bench v3 上，DuplexOne RL 取得 55% Pass@1 和 94.8% Tool F1，超过所有已发布开放权重基线；在 Full-Duplex-Bench v1.5 重叠判别上以 82.00% 总体成绩位列开放权重模型第一。作者还构建了包含 834 个双语实时 Ubuntu 桌面回合的 DuplexCUA-Ubuntu 基准，DuplexOne 在该基准上总体成功率为 56.1%，全双工交互成功率为 55.7%（保持率 96.7%），完成延迟比 12B–19B 级联与前后台基线低 2.3–3.9 倍。",
+  "content_en": "Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution. We introduce DuplexOne, a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation, and GUI control on a shared real-time timeline... We train the model in three phases: reasoning-augmented agentic SFT for core tool-calling and computer-use capabilities, full-duplex SFT for direct real-time turn-taking and interruption handling, and closed-loop online reinforcement learning on live Ubuntu desktops to directly optimize multi-step execution and real-time decision making from environment feedback. On Full-Duplex-Bench v3 for spoken tool calling, DuplexOne RL surpasses all released open-weight baselines with 55% Pass@1 and 94.8% Tool F1 (within 1pt of DuplexOne SFT at 56% Pass@1 and 96.0% Tool F1), while ranking first among released open-weight models on Full-Duplex-Bench v1.5 overlap discrimination (82.00% overall, exceeding GPT-Live-1 and Gemini 4 Live) and preserving strong turn-taking on Full-Duplex-Bench v1. To evaluate real-time full-duplex computer use, we further construct DuplexCUA-Ubuntu, a bilingual live-Ubuntu desktop benchmark of 834 episodes assessing collaborative agency across hesitations, mid-task interruptions, and background speech. On DuplexCUA-Ubuntu, DuplexOne achieves 56.1% overall success and 55.7% across full-duplex interactions (96.7% retention), surpassing 12B--19B cascade and foreground--background baselines at 2.3--3.9x lower completion latency.",
+  "content_zh": "全双工语音模型通过同时聆听、说话和处理打断来实现自然语音交互，但它们无法调用外部工具或控制实时桌面 GUI。相反，工具与 GUI 智能体期望基于轮次的提示，而级联和前台--后台流水线在停顿时机上难以把握，且无法在执行中途可靠地停止或重定向动作。我们推出 DuplexOne，一个 9.5B 全双工多模态模型，在共享的实时时间线上统一了连续语音、实时屏幕观察、工具调用和 GUI 控制……我们分三个阶段训练该模型：推理增强的智能体 SFT，用于核心工具调用和计算机使用能力；全双工 SFT，用于直接的实时轮次转换和打断处理；以及在实时 Ubuntu 桌面上的闭环在线强化学习，直接从环境反馈中优化多步执行和实时决策。在用于语音工具调用的 Full-Duplex-Bench v3 上，DuplexOne RL 以 55% Pass@1 和 94.8% Tool F1 超越所有已发布的开放权重基线（与 DuplexOne SFT 的 56% Pass@1 和 96.0% Tool F1 相差在 1pt 以内），同时在 Full-Duplex-Bench v1.5 重叠判别上位列已发布开放权重模型第一（总体 82.00%，超过 GPT-Live-1 和 Gemini 4 Live），并在 Full-Duplex-Bench v1 上保持了强劲的轮次转换能力。为评估实时全双工计算机使用，我们进一步构建了 DuplexCUA-Ubuntu，这是一个双语实时 Ubuntu 桌面基准，包含 834 个回合，评估在犹豫、任务中途打断和背景语音下的协作能动性。在 DuplexCUA-Ubuntu 上，DuplexOne 取得 56.1% 的总体成功率和 55.7% 的全双工交互成功率（保留率 96.7%），超越 12B--19B 级联和前台--后台基线，同时完成延迟降低 2.3--3.9x。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

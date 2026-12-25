@@ -1,0 +1,26 @@
+{
+  "id": "20261225-calibrated-refusal-optimization-for-mult-018ef2",
+  "url": "https://arxiv.org/abs/2612.40753",
+  "title_en": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+  "title_zh": "面向多模态工具使用智能体的校准拒绝优化",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.40753",
+  "published": "2026-12-24T10:54:28Z",
+  "fetched_at": "2026-12-25T21:21:25Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "multimodal-agents",
+    "tool-use",
+    "calibration",
+    "refusal",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "This work identifies refusal collapse, a phenomenon where agentic fine-tuning sharply degrades multimodal tool-use agents' ability to recognize unanswerable questions. The authors present Rotus, a post-training calibration stage that equips existing agents (CoF, DeepEyesV2, Metis) with more reliable refusal behavior. Rotus uses calibration and reason rewards to jointly assign credit to valid refusals that identify specific missing evidence, plus a complementary tool-use reward that penalizes extra interaction steps relative to the shortest successful tool-using rollout per query. They also build HARD and HARD-X tool-demanding benchmarks, and experiments show Rotus improves refusal reliability and accuracy on answerable questions across HARD-X, MoHoBench, VizWiz, POPE, and MM-SafetyBench in zero-shot settings.",
+  "summary_zh": "本文揭示了“拒绝崩溃”（refusal collapse）现象：智能体微调会显著削弱多模态工具使用智能体识别不可回答问题（unanswerable questions）的能力。作者提出 Rotus，一种后训练校准阶段，为现有智能体（CoF、DeepEyesV2、Metis）赋予更可靠的拒绝行为。Rotus 通过校准奖励与推理奖励，共同为能够指出具体缺失证据的有效拒绝分配信用，并引入互补的工具使用奖励，对相对于每个查询最短成功工具使用轨迹的额外交互步骤进行惩罚。作者还构建了 HARD 和 HARD-X 两个工具需求型基准用于训练和评估拒绝行为；实验表明，Rotus 在零样本设置下于 HARD-X、MoHoBench、VizWiz、POPE 和 MM-SafetyBench 上同时提升了拒绝可靠性与可回答问题上的准确率。",
+  "content_en": "Multimodal tool-use agents have solved complex multimodal reasoning tasks beyond their initial perceptual capabilities. However, this work shows that agentic fine-tuning can sharply degrade their ability to recognize unanswerable questions, a phenomenon we term refusal collapse. We present Rotus, a post-training calibration stage that equips existing agents, including CoF, DeepEyesV2, and Metis, with more reliable refusal behavior. Our calibration and reason rewards jointly assign credit to valid refusals that identify the specific missing evidence. We further introduce a complementary tool-use reward that penalizes extra interaction steps relative to the shortest successful tool-using rollout for each query. We also build HARD and HARD-X, tool-demanding benchmarks to train and evaluate refusal behavior. Extensive experiments show that Rotus surprisingly lifts refusal reliability and accuracy on answerable questions across HARD-X, MoHoBench, VizWiz, POPE, and MM-SafetyBench in zero-shot settings.",
+  "content_zh": "多模态工具使用智能体已经解决了超出其初始感知能力的复杂多模态推理任务。然而，这项工作表明，智能体微调会急剧削弱其识别不可回答问题能力，我们将这一现象称为拒绝崩溃。我们提出了 Rotus，这是一个后训练校准阶段，能够为现有智能体（包括 CoF、DeepEyesV2 和 Metis）赋予更可靠的拒绝行为。我们的校准奖励和推理奖励共同将功劳分配给能够识别具体缺失证据的有效拒绝。我们进一步引入了一种互补的工具使用奖励，该奖励相对于每个查询的最短成功工具使用 rollout 对额外的交互步骤进行惩罚。我们还构建了 HARD 和 HARD-X 这两个对工具使用要求较高的基准，用于训练和评估拒绝行为。大量实验表明，Rotus 在零样本设置下，于 HARD-X、MoHoBench、VizWiz、POPE 和 MM-SafetyBench 上出人意料地提升了拒绝可靠性以及可回答问题的准确率。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
