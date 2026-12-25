@@ -1,0 +1,26 @@
+{
+  "id": "20261225-withingrpo-adaptive-within-view-policy-o-dbebdb",
+  "url": "https://arxiv.org/abs/2612.40407",
+  "title_en": "WithinGRPO: Adaptive Within-View Policy Optimization for Medical Image Segmentation",
+  "title_zh": "WithinGRPO：面向医学图像分割的自适应视图内策略优化",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.40407",
+  "published": "2026-12-24T06:24:06Z",
+  "fetched_at": "2026-12-25T23:13:02Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "medical-image-segmentati",
+    "policy-optimization",
+    "grpo",
+    "dense-prediction"
+  ],
+  "image": null,
+  "summary_en": "WithinGRPO is a policy optimization framework for medical image segmentation that operates on a single segmentation head without modifying model architecture or increasing inference cost. It samples candidate masks from multiple rotated views of each image and computes advantages independently within each view, avoiding distortion from pooling candidates across views with varying prediction quality. The method further adaptively downweights groups with smaller reward dispersion, which yield less consistent policy gradient directions across independent sampling trials. Grouping candidates within each view reduced policy gradient variance and improved directional consistency. Across seven segmentation architectures, WithinGRPO improved mean Dice over standard supervised training by 0.81 and 0.94 percentage points on ACDC and ISIC 2018, respectively.",
+  "summary_zh": "WithinGRPO 是一种面向医学图像分割的策略优化框架，仅作用于单个分割头，不修改模型架构，也不增加推理成本。它从每张图像的多个旋转视图中采样候选掩码，并在每个视图内独立计算优势值，避免因不同视图预测质量差异而扭曲候选间的相对评估。该方法还会自适应地降低奖励离散度较小分组的权重，因为这些分组在独立采样试验中产生的策略梯度方向一致性较差。视图内分组降低了策略梯度估计的方差，并提升了方向一致性。在七种分割架构上，WithinGRPO 相比标准监督训练在 ACDC 和 ISIC 2018 上的平均 Dice 分别提升 0.81 和 0.94 个百分点。",
+  "content_en": "Group Relative Policy Optimization (GRPO) learns from differences in the quality of multiple outputs sampled from the same input. In medical image segmentation, however, masks sampled from a single probability map can differ at the pixel level yet receive nearly identical rewards, limiting the relative learning signal. We propose WithinGRPO, a policy optimization framework that operates on a single segmentation head without modifying the model architecture or increasing inference cost. We sample candidate masks from multiple rotated views of each image to capture reward variations that may remain undetected in a single orientation. Pooling these candidates into one group, however, can distort their relative evaluation because prediction quality varies across views. We therefore compute advantages independently within each view. We further observe that groups with smaller reward dispersion yield less consistent policy gradient directions across independent sampling trials. Based on this observation, we adaptively downweight their contribution to policy optimization. We found that grouping candidates within each view reduced the variance of policy gradient estimates and improved their directional consistency across independent sampling trials. Across seven segmentation architectures, WithinGRPO improved mean Dice over standard supervised training by 0.81 and 0.94 percentage points on ACDC and ISIC 2018, respectively. Our findings suggest that even under a fixed sampling budget, the choice of which candidates to compare and how much to trust their relative rewards can determine the effectiveness of policy optimization in dense prediction.",
+  "content_zh": "组相对策略优化（GRPO）通过从同一输入采样的多个输出的质量差异进行学习。然而，在医学图像分割中，从单一概率图采样的掩码可能在像素层面存在差异，却获得几乎相同的奖励，从而限制了相对学习信号。我们提出 WithinGRPO，一种在单一分割头上运行、无需修改模型架构或增加推理成本的政策优化框架。我们从每张图像的多个旋转视图中采样候选掩码，以捕捉在单一方向上可能未被察觉的奖励变化。然而，将这些候选池化为一个组可能会扭曲其相对评估，因为预测质量在不同视图间存在差异。因此，我们在每个视图内独立计算优势。我们进一步观察到，奖励离散度较小的组在独立采样试验中产生的策略梯度方向一致性较低。基于这一观察，我们自适应地降低其对策略优化的贡献权重。我们发现，在每个视图内对候选进行分组降低了策略梯度估计的方差，并提高了其在独立采样试验中的方向一致性。在七种分割架构上，WithinGRPO 在 ACDC 和 ISIC 2018 上分别将平均 Dice 较标准监督训练提高了 0.81 和 0.94 个百分点。我们的发现表明，即使在固定采样预算下，选择哪些候选进行比较以及对其相对奖励的信任程度，也可以决定策略优化在密集预测中的有效性。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

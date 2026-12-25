@@ -1,0 +1,26 @@
+{
+  "id": "20261225-creating-music-as-a-go-player-a-process-4bd61d",
+  "url": "https://arxiv.org/abs/2612.41009",
+  "title_en": "Creating Music as a Go Player: a Process Reward Model of Music Generation",
+  "title_zh": "像围棋选手一样创作音乐：音乐生成的过程奖励模型",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.41009",
+  "published": "2026-12-24T13:59:19Z",
+  "fetched_at": "2026-12-25T23:12:55Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "process-reward-model",
+    "music-generation",
+    "reinforcement-learning",
+    "dataset",
+    "grpo"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces MusicGo, a process reward model that assigns dense temporal rewards to partial musical sequences, inspired by value function temporal difference (TD) learning in computer Go such as AlphaGo. By framing process reward estimation as predicting the likelihood that a prefix leads to a high-quality completion within a TD framework, MusicGo converts sparse track-level preferences into fine-grained process supervision with minimal human process annotations. The authors also release MusPR, described as the first dataset for training and validating process reward models in music generation. They evaluate MusicGo in offline and online reinforcement learning settings and present PassGRPO (Passage-level Group Relative Policy Optimization), an enhanced GRPO variant that updates the policy at passage granularity for structurally coherent generations. The framework enables frame-level reward diagnostics and passage-wise gradient updating, supporting targeted music revision, localized inpainting, and fine-grained interactive editing.",
+  "summary_zh": "本文提出 MusicGo，一种受计算机围棋（如 AlphaGo）中价值函数时序差分（TD）学习启发的过程奖励模型，可为部分音乐序列分配稠密的时间奖励。MusicGo 将过程奖励估计建模为在 TD 框架下预测前缀通向高质量补全的可能性，从而以极少的人工过程标注将稀疏的曲目级偏好转化为细粒度的过程监督。作者同时发布了 MusPR，据称是首个用于训练和验证音乐生成过程奖励模型的数据集。研究在离线和在线强化学习设置下评估 MusicGo，并提出 PassGRPO（段落级组相对策略优化），这是 GRPO 的增强变体，以段落粒度执行策略更新以生成结构连贯的音乐。该框架通过帧级奖励诊断和段落级梯度更新，为定向音乐修订、局部修复和细粒度交互式编辑奠定基础。",
+  "content_en": "Evaluating and aligning music generation systems remains challenged by the gap between static, outcome-level labels and the intrinsically dynamic, process-dependent nature of musical quality. Existing post-training methods rely primarily on coarse global rewards, restricting fine-grained policy optimization and leaving models incapable of localized error correction. Inspired by value function temporal difference (TD) learning in computer Go (e.g., AlphaGo)--where dense intermediate values are derived from sparse outcomes--we introduce MusicGo, a process reward model that assigns dense temporal rewards to partial musical sequences. By framing process reward estimation as predicting the likelihood that a prefix leads to a high-quality completion within a TD framework, MusicGo converts sparse track-level preferences into fine-grained process supervision with minimal human process annotations. Correspondingly, we release MusPR, the first dataset for training and validating process reward models in music generation. Furthermore, we evaluate MusicGo in offline and online reinforcement learning settings and present PassGRPO (Passage-level Group Relative Policy Optimization), an enhanced GRPO variant that executes policy updates at passage granularity to produce structurally coherent generations. By establishing frame-level reward diagnostics and passage-wise gradient updating, our framework lays a precedent for targeted music revision, localized inpainting, and fine-grained interactive editing.",
+  "content_zh": "评估和对齐音乐生成系统仍然面临挑战，原因在于静态的结果级标签与音乐质量内在的动态、过程依赖特性之间存在差距。现有的后训练方法主要依赖粗粒度的全局奖励，限制了细粒度的策略优化，并使模型无法进行局部错误纠正。受计算机围棋（如 AlphaGo）中价值函数时序差分（TD）学习的启发——其中密集的中间价值由稀疏的结果推导而来——我们提出了 MusicGo，一种为部分音乐序列分配密集时序奖励的过程奖励模型。通过将过程奖励估计构建为在 TD 框架内预测前缀导向高质量补全的可能性，MusicGo 以极少的人工过程标注将稀疏的曲目级偏好转化为细粒度的过程监督。相应地，我们发布了 MusPR，这是首个用于训练和验证音乐生成过程奖励模型的数据集。此外，我们在离线和在线强化学习设置中评估了 MusicGo，并提出了 PassGRPO（Passage-level Group Relative Policy Optimization，段落级组相对策略优化），这是一种增强的 GRPO 变体，以段落粒度执行策略更新以生成结构连贯的生成结果。通过建立帧级奖励诊断和段落级梯度更新，我们的框架为定向音乐修订、局部修复和细粒度交互式编辑奠定了先例。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

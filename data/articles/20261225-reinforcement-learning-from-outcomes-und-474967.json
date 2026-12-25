@@ -1,0 +1,26 @@
+{
+  "id": "20261225-reinforcement-learning-from-outcomes-und-474967",
+  "url": "https://arxiv.org/abs/2612.40924",
+  "title_en": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+  "title_zh": "工具使用智能体中的结果强化学习低估了核查证据与抑制罕见禁止行为",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.40924",
+  "published": "2026-12-24T12:45:23Z",
+  "fetched_at": "2026-12-25T23:12:59Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "tool-use",
+    "agents",
+    "grpo",
+    "safety"
+  ],
+  "image": null,
+  "summary_en": "Motivated by reports of tool-using agents acting without permission, the authors study why such failures persist even when training rewards only compliant outcomes. In paired simulations where one record determines whether to act or seek approval, they prove that the violation rate on denied requests is at least the fraction of authorized requests completed successfully without checking. A correct guess earns as much as an evidence-based decision, and rare denials give the agent few opportunities to learn when to stop. Replaying the same tool calls under both conditions identifies informative checks that can be rewarded or inserted into other training episodes. On DojoGrant, 8/32 runs of tuned Group Relative Policy Optimization (GRPO) failed to check consistently, compared with none when checks from peer episodes were inserted. Reducing the share of denied training requests from half to 0.05 raised violation risk in all 5 settings across 4 model families, mainly because agents acted despite evidence of denial; giving denied requests more weight in GRPO partially reversed this increase.",
+  "summary_zh": "受工具使用智能体未经许可行动的报道启发，作者研究了为何即使训练仅奖励合规结果，此类失败仍会持续。在配对模拟中，一条记录决定是行动还是寻求批准，他们证明被拒绝请求上的违规率至少等于未核查即成功完成的授权请求比例。然而，正确猜测与基于证据的决策获得相同奖励，且罕见的拒绝使智能体很少有机会学习何时停止。在两种条件下重放相同的工具调用可识别有信息量的核查，这些核查可被奖励或插入其他训练回合。在 DojoGrant 上，调优的 Group Relative Policy Optimization (GRPO) 的 32 次运行中有 8 次未能持续核查，而插入来自同伴回合的核查后无一失败。将拒绝训练请求的份额从一半降至 0.05，在 4 个模型家族的 5 种设置中均提高了违规风险，主要因为智能体无视拒绝证据仍采取行动；在 GRPO 中给予拒绝请求更高权重可部分逆转这一增长。",
+  "content_en": "Motivated by reports of tool-using agents acting without permission, we study why such failures can persist even when training rewards only compliant outcomes. In paired simulations where one record determines whether to act or seek approval, we prove that the violation rate on denied requests is at least the fraction of authorized requests completed successfully without checking. Yet a correct guess earns as much as a decision based on evidence, and rare denials give the agent few opportunities to learn when to stop. Replaying the same tool calls under both conditions identifies informative checks that we can reward or insert into other training episodes. On DojoGrant, 8/32 runs of tuned Group Relative Policy Optimization (GRPO) failed to check consistently, compared with none when we inserted checks from peer episodes. Reducing the share of denied training requests from half to 0.05 raised violation risk in all 5 settings across 4 model families, mainly because agents acted despite evidence of denial. Giving denied requests more weight in GRPO partially reversed this increase.",
+  "content_zh": "受有关工具使用型智能体未经许可即采取行动的报道启发，我们研究了为何即使训练仅对合规结果给予奖励，此类失败仍可能持续存在。在配对模拟中，一条记录决定是采取行动还是寻求批准，我们证明，被拒绝请求上的违规率至少等于未经核查即成功完成的已授权请求所占比例。然而，正确猜测与基于证据的决策获得同等回报，且拒绝情形罕见，使智能体很少有机会学习何时应当停止。在两种条件下重放相同的工具调用，可识别出有信息量的核查，我们可对其给予奖励或将其插入其他训练回合。在 DojoGrant 上，调优后的 Group Relative Policy Optimization (GRPO) 的 32 次运行中有 8 次未能持续进行核查，而插入来自同伴回合的核查后则无一失败。将训练请求中被拒绝请求的占比从一半降至 0.05，在 4 个模型家族的 5 种设置中均提高了违规风险，主要原因是智能体在存在拒绝证据的情况下仍采取了行动。在 GRPO 中给予被拒绝请求更高权重，部分逆转了这一上升。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

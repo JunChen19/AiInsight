@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T21:19:49Z",
+  "checked_at": "2026-12-25T23:12:14Z",
   "sources": {
     "OpenAI": {
       "in_window": 10,
@@ -50,15 +50,15 @@
       }
     },
     "Google Research": {
-      "in_window": 3,
+      "in_window": 2,
       "latest_published": "2026-12-23T15:21:10Z",
       "unchanged_since": "2026-12-23T21:20:14Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 3,
-        "初筛": 3,
+        "去重": 2,
+        "初筛": 2,
         "送审": 0,
         "通过精筛": 0,
         "入选": 0,
@@ -101,10 +101,10 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 54,
+      "consecutive_errors": 55,
       "error": "HTTP 429",
       "alerts": [
-        "连续 54 次采集异常",
+        "连续 55 次采集异常",
         "17 天未发现更新"
       ],
       "stages": {
@@ -149,14 +149,14 @@
       }
     },
     "Simon Willison": {
-      "in_window": 17,
+      "in_window": 16,
       "latest_published": "2026-12-25T15:45:33Z",
       "unchanged_since": "2026-12-25T21:19:49Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 15,
+        "去重": 14,
         "初筛": 9,
         "送审": 3,
         "通过精筛": 0,
@@ -226,7 +226,7 @@
       "stages": {
         "去重": 15,
         "初筛": 15,
-        "送审": 3,
+        "送审": 2,
         "通过精筛": 0,
         "入选": 0,
         "入库": 0
@@ -290,12 +290,12 @@
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 1,
-        "初筛": 1,
-        "送审": 1,
-        "通过精筛": 1,
-        "入选": 1,
-        "入库": 1
+        "去重": 0,
+        "初筛": 0,
+        "送审": 0,
+        "通过精筛": 0,
+        "入选": 0,
+        "入库": 0
       }
     },
     "sgl-project/sglang releases": {
@@ -561,32 +561,32 @@
       }
     },
     "arXiv": {
-      "in_window": 269,
+      "in_window": 267,
       "latest_published": "2026-12-24T18:58:11Z",
       "unchanged_since": "2026-12-25T21:19:49Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 256,
-        "初筛": 254,
+        "去重": 249,
+        "初筛": 247,
         "送审": 9,
-        "通过精筛": 8,
-        "入选": 5,
-        "入库": 5
+        "通过精筛": 5,
+        "入选": 3,
+        "入库": 3
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 154,
+      "in_window": 152,
       "latest_published": "2026-12-24T18:59:52Z",
       "unchanged_since": "2026-12-25T21:19:49Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 129,
-        "初筛": 126,
-        "送审": 9,
+        "去重": 127,
+        "初筛": 125,
+        "送审": 8,
         "通过精筛": 2,
         "入选": 0,
         "入库": 0
