@@ -1,0 +1,26 @@
+{
+  "id": "20261227-benchmarking-multi-teacher-on-policy-dis-ccf591",
+  "url": "https://arxiv.org/abs/2612.36522",
+  "title_en": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+  "title_zh": "多教师在线策略蒸馏的基准测试：面向实际能力整合",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.36522",
+  "published": "2026-12-22T08:17:31Z",
+  "fetched_at": "2026-12-27T02:51:27Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "on-policy-distillation",
+    "multi-teacher",
+    "llm-post-training",
+    "benchmark",
+    "agentic-tasks"
+  ],
+  "image": null,
+  "summary_en": "This paper benchmarks multi-teacher on-policy distillation (MOPD) for large language model post-training, addressing the gap between industrial practice and academic research. The authors evaluate 10 representative methods across six domains and three model sizes, covering standard OPD baselines, single-teacher OPD methods applied to MOPD, and dedicated MOPD methods. The study spans 14 benchmarks and 450 checkpoint evaluations, totaling 12,915.4 recorded TPU-hours. Key findings show that basic MOPD with standard OPD objectives already approaches the teacher composite reference, similar final scores mask differences in convergence speed, training stability, and compute cost, and near-identical single-turn performance contrasts with sharp divergence and severe degradation on multi-turn agentic tasks. All code, specialist teacher models, and evaluation pipelines will be released.",
+  "summary_zh": "本文对用于大语言模型后训练的多教师在线策略蒸馏（MOPD）进行了基准测试，以弥合工业实践与学术研究之间的差距。作者在六个领域和三种模型规模上评估了10种代表性方法，涵盖标准OPD基线、应用于MOPD的单教师OPD方法以及专用MOPD方法。研究覆盖14个基准和450次检查点评估，总计记录12,915.4 TPU小时。主要发现包括：采用标准OPD目标的基础MOPD已接近教师组合参考，相似最终分数掩盖了收敛速度、训练稳定性和多教师计算成本的差异，单轮性能几乎相同但在多轮智能体任务上出现显著分歧和严重退化。所有代码、专家教师模型和评估流程将公开发布。",
+  "content_en": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into one student. However, academic research lags behind industrial practice. Most OPD studies consider only single-teacher settings, and even the few MOPD studies use differing teachers, data mixtures, and protocols. Costly specialist-teacher training and multi-domain rollouts further motivate a shared basis for comparison. To bridge this gap, we benchmark 10 representative methods across six domains and three model sizes, covering standard OPD baselines, single-teacher OPD methods applied to MOPD, and dedicated MOPD methods. Our study spans 14 benchmarks and 450 checkpoint evaluations, totaling 12,915.4 recorded TPU-hours. Our evaluation yields three main findings. First, basic MOPD with standard OPD objectives already approaches the teacher composite reference, leaving limited room to improve final accuracy. Second, similar final scores mask substantial differences in convergence speed, training stability, and multi-teacher compute cost. Third, near-identical single-turn performance contrasts with sharp divergence and severe degradation on multi-turn agentic tasks. We will release all code, specialist teacher models, and evaluation pipelines, and hope this unified platform helps researchers focus more on practical MOPD beyond single-teacher settings.",
+  "content_zh": "在策略蒸馏（OPD）在大语言模型后训练中受到广泛关注，尤其是在工业界，多教师在策略蒸馏（MOPD）将领域专家教师整合到一个学生模型中。然而，学术研究落后于工业实践。大多数 OPD 研究仅考虑单教师设置，即便是少数 MOPD 研究也使用了不同的教师、数据混合和协议。昂贵的专家教师训练和多领域 rollout 进一步促使人们需要一个共享的比较基准。为弥合这一差距，我们在六个领域和三种模型规模上对 10 种代表性方法进行了基准测试，涵盖标准 OPD 基线、应用于 MOPD 的单教师 OPD 方法以及专用的 MOPD 方法。我们的研究涵盖 14 个基准和 450 次检查点评估，总计记录 12,915.4 TPU-hours。我们的评估得出三个主要发现。第一，采用标准 OPD 目标的基础 MOPD 已经接近教师组合参考，最终准确率的提升空间有限。第二，相似的最终分数掩盖了收敛速度、训练稳定性和多教师计算成本方面的显著差异。第三，几乎相同的单轮性能与多轮智能体任务上的急剧分化和严重退化形成鲜明对比。我们将发布所有代码、专家教师模型和评估流水线，并希望这一统一平台能帮助研究者更多地关注单教师设置之外的实用 MOPD。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

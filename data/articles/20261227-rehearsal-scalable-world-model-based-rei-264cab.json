@@ -1,0 +1,26 @@
+{
+  "id": "20261227-rehearsal-scalable-world-model-based-rei-264cab",
+  "url": "https://arxiv.org/abs/2612.34257",
+  "title_en": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+  "title_zh": "Rehearsal：面向具身智能的可扩展世界模型强化学习框架",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.34257",
+  "published": "2026-12-21T08:12:24Z",
+  "fetched_at": "2026-12-27T02:51:08Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "world-model",
+    "embodied-ai",
+    "framework",
+    "policy-optimization"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Rehearsal, a flexible and high-performance framework for large-scale offline world model-based reinforcement learning (MBRL) for embodied intelligence. Rehearsal combines customizable learning workflows with efficient distributed execution to coordinate rollout generation and policy optimization across diverse world models and algorithms. To support policy learning, the authors develop Saros, a unified action-conditioned world model trained on 5,000 hours of heterogeneous robot experience, and RIMPO, a rubric-guided policy optimization algorithm that explores alternative actions via short rollouts branched from critical decision points and uses task-specific rubrics to assess progress and execution quality. Experiments show near-linear scaling of rollout throughput with compute resources and growing benefits from model-based post-training as offline robot experience increases. At scale, RIMPO uses 2,000 hours of robot experience to raise average task success from 62.3% to 87.4% across 200 real-world manipulation tasks and 3 embodiments.",
+  "summary_zh": "本文提出 Rehearsal，一个面向具身智能的可扩展离线世界模型强化学习（MBRL）框架，兼具可定制的学习工作流与高效的分布式执行，用于协调 rollout 生成与策略优化并兼容多种世界模型和学习算法。为支持策略学习，作者构建了 Saros——一个基于 5,000 小时异构机器人经验训练的统一动作条件世界模型，以及 RIMPO——一种评分标准引导的策略优化算法，它从关键决策点分叉进行短 rollout 以探索替代动作，并用任务特定评分标准评估任务进展与执行质量。实验表明，rollout 吞吐量随计算资源近似线性扩展，且模型后训练的收益随离线机器人经验增加而增长。在大规模实验中，RIMPO 利用 2,000 小时机器人经验，在 200 个真实世界操作任务和 3 种本体上，将平均任务成功率从 62.3% 提升至 87.4%。",
+  "content_en": "Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. Offline world model-based reinforcement learning (MBRL) offers a promising path toward this goal by allowing vision-language-action (VLA) models to learn from imagined interactions grounded in past robot experience. However, scaling this approach requires efficiently coordinating rollout generation and policy optimization while accommodating diverse world models and learning algorithms. To this end, we introduce Rehearsal, a flexible and high-performance framework for large-scale offline MBRL that combines customizable learning workflows with efficient distributed execution. To support effective policy learning within Rehearsal, we develop Saros, a unified action-conditioned world model trained on 5,000 hours of heterogeneous robot experience, and RIMPO, a rubric-guided policy optimization algorithm. RIMPO explores alternative actions in Saros through short rollouts branched from critical decision points and uses task-specific rubrics to assess task progress and execution quality. Through large-scale experiments, we demonstrate near-linear scaling of rollout throughput with computational resources and growing benefits of model-based post-training with increasing amounts of offline robot experience. In our performance experiment at scale, RIMPO leverages 2,000 hours of robot experience to improve average task success from 62.3% to 87.4% across 200 real-world manipulation tasks and 3 embodiments.",
+  "content_zh": "开发通用机器人需要可扩展的学习系统，能够将多样化经验和额外计算转化为能力的持续提升。基于离线世界模型的强化学习（MBRL）为实现这一目标提供了一条有前景的路径，它使视觉-语言-动作（VLA）模型能够从基于过往机器人经验的想象交互中学习。然而，扩展这一方法需要高效协调 rollout 生成与策略优化，同时兼容多样化的世界模型和学习算法。为此，我们推出了 Rehearsal，这是一个灵活且高性能的大规模离线 MBRL 框架，将可定制的学习工作流与高效的分布式执行相结合。为支持 Rehearsal 中有效的策略学习，我们开发了 Saros——一个在 5,000 小时异构机器人经验上训练的统一动作条件世界模型，以及 RIMPO——一种基于评分标准的策略优化算法。RIMPO 通过从关键决策点分支出的短 rollout 在 Saros 中探索备选动作，并利用任务特定的评分标准评估任务进展和执行质量。通过大规模实验，我们展示了 rollout 吞吐量随计算资源近乎线性扩展，以及基于模型的后训练随着离线机器人经验量增加而带来的收益不断增长。在大规模性能实验中，RIMPO 利用 2,000 小时的机器人经验，在 200 个真实世界操作任务和 3 种具身形态上将平均任务成功率从 62.3% 提升至 87.4%。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

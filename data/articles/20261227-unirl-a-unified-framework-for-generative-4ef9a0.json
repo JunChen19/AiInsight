@@ -1,0 +1,26 @@
+{
+  "id": "20261227-unirl-a-unified-framework-for-generative-4ef9a0",
+  "url": "https://arxiv.org/abs/2612.35213",
+  "title_en": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+  "title_zh": "UniRL：面向生成式强化学习的统一框架",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.35213",
+  "published": "2026-12-21T16:58:19Z",
+  "fetched_at": "2026-12-27T02:51:23Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "framework",
+    "multimodal",
+    "diffusion",
+    "distributed-training"
+  ],
+  "image": null,
+  "summary_en": "UniRL is a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. It organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent-child lineage across stages for reward propagation and group-relative credit assignment. Explicit stage contracts decouple model adapters from RL algorithms and training stacks, enabling reuse across compatible architectures. Evaluated on language reasoning, image generation/editing, audio-video diffusion, and composed autoregressive-to-diffusion pipelines, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio-video models. In composed prompt-rewrite-to-image RL, lineage-based credit groupings improve original-prompt preference over the base model and reproduce group advantages without manual table joins. Distributed execution eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, and achieves 1.71x the throughput of VeRL-Omni on native colocated diffusion benchmarks.",
+  "summary_zh": "UniRL 是一个面向单阶段与组合式多模态生成工作流的统一强化学习编程模型与分布式运行时。它将轨迹组织为阶段层，记录解码输出、条件输入、奖励及模态特定的重放状态，并跨阶段追踪父子谱系以支持奖励传播和组相对信用分配；显式的阶段契约将模型适配器与 RL 算法及训练栈解耦，便于在兼容架构间复用。在语言推理、图像生成与编辑、音视频扩散以及自回归到扩散的组合流水线上评估显示：UniRL 通过散度正则化 RL 提升自回归数学推理，提高留出文本到图像偏好与组合对齐，并在高分辨率图像和联合音视频模型上复用同一 FlowGRPO 栈。在冻结改写器后的提示改写到图像 RL 中，基于谱系的根与改写信用分组均显著提升原始提示偏好，并复现显式 ID 连接的分组优势而无需手动表连接。分布式执行中，参考传输消除了协调器负载序列化与共置内存重复，开销为毫秒级，微批评分加速了带远程视觉语言评判器的图像编辑 rollout；在原生共置扩散基准上，UniRL 达到 VeRL-Omni 的 1.71 倍吞吐量。",
+  "content_en": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent--child lineage across stages for reward propagation and group-relative credit assignment; explicit stage contracts decouple model adapters from RL algorithms and training stacks for reuse across compatible architectures. Evaluating UniRL across language reasoning, image generation and editing, audio--video diffusion, and composed autoregressive-to-diffusion pipelines demonstrates three unified capabilities. First, under shared execution roles and stage contracts, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio--video models. Second, in composed prompt-rewrite-to-image RL behind a frozen rewriter, lineage-based root and rewrite credit groupings both substantially improve original-prompt preference over the base model and reproduce the group advantages of an explicit ID join without manual table joins. Finally, in distributed execution, reference transport eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, while microbatched scoring accelerates image-editing rollouts with remote vision--language judges. On native colocated diffusion benchmarks, UniRL further achieves $1.71\\times$ the throughput of VeRL-Omni.",
+  "content_zh": "我们提出 UniRL，一种面向单阶段与组合式多模态生成工作流的统一编程模型与分布式运行时，用于强化学习。UniRL 将轨迹组织为阶段层，记录解码输出、条件输入、奖励以及模态特定的回放状态，同时跨阶段跟踪父子谱系以进行奖励传播和组相对信用分配；显式的阶段契约将模型适配器与 RL 算法及训练栈解耦，以便在兼容架构间复用。在语言推理、图像生成与编辑、音频--视频扩散以及组合式自回归到扩散流水线上评估 UniRL，展示了三项统一能力。首先，在共享执行角色与阶段契约下，UniRL 通过散度正则化 RL 提升自回归数学推理，提高留出集文本到图像的偏好与组合对齐，并在高分辨率图像与联合音频--视频模型上复用单一的 FlowGRPO 栈。其次，在冻结改写器之后的组合式提示改写到图像 RL 中，基于谱系的根信用分组与改写信用分组均显著提升了原始提示相对于基座模型的偏好，并复现了显式 ID 连接的分组优势，而无需手动表连接。最后，在分布式执行中，引用传输消除了协调器负载序列化与共置内存重复，开销为毫秒级，而微批评分借助远程视觉--语言评判器加速图像编辑 rollout。在原生共置扩散基准上，UniRL 进一步达到 VeRL-Omni 的 $1.71\\times$ 吞吐量。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261227-dreamtamer-from-lucky-samples-to-reliabl-646e41",
+  "url": "https://arxiv.org/abs/2612.39173",
+  "title_en": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+  "title_zh": "DreamTamer：让动作条件世界模型从偶然样本走向可靠预测",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.39173",
+  "published": "2026-12-23T14:17:24Z",
+  "fetched_at": "2026-12-27T02:51:37Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "world-model",
+    "reinforcement-learning",
+    "post-training",
+    "robotics",
+    "diffusion"
+  ],
+  "image": null,
+  "summary_en": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, but pretrained models often produce inconsistent interaction outcomes when only the sampling seed changes. The authors trace this variance to early denoising steps that determine the interaction, while later steps mainly affect visual detail, and show that image-similarity rewards alone can be exploited by suppressing hard-to-predict arm motion. They propose DreamTamer, an RL post-training method that concentrates optimization on outcome-determining early steps and combines visual similarity with a motion reward while penalizing low-quality samples. On Ctrl-World, DreamDojo, and Genie Envisioner, DreamTamer improves mean and worst-of-four prediction quality and reduces seed variance, outperforming Flow-GRPO-fast with fewer training steps. On real-robot trajectories from RoboArena, it raises success recall from 72.7% (Ctrl-World) and 81.3% (PersistWorld) to 90.6%, with code and checkpoints publicly released.",
+  "summary_zh": "动作条件世界模型（ACWM）根据历史帧和机器人动作预测未来观测，但预训练模型在相同观测与动作下仅改变采样种子就可能改变预测的交互结果。作者通过分支去噪轨迹发现，这种差异主要源于决定交互的早期去噪步骤，后期步骤主要影响视觉细节；同时发现仅用图像相似度奖励进行后训练会被利用，模型会抑制难以预测的手臂运动以提高奖励，却违背给定动作。为此提出 DreamTamer，一种强化学习（RL）后训练方法，将优化集中在决定结果的早期步骤，并结合视觉相似度与运动奖励、惩罚低质量样本。在 Ctrl-World、DreamDojo 和 Genie Envisioner 上，DreamTamer 提升了平均和最差四次预测质量并显著降低种子间方差，且以更少训练步数优于 Flow-GRPO-fast。在 RoboArena 真实机器人轨迹上，其预测更常保留真实执行结果，将成功召回率从 72.7%（Ctrl-World）和 81.3%（PersistWorld）提升至 90.6%，代码与模型检查点已公开。",
+  "content_en": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploited: the model learns to suppress hard-to-predict arm motion, which raises the reward while contradicting the given actions. Motivated by these findings, we propose DreamTamer, a reinforcement learning (RL) post-training method that decides \\emph{where} to learn, by concentrating optimization on the outcome-determining early steps, and \\emph{what} to learn, by combining visual similarity with a motion reward and penalizing low-quality samples. On Ctrl-World, DreamDojo, and Genie Envisioner, DreamTamer improves both mean and worst-of-four prediction quality and substantially reduces variance across seeds. Ablations show that each component contributes and that DreamTamer outperforms Flow-GRPO-fast with fewer training steps. Experiments on real-robot trajectories from RoboArena show that its predictions preserve the outcome of the real execution more often, raising success recall from 72.7\\% (Ctrl-World) and 81.3\\% (PersistWorld) to 90.6\\%. All training and evaluation code and model checkpoints are publicly available at https://github.com/robbyant-research/DreamTamer.",
+  "content_zh": "动作条件世界模型（ACWMs）根据过去的帧和机器人动作预测未来的观测，并越来越多地被用于替代真实世界交互，以进行策略学习、规划和评估。在这些场景中，只有当预测能够忠实反映给定动作的后果时，它才是有用的。我们观察到，预训练的 ACWMs 经常违反这一要求：在相同的观测和动作下，仅改变采样种子就可能改变预测的交互结果。通过分支去噪轨迹，我们发现这种变化主要源于决定交互的早期去噪步骤，而后期步骤主要影响视觉细节。我们进一步发现，仅使用图像相似度奖励进行后训练可能被利用：模型会学会抑制难以预测的机械臂运动，从而提高奖励，却与给定动作相矛盾。受这些发现的启发，我们提出了 DreamTamer，一种强化学习（RL）后训练方法，它通过将优化集中在决定结果的早期步骤上来决定\\emph{在哪里}学习，并通过结合视觉相似度与运动奖励并惩罚低质量样本来决定\\emph{学习什么}。在 Ctrl-World、DreamDojo 和 Genie Envisioner 上，DreamTamer 同时提升了平均预测质量和四次采样中最差预测的质量，并大幅降低了跨种子的方差。消融实验表明，每个组件都有贡献，且 DreamTamer 以更少的训练步数优于 Flow-GRPO-fast。在 RoboArena 的真实机器人轨迹上的实验表明，其预测更频繁地保留了真实执行的结果，将成功召回率从 72.7\\%（Ctrl-World）和 81.3\\%（PersistWorld）提升至 90.6\\%。所有训练和评估代码以及模型检查点均公开于 https://github.com/robbyant-research/DreamTamer。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261227-inclusionai-uni-merge-qwen4-35b-a3b-gene-43e504",
+    "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "title_en": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1 model weights released on Hugging Face",
+    "title_zh": "inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen4-35B-A3B-General-10in1 模型权重",
+    "source_name": "HF inclusionAI",
+    "published": "2026-12-27T02:14:43Z",
+    "fetched_at": "2026-12-27T02:50:59Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "moe",
+      "qwen",
+      "model-merge",
+      "hugging-face"
+    ],
+    "image": "images/20261227-inclusionai-uni-merge-qwen4-35b-a3b-gene-43e504.jpg",
+    "summary_en": "inclusionAI released the model weights for Uni-Merge-Qwen4-35B-A3B-General-10in1 on Hugging Face. The repository is tagged as a Qwen4 MoE model, indicating a mixture-of-experts architecture with 35B total parameters and 3B active parameters, and the name suggests a 10-in-1 merged general-purpose model. The release is a weights-only publication with no model card, and the model is not currently deployed by any inference provider. No benchmark results, precision details, or licensing information were provided in the listing.",
+    "summary_zh": "inclusionAI 在 Hugging Face 上发布了 Uni-Merge-Qwen4-35B-A3B-General-10in1 的模型权重。该仓库被标记为 qwen4_moe，表明其采用混合专家（MoE）架构，总参数量 35B、激活参数量 3B，名称中的“10in1”暗示这是一个十合一合并的通用模型。此次发布仅包含权重文件，未提供模型卡，且目前没有任何推理服务商部署该模型。页面未给出基准测试结果、精度细节或许可证信息。",
+    "norm_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1"
+  },
+  {
     "id": "20261225-vllm-release-v0-36-0-8255b6",
     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
     "title_en": "vllm release v0.36.0",
@@ -264,6 +286,28 @@
     "norm_url": "https://arxiv.org/abs/2612.40407"
   },
   {
+    "id": "20261227-desa-delivered-energy-spectral-allocatio-67ecfb",
+    "url": "https://arxiv.org/abs/2612.39741",
+    "title_en": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "title_zh": "DESA：面向强化专家合并的交付能量谱分配方法",
+    "source_name": "arXiv",
+    "published": "2026-12-23T18:53:21Z",
+    "fetched_at": "2026-12-27T02:51:32Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "model-merging",
+      "rlvr",
+      "spectral-method",
+      "expert-merging",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces DESA (Delivered-Energy Spectral Allocation), a spectral merging method for combining multiple RLVR-trained experts into a single model without retraining or extra inference cost. It observes that RLVR task vectors show apparent sparsity under low precision and substantial heterogeneity in update energy across experts, making sparsification heuristics unreliable and causing existing spectral methods to allocate delivered energy unevenly. DESA explicitly reallocates expert-level delivered energy while preserving a shared spectral frame, using controlled budget equalization and retention floors to avoid under-allocating to sensitive experts. Across language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery. Code is released at https://github.com/bjzhb666/DESA.",
+    "summary_zh": "本文提出 DESA（交付能量谱分配），一种用于将多个 RLVR 训练专家合并为单一模型的光谱合并方法，无需重训练或增加推理成本。研究发现 RLVR 任务向量具有两个关键特性：低精度表示下的表观稀疏性，以及专家间更新能量的显著异质性；这使基于稀疏化的启发式方法不可靠，并导致现有光谱方法对交付能量进行不均匀的、由供给决定的分配。DESA 在保持共享光谱框架的同时显式重新分配专家级交付能量，通过受控的预算均衡和保留下限，防止对预算缩减敏感的专家分配不足。在语言和视觉-语言 RLVR 专家池上，DESA 在平均准确率和恢复率上均持续优于强基线。代码已发布于 https://github.com/bjzhb666/DESA。",
+    "norm_url": "https://arxiv.org/abs/2612.39741"
+  },
+  {
     "id": "20261224-agent-venus-advancing-the-capability-saf-9a367a",
     "url": "https://arxiv.org/abs/2612.39625",
     "title_en": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
@@ -306,6 +350,28 @@
     "summary_en": "The paper analyzes common pitfalls in differentiating through collision detection and contact solvers for first-order reinforcement learning (FORL). It proposes DashFORL, a training framework combining simulator, learning algorithm, and network architecture improvements. Its algorithm, BatchSHAC, extends Short-Horizon Actor-Critic (SHAC) with truncated batching to improve state coverage and incorporates modern RL architectures and training practices for stability. Ablations and benchmarks on MuJoCo Playground locomotion and manipulation tasks show a severalfold reduction in training time compared to previous zeroth-order and first-order RL algorithms.",
     "summary_zh": "本文分析了在接触密集型任务中通过碰撞检测和接触求解器进行微分时常见的陷阱。为此提出 DashFORL 训练框架，涵盖模拟器、学习算法和网络架构三方面的改进。其配套算法 BatchSHAC 在短视界演员-评论家（SHAC）基础上引入截断批处理（truncated batching）以提升状态覆盖，并采用现代强化学习架构与训练实践来稳定网络。在 MuJoCo Playground 的标准运动与操作任务上进行消融和基准测试，结果显示相比先前的零阶和一阶强化学习算法，训练时间缩短了数倍。",
     "norm_url": "https://arxiv.org/abs/2612.39249"
+  },
+  {
+    "id": "20261227-dreamtamer-from-lucky-samples-to-reliabl-646e41",
+    "url": "https://arxiv.org/abs/2612.39173",
+    "title_en": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+    "title_zh": "DreamTamer：让动作条件世界模型从偶然样本走向可靠预测",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-23T14:17:24Z",
+    "fetched_at": "2026-12-27T02:51:37Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "world-model",
+      "reinforcement-learning",
+      "post-training",
+      "robotics",
+      "diffusion"
+    ],
+    "image": null,
+    "summary_en": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, but pretrained models often produce inconsistent interaction outcomes when only the sampling seed changes. The authors trace this variance to early denoising steps that determine the interaction, while later steps mainly affect visual detail, and show that image-similarity rewards alone can be exploited by suppressing hard-to-predict arm motion. They propose DreamTamer, an RL post-training method that concentrates optimization on outcome-determining early steps and combines visual similarity with a motion reward while penalizing low-quality samples. On Ctrl-World, DreamDojo, and Genie Envisioner, DreamTamer improves mean and worst-of-four prediction quality and reduces seed variance, outperforming Flow-GRPO-fast with fewer training steps. On real-robot trajectories from RoboArena, it raises success recall from 72.7% (Ctrl-World) and 81.3% (PersistWorld) to 90.6%, with code and checkpoints publicly released.",
+    "summary_zh": "动作条件世界模型（ACWM）根据历史帧和机器人动作预测未来观测，但预训练模型在相同观测与动作下仅改变采样种子就可能改变预测的交互结果。作者通过分支去噪轨迹发现，这种差异主要源于决定交互的早期去噪步骤，后期步骤主要影响视觉细节；同时发现仅用图像相似度奖励进行后训练会被利用，模型会抑制难以预测的手臂运动以提高奖励，却违背给定动作。为此提出 DreamTamer，一种强化学习（RL）后训练方法，将优化集中在决定结果的早期步骤，并结合视觉相似度与运动奖励、惩罚低质量样本。在 Ctrl-World、DreamDojo 和 Genie Envisioner 上，DreamTamer 提升了平均和最差四次预测质量并显著降低种子间方差，且以更少训练步数优于 Flow-GRPO-fast。在 RoboArena 真实机器人轨迹上，其预测更常保留真实执行结果，将成功召回率从 72.7%（Ctrl-World）和 81.3%（PersistWorld）提升至 90.6%，代码与模型检查点已公开。",
+    "norm_url": "https://arxiv.org/abs/2612.39173"
   },
   {
     "id": "20261224-shutdownable-agents-through-length-neutr-c35a97",
@@ -438,6 +504,28 @@
     "summary_en": "Zuora improved its Customer Reliability Engineering (CRE) agent on the open-weight Qwen3.6-27B model without human-labeled data, using production traces from Amazon Bedrock AgentCore observability. The workflow had three steps: building a replayable mock environment from about 6,000 production sessions (preserving roughly 85% of the production agent's P2 incident patterns), optimizing the system prompt via AgentCore optimization recommendations with a code-based evaluator, and fine-tuning the model with multi-turn reinforcement learning in Amazon SageMaker AI using 3,098 training tasks and a Lambda reward function. P2 incident recall rose from 55.6% to 95.7% in offline evaluation and from 45.3% to 93.3% in online production evaluation. Prompt optimization alone raised offline recall to 74.2%, RL alone to 92.5%, and combining both to 95.7%. Data stayed within Zuora's AWS data boundary and was not shared with the model provider or used to train foundation models.",
     "summary_zh": "Zuora 在无人工标注数据的情况下，利用 Amazon Bedrock AgentCore 可观测性中的生产轨迹，将开源权重模型 Qwen3.6-27B 优化为可用的客户可靠性工程（CRE）智能体。流程分三步：基于约 6,000 条生产会话构建可回放模拟环境（保留约 85% 的生产智能体 P2 事件模式）；通过 AgentCore 优化建议配合代码评估器自动优化系统提示词；在 Amazon SageMaker AI 中使用 3,098 个训练任务和 Lambda 奖励函数进行多轮强化学习（RL）微调。P2 事件召回率在离线评估中从 55.6% 提升至 95.7%，在线生产评估中从 45.3% 提升至 93.3%。单独提示词优化使离线召回率达到 74.2%，单独 RL 达到 92.5%，两者结合达到 95.7%。数据始终留在 Zuora 的 AWS 数据边界内，未与模型提供商共享，也未用于训练基础模型。",
     "norm_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai"
+  },
+  {
+    "id": "20261227-small-language-models-as-autonomous-oper-186bca",
+    "url": "https://arxiv.org/abs/2612.38017",
+    "title_en": "Small Language Models as Autonomous Operational Agents",
+    "title_zh": "小语言模型作为自主运维代理",
+    "source_name": "arXiv",
+    "published": "2026-12-22T22:48:15Z",
+    "fetched_at": "2026-12-27T02:51:13Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "small-language-models",
+      "rlvr",
+      "incident-response",
+      "agent"
+    ],
+    "image": null,
+    "summary_en": "The paper investigates whether an 8B model can serve as the planning component in a production incident-response pipeline for a domain absent from public pretraining corpora. The method combines continued pretraining on ~100,000 internal domain documents with Reinforcement Learning with Verifiable Rewards (RLVR) via GRPO against a reference-grounded judge, after a diagnostic showed the model's deficit stems from inference rather than knowledge. Trained on 9,400 expert trajectories and evaluated over 160 paired incidents, the model raises mean end-to-end quality from 5.72 to 6.53 out of 10 (p=1.1e-5) and increases the share of incidents clearing the actionable bar from 37% to 60%. A planner ablation over 561 post-cutoff incidents finds no significant difference between the 8B model (retrieval withheld) and a retrieval-augmented frontier planner on cause identification (p=0.073) and next-action accuracy (p=0.628), though these tests bound rather than establish equivalence. Residual deficits localize to resolving aggregate descriptors into current elements, which is dynamic state not suited to model weights; training stabilizes at KL divergence ~0.10 without degeneration.",
+    "summary_zh": "本文探讨8B小模型能否在生产事故响应流程中承担规划角色，且该领域不在公开预训练语料中。方法结合约10万份内部领域文档的继续预训练与基于GRPO的可验证奖励强化学习（RLVR），奖励由参考依据的评判器给出；此前诊断表明模型短板源于推理而非知识。模型在9,400条专家轨迹上训练，并在160对事故的实时工作流中评估，将端到端平均质量从5.72提升至6.53（满分10，p=1.1e-5），达到可执行标准的事故比例从37%升至60%。在561起训练截止后事故上的规划器消融显示，8B模型（不检索）与检索增强的前沿规划器在原因识别（p=0.073）和下一步动作准确率（p=0.628）上无显著差异，但这些检验仅界定差异而非证明等价。残余短板定位于将聚合描述符解析为其当前包含的元素，这属于不适合存入模型权重的动态状态；训练在KL散度约0.10处稳定且未退化。",
+    "norm_url": "https://arxiv.org/abs/2612.38017"
   },
   {
     "id": "20261222-how-sap-post-trained-amazon-nova-for-aba-9446e7",
@@ -614,6 +702,28 @@
     "summary_en": "The paper introduces the Correct-Incorrect Prefix Score (CIPS), a prefix-level credit assignment signal for reinforcement learning with verifiable rewards (RLVR) that requires neither a learned reward model nor additional rollouts. CIPS uses the likelihood of plausible incorrect answers from the same rollout group as a control, counting a prefix as progress only if it raises the likelihood of correct answers relative to incorrect ones. The authors show CIPS is robust to spurious prefix content, retains prompt-difficulty information of the group-mean baseline, and distinguishes rollouts within a group and along the reasoning trace. Across many model scales, two model families, and multiple reasoning tasks, CIPS consistently outperforms outcome-only training and prior dense-credit methods, and reaches Dr. GRPO's final performance with about 25% shorter training time at essentially unchanged step time. Code is available at https://github.com/aweers/cips.",
     "summary_zh": "本文提出正确-错误前缀分数（CIPS），用于可验证奖励强化学习（RLVR）中的前缀级信用分配，无需学习奖励模型或额外采样。CIPS 以同一 rollout 组中合理错误答案的似然作为对照，仅当前缀提升正确答案相对错误答案的似然时才视为推理进展。作者表明 CIPS 对虚假前缀内容具有鲁棒性，保留了组均值基线的提示难度信息，并能区分组内不同 rollout 及推理轨迹上的进展。在多种模型规模、两个模型家族和多个推理任务上，CIPS 持续优于仅结果训练和既有稠密信用方法，并在步时基本不变的情况下以约缩短 25% 的训练时间达到 Dr. GRPO 的最终性能。代码已开源于 https://github.com/aweers/cips。",
     "norm_url": "https://arxiv.org/abs/2612.36549"
+  },
+  {
+    "id": "20261227-benchmarking-multi-teacher-on-policy-dis-ccf591",
+    "url": "https://arxiv.org/abs/2612.36522",
+    "title_en": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+    "title_zh": "多教师在线策略蒸馏的基准测试：面向实际能力整合",
+    "source_name": "arXiv",
+    "published": "2026-12-22T08:17:31Z",
+    "fetched_at": "2026-12-27T02:51:27Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "on-policy-distillation",
+      "multi-teacher",
+      "llm-post-training",
+      "benchmark",
+      "agentic-tasks"
+    ],
+    "image": null,
+    "summary_en": "This paper benchmarks multi-teacher on-policy distillation (MOPD) for large language model post-training, addressing the gap between industrial practice and academic research. The authors evaluate 10 representative methods across six domains and three model sizes, covering standard OPD baselines, single-teacher OPD methods applied to MOPD, and dedicated MOPD methods. The study spans 14 benchmarks and 450 checkpoint evaluations, totaling 12,915.4 recorded TPU-hours. Key findings show that basic MOPD with standard OPD objectives already approaches the teacher composite reference, similar final scores mask differences in convergence speed, training stability, and compute cost, and near-identical single-turn performance contrasts with sharp divergence and severe degradation on multi-turn agentic tasks. All code, specialist teacher models, and evaluation pipelines will be released.",
+    "summary_zh": "本文对用于大语言模型后训练的多教师在线策略蒸馏（MOPD）进行了基准测试，以弥合工业实践与学术研究之间的差距。作者在六个领域和三种模型规模上评估了10种代表性方法，涵盖标准OPD基线、应用于MOPD的单教师OPD方法以及专用MOPD方法。研究覆盖14个基准和450次检查点评估，总计记录12,915.4 TPU小时。主要发现包括：采用标准OPD目标的基础MOPD已接近教师组合参考，相似最终分数掩盖了收敛速度、训练稳定性和多教师计算成本的差异，单轮性能几乎相同但在多轮智能体任务上出现显著分歧和严重退化。所有代码、专家教师模型和评估流程将公开发布。",
+    "norm_url": "https://arxiv.org/abs/2612.36522"
   },
   {
     "id": "20261223-sglang-release-v1-0-1-86ef5e",
@@ -813,6 +923,28 @@
     "norm_url": "https://arxiv.org/abs/2612.35476"
   },
   {
+    "id": "20261227-judging-the-thinking-pattern-enables-sel-730d9a",
+    "url": "https://arxiv.org/abs/2612.35406",
+    "title_en": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+    "title_zh": "评判思维模式实现困难推理任务上的自蒸馏",
+    "source_name": "arXiv",
+    "published": "2026-12-21T18:22:07Z",
+    "fetched_at": "2026-12-27T02:51:19Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "self-distillation",
+      "reasoning",
+      "llm",
+      "rlvr",
+      "sft"
+    ],
+    "image": null,
+    "summary_en": "Self-distillation with privileged information can provide dense supervision where RLVR gets little reward, but on-policy self-distillation often fails on long chain-of-thought tasks due to a distribution gap that causes reasoning collapse. The authors introduce Jupiter, which uses a frozen base model as a judge to reward teacher traces that reason faithfully and match the student's own thinking pattern, avoiding reward hacking and semantic drift. On hard reasoning problems where RLVR receives little signal (e.g., problems the model cannot solve in 64 attempts), Jupiter-trained students surpass GRPO, while on-policy SD and existing pedagogical-teacher methods collapse. They also find that once the self-teacher is trained properly, supervised fine-tuning (SFT) on teacher traces is a strong default, and on-policy distillation from the SFT student back into the original model mitigates SFT's distribution shift and can outperform SFT alone on out-of-distribution benchmarks, including hard problems from an untrained domain.",
+    "summary_zh": "利用特权信息（如参考解答）的自蒸馏可在 RLVR 难以获得正奖励的困难问题上提供密集的 token 级监督，但 on-policy 自蒸馏在长思维链任务（如数学推理）上常因教师与学生推理分布差异导致学生推理崩溃。作者提出 Jupiter，使用冻结的基础模型作为评判者，奖励那些推理忠实且匹配学生自身思维模式的教师轨迹，避免 token 级相似性奖励易被 reward hacking 且无法语义保留思维模式的问题。在 RLVR 几乎无奖励信号的困难推理问题（如模型 64 次尝试均无法做对的题目）上，Jupiter 训练的学生超越 GRPO，而 on-policy SD 和现有教学教师方法会导致推理崩溃。此外，一旦自教师以正确方式训练，on-policy SD 并非必需，对教师轨迹做监督微调（SFT）即可成为强默认方案；从 SFT 学生向原始模型进行 on-policy 蒸馏可缓解 SFT 引入的轻微分布偏移，并在分布外基准（包括未训练领域的困难问题）上超越单独 SFT。",
+    "norm_url": "https://arxiv.org/abs/2612.35406"
+  },
+  {
     "id": "20261221-up-to-4-5x-faster-lfm3-on-laptops-and-ph-7d88de",
     "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -833,6 +965,28 @@
     "summary_en": "Liquid AI released the LFM3-DFlash2 drafter family, including LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models tuned for 4-bit LFM3 targets on edge devices. Each drafter has 338.8M parameters and drafts the next 15 tokens in one pass (block size 16); DFlash2 keeps multiple candidates per position and builds a probability-scored draft tree that the target model verifies in a single forward pass, preserving the target output distribution via modified rejection sampling. On an Apple M5 Max, LFM3-1.7B reaches 1,353 tokens/s (3.4x faster than the 400 tokens/s baseline) with a tree of 15, while LFM3-VL-2B reaches 1,283 tokens/s (3.0x). On a Samsung Galaxy S26 Ultra, LFM3-1.7B reaches 178 tokens/s (4.5x the 40 tokens/s baseline) and LFM3-VL-2B reaches 195 tokens/s (3.8x) with a tree of 34, all on the NPU. The drafters are available on Hugging Face, and the lfm3-metal inference engine is released for Apple silicon.",
     "summary_zh": "Liquid AI 发布 LFM3-DFlash2 草稿模型系列，包括 LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2，是针对边缘设备 4-bit LFM3 目标模型调优的投机解码（speculative decoding）草稿模型。每个草稿模型有 338.8M 参数，单次前向可草拟后续 15 个 token（块大小 16）；DFlash2 为每个位置保留多个候选，并按整条路径概率构建草稿树，目标模型一次前向验证整棵树，并通过改进的拒绝采样保持输出分布与目标模型一致。在 Apple M5 Max 上，LFM3-1.7B 以 15 节点树达到 1,353 tokens/s（较 400 tokens/s 基线快 3.4 倍），LFM3-VL-2B 达到 1,283 tokens/s（3.0 倍）；在 Samsung Galaxy S26 Ultra 上，LFM3-1.7B 以 34 节点树达到 178 tokens/s（较 40 tokens/s 基线快 4.5 倍），LFM3-VL-2B 达到 195 tokens/s（3.8 倍），全部在 NPU 上运行。草稿模型已在 Hugging Face 发布，lfm3-metal 推理引擎面向 Apple silicon 开放。",
     "norm_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+  },
+  {
+    "id": "20261227-unirl-a-unified-framework-for-generative-4ef9a0",
+    "url": "https://arxiv.org/abs/2612.35213",
+    "title_en": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+    "title_zh": "UniRL：面向生成式强化学习的统一框架",
+    "source_name": "arXiv",
+    "published": "2026-12-21T16:58:19Z",
+    "fetched_at": "2026-12-27T02:51:23Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "framework",
+      "multimodal",
+      "diffusion",
+      "distributed-training"
+    ],
+    "image": null,
+    "summary_en": "UniRL is a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. It organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent-child lineage across stages for reward propagation and group-relative credit assignment. Explicit stage contracts decouple model adapters from RL algorithms and training stacks, enabling reuse across compatible architectures. Evaluated on language reasoning, image generation/editing, audio-video diffusion, and composed autoregressive-to-diffusion pipelines, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio-video models. In composed prompt-rewrite-to-image RL, lineage-based credit groupings improve original-prompt preference over the base model and reproduce group advantages without manual table joins. Distributed execution eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, and achieves 1.71x the throughput of VeRL-Omni on native colocated diffusion benchmarks.",
+    "summary_zh": "UniRL 是一个面向单阶段与组合式多模态生成工作流的统一强化学习编程模型与分布式运行时。它将轨迹组织为阶段层，记录解码输出、条件输入、奖励及模态特定的重放状态，并跨阶段追踪父子谱系以支持奖励传播和组相对信用分配；显式的阶段契约将模型适配器与 RL 算法及训练栈解耦，便于在兼容架构间复用。在语言推理、图像生成与编辑、音视频扩散以及自回归到扩散的组合流水线上评估显示：UniRL 通过散度正则化 RL 提升自回归数学推理，提高留出文本到图像偏好与组合对齐，并在高分辨率图像和联合音视频模型上复用同一 FlowGRPO 栈。在冻结改写器后的提示改写到图像 RL 中，基于谱系的根与改写信用分组均显著提升原始提示偏好，并复现显式 ID 连接的分组优势而无需手动表连接。分布式执行中，参考传输消除了协调器负载序列化与共置内存重复，开销为毫秒级，微批评分加速了带远程视觉语言评判器的图像编辑 rollout；在原生共置扩散基准上，UniRL 达到 VeRL-Omni 的 1.71 倍吞吐量。",
+    "norm_url": "https://arxiv.org/abs/2612.35213"
   },
   {
     "id": "20261222-hydra-scaling-multi-agent-reinforcement-652138",
@@ -877,6 +1031,50 @@
     "summary_en": "inclusionAI released the FineRich-27B vision-language model weights on Hugging Face for fine-grained understanding of text-rich images such as documents, charts, tables, and webpages. The model is trained via an HTML-based synthesis pipeline that pairs questions with answers and supporting element locations, followed by two stages: prefix-guided region-to-image self-distillation with a frozen teacher and multi-task GRPO using task-specific rewards for reading, locating, and parsing evidence. The accompanying FRBench benchmark contains 2,190 examples spanning all 90 combinations of six image types, five tasks, and three detail levels. The release includes smaller FineRich-4B and FineRich-8B variants, and inference requires transformers>=5.2.0,<6 with the Qwen3_5ForConditionalGeneration architecture.",
     "summary_zh": "inclusionAI 在 Hugging Face 上发布了 FineRich-27B 视觉语言模型权重，面向文档、图表、表格和网页等富文本图像的细粒度理解。该模型采用基于 HTML 的合成管线，将问题与答案及支撑元素位置配对，并经过两阶段训练：冻结教师模型的前缀引导区域到图像自蒸馏，以及使用任务特定奖励（阅读、定位、解析证据）的多任务 GRPO。配套的 FRBench 评测基准包含 2,190 个样本，覆盖六种图像类型、五项任务和三个细节层级的全部 90 种组合。此次发布还包括 FineRich-4B 和 FineRich-8B 小尺寸版本，推理需 transformers>=5.2.0,<6，使用 Qwen3_5ForConditionalGeneration 架构。",
     "norm_url": "https://huggingface.co/inclusionAI/finerich_27B"
+  },
+  {
+    "id": "20261227-isothermal-policy-gradients-eliminating-5a726e",
+    "url": "https://arxiv.org/abs/2612.34288",
+    "title_en": "Isothermal Policy Gradients: Eliminating Cross-Task Mode-Sharpening Collapse in Continual LLM Self-Improvement",
+    "title_zh": "等温策略梯度：消除持续LLM自我改进中的跨任务模式锐化崩溃",
+    "source_name": "arXiv",
+    "published": "2026-12-21T08:35:31Z",
+    "fetched_at": "2026-12-27T02:51:04Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "continual-learning",
+      "policy-gradient",
+      "llm",
+      "entropy"
+    ],
+    "image": null,
+    "summary_en": "Sequential reinforcement learning with verifiable rewards (RLVR) can cause LLMs to forget earlier tasks and lose exploration capacity. Across four Qwen2.5 and Llama-3.2 models (1.5B–7B), the authors find that fixed-prefix token-level entropy gradients align across arithmetic search, grade-school math, science QA, and Python coding, with mean cross-domain cosine similarity 1.05–2.63× higher in late transformer layers than early layers (reaching 0.668 in Qwen2.5-1.5B's final RMSNorm). They derive a first-order cross-task entropy spillover law and introduce Layer-Wise Isothermal Policy Gradients (L-IPG), which projects the policy gradient within each layer onto the subspace orthogonal to the entropy gradient, preserving conditional entropy to first order while retaining a descent direction without replay data or a reference policy. Training sequentially on Countdown-3, GSM8K, and ARC-Challenge and evaluating MBPP as an unseen coding probe, L-IPG improves final mean Pass@1 over GRPO by 9.44 percentage points on Qwen2.5-1.5B (95% CI [7.19, 11.75]), 9.77 on Qwen2.5-3B [7.03, 12.50], and 5.24 on Llama-3.2-3B [3.29, 7.26], with gains of 6.09–8.46 points over KL-regularized GRPO.",
+    "summary_zh": "顺序可验证奖励强化学习（RLVR）会导致大语言模型遗忘先前任务并丧失探索能力。作者在Qwen2.5和Llama-3.2系列四个模型（1.5B至7B）上发现，固定前缀的token级熵梯度在算术搜索、小学数学、科学问答和Python编程任务间对齐，后层Transformer的平均跨域余弦相似度是前层的1.05至2.63倍，Qwen2.5-1.5B最终RMSNorm中达0.668。他们推导出一阶跨任务熵溢出定律，并提出逐层等温策略梯度（L-IPG），将每层策略梯度投影到熵梯度的正交子空间，在一阶上保持条件熵，同时在投影梯度非零时保留下降方向，且无需回放数据或参考策略。在Countdown-3、GSM8K和ARC-Challenge上顺序训练并以MBPP作为未见编码探针评估，L-IPG相比GRPO将三个训练任务的最终平均Pass@1在Qwen2.5-1.5B上提升9.44个百分点（95% CI [7.19, 11.75]），Qwen2.5-3B上提升9.77（[7.03, 12.50]），Llama-3.2-3B上提升5.24（[3.29, 7.26]）；相比KL正则化GRPO的提升为6.09至8.46个百分点。",
+    "norm_url": "https://arxiv.org/abs/2612.34288"
+  },
+  {
+    "id": "20261227-rehearsal-scalable-world-model-based-rei-264cab",
+    "url": "https://arxiv.org/abs/2612.34257",
+    "title_en": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+    "title_zh": "Rehearsal：面向具身智能的可扩展世界模型强化学习框架",
+    "source_name": "arXiv",
+    "published": "2026-12-21T08:12:24Z",
+    "fetched_at": "2026-12-27T02:51:08Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "world-model",
+      "embodied-ai",
+      "framework",
+      "policy-optimization"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces Rehearsal, a flexible and high-performance framework for large-scale offline world model-based reinforcement learning (MBRL) for embodied intelligence. Rehearsal combines customizable learning workflows with efficient distributed execution to coordinate rollout generation and policy optimization across diverse world models and algorithms. To support policy learning, the authors develop Saros, a unified action-conditioned world model trained on 5,000 hours of heterogeneous robot experience, and RIMPO, a rubric-guided policy optimization algorithm that explores alternative actions via short rollouts branched from critical decision points and uses task-specific rubrics to assess progress and execution quality. Experiments show near-linear scaling of rollout throughput with compute resources and growing benefits from model-based post-training as offline robot experience increases. At scale, RIMPO uses 2,000 hours of robot experience to raise average task success from 62.3% to 87.4% across 200 real-world manipulation tasks and 3 embodiments.",
+    "summary_zh": "本文提出 Rehearsal，一个面向具身智能的可扩展离线世界模型强化学习（MBRL）框架，兼具可定制的学习工作流与高效的分布式执行，用于协调 rollout 生成与策略优化并兼容多种世界模型和学习算法。为支持策略学习，作者构建了 Saros——一个基于 5,000 小时异构机器人经验训练的统一动作条件世界模型，以及 RIMPO——一种评分标准引导的策略优化算法，它从关键决策点分叉进行短 rollout 以探索替代动作，并用任务特定评分标准评估任务进展与执行质量。实验表明，rollout 吞吐量随计算资源近似线性扩展，且模型后训练的收益随离线机器人经验增加而增长。在大规模实验中，RIMPO 利用 2,000 小时机器人经验，在 200 个真实世界操作任务和 3 种本体上，将平均任务成功率从 62.3% 提升至 87.4%。",
+    "norm_url": "https://arxiv.org/abs/2612.34257"
   },
   {
     "id": "20261221-gpt-ada-helps-physicists-make-progress-o-da1f23",

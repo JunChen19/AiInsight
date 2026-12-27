@@ -1,0 +1,26 @@
+{
+  "id": "20261227-judging-the-thinking-pattern-enables-sel-730d9a",
+  "url": "https://arxiv.org/abs/2612.35406",
+  "title_en": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+  "title_zh": "评判思维模式实现困难推理任务上的自蒸馏",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.35406",
+  "published": "2026-12-21T18:22:07Z",
+  "fetched_at": "2026-12-27T02:51:19Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "self-distillation",
+    "reasoning",
+    "llm",
+    "rlvr",
+    "sft"
+  ],
+  "image": null,
+  "summary_en": "Self-distillation with privileged information can provide dense supervision where RLVR gets little reward, but on-policy self-distillation often fails on long chain-of-thought tasks due to a distribution gap that causes reasoning collapse. The authors introduce Jupiter, which uses a frozen base model as a judge to reward teacher traces that reason faithfully and match the student's own thinking pattern, avoiding reward hacking and semantic drift. On hard reasoning problems where RLVR receives little signal (e.g., problems the model cannot solve in 64 attempts), Jupiter-trained students surpass GRPO, while on-policy SD and existing pedagogical-teacher methods collapse. They also find that once the self-teacher is trained properly, supervised fine-tuning (SFT) on teacher traces is a strong default, and on-policy distillation from the SFT student back into the original model mitigates SFT's distribution shift and can outperform SFT alone on out-of-distribution benchmarks, including hard problems from an untrained domain.",
+  "summary_zh": "利用特权信息（如参考解答）的自蒸馏可在 RLVR 难以获得正奖励的困难问题上提供密集的 token 级监督，但 on-policy 自蒸馏在长思维链任务（如数学推理）上常因教师与学生推理分布差异导致学生推理崩溃。作者提出 Jupiter，使用冻结的基础模型作为评判者，奖励那些推理忠实且匹配学生自身思维模式的教师轨迹，避免 token 级相似性奖励易被 reward hacking 且无法语义保留思维模式的问题。在 RLVR 几乎无奖励信号的困难推理问题（如模型 64 次尝试均无法做对的题目）上，Jupiter 训练的学生超越 GRPO，而 on-policy SD 和现有教学教师方法会导致推理崩溃。此外，一旦自教师以正确方式训练，on-policy SD 并非必需，对教师轨迹做监督微调（SFT）即可成为强默认方案；从 SFT 学生向原始模型进行 on-policy 蒸馏可缓解 SFT 引入的轻微分布偏移，并在分布外基准（包括未训练领域的困难问题）上超越单独 SFT。",
+  "content_en": "Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervision on hard problems where RLVR rarely receives positive reward. In practice, however, on-policy self-distillation (on-policy SD) often fails on long chain-of-thought tasks such as mathematical reasoning. Privileged information induces a distribution gap -- the teacher reasons very differently than the student, causing the student's reasoning to collapse. Prior methods constrain the teacher with token-level similarity rewards, which are easily reward-hacked and fail to semantically preserve thinking patterns of the student. To address this challenge, we introduce Jupiter, where we use the frozen base model as a judge to reward traces that reason faithfully and match the student's own thinking pattern. Jupiter teachers produce traces that reliably improve the student's reasoning performance without reasoning collapse. On hard reasoning problems where RLVR receives little reward signal (e.g., problems the model cannot get correct in 64 attempts), students trained from Jupiter surpass GRPO, whereas on-policy SD and existing pedagogical-teacher methods cause reasoning collapse. Notably, we find that once the self-teacher is trained in the right way, on-policy SD is not required to learn from this teacher -- supervised fine-tuning (SFT) on teacher traces becomes a strong default. Furthermore, on-policy distillation from the SFT student back into the original model mitigates the slight distribution shift SFT introduces and can outperform SFT alone on out-of-distribution benchmarks, including hard problems from a domain it was not trained on.",
+  "content_zh": "自我蒸馏已成为可验证奖励强化学习（RLVR）的有力替代方案。具备特权信息（例如参考解答）的自教师模型，能够在 RLVR 很少获得正奖励的难题上提供密集的 token 级监督。然而在实践中，在线自蒸馏（on-policy SD）在长思维链任务（如数学推理）上往往失败。特权信息会引发分布差距——教师的推理方式与学生截然不同，导致学生的推理崩溃。此前的方法通过 token 级相似度奖励来约束教师，但这些奖励容易被钻空子，且无法在语义上保留学生的思维模式。为应对这一挑战，我们提出了 Jupiter，使用冻结的基础模型作为评判者，对推理忠实且符合学生自身思维模式的轨迹给予奖励。Jupiter 教师生成的轨迹能够可靠地提升学生的推理性能，且不会出现推理崩溃。在 RLVR 几乎得不到奖励信号的困难推理问题（例如模型在 64 次尝试中都无法答对的问题）上，由 Jupiter 训练的学生超越了 GRPO，而在线自蒸馏和现有的教学式教师方法则会导致推理崩溃。值得注意的是，我们发现一旦以正确的方式训练好自教师模型，就不必采用在线自蒸馏来向该教师学习——对教师轨迹进行监督微调（SFT）成为一种强有力的默认方案。此外，从 SFT 学生模型向原始模型进行在线蒸馏，可以缓解 SFT 引入的轻微分布偏移，并且在分布外基准上（包括其未训练过的领域中的难题）能够超越单独使用 SFT。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

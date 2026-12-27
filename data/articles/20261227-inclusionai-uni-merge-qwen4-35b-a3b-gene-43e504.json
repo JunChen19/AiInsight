@@ -1,0 +1,26 @@
+{
+  "id": "20261227-inclusionai-uni-merge-qwen4-35b-a3b-gene-43e504",
+  "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+  "title_en": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1 model weights released on Hugging Face",
+  "title_zh": "inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen4-35B-A3B-General-10in1 模型权重",
+  "source_name": "HF inclusionAI",
+  "source_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+  "published": "2026-12-27T02:14:43Z",
+  "fetched_at": "2026-12-27T02:50:59Z",
+  "type": "blog",
+  "category": "model-release",
+  "tags": [
+    "model-release",
+    "moe",
+    "qwen",
+    "model-merge",
+    "hugging-face"
+  ],
+  "image": "images/20261227-inclusionai-uni-merge-qwen4-35b-a3b-gene-43e504.jpg",
+  "summary_en": "inclusionAI released the model weights for Uni-Merge-Qwen4-35B-A3B-General-10in1 on Hugging Face. The repository is tagged as a Qwen4 MoE model, indicating a mixture-of-experts architecture with 35B total parameters and 3B active parameters, and the name suggests a 10-in-1 merged general-purpose model. The release is a weights-only publication with no model card, and the model is not currently deployed by any inference provider. No benchmark results, precision details, or licensing information were provided in the listing.",
+  "summary_zh": "inclusionAI 在 Hugging Face 上发布了 Uni-Merge-Qwen4-35B-A3B-General-10in1 的模型权重。该仓库被标记为 qwen4_moe，表明其采用混合专家（MoE）架构，总参数量 35B、激活参数量 3B，名称中的“10in1”暗示这是一个十合一合并的通用模型。此次发布仅包含权重文件，未提供模型卡，且目前没有任何推理服务商部署该模型。页面未给出基准测试结果、精度细节或许可证信息。",
+  "content_en": "Hugging Face\nSearch models, datasets, users...\nCtrl K\nModels\nDatasets\nSpaces\nBuckets\nDocs\nEnterprise\nPricing\nMore\nWebsite\nTasks\nHuggingChat\nContainer Repos\nKernels\nCollections\nOrganizations\nCommunity\nBlog\nPosts\nDaily Papers\nHardware\nLearn\nDiscord\nForum\nGitHub\nSolutions\nTeam & Enterprise\nHugging Face PRO\nEnterprise Support\nInference Providers\nInference Endpoints\nStorage Buckets\nLog In\nSign Up\ninclusionAI\n/\nUni-Merge-Qwen4-35B-A3B-General-10in1\nLike\n1\nFollow\ninclusionAI\n5.11k\nqwen4\\_moe\nModel card\nFiles\nFiles and versions\nXet\nCommunity\nMore actions\nCopy to bucket\nNo model card\nDownloads last month\n-\nInference Providers\nNEW\nThis model isn't deployed.\n🙋\nAsk for provider support",
+  "content_zh": "Hugging Face\n搜索模型、数据集、用户……\nCtrl K\n模型\n数据集\nSpaces\n存储桶\n文档\n企业版\n定价\n更多\n网站\n任务\nHuggingChat\n容器仓库\n内核\n合集\n组织\n社区\n博客\n文章\n每日论文\n硬件\n学习\nDiscord\n论坛\nGitHub\n解决方案\n团队与企业版\nHugging Face PRO\n企业支持\n推理提供商\n推理端点\n存储桶\n登录\n注册\ninclusionAI\n/\nUni-Merge-Qwen4-35B-A3B-General-10in1\n点赞\n1\n关注\ninclusionAI\n5.11k\nqwen4\\_moe\n模型卡\n文件\n文件与版本\nXet\n社区\n更多操作\n复制到存储桶\n无模型卡\n上月下载量\n-\n推理提供商\n新\n此模型尚未部署。\n🙋\n请求提供商支持",
+  "content_note": "fulltext",
+  "translation_failed": false
+}
