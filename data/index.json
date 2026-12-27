@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261227-meet-superintelligence-1-a-72-9m-reasoni-d442e6",
+    "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+    "title_en": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+    "title_zh": "Superintelligence 1：72.9M 参数推理模型开放权重",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-27T10:47:20Z",
+    "fetched_at": "2026-12-27T20:40:51Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "reasoning",
+      "llm",
+      "open-weights",
+      "benchmark"
+    ],
+    "image": "images/20261227-meet-superintelligence-1-a-72-9m-reasoni-d442e6.jpg",
+    "summary_en": "CyberTofue released Superintelligence 1, a 72.9M-parameter dense reasoning model with open weights under Apache-2.0, pretrained on 20B tokens with a 2,048-token context. The architecture is a 20-layer decoder with width 512, grouped-query attention (8 query heads, 2 KV heads), global attention every fourth layer, block attention residuals across 5 depth blocks, and a Muon variant called NorMuon alongside AdamW. Version 1.1.0 self-reports 18.95% on GSM8K (up from 17.51% in v1.0.0), 79.40% on SciQ, and 4.00% on MATH-500, while commonsense scores such as WinoGrande (50.91%) and HellaSwag (31.79%) sit near random guessing. GGUF files range from 50.8 MB (Q4_K_M) to 146.6 MB (F16), and the training code, weights, and raw results are public, though no independent replication has been found.",
+    "summary_zh": "CyberTofue 发布了 Superintelligence 1，这是一个 72.9M 参数的稠密推理模型，采用 Apache-2.0 许可开放权重，在 20B token 上预训练，上下文长度为 2,048 token。其架构为 20 层、宽度 512 的解码器，使用分组查询注意力（8 个查询头、2 个 KV 头），每第 4 层为全局注意力，其余层使用 1,024 token 窗口，并在 5 个深度块上采用块注意力残差，优化器为 Muon 变体 NorMuon 配合 AdamW。v1.1.0 自报 GSM8K 成绩 18.95%（v1.0.0 为 17.51%）、SciQ 79.40%、MATH-500 4.00%，而 WinoGrande（50.91%）和 HellaSwag（31.79%）等常识测试接近随机猜测。GGUF 文件大小从 50.8 MB（Q4_K_M）到 146.6 MB（F16），训练代码、权重和原始结果均已公开，但尚无独立复现。",
+    "norm_url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release"
+  },
+  {
     "id": "20261227-inclusionai-uni-merge-qwen4-35b-a3b-gene-43e504",
     "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
     "title_en": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1 model weights released on Hugging Face",
