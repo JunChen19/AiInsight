@@ -1,0 +1,26 @@
+{
+  "id": "20261227-ichnia-from-general-to-medical-deep-rese-8ac514",
+  "url": "https://arxiv.org/abs/2612.34550",
+  "title_en": "Ichnia: From General to Medical Deep Research",
+  "title_zh": "Ichnia：从通用到医学的深度研究智能体",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.34550",
+  "published": "2026-12-21T11:18:32Z",
+  "fetched_at": "2026-12-27T22:40:45Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "deep-research",
+    "medical-ai",
+    "reinforcement-learning",
+    "model-release",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "Ichnia is a family of 35B-A3B deep research agents for general (Ichnia-base) and medical (Ichnia-med) tasks. Both agents maintain a structured research state recording candidate answers, supporting and conflicting evidence, and open questions, with each update checked against tool outputs for consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality; Ichnia-med additionally uses curated medical literature and specialized training in medical evidence synthesis. Ichnia-base led agents under 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark.",
+  "summary_zh": "Ichnia 是一个包含通用（Ichnia-base）和医学（Ichnia-med）两个版本的 35B-A3B 深度研究智能体家族。两个智能体均维护一个结构化研究状态，记录候选答案、支持与冲突证据以及开放问题，每次状态更新都会对照工具输出进行校验，以保持一致性和来源可追溯性。训练结合了监督微调与多步研究任务上的强化学习，轨迹依据事实准确性、证据支持和搜索质量进行筛选；Ichnia-med 还使用了经过相关性和时效性筛选的医学文献，并接受医学证据合成的专门训练。Ichnia-base 在六个通用基准上领先 40B 参数以下的智能体，在 BrowseComp 上得分 88.1%，在带工具的 Humanity's Last Exam 纯文本子集上得分 63.5%。Ichnia-med 在指南生成的 MedProbeBench 上得分 52.4/100，在指南修订的 GuideEvo-Bench 上得分 20.8/100，领先紧凑型智能体，并在每个基准上优于三个更大开放权重模型中的两个。",
+  "content_en": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
+  "content_zh": "深度研究智能体通过迭代搜索来回答事实性问题，或将多源证据综合成报告。在医学领域，这些智能体必须评估证据的强度和适用性，并判断新发现何时需要修订科学认知或临床建议。我们推出 Ichnia，这是一个包含 35B-A3B 智能体的系列，涵盖通用（Ichnia-base）和医学（Ichnia-med）深度研究。为在上下文压缩过程中保留关键信息，两个智能体均维护一个结构化研究状态，记录候选答案、支持性与冲突性证据以及待解决问题。每次状态更新都会与工具输出进行核对，以保持一致性和来源可追溯性。训练结合了监督微调与多步研究任务上的强化学习，轨迹依据事实准确性、证据支持和搜索质量进行筛选。Ichnia-med 还利用了经过相关性和时效性筛选的医学文献，并接受医学证据综合方面的专门训练。Ichnia-base 在六个通用基准上领先于 40B 参数以下的智能体，在 BrowseComp 上得分 88.1%，在带工具的 Humanity's Last Exam 纯文本子集上得分 63.5%。Ichnia-med 在指南生成任务 MedProbeBench 上得分 52.4/100，在指南修订任务 GuideEvo-Bench 上得分 20.8/100，领先于紧凑型智能体，并在每个基准上优于三个更大规模开放权重模型中的两个。对执行轨迹的分析表明，Ichnia 会根据新线索重新表述查询，并在不同任务中调整搜索与阅读之间的平衡。我们将开源 Ichnia-base，并发布部分训练数据，以支持关于医学证据综合和指南更新的进一步研究，帮助将新兴医学证据与临床实践相连接。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

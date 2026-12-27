@@ -1,0 +1,26 @@
+{
+  "id": "20261227-autosandbox-driving-logs-as-sandboxes-fo-aa2828",
+  "url": "https://arxiv.org/abs/2612.38555",
+  "title_en": "AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving",
+  "title_zh": "AutoSandbox：将驾驶日志转化为沙盒，实现端到端驾驶的高效强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.38555",
+  "published": "2026-12-23T08:22:04Z",
+  "fetched_at": "2026-12-27T22:40:24Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "autonomous-driving",
+    "end-to-end",
+    "bench2drive",
+    "model-release"
+  ],
+  "image": null,
+  "summary_en": "AutoSandbox compiles annotated driving logs into validated tasks with reactive traffic, verifiable rewards, and resettable states, rendering observations in feature space to make large-scale closed-loop reinforcement learning (RL) affordable. DMR-PPO (Decisive-Moment Restart PPO) restarts training before decisive moments in the logs and channels annotations to the critic, with a formal bound on the bias introduced by restarts. On Bench2Drive, RL from scratch on a pretrained perception-only backbone achieves 75.9% success rate and 90.4 driving score within 24 GPU-hours, approaching state-of-the-art performance without imitation. RL post-training of TransFuser++ raises its driving score from 84.2 to 89.8. Case studies show RL policies can avoid failures that experts incur in certain scenarios.",
+  "summary_zh": "AutoSandbox 将带标注的驾驶日志编译为包含反应式交通、可验证奖励和可重置状态的验证任务，并在特征空间渲染观测，使大规模闭环强化学习（RL）变得可行。DMR-PPO（Decisive-Moment Restart PPO）在日志中的决定性时刻之前重启训练，并将标注信息传递给评论家网络，同时对重启引入的偏差给出了形式化上界。在 Bench2Drive 上，基于仅预训练感知骨干从零开始的 RL 在 24 GPU 小时内达到 75.9% 成功率和 90.4 驾驶分数，首次实现无需模仿学习即接近最先进性能的端到端策略；对 TransFuser++ 进行 RL 后训练则将其驾驶分数从 84.2 提升至 89.8。案例研究进一步表明，RL 策略能够避免专家在某些场景中出现的失败。",
+  "content_en": "End-to-end autonomous driving is dominated by imitation of expert logs, a paradigm that suffers from distribution shift, causal confusion, and imperfect demonstrations. Reinforcement learning (RL) promises closed-loop robustness without inheriting expert biases, but remains constrained by the cost of closed-loop interaction at scale. We instead close the loop on the logs themselves: AutoSandbox compiles annotated driving logs into validated tasks with reactive traffic, verifiable rewards, and resettable states, rendering observations in the feature space to make large-scale closed-loop RL affordable. DMR-PPO (Decisive-Moment Restart PPO) keeps the privileged annotations inside the learner: it restarts training before decisive moments in the logs and channels annotations to the critic, with a formal bound on the bias the restarts introduce. Evaluated on Bench2Drive with logs from two experts of different driving styles and two perception pre-training paradigms, RL from scratch on a pretrained perception-only backbone yields the first end-to-end policy trained without imitation to approach state-of-the-art performance (75.9% success rate and 90.4 driving score within 24 GPU-hours), while RL post-training of TransFuser++ raises its driving score from 84.2 to 89.8. Case studies further show that the RL policies can avoid failures the experts incur in certain scenarios.",
+  "content_zh": "端到端自动驾驶主要由对专家日志的模仿所主导，这一范式存在分布偏移、因果混淆和示范不完美等问题。强化学习（RL）有望在不继承专家偏差的情况下实现闭环鲁棒性，但仍受限于大规模闭环交互的成本。我们转而直接在日志本身上实现闭环：AutoSandbox 将带标注的驾驶日志编译为经过验证的任务，具备可响应的交通流、可验证的奖励和可重置的状态，并在特征空间中渲染观测，从而使大规模闭环 RL 变得可负担。DMR-PPO（Decisive-Moment Restart PPO）将特权标注保留在学习器内部：它在日志中的决定性时刻之前重启训练，并将标注引导至 critic，同时对重启引入的偏差给出了形式化界。在 Bench2Drive 上使用来自两种不同驾驶风格的专家日志和两种感知预训练范式进行评估，基于仅感知预训练骨干网络从零开始的 RL 产生了首个未经模仿训练便接近最先进性能的端到端策略（在 24 GPU-hours 内达到 75.9% 成功率和 90.4 驾驶分数），而对 TransFuser++ 进行 RL 后训练则将其驾驶分数从 84.2 提升至 89.8。案例研究进一步表明，RL 策略能够避免专家在某些场景中出现的失败。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261227-self-taught-policy-improvement-for-visio-a9281c",
+  "url": "https://arxiv.org/abs/2612.38204",
+  "title_en": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+  "title_zh": "面向视觉语言游戏智能体的自教策略改进",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.38204",
+  "published": "2026-12-23T02:51:14Z",
+  "fetched_at": "2026-12-27T22:40:40Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "vlm",
+    "game-agents",
+    "self-training",
+    "distillation",
+    "reasoning"
+  ],
+  "image": null,
+  "summary_en": "Vision-language models (VLMs) excel at visual question answering but struggle to play games directly from raw pixels due to a mismatch between image-grounded pretraining and goal-directed action generation. The authors propose a self-taught policy improvement framework that uses reasoning tokens, rather than action tokens, as the primary alignment target for VLM post-training in games, without requiring human-annotated expert trajectories. The method first generates high-quality, state-grounded traces by rolling out the initial policy with privileged environment state information injected into the prompt, then distills these traces back into a pixel-only policy; iterating this rollout-and-distillation loop progressively improves reasoning and decision-making. Experiments on ProcGen-bigfish, MiniHack, and Crafter show higher-quality reasoning and higher-reward trajectories, offering a competitive alternative to expert-supervised imitation and reward-driven reinforcement learning.",
+  "summary_zh": "视觉语言模型（VLM）在视觉问答上表现优异，但难以直接从原始像素玩转游戏，原因在于其预训练以图像问答为中心，而游戏需要目标导向的动作生成。作者提出一种自教策略改进框架，在无需人工标注专家轨迹的情况下，以推理 token 而非动作 token 作为游戏场景下 VLM 后训练的主要对齐目标。该方法首先将特权环境状态信息注入提示，通过初始策略 rollout 生成高质量、基于状态的轨迹，再将这些轨迹蒸馏回仅依赖像素的策略；迭代执行 rollout 与蒸馏循环可逐步提升推理与决策能力。在 ProcGen-bigfish、MiniHack 和 Crafter 上的实验表明，该方法能产生更高质量的推理和更高奖励的轨迹，为游戏场景下 VLM 后训练提供了专家监督模仿与奖励驱动强化学习的竞争性替代方案。",
+  "content_en": "Vision-language models (VLMs) have achieved strong performance on visual question answering (QA), yet they are ineffective at playing games directly from raw pixels. This gap stems from a fundamental mismatch: VLM pretraining is centered on image-grounded QA, whereas game playing requires goal-directed action generation, which is far outside the pretraining distribution. Compared with raw action generation, in-game reasoning about the visual scene is structurally closer to image QA. Based on this insight, we propose a self-taught policy improvement framework that uses reasoning tokens, rather than action tokens, as the primary alignment target for VLM post-training in games, \\rev{without requiring human-annotated expert trajectories}. Concretely, we first generate high-quality, state-grounded traces by rolling out the initial policy with privileged environment state information injected into the prompt, then distill these traces back into a pixel-only policy; iterating this rollout-and-distillation loop progressively improves reasoning and decision-making. Extensive experiments on ProcGen-bigfish, MiniHack and Crafter show that our approach produces higher-quality reasoning and higher-reward trajectories, offering a competitive alternative to expert-supervised imitation and reward-driven reinforcement learning for post-training VLMs in games.",
+  "content_zh": "视觉语言模型（VLM）在视觉问答（QA）上已取得强劲表现，但它们在直接从原始像素进行游戏方面效果不佳。这一差距源于一个根本性错配：VLM 预训练以基于图像的 QA 为核心，而游戏游玩需要目标导向的动作生成，这远远超出了预训练分布。与原始动作生成相比，对视觉场景的游戏内推理在结构上更接近图像 QA。基于这一洞见，我们提出了一种自教策略改进框架，在游戏中的 VLM 后训练中以推理 token 而非动作 token 作为主要对齐目标，\\rev{无需人工标注的专家轨迹}。具体而言，我们首先通过将特权环境状态信息注入提示来展开初始策略，生成高质量、基于状态的轨迹，然后将这些轨迹蒸馏回仅依赖像素的策略；迭代这一展开-蒸馏循环可逐步提升推理与决策能力。在 ProcGen-bigfish、MiniHack 和 Crafter 上的大量实验表明，我们的方法能产生更高质量的推理和更高奖励的轨迹，为游戏中 VLM 的后训练提供了一种可与专家监督模仿和奖励驱动强化学习相竞争的替代方案。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

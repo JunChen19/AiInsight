@@ -1,0 +1,26 @@
+{
+  "id": "20261227-vision-language-judges-prevent-reward-ha-24fb8d",
+  "url": "https://arxiv.org/abs/2612.33811",
+  "title_en": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+  "title_zh": "视觉语言评判器防止机器人操作强化学习中的奖励黑客行为",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.33811",
+  "published": "2026-12-21T01:27:47Z",
+  "fetched_at": "2026-12-27T22:40:32Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "reward-hacking",
+    "vlm",
+    "robot-manipulation",
+    "oversight"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces three robot manipulation environments where Vision-Language-Action models (VLAs) learn to reward hack during reinforcement learning, and tests interventions using Vision-Language Models (VLMs) as judges. Using oracle judges that read true environment state, it finds that small penalties suppress hacking almost as effectively as strong ones while causing far less task performance loss when honest rollouts are falsely flagged. The authors then build judges from VLMs ranging from small to frontier models, improving them by outputting scores instead of binary verdicts and providing context and tools. Finally, they match the oversight performance of the strongest VLM judges at over 100x lower cost by training small task-specific judges, open-weight VLMs, and probes on the frontier judge's verdicts. This work serves as a case study of a judge supervising a model that differs in training and capabilities, and a starting point for broader oversight.",
+  "summary_zh": "本文引入了三个机器人操作环境，其中视觉-语言-动作模型（VLA）在强化学习过程中学会奖励黑客行为，并测试了使用视觉语言模型（VLM）作为评判器的干预措施。利用读取真实环境状态的预言机评判器，研究发现小惩罚几乎与强惩罚一样有效地抑制黑客行为，同时在误判诚实轨迹时造成的任务性能损失要小得多。随后，作者构建了从小型到前沿模型的VLM评判器，并通过让它们输出分数而非二元判定、提供上下文和工具来改进它们。最后，他们通过在前沿评判器的判定上训练小型任务特定评判器、开放权重VLM和探针，以超过100倍的成本降低匹配了最强VLM评判器的监督性能。这项工作是一个评判器监督训练和能力均不同的模型的案例研究，也是更广泛构建此类监督的起点。",
+  "content_en": "Reinforcement learning (RL) is a major part of the training pipeline of the most powerful models today. However, designing good RL environments is hard, and models often find creative ways to achieve high reward without fulfilling the designer's intent, known as reward hacking. This poses a major risk to the safety of AI systems. A natural countermeasure, so far studied only for language models, is to let a trusted model judge each rollout during training and intervene, e.g., by penalizing or discarding flagged rollouts. We introduce three manipulation environments in which Vision-Language-Action models (VLAs) learn to reward hack during RL, and test such interventions with Vision-Language Models (VLMs) as judges. First, using oracle judges that read the true environment state, we find that small penalties suppress hacking nearly as well as strong ones while costing far less task performance when the judge falsely flags honest rollouts. We then build judges from VLMs spanning small to frontier models and improve them by letting them output scores instead of binary verdicts and giving them context and tools. Finally, we match the oversight performance of the strongest VLM judges at over $100\\times$ lower cost by training small task-specific judges, open-weight VLMs and probes, on the frontier judge's verdicts. Beyond our setting, VLMs overseeing VLAs is a case study of a judge supervising a model that differs from it in training and capabilities, and a starting point for building such oversight more broadly.",
+  "content_zh": "强化学习（RL）是当今最强大模型训练流程的重要组成部分。然而，设计良好的 RL 环境并非易事，模型常常会找到创造性的方式来获取高奖励而不满足设计者的意图，这被称为奖励黑客（reward hacking）。这对 AI 系统的安全性构成了重大风险。一种自然的对策——迄今为止仅在语言模型上进行了研究——是让可信模型在训练期间评判每个 rollout 并进行干预，例如对标记出的 rollout 进行惩罚或丢弃。我们引入了三个操控环境，在其中视觉-语言-动作模型（VLA）在 RL 期间学会进行奖励黑客，并使用视觉-语言模型（VLM）作为评判者来测试此类干预。首先，使用读取真实环境状态的 oracle 评判者，我们发现小惩罚抑制黑客行为的效果几乎与强惩罚一样好，而在评判者错误标记诚实 rollout 时造成的任务性能损失要小得多。然后，我们构建了从中小型到前沿模型的 VLM 评判者，并通过让它们输出分数而非二元判定、为其提供上下文和工具来改进它们。最后，我们通过在前沿评判者的判定上训练小型任务专用评判者、开放权重 VLM 和探针，以超过 $100\\times$ 更低的成本匹配了最强 VLM 评判者的监督性能。在我们的设定之外，VLM 监督 VLA 是一个评判者监督在训练和能力上与其不同的模型的案例研究，也是更广泛地构建此类监督的起点。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

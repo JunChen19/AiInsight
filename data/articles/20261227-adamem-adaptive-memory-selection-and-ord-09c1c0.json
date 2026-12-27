@@ -1,0 +1,26 @@
+{
+  "id": "20261227-adamem-adaptive-memory-selection-and-ord-09c1c0",
+  "url": "https://arxiv.org/abs/2612.38351",
+  "title_en": "AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning",
+  "title_zh": "AdaMem：通过强化学习实现LLM智能体的自适应记忆选择与排序",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.38351",
+  "published": "2026-12-23T05:12:06Z",
+  "fetched_at": "2026-12-27T22:40:27Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "llm-agents",
+    "memory-selection",
+    "policy-optimization",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "AdaMem is a method for LLM agents that retrieves candidate memories and uses a Transformer pointer policy to select and order distinct examples for a frozen LLM. The selector is trained from task outcomes using Self-Verification Group Relative Policy Optimization (SV-GRPO), which rewards task success and diversity and gives extra credit to successful sequences the selector was less likely to choose. SV-GRPO normalizes the three signals separately and adjusts their weights using smoothed within-group variation while keeping their sum fixed. With Qwen3-32B-Instruct, AdaMem leads compared methods on seven benchmarks, raising ALFWorld success rate from 53.2% to 54.6% and BREAK SARI from 84.2 to 87.6 versus Memento, and also leads on AIME-25, MMLU-Pro and LiveCodeBench v5 with two additional backbones. Ablations show both sequential selection and presentation order contribute to performance.",
+  "summary_zh": "AdaMem 是一种面向 LLM 智能体的方法，它检索候选记忆，并使用 Transformer 指针策略为冻结的 LLM 选择并排序不同的示例。该选择器通过自验证组相对策略优化（SV-GRPO）从任务结果中训练，奖励任务成功和多样性，并对选择器较不可能选中的成功序列给予额外奖励。SV-GRPO 分别归一化三个信号，并利用平滑的组内变异调整其权重，同时保持权重之和固定。在 Qwen3-32B-Instruct 上，AdaMem 在七个基准上领先对比方法，相比 Memento 将 ALFWorld 成功率从 53.2% 提升至 54.6%，将 BREAK 的 SARI 从 84.2 提升至 87.6；在另外两个骨干模型上也于 AIME-25、MMLU-Pro 和 LiveCodeBench v5 上领先。消融实验表明，顺序选择和呈现顺序都对性能有贡献。",
+  "content_en": "Large language model (LLM) agents have limited space for past experience in their prompts. Similar examples may repeat information, and the order of examples can affect performance. We propose AdaMem, which retrieves candidate memories and uses a Transformer pointer policy to select and order distinct examples for a frozen LLM. We train the selector from task outcomes using Self-Verification Group Relative Policy Optimization (SV-GRPO). SV-GRPO rewards task success and diversity and gives extra credit to successful sequences that the selector was less likely to choose. It normalizes the three signals separately and adjusts their weights using smoothed within-group variation while keeping their sum fixed. With Qwen3-32B-Instruct, AdaMem leads the compared methods on seven benchmarks. Compared with Memento, it raises the success rate on ALFWorld from 53.2% to 54.6% and SARI on BREAK from 84.2 to 87.6. It also leads on AIME-25, MMLU-Pro and LiveCodeBench v5 with two additional backbones. Ablations indicate that both sequential selection and presentation order contribute to performance.",
+  "content_zh": "大型语言模型（LLM）智能体在提示中可用于存放过往经验的空间有限。相似示例可能重复信息，且示例的顺序会影响性能。我们提出 AdaMem，它检索候选记忆，并使用 Transformer 指针策略为冻结的 LLM 选择并排序不同的示例。我们使用自验证组相对策略优化（Self-Verification Group Relative Policy Optimization，SV-GRPO）根据任务结果训练选择器。SV-GRPO 奖励任务成功与多样性，并对选择器较不可能选择的成功序列给予额外奖励。它分别对三种信号进行归一化，并使用平滑的组内变异调整其权重，同时保持权重之和固定。在 Qwen3-32B-Instruct 上，AdaMem 在七个基准上领先于所比较的方法。与 Memento 相比，它将 ALFWorld 上的成功率从 53.2% 提升至 54.6%，并将 BREAK 上的 SARI 从 84.2 提升至 87.6。它还在 AIME-25、MMLU-Pro 和 LiveCodeBench v5 上以另外两个骨干模型取得领先。消融实验表明，顺序选择和呈现顺序都对性能有所贡献。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
