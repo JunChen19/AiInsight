@@ -1,0 +1,26 @@
+{
+  "id": "20261228-does-reinforcement-learned-reasoning-mak-a881e6",
+  "url": "https://arxiv.org/abs/2612.36112",
+  "title_en": "Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1",
+  "title_zh": "强化学习推理能否让 LLM 重排器泛化？Rank-R1 可复现性研究",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.36112",
+  "published": "2026-12-22T01:48:42Z",
+  "fetched_at": "2026-12-28T03:17:39Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "reranking",
+    "reproducibility",
+    "llm",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "This reproducibility study replicates Rank-R1, which trains setwise LLM rerankers with GRPO to reason before selecting the most relevant document, using released code and checkpoints on a single 24 GB consumer GPU. The core GRPO-vs-SFT claims reproduce: in-domain checkpoints are within .03 nDCG@10 of each other, and on BRIGHT the 14B GRPO model improves on SFT by .040 (reported: .038), though the original's own zero-shot results attribute only a third of that gap to RL training. The study also examines unreported variation sources (document order, code revisions, inference-server defaults, first-stage settings) and finds that which model leads in-domain at 7B flips with shuffle seed and across paper versions, with 43 and 54 test queries leaving differences unresolved even over ten seeds. On two newer benchmarks, TEMPO (temporal reasoning) and RECOR (conversational reasoning), GRPO shows no advantage over SFT on temporal queries or RECOR's new conversational domains; its edge is confined to RECOR's BRIGHT-derived domains, where the SFT model falls below BM25 and often defaults to the first-shown document.",
+  "summary_zh": "该可复现性研究在单张 24 GB 消费级 GPU 上使用已发布的代码与检查点复现 Rank-R1——一种用 GRPO 训练 setwise LLM 重排器、使其在选文档前先推理的方法。核心的 GRPO 与 SFT 对比结论可复现：域内检查点之间 nDCG@10 差距在 .03 以内，BRIGHT 上 14B GRPO 模型较 SFT 提升 .040（原文报告 .038），但原文自身的零样本结果显示该差距仅约三分之一归因于 RL 训练。研究还检查了原文未报告的变异来源（比较中的文档顺序、代码版本、推理服务器默认设置、第一阶段设置），发现 7B 规模下域内谁领先会随 shuffle 种子和论文两个版本而变化，且 43 与 54 条测试查询即使跑十个种子也无法消解差异。在两个新基准 TEMPO（时间推理）与 RECOR（对话推理）上，GRPO 在时间查询和 RECOR 新对话域上均无优势，其优势仅限于 RECOR 中源自 BRIGHT 的域，而在这些域上 SFT 模型低于 BM25 且常退化为选择首个展示的文档。",
+  "content_en": "Rank-R1 trains Setwise LLM rerankers with Group Relative Policy Optimization (GRPO) so that they reason before selecting the most relevant document. Its authors report that GRPO training matches supervised fine-tuning (SFT) in-domain with a fraction of the training data, and that it generalises better to reasoning-intensive retrieval, with a 14B model surpassing a GPT-4-based listwise reranker on BRIGHT. We replicate these experiments with the released code and checkpoints on a single 24 GB consumer GPU, examine sources of variation that the original study does not report (document order inside comparisons, code revisions, inference-server defaults, first-stage settings), and test whether the conclusions carry over to two benchmarks released after the original work: TEMPO (temporal reasoning) and RECOR (conversational reasoning). The GRPO-SFT comparisons behind both claims reproduce: in-domain, the released checkpoints are within .03 nDCG@10 of each other, and on BRIGHT the 14B GRPO model improves on SFT by .040 (reported: .038), although the original's own zero-shot results attribute only a third of this gap to RL training. Which of the two leads in-domain at 7B changes with the shuffle seed and between the two published versions of the paper; with 43 and 54 test queries, such differences remain unresolved even over ten seeds. On the new benchmarks, GRPO shows no advantage over SFT on temporal queries or on RECOR's new conversational domains; its advantage is confined to RECOR's BRIGHT-derived domains, where the SFT model falls below BM25 and often falls back to the first-shown document.",
+  "content_zh": "Rank-R1 使用组相对策略优化（GRPO）训练集合式 LLM 重排器，使其在选出最相关文档之前先进行推理。作者报告称，GRPO 训练在域内以一小部分训练数据即可达到与监督微调（SFT）相当的效果，并且在推理密集型检索上泛化更好，其中 14B 模型在 BRIGHT 上超过了基于 GPT-4 的列表式重排器。我们在单块 24 GB 消费级 GPU 上使用已发布的代码和检查点复现这些实验，考察原研究未报告的变异来源（比较中的文档顺序、代码修订、推理服务器默认设置、第一阶段设置），并检验这些结论是否能推广到原工作之后发布的两个基准：TEMPO（时间推理）和 RECOR（对话推理）。支撑这两项主张的 GRPO-SFT 对比均可复现：在域内，已发布检查点之间的 nDCG@10 差距在 .03 以内；在 BRIGHT 上，14B GRPO 模型比 SFT 提升 .040（原报告：.038），不过原论文自身的零样本结果将这一差距中仅三分之一归因于 RL 训练。在 7B 规模下，两者谁在域内领先会随打乱种子以及论文的两个已发布版本而变化；在仅有 43 和 54 条测试查询的情况下，即使使用十个种子，此类差异仍无法判定。在新基准上，GRPO 在时间查询或 RECOR 的新对话领域上相对 SFT 没有优势；其优势仅限于 RECOR 中源自 BRIGHT 的领域，在这些领域中 SFT 模型低于 BM25，且经常回退到首个展示的文档。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

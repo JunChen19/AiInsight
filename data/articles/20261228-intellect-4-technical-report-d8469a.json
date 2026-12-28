@@ -1,0 +1,26 @@
+{
+  "id": "20261228-intellect-4-technical-report-d8469a",
+  "url": "https://arxiv.org/abs/2612.35428",
+  "title_en": "INTELLECT-4: Technical Report",
+  "title_zh": "INTELLECT-4：284B MoE 模型与全栈开源技术报告",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.35428",
+  "published": "2026-12-21T18:33:03Z",
+  "fetched_at": "2026-12-28T03:17:33Z",
+  "type": "paper",
+  "category": "model-release",
+  "tags": [
+    "model-release",
+    "rl",
+    "moe",
+    "agentic-ai",
+    "open-weights"
+  ],
+  "image": null,
+  "summary_en": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a unified stack covering data generation, supervised fine-tuning, asynchronous RL (1,130 steps over 9.5 days on 456 B200 GPUs), and evaluation. The model weights are open-sourced on Hugging Face along with the core stack: prime-rl, verifiers, and prime-agent. Trained in prime-agent, INTELLECT-4 operates natively as a recursive language model (RLM), writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks spanning coding, knowledge work, and frontier environments, it outperforms DeepSeek-V4-Flash-0731 on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. Cross-harness evaluations show that model-harness co-training pays off: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
+  "summary_zh": "INTELLECT-4 是一个 284B 参数的混合专家（MoE）模型，基于 DeepSeek-V4-Flash-Base 在统一技术栈上后训练而成，涵盖数据生成、监督微调、异步强化学习（RL，456 块 B200 GPU 上运行 1,130 步、耗时 9.5 天）和评估。模型权重已在 Hugging Face 开源，同时开源核心栈 prime-rl、verifiers 和 prime-agent。INTELLECT-4 在 prime-agent 中训练，因此原生作为递归语言模型（RLM）运行：在持久内核中编写 Python、从代码调用工具、压缩超出上下文窗口的上下文，并将子任务委派给子代理。在覆盖编程、知识工作和前沿环境的 14 个智能体基准上，它在 14 个套件中的 13 个上优于 DeepSeek-V4-Flash-0731，在六个评估的开源模型中总体排名第一并在七个单项套件中排名第一，并定义了总体得分与推理成本的帕累托前沿。跨 harness 评估表明模型与 harness 协同训练确有收益：在 prime-agent 内原生作为 RLM 运行时，INTELLECT-4 在通过率与成本前沿上领先于外部 harness。",
+  "content_en": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
+  "content_zh": "开放权重模型处理长时间运行的智能体工作的能力，取决于对后训练数据、环境、智能体运行框架和强化学习（RL）基础设施的协同设计。我们推出 INTELLECT-4，这是一个 284B 参数的混合专家模型，基于 DeepSeek-V4-Flash-Base 在单一统一技术栈上进行后训练，该技术栈涵盖数据生成、监督微调、异步 RL（1,130 步，在 456 块 B200 GPU 上耗时 9.5 天）以及评估。我们在 Hugging Face 上开源了模型权重以及核心栈：prime-rl、verifiers 和 prime-agent。我们在 prime-agent 中训练 INTELLECT-4，使其能够原生地作为递归语言模型（RLM）运行：在持久内核中编写 Python、从代码中调用工具、压缩超出上下文窗口的上下文，以及将子任务委派给子智能体。在涵盖编程、知识工作和前沿环境的 14 个智能体基准测试中，INTELLECT-4 在 14 个套件中的 13 个上优于 DeepSeek-V4-Flash-0731（基于同一基础模型后训练），在六个受评估的开放权重模型中总体排名第一，并在七个单项套件中排名第一，同时定义了总体得分与推理成本之间的帕累托前沿。在保持 INTELLECT-4 权重不变的跨运行框架评估中，模型与运行框架的协同训练带来了直接收益：在 prime-agent 内以 RLM 方式原生运行时，INTELLECT-4 在通过率与成本的前沿上位居外部运行框架之首。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
