@@ -1,0 +1,26 @@
+{
+  "id": "20261229-omnivia-technical-report-360a57",
+  "url": "https://arxiv.org/abs/2612.45296",
+  "title_en": "OMNIVIA Technical Report",
+  "title_zh": "OMNIVIA 技术报告：首个开源俄语全双工全模态对话系统",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.45296",
+  "published": "2026-12-28T18:17:57Z",
+  "fetched_at": "2026-12-29T22:14:50Z",
+  "type": "paper",
+  "category": "model-release",
+  "tags": [
+    "full-duplex",
+    "omni-modal",
+    "speech-model",
+    "reinforcement-learning",
+    "open-source"
+  ],
+  "image": null,
+  "summary_en": "OMNIVIA is presented as the first open-source Russian omni-modal system for real-time full-duplex dialogue. It uses a tandem architecture pairing an external language model (Thinker) with a 3B-parameter full-duplex speech model (Talker), allowing Talker to listen and speak simultaneously, sustain backchannels, and react to interruptions with an 80 ms control step while Thinker handles reasoning, video analysis, and tool calls. Training involved two large-scale data pipelines for natural dialogue annotation and synthetic full-duplex dialogue generation, plus a GRPO-based reinforcement learning method with frame-level reward assignment to improve active listening and interruption response. INT8 quantization and streaming inference enable real-time operation on a single consumer RTX 3080 GPU with 10 GB VRAM. On a Russian adaptation of Full-Duplex-Bench-v2, the system scored an average of 4.48 out of 5 per turn.",
+  "summary_zh": "OMNIVIA 是首个开源俄语全模态实时全双工对话系统。它采用串联架构，将外部语言模型 Thinker 与 3B 参数的全双工语音模型 Talker 结合：Talker 可同时听与说、维持简短附和（backchannels），并以 80 ms 控制步长响应打断，而 Thinker 负责推理、视频流分析和外部工具调用。训练方面，团队构建了两套大规模数据流水线（自然对话标注与合成全双工对话生成），并开发了基于 GRPO 的强化学习方法，采用帧级奖励分配以提升主动倾听准确率并缩短打断反应时间。通过 INT8 量化和流式推理优化，Talker 可在单张 10 GB 显存的消费级 RTX 3080 GPU 上实时运行。在 Full-Duplex-Bench-v2 的俄语适配版上，系统每轮平均得分为 4.48（满分 5）。",
+  "content_en": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's intellectual capabilities without retraining the speech model. The system also supports voice cloning from an audio sample. To train Talker, we developed two large-scale data preparation pipelines: one for annotating natural dialogues and another for generating synthetic full-duplex dialogues with modeled backchannels and interruptions. To optimize dialogue dynamics, we developed a reinforcement learning method based on GRPO with frame-level reward assignment, which improves active listening accuracy and reduces interruption reaction time. INT8 quantization and streaming inference optimizations allow running Talker in real time on a single consumer RTX 3080 GPU with 10 GB of VRAM. On a Russian adaptation of Full-Duplex-Bench-v2, the system achieved an average score of 4.48 out of 5 per turn.",
+  "content_zh": "我们推出 OMNIVIA，这是首个用于实时全双工对话的开源俄语全模态系统。该系统基于串联架构构建，将外部语言模型 Thinker 与 3B 参数的全双工语音模型 Talker 相结合。当 Thinker 准备回复、分析视频流或调用外部工具时，Talker 会继续与用户交互。Talker 能够同时听和说，通过简短的附和语维持对话，并以 80 ms 的控制步长对打断做出反应。这种串联架构使得无需重新训练语音模型即可扩展助手的智能能力。该系统还支持从音频样本进行声音克隆。为了训练 Talker，我们开发了两条大规模数据准备流水线：一条用于标注自然对话，另一条用于生成带有建模附和语和打断的合成全双工对话。为了优化对话动态，我们开发了一种基于 GRPO 并采用帧级奖励分配的强化学习方法，该方法提高了主动倾听准确率并缩短了打断反应时间。INT8 量化和流式推理优化使 Talker 能够在单块显存为 10 GB 的消费级 RTX 3080 GPU 上实时运行。在 Full-Duplex-Bench-v2 的俄语适配版本上，该系统取得了每轮平均 4.48 分（满分 5 分）的成绩。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

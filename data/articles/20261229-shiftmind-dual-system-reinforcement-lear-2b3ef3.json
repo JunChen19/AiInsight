@@ -1,0 +1,26 @@
+{
+  "id": "20261229-shiftmind-dual-system-reinforcement-lear-2b3ef3",
+  "url": "https://arxiv.org/abs/2612.44685",
+  "title_en": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+  "title_zh": "ShiftMind：用于NMR结构解析的双系统强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.44685",
+  "published": "2026-12-28T11:33:29Z",
+  "fetched_at": "2026-12-29T22:14:44Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "model-release",
+    "nmr",
+    "llm",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces dual-system reinforcement learning (RL) and applies it to ShiftMind, an agent that infers molecular structures from NMR spectra. A frozen specialist (System 1) proposes candidates, while a reasoning language model (System 2) verifies and revises them using chemical knowledge from pretraining. A dual reward credits correct identifications and bonuses recovery when System 1's top rank is wrong. From 400,613 molecular records, 23,808 bilingual question pairs are grouped by evidence to form a mixed-RL curriculum, followed by alignment RL for requesting missing evidence and explaining rankings. ShiftMind-176B, a looped Transformer with recursive self-improvement at inference and a 6B active backbone per token on Flash Next, achieves Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 (90.82% overall with formula), exceeding the specialist's top-20 coverage by 4.01 percentage points on Spectune-524.",
+  "summary_zh": "本文提出双系统强化学习（RL）并用于训练ShiftMind，一个从核磁共振（NMR）谱图推断分子结构的智能体。冻结的专家模型（System 1）提出候选，推理语言模型（System 2）利用预训练获得的化学知识进行验证和修正。双奖励机制奖励正确识别，并在System 1首选错误时对恢复正确答案给予额外奖励。从400,613条分子记录构建23,808个双语问答对，按可用证据分组形成混合RL课程，随后通过对齐RL教会智能体请求缺失证据并解释排序。ShiftMind-176B结合循环Transformer与推理时递归自我改进，基于Flash Next，每token激活骨干参数6B，在Spectune-524和FairNMR-500上Top-1准确率分别为91.41%和90.20%（含分子式整体90.82%），在Spectune-524上超过专家模型top-20覆盖率达4.01个百分点。",
+  "content_en": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+  "content_zh": "分子、蛋白质和晶体结构预测领域十年的研究已催生出专用模型，以及更近期的 LLM 智能体，但如何最好地将它们结合在一个统一的训练框架中仍是一个开放问题。我们引入了双系统强化学习（RL），并用它来训练 ShiftMind——一个从核磁共振（NMR）谱图推断分子结构的智能体。一个冻结的专用模型（System 1）提出候选结构，一个推理语言模型（System 2）利用预训练期间获得的化学知识对其进行验证和修正。双奖励机制对正确识别给予奖励，并在每次调用 System 1 都将另一个分子排在首位时，对恢复出正确答案给予额外奖励。我们从 400613 条分子记录中构建了 23808 个双语问题对，按可用证据分组，以定义混合 RL 的课程。随后，对齐 RL 教会智能体请求缺失的证据并解释其排序。我们还研究了世界建模和同策略蒸馏。ShiftMind-176B 将循环 Transformer 与推理时的递归自我改进相结合。它基于 Flash Next 构建，每个 token 的活跃骨干参数为 6B，在两个基准上均领先，Top-1 准确率分别为 Spectune-524 上的 91.41% 和 FairNMR-500 上的 90.20%，含分子式时为 90.82%。在 Spectune-524 上，其 Top-1 准确率比专用模型的 top-20 覆盖率高出 4.01 个百分点。这些结果表明，智能体可以帮助化学家找回被忽视的结构，这也引出了一个问题：类似的增益是否可能超越 NMR 领域。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

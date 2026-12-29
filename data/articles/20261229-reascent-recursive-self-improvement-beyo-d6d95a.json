@@ -1,0 +1,26 @@
+{
+  "id": "20261229-reascent-recursive-self-improvement-beyo-d6d95a",
+  "url": "https://arxiv.org/abs/2612.45062",
+  "title_en": "ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus",
+  "title_zh": "ReAscent：突破强化学习平台期的递归自我改进方法",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.45062",
+  "published": "2026-12-28T15:59:24Z",
+  "fetched_at": "2026-12-29T22:14:40Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "recursive-self-improveme",
+    "reinforcement-learning",
+    "distillation",
+    "llm",
+    "grpo"
+  ],
+  "image": null,
+  "summary_en": "ReAscent is a recursive self-improvement (RSI) method that addresses the performance plateau caused by gradient interference during reinforcement learning (RL), where forgetting offsets new learning. In each round, the student model is initialized from the original model's weights and uses on-policy distillation (OPD) to inherit its predecessor's strategies, matching performance while restoring a learning state where acquisition rate exceeds forgetting rate. The student then explores new solutions independently via Group Relative Policy Optimization (GRPO) and becomes the teacher for the next round. Experiments on mathematical reasoning, code generation, and question answering show that ReAscent surpasses the plateau of a single RL run and yields further gains over multiple rounds without additional training data or a larger model.",
+  "summary_zh": "ReAscent 是一种递归自我改进（RSI）方法，旨在解决强化学习（RL）中因梯度干扰导致遗忘抵消新学习收益而产生的性能平台期。每一轮中，学生模型从原始模型权重初始化，通过同策略蒸馏（OPD）继承前代策略并匹配其性能，同时恢复到学习率超过遗忘率的状态。随后学生模型使用组相对策略优化（GRPO）独立探索新解，并成为下一轮的教师模型。在数学推理、代码生成和问答任务上的实验表明，ReAscent 超越了单次 RL 运行的性能平台期，并在多轮迭代中持续获得增益，且无需额外训练数据或更大模型。",
+  "content_en": "Recursive self-improvement (RSI) methods based on iterative weight updates typically construct training signals from the previous generation's problem-solving experience and rely primarily on reinforcement learning (RL) to update the language model's weights. During RL, however, gradient interference across problems causes the model to forget some solutions as it learns others. Performance plateaus when forgetting offsets the gains from learning new solutions. We introduce ReAscent, an RSI method that uses distillation to reduce forgetting during subsequent RL. In each round, we initialize the student with the weights of the original model. Through on-policy distillation (OPD), the student inherits its predecessor's strategies and closely matches its performance while returning to a learning state in which the acquisition rate exceeds the forgetting rate. The student then explores new solutions independently using Group Relative Policy Optimization (GRPO) and becomes the teacher for the next round. Experiments on mathematical reasoning, code generation, and question answering show that ReAscent surpasses the performance plateau of a single RL run and yields further gains over multiple rounds without additional training data or a larger model.",
+  "content_zh": "基于迭代权重更新的递归自我改进（RSI）方法通常从上一代的问题求解经验中构建训练信号，并主要依赖强化学习（RL）来更新语言模型的权重。然而，在 RL 过程中，不同问题之间的梯度干扰会导致模型在学习某些解的同时遗忘另一些解。当遗忘抵消了学习新解带来的收益时，性能便会陷入停滞。我们提出 ReAscent，一种利用蒸馏来减少后续 RL 过程中遗忘的 RSI 方法。在每一轮中，我们用原始模型的权重初始化学生模型。通过同策略蒸馏（OPD），学生模型继承其前代的策略，并在性能上与其紧密匹配，同时回到获取速率超过遗忘速率的学习状态。随后，学生模型使用组相对策略优化（GRPO）独立探索新的解，并成为下一轮的教师模型。在数学推理、代码生成和问答上的实验表明，ReAscent 超越了单次 RL 运行的性能停滞点，并在不增加训练数据或扩大模型规模的情况下，经过多轮迭代取得了进一步提升。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

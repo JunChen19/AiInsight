@@ -1,0 +1,26 @@
+{
+  "id": "20261229-reinforcement-learning-for-diffusion-llm-040222",
+  "url": "https://arxiv.org/abs/2612.45238",
+  "title_en": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
+  "title_zh": "基于能量Gibbs对齐的扩散LLM强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.45238",
+  "published": "2026-12-28T17:47:34Z",
+  "fetched_at": "2026-12-29T22:14:38Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "diffusion-llm",
+    "alignment",
+    "energy-based-model",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "Diffusion Large Language Models (dLLMs) enable parallel decoding and bidirectional context modeling, but RL alignment is difficult because sequence marginal likelihoods in masked diffusion are intractable. This work proposes Diffusion-Gibbs Alignment (DGA), a variational framework that reformulates RL for dLLMs as distribution matching using a learned energy function to model relative sample quality, avoiding explicit sequence log-probability computation. Optimization is decoupled into contrastive energy ranking to capture global reward structures and weighted diffusion alignment to update the policy with energy-informed weights. Empirically, DGA achieves the highest empty-cell accuracy on Sudoku and the best Pass@1 among evaluated dLLM RL methods on Countdown, GSM8K, MATH500 (256 tokens), and MBPP, while requiring shorter wall-clock training time than Diffu-GRPO and d-TreeRPO and using direct sampling at inference.",
+  "summary_zh": "扩散大语言模型（dLLM）支持并行解码和双向上下文建模，但掩码扩散中序列边缘似然难以计算，导致标准策略梯度方法不稳定或计算代价过高。本文提出Diffusion-Gibbs Alignment（DGA），一种将dLLM的强化学习重构为分布匹配问题的变分框架，通过学习的能量函数建模样本相对质量，绕过显式序列对数概率计算。优化解耦为两个阶段：对比能量排序以捕获全局奖励结构，以及加权扩散对齐以利用能量信息权重更新策略。实验上，DGA在Sudoku上取得最高空格准确率，并在Countdown、GSM8K、MATH500（256 tokens）和MBPP上取得所评估dLLM RL方法中最佳Pass@1，同时训练墙钟时间短于Diffu-GRPO和d-TreeRPO，推理时采用直接采样。",
+  "content_en": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of sequences in masked diffusion is typically intractable, rendering standard policy gradient methods unstable or computationally prohibitive. In this work, we propose Diffusion-Gibbs Alignment (DGA), a novel variational framework that reformulates RL for dLLMs as a distribution matching problem. DGA bypasses the explicit computation of sequence log-probabilities by leveraging a learned energy function to model the relative quality of samples. The optimization is decoupled into two stages: (1) contrastive energy ranking to capture global reward structures, and (2) weighted diffusion alignment to update the policy using energy-informed weights. Empirically, DGA achieves the highest empty-cell accuracy on Sudoku and the best Pass@1 among the evaluated dLLM RL methods on Countdown, GSM8K, MATH500 (256 tokens) and MBPP. DGA also achieves shorter wall-clock training time than Diffu-GRPO and d-TreeRPO under the evaluated hardware configurations while using direct sampling at inference. DGA offers a novel variational perspective for dLLM alignment. Our code is available at https://github.com/waltstephen/DGA",
+  "content_zh": "扩散大语言模型（dLLMs）已成为一种颇具前景的文本生成非自回归范式，能够提供并行解码和双向上下文建模能力。然而，将 dLLMs 与强化学习（RL）进行对齐仍是一项重大挑战，因为掩码扩散中序列的边缘似然通常难以计算，导致标准的策略梯度方法不稳定或计算代价过高。在本工作中，我们提出了 Diffusion-Gibbs Alignment（DGA），这是一种新颖的变分框架，将 dLLMs 的 RL 重新表述为分布匹配问题。DGA 通过利用学习到的能量函数来建模样本的相对质量，从而绕过了序列对数概率的显式计算。优化过程被解耦为两个阶段：（1）对比能量排序以捕捉全局奖励结构；（2）加权扩散对齐以使用能量引导的权重更新策略。实验表明，DGA 在 Sudoku 上取得了最高的空格准确率，并在 Countdown、GSM8K、MATH500（256 tokens）和 MBPP 上取得了所评估 dLLM RL 方法中最佳的 Pass@1。在评估的硬件配置下，DGA 的训练实际耗时也短于 Diffu-GRPO 和 d-TreeRPO，同时在推理时采用直接采样。DGA 为 dLLM 对齐提供了一种新颖的变分视角。我们的代码可在 https://github.com/waltstephen/DGA 获取",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
