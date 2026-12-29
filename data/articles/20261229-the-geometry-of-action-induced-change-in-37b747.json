@@ -1,0 +1,26 @@
+{
+  "id": "20261229-the-geometry-of-action-induced-change-in-37b747",
+  "url": "https://arxiv.org/abs/2612.39633",
+  "title_en": "The Geometry of Action-Induced Change in World Models",
+  "title_zh": "世界模型中动作诱导变化的几何结构",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.39633",
+  "published": "2026-12-23T18:02:25Z",
+  "fetched_at": "2026-12-29T00:38:57Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "world-models",
+    "visual-planning",
+    "low-rank",
+    "model-release",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper investigates the geometry of action-induced latent changes in world models (WMs) for visual planning, showing that immediate action responses are locally low-dimensional even when states are high-dimensional, and that dominant response subspaces rotate across physical configurations. Based on this, the authors introduce the Locally Linear WM (L$^2$WM), which preserves the full latent state via a residual connection while factoring each transition into a history-conditioned low-rank update subspace and an action-dependent coordinate mixer. This design enables parallel encoding of candidate actions without discarding recurrent state updates. Across four visual control benchmarks, L$^2$WM achieves 93.3% average planning success over three seeds, improving on LeWM by 10.0 percentage points while reducing mean planning latency by a factor of 9.66. Fixing the learned update subspace during a rollout lowers planning success by 5.9 percentage points and degrades multi-step action ranking.",
+  "summary_zh": "本文研究了视觉规划世界模型（WM）中动作诱导潜在变化的几何结构，发现即使状态是高维的，即时动作响应在局部仍是低维的，且主导响应子空间会随物理配置旋转。基于此，作者提出局部线性世界模型（L$^2$WM），通过残差连接保留完整潜在状态，同时将每次转移分解为历史条件低秩更新子空间和动作依赖的坐标混合器。这种分离使候选动作能够并行编码，而不丢弃循环状态更新。在四个视觉控制基准上，L$^2$WM在三个随机种子下达到93.3%的平均规划成功率，比LeWM提升10.0个百分点，同时将平均规划延迟降低至原来的1/9.66。在rollout过程中固定学习到的更新子空间会使规划成功率下降5.9个百分点，并降低多步动作排序质量。",
+  "content_en": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally low-dimensional even when states are high-dimensional, and that the dominant response subspaces rotate across physical configurations. Motivated by this geometry, we introduce the Locally Linear WM (L$^2$WM), which preserves the full latent state through a residual connection while factoring each transition into a history-conditioned low-rank update subspace and an action-dependent coordinate mixer. This separation lets candidate actions be encoded in parallel without discarding recurrent state updates. Across four benchmarks, L$^2$WM reaches 93.3% average planning success across three seeds, improving on LeWM by 10.0 percentage points while cutting mean planning latency by a factor of 9.66. Holding the learned update subspace fixed along a rollout lowers planning success by 5.9 percentage points and degrades multi-step action ranking. The local geometry of action-induced change thus offers a practical principle for designing fast, accurate WMs.",
+  "content_zh": "用于视觉规划的世界模型（WM）必须保留丰富的状态信息以区分物理配置，同时高效地预测数千个候选动作的效果。我们表明，这两项需求不必具有相同的维度。跨四个视觉控制基准的反事实模拟器探测揭示，即使状态是高维的，即时动作诱导的潜在响应在局部也是低维的，并且主导响应子空间会随物理配置而旋转。受这一几何结构的启发，我们提出了局部线性世界模型（L$^2$WM），它通过残差连接保留完整的潜在状态，同时将每次转移分解为以历史为条件的低秩更新子空间和依赖于动作的坐标混合器。这种分离使得候选动作可以并行编码，而不会丢弃循环状态更新。在四个基准上，L$^2$WM 在三个随机种子下达到 93.3% 的平均规划成功率，相比 LeWM 提升了 10.0 个百分点，同时将平均规划延迟降低了 9.66 倍。在 rollout 过程中保持学习到的更新子空间固定会使规划成功率下降 5.9 个百分点，并降低多步动作排序的质量。因此，动作诱导变化的局部几何结构为设计快速、准确的世界模型提供了一个实用原则。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

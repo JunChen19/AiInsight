@@ -1,0 +1,26 @@
+{
+  "id": "20261229-world2code-rethinking-the-role-of-video-ba36f8",
+  "url": "https://arxiv.org/abs/2612.41084",
+  "title_en": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+  "title_zh": "World2Code：重新思考视频扩散在代码世界模型中的角色",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.41084",
+  "published": "2026-12-24T14:54:24Z",
+  "fetched_at": "2026-12-29T00:38:49Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "world-model",
+    "video-diffusion",
+    "code-world-model",
+    "3d-reconstruction",
+    "framework"
+  ],
+  "image": null,
+  "summary_en": "World2Code is a framework that combines coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. The key idea is to use video models for world creation and dynamic event generation, while executable code maintains persistent states and governs causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, coarse-grained event proxies let video models synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), a feedback loop between video generation and inverse world modeling progressively converts generated content into explicitly controllable world states, with qualitative results showing monocular videos transformed into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
+  "summary_zh": "World2Code 是一个将粗条件或自由生成的视频与逆向代码世界建模相结合的框架，旨在同时实现世界可控性与生成灵活性。其核心思想是利用视频模型进行世界创建和动态事件生成，同时用可执行代码维护持久状态并控制因果交互。从真实世界、粗条件或自由生成的视频出发，World2Code 通过几何重建、语义推理和基于物理的验证，恢复出具有可编辑物理属性、交互规则和自主智能体策略的可执行世界。在世界演化过程中，粗粒度事件代理使视频模型能够合成复杂运动、交互和次级效应，而无需显式建模每个细节。受递归自我改进（RSI）启发，该框架在视频生成与逆向世界建模之间建立反馈循环，逐步将生成内容转化为显式可控的世界状态；定性结果表明，它可将单目视频转化为支持自由探索、因果干预和丰富动态生成的交互式 3D 世界。",
+  "content_en": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
+  "content_zh": "视频世界模型利用视频扩散模型来生成动态且可交互的虚拟世界，但仍难以维持持久的世界状态和因果一致性。代码世界模型（CWM）通过可执行代码和显式 3D 代理来应对这些挑战。然而，它们对详细几何代理的依赖使得复杂动力学建模成本高昂，并且常常使视频模型沦为被动的渲染器。我们提出 World2Code，一个将粗条件或自由生成的视频与逆向代码世界建模相结合的框架，以实现世界可控性和生成灵活性。我们的核心思想是利用视频模型进行世界创建和动态事件生成，同时使用可执行代码来维持持久状态并支配因果交互。从真实世界、粗条件或自由生成的视频出发，World2Code 通过几何重建、语义推理和基于物理的验证，恢复出一个具有可编辑物理属性、交互规则和自主智能体策略的可执行世界。在世界演化过程中，我们引入粗粒度事件代理，使视频模型能够合成复杂的运动、交互和次级效应，而无需显式建模每个细节。受递归自我改进（RSI）启发，我们在视频生成与逆向世界建模之间建立了一个反馈循环，逐步将生成内容转化为显式可控的世界状态。跨多样场景的定性结果表明，World2Code 能够将单目视频转化为可交互的 3D 世界，支持自由探索、因果干预和丰富的动态生成。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

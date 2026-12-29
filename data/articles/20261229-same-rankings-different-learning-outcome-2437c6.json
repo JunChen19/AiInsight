@@ -1,0 +1,26 @@
+{
+  "id": "20261229-same-rankings-different-learning-outcome-2437c6",
+  "url": "https://arxiv.org/abs/2612.36350",
+  "title_en": "Same Rankings, Different Learning Outcomes: Evaluating Visual Rewards for Robot Learning",
+  "title_zh": "相同排名，不同学习结果：评估用于机器人学习的视觉奖励",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.36350",
+  "published": "2026-12-22T06:08:08Z",
+  "fetched_at": "2026-12-29T00:38:46Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "reward-model",
+    "robot-learning",
+    "reinforcement-learning",
+    "evaluation",
+    "visual-rewards"
+  ],
+  "image": null,
+  "summary_en": "This paper evaluates visual reward and value models for robot learning, challenging the common assumption that strong offline temporal correlation and trajectory-quality ranking scores indicate useful rewards for policy learning. Through reinforcement learning experiments in simulation and on real robots, the authors find that high offline scores do not consistently translate into learning gains, and adding highly scored rewards can even hinder learning. Controlled transformations reveal substantial differences in learning outcomes despite identical ranking scores, and stronger temporal correlation can favor less effective rewards. Selecting reward models by offline scores shows no clear advantage over uniform random selection, demonstrating that offline metric improvements do not establish improved learning utility and that claims of reward shaping benefits require direct RL evidence.",
+  "summary_zh": "本文评估了用于机器人学习的视觉奖励模型和价值模型，挑战了“离线时间相关性和轨迹质量排名得分高即代表奖励对策略学习有用”的常见假设。通过在仿真和真实机器人上的强化学习实验，作者发现高离线得分并不总能转化为学习增益，甚至添加高分奖励可能阻碍学习。受控变换显示，即使排名得分相同，学习结果也存在显著差异，而更强的时间相关性反而可能偏向效果较差的奖励。按离线得分选择奖励模型相比均匀随机选择并无明显优势，表明离线指标的提升并不能证明学习效用的提升，任何关于奖励塑造改善策略学习的主张都需要直接的强化学习证据。",
+  "content_en": "Visual reward and value models aim to support policy learning, yet their quality is often assessed through offline temporal correlation and trajectory-quality ranking. Strong performance on these metrics has been interpreted as evidence that their predictions provide useful rewards for learning. We test this interpretation through reinforcement learning experiments in simulation and on real robots. High offline scores do not consistently translate into learning gains, and adding highly scored rewards can even hinder learning. Controlled transformations reveal substantial differences in learning outcomes despite identical ranking scores, while stronger temporal correlation can favor less effective rewards. Selecting reward models by offline scores likewise shows no clear advantage over uniform random selection. These findings show that improvements in the evaluated offline metrics do not establish improvements in learning utility. Whether presented as reward models or value models, claims that these models or their design changes improve policy learning through reward shaping require direct reinforcement learning evidence.",
+  "content_zh": "视觉奖励模型和价值模型旨在支持策略学习，但其质量通常通过离线时间相关性和轨迹质量排序来评估。在这些指标上的强劲表现被解读为其预测能为学习提供有用奖励的证据。我们通过仿真和真实机器人上的强化学习实验来检验这一解读。高离线分数并不总能转化为学习收益，而加入高分奖励甚至可能阻碍学习。受控变换揭示了尽管排序分数相同但学习结果存在显著差异，而更强的时间相关性反而可能有利于效果较差的奖励。同样，根据离线分数选择奖励模型也未显示出优于均匀随机选择的明显优势。这些发现表明，所评估离线指标的改进并不能确立学习效用的改进。无论以奖励模型还是价值模型的形式呈现，声称这些模型或其设计变更通过奖励塑造改善策略学习的主张都需要直接的强化学习证据。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

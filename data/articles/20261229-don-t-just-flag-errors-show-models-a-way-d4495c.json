@@ -1,0 +1,26 @@
+{
+  "id": "20261229-don-t-just-flag-errors-show-models-a-way-d4495c",
+  "url": "https://arxiv.org/abs/2612.39241",
+  "title_en": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+  "title_zh": "SteerGen：用数据-时序策略引导 LLM 智能体，而非仅标记错误",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.39241",
+  "published": "2026-12-23T14:50:35Z",
+  "fetched_at": "2026-12-29T00:39:01Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "llm-agents",
+    "policy-language",
+    "guardrails",
+    "tool-use",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "SteerGen introduces a declarative policy language, write-once temporal data logic (WO-TDL), for specifying rules about action ordering and relationships between data values in LLM agent tasks. The authors prove that for every WO-TDL policy, it is decidable whether a proposed action preserves the possibility of a policy-compliant completion, and they precompute these checks for efficient online monitoring. When an action is rejected, the system generates actionable corrective feedback, including alternative arguments, short prerequisite action sequences, and explanations of when a desired action is impossible. The approach is extended to adversarial tool responses by deciding whether the agent can guarantee a compliant ending regardless of environment responses. Implemented in SteerGen and evaluated on τ²-bench and MANTRA with frontier GPT models and an open-weight model, it improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+  "summary_zh": "SteerGen 提出一种声明式策略语言——一次写入时序数据逻辑（WO-TDL），用于表达 LLM 智能体任务中动作顺序及数据值之间关系的规则。作者证明，对任意 WO-TDL 策略，均可判定某个提议动作是否仍保留完成合规任务的可能性，并预计算这些检查以实现在线高效监控。当动作被拒绝时，系统会生成可操作的纠正反馈，包括替代参数、简短的前置动作序列，以及目标动作何时无法完成的解释。该方法还扩展到对抗性工具响应场景，判定智能体能否无论环境如何响应都保证合规结束。SteerGen 在 τ²-bench 和 MANTRA 上使用前沿 GPT 模型及一个开放权重模型进行评估，任务完成准确率相比最强基线最高提升 18.4 个百分点。",
+  "content_en": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on $τ^2$-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+  "content_zh": "大型语言模型（LLM）智能体越来越多地执行诸如解决客户支持请求和进行预订等任务。这些任务要求智能体在多次工具调用中遵循特定领域的策略。现有的护栏可能会忽略所提议动作的未来后果，而且许多护栏在拒绝后几乎不提供任何指导。这使得模型几乎没有上下文来纠正其错误，往往导致任务放弃或重复出错。我们旨在通过纠正性反馈引导模型远离这些失败。为此，我们设计了一种声明式策略语言——一次编写时序数据逻辑（WO-TDL），用于表达关于动作顺序及其数据值之间关系的规则。我们的设计基于这样一个观察：重要事实（例如已认证的用户身份或订单价格）通常在整个交易过程中保持不变。我们证明，对于每个 WO-TDL 策略，我们都能判定某个提议动作是否保留了策略合规完成的可能性。我们预先计算这些检查，以使在线监控高效。当某个动作被拒绝时，我们的算法会生成可操作的反馈，包括替代参数、简短的先决动作序列，以及关于期望动作何时不可能实现的解释。我们还将该方法扩展到对抗性工具响应，判定智能体是否能够保证无论环境选择何种工具响应都能获得合规结局。我们在 SteerGen 中实现了这些技术，并使用前沿 GPT 模型和一个开放权重模型在 $τ^2$-bench 和 MANTRA 上对其进行了评估。SteerGen 相比最强基线将任务完成准确率最多提升了 18.4 个百分点。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

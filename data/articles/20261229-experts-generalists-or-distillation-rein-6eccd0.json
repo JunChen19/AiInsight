@@ -1,0 +1,26 @@
+{
+  "id": "20261229-experts-generalists-or-distillation-rein-6eccd0",
+  "url": "https://arxiv.org/abs/2612.36734",
+  "title_en": "Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning",
+  "title_zh": "专家、通才还是蒸馏？面向规划的强化学习后训练配方",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.36734",
+  "published": "2026-12-22T10:33:44Z",
+  "fetched_at": "2026-12-29T00:38:42Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "post-training",
+    "distillation",
+    "planning",
+    "open-weight-models"
+  ],
+  "image": null,
+  "summary_en": "This paper empirically investigates three reinforcement learning (RL) post-training recipes for improving LLM planning capabilities using open-weight models. The recipes are: training expert models per domain, training a generalist model jointly across multiple domains, and multi-teacher on-policy distillation (MOPD), which first trains domain experts and then distills them into a single generalist. Experiments are conducted on IPC 2023 Learning Track domains with Gemma 4 E4B and Ministral 3 3B Reasoning. Results show that both generalist and distilled models outperform expert models across all tested comparisons, including when normalized for compute and number of training updates. MOPD offers a low-cost way to unify existing experts while preserving shorter reasoning traces, whereas joint RL post-training generalizes further, especially on larger tasks and fresh unseen domains.",
+  "summary_zh": "本文使用开放权重模型，实证研究了三种用于提升 LLM 规划能力的强化学习（RL）后训练配方：按领域训练专家模型、跨多领域联合训练通才模型，以及多教师同策略蒸馏（MOPD，先训练领域专家再蒸馏为单一通才模型）。实验在 IPC 2023 Learning Track 的领域上进行，采用 Gemma 4 E4B 和 Ministral 3 3B Reasoning 两个开放权重模型。结果显示，在所有测试比较中，通才模型和蒸馏模型均优于专家模型，即使按计算量和训练更新次数归一化后也是如此。MOPD 提供了一种低成本统一现有专家并保留更短推理轨迹的方法，而联合 RL 后训练泛化能力更强，尤其在大任务和全新未见领域上表现更佳。",
+  "content_en": "LLMs have recently improved in their planning capabilities. The biggest improvements have occurred since reasoning models came into play. However, the reason for this improvement is not fully understood. Training recipes used for frontier models are rarely available to the public, and their data mixtures are often kept secret. In this paper, we present empirical results with open-weight models to better understand how LLMs can improve their planning capabilities. We focus on reinforcement learning (RL) post-training, the training stage most frequently credited with improvements in reasoning tasks for LLMs. We study three different recipes for RL post-training. First, we study its use for training expert models, where one model is trained for a single domain. This is analogous to the most common approaches in planning, where we try to learn a heuristic function, a policy, or another source of knowledge targeted to a single domain. Second, we analyze the possibilities of training generalist models that are trained over multiple domains at once. Lastly, we study the recent multi-teacher on-policy distillation (MOPD) approaches. The idea is to combine the two previous approaches: we first train expert domain models and then we distill these models into a single generalist model. We run an empirical study of these three recipes on domains of the IPC 2023 Learning Track using two open-weight models, Gemma 4 E4B and Ministral 3 3B Reasoning. In our results, both the generalist and the distilled models outperform the experts across all tested comparisons, including when normalizing for compute and the number of training updates. Between the two, MOPD offers a low-cost way to unify existing experts while preserving shorter reasoning traces, while joint RL post-training generalizes further, especially on larger tasks and fresh unseen domains.",
+  "content_zh": "LLM 最近在规划能力方面有所提升。最大的改进发生在推理模型出现之后。然而，这种改进的原因尚未被完全理解。前沿模型所使用的训练配方很少向公众公开，其数据混合方式也往往保密。在本文中，我们使用开放权重模型给出实证结果，以更好地理解 LLM 如何提升其规划能力。我们聚焦于强化学习（RL）后训练，这一训练阶段最常被认为促成了 LLM 在推理任务上的改进。我们研究了三种不同的 RL 后训练配方。首先，我们研究将其用于训练专家模型，即针对单一领域训练一个模型。这类似于规划中最常见的方法，即我们尝试学习针对单一领域的启发式函数、策略或其他知识来源。其次，我们分析训练通才模型的可能性，这类模型同时在多个领域上进行训练。最后，我们研究近期的多教师同策略蒸馏（MOPD）方法。其思路是结合前两种方法：我们先训练领域专家模型，然后将这些模型蒸馏为单个通才模型。我们在 IPC 2023 Learning Track 的多个领域上，使用两个开放权重模型 Gemma 4 E4B 和 Ministral 3 3B Reasoning，对这三种配方进行了实证研究。在我们的结果中，通才模型和蒸馏模型在所有测试比较中均优于专家模型，包括在按计算量和训练更新次数进行归一化时也是如此。两者之中，MOPD 提供了一种低成本方式来统一现有专家模型，同时保留更短的推理轨迹，而联合 RL 后训练则具有更强的泛化能力，尤其是在更大的任务和全新的未见领域上。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

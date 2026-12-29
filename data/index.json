@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261229-inclusionai-dt-ocr-1-0-model-weights-rel-a68279",
+    "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+    "title_en": "inclusionAI/DT-OCR-1.0 model weights released on Hugging Face",
+    "title_zh": "inclusionAI 在 Hugging Face 发布 DT-OCR-1.0 模型权重",
+    "source_name": "HF inclusionAI",
+    "published": "2026-12-28T07:32:31Z",
+    "fetched_at": "2026-12-29T00:38:34Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "ocr",
+      "document-parsing",
+      "vlm",
+      "benchmark"
+    ],
+    "image": "images/20261229-inclusionai-dt-ocr-1-0-model-weights-rel-a68279.jpg",
+    "summary_en": "Ant Digital Technologies released DT-OCR-1.0, a lightweight 0.8B document OCR model fine-tuned from Qwen3.5, with weights now available on Hugging Face. The model performs direct element-level recognition of cropped text, tables, and formulas, outputting plain/Markdown text, OTSL table markup, and LaTeX formulas, and can be paired with PP-DocLayoutV4 for full-page document parsing into Markdown and structured JSON. It scores 97.83 overall on OmniDocBench v1.6 (ranking first) and 94.07 on Real5-OmniDocBench (ranking second among 18 models), with a 95.95 two-benchmark mean at 4.09 pages/s (concurrency 160) on a single A800 GPU, reaching 6.77 pages/s at 95.94 mean with the HPS serving framework. The model is Apache-2.0 licensed and supports inference via Hugging Face transformers and vLLM.",
+    "summary_zh": "蚂蚁数字科技发布轻量级 0.8B 文档 OCR 模型 DT-OCR-1.0，基于 Qwen3.5 微调，权重已在 Hugging Face 开放。该模型支持对裁剪后的文本、表格和公式图像进行元素级直接识别，分别输出纯文本/Markdown、OTSL 表格标记和 LaTeX 公式，并可与 PP-DocLayoutV4 配合完成整页文档解析，导出 Markdown 和带坐标与阅读顺序的结构化 JSON。在 OmniDocBench v1.6 上总体得分 97.83（排名第一），在 Real5-OmniDocBench 上得分 94.07（18 个对比模型中排名第二）；单张 A800 GPU 上双基准平均分 95.95 时吞吐为 4.09 页/秒（并发 160），使用 HPS 服务框架可达 6.77 页/秒、平均分 95.94。模型采用 Apache-2.0 许可，支持通过 Hugging Face transformers 和 vLLM 推理。",
+    "norm_url": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+  },
+  {
     "id": "20261227-meet-superintelligence-1-a-72-9m-reasoni-d442e6",
     "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
     "title_en": "Meet Superintelligence 1: A 72.9M Reasoning Model",
@@ -86,6 +108,28 @@
     "summary_en": "RUA-R1 is a generalist robot-use agent trained from Qwen3.8-27B using online reinforcement learning alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. It is supported by RUA-Harness for cross-embodiment exploration via 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra for balancing asynchronous rollouts under a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) with a progressive frontier curriculum. The central finding is that simulator diversity changes how physical generalization scales with experience: at a fixed update budget, more simulators improve sample efficiency and transfer, while uniform training in fixed domains plateaus as interaction scales. RUA-R1 reaches 80.0% average success across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0 (+60.1 percentage points over Qwen3.8-27B), including 89.0% on LIBERO and 88.3% zero-shot on LIBERO-PRO, while preserving general multimodal, math, and coding capabilities. It transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
     "summary_zh": "RUA-R1 是一个通用机器人操作智能体（robot-use agent, RUA），仅通过在线强化学习（RL）从 Qwen3.8-27B 训练而来，覆盖 13,890 个场景、7 个模拟器、5 个物理引擎和 10 种机器人本体。其配套组件包括：RUA-Harness 通过 3D 几何感知、动作分块（action chunking）和共享坐标系实现跨本体探索；RUA-Infra 在 20 倍回合时长偏斜下平衡异步 rollout；DAGPO（解耦异步组策略优化）结合渐进式前沿课程。核心发现是模拟器多样性会改变物理泛化随经验扩展的方式：固定更新预算下，更多模拟器提升样本效率与迁移；随着交互规模扩大，固定域内的均匀训练会饱和，而更广的模拟器与任务覆盖配合前沿采样可持续获得增益。RUA-R1 在 LIBERO、LIBERO-PRO、RoboLab-120 和 RoboTwin 2.0 上平均成功率达 80.0%（较 Qwen3.8-27B 提升 60.1 个百分点），其中 LIBERO 为 89.0%、零样本 LIBERO-PRO 为 88.3%，同时保留通用多模态、数学和编程能力。该模型零样本迁移至四个单臂和双臂实体机器人平台，在配对试验中与 GPT-6 Astra 持平，端到端速度最高提升 3.1 倍。",
     "norm_url": "https://arxiv.org/abs/2612.41437"
+  },
+  {
+    "id": "20261229-world2code-rethinking-the-role-of-video-ba36f8",
+    "url": "https://arxiv.org/abs/2612.41084",
+    "title_en": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "title_zh": "World2Code：重新思考视频扩散在代码世界模型中的角色",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-24T14:54:24Z",
+    "fetched_at": "2026-12-29T00:38:49Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "world-model",
+      "video-diffusion",
+      "code-world-model",
+      "3d-reconstruction",
+      "framework"
+    ],
+    "image": null,
+    "summary_en": "World2Code is a framework that combines coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. The key idea is to use video models for world creation and dynamic event generation, while executable code maintains persistent states and governs causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, coarse-grained event proxies let video models synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), a feedback loop between video generation and inverse world modeling progressively converts generated content into explicitly controllable world states, with qualitative results showing monocular videos transformed into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
+    "summary_zh": "World2Code 是一个将粗条件或自由生成的视频与逆向代码世界建模相结合的框架，旨在同时实现世界可控性与生成灵活性。其核心思想是利用视频模型进行世界创建和动态事件生成，同时用可执行代码维护持久状态并控制因果交互。从真实世界、粗条件或自由生成的视频出发，World2Code 通过几何重建、语义推理和基于物理的验证，恢复出具有可编辑物理属性、交互规则和自主智能体策略的可执行世界。在世界演化过程中，粗粒度事件代理使视频模型能够合成复杂运动、交互和次级效应，而无需显式建模每个细节。受递归自我改进（RSI）启发，该框架在视频生成与逆向世界建模之间建立反馈循环，逐步将生成内容转化为显式可控的世界状态；定性结果表明，它可将单目视频转化为支持自由探索、因果干预和丰富动态生成的交互式 3D 世界。",
+    "norm_url": "https://arxiv.org/abs/2612.41084"
   },
   {
     "id": "20261225-nesterov-policy-optimization-32f9b8",
@@ -308,6 +352,28 @@
     "norm_url": "https://arxiv.org/abs/2612.40407"
   },
   {
+    "id": "20261229-data-centric-reward-model-debiasing-via-6bd39b",
+    "url": "https://arxiv.org/abs/2612.40318",
+    "title_en": "Data-Centric Reward Model Debiasing via Annotation Auditing",
+    "title_zh": "通过标注审计实现以数据为中心的奖励模型去偏",
+    "source_name": "arXiv",
+    "published": "2026-12-24T05:05:31Z",
+    "fetched_at": "2026-12-29T00:38:53Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rlhf",
+      "reward-model",
+      "debiasing",
+      "annotation-auditing",
+      "data-centric"
+    ],
+    "image": null,
+    "summary_en": "The paper addresses bias in reward models trained on human annotations for RLHF, where superficial attributes like response length or formatting are overemphasized. It introduces Annotation Predictive Contrast (AP-Contrast), which measures the reduction in label prediction loss when conditioning on the evaluation rubric, using the structure of multi-aspect feedback to audit annotation faithfulness. These contrasts are calibrated and converted into normalized weights for reward-model training. Experiments show that reweighting weakens associations between learned rewards and multiple superficial response attributes, with aspect-dependent reductions indicating sensitivity to the evaluation criterion, and improves robustness to misleading response cues while maintaining or improving general judging accuracy.",
+    "summary_zh": "该论文针对RLHF中奖励模型因标注过度强调响应长度或格式等表面属性而产生偏差的问题，提出利用多维度反馈结构进行标注审计的方法。核心指标为标注预测对比度（AP-Contrast），即条件于评估标准后标签预测损失的降低量，用于衡量标注忠实度。作者将这些对比度校准并转化为归一化权重用于奖励模型训练。实验表明，重加权削弱了学习到的奖励与多种表面响应属性之间的关联，且降幅随评估维度而异，说明模型对评估标准具有敏感性；同时奖励模型对误导性响应线索的鲁棒性提升，并保持或提高了通用评判准确率。",
+    "norm_url": "https://arxiv.org/abs/2612.40318"
+  },
+  {
     "id": "20261227-desa-delivered-energy-spectral-allocatio-67ecfb",
     "url": "https://arxiv.org/abs/2612.39741",
     "title_en": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
@@ -328,6 +394,28 @@
     "summary_en": "The paper introduces DESA (Delivered-Energy Spectral Allocation), a spectral merging method for combining multiple RLVR-trained experts into a single model without retraining or extra inference cost. It observes that RLVR task vectors show apparent sparsity under low precision and substantial heterogeneity in update energy across experts, making sparsification heuristics unreliable and causing existing spectral methods to allocate delivered energy unevenly. DESA explicitly reallocates expert-level delivered energy while preserving a shared spectral frame, using controlled budget equalization and retention floors to avoid under-allocating to sensitive experts. Across language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery. Code is released at https://github.com/bjzhb666/DESA.",
     "summary_zh": "本文提出 DESA（交付能量谱分配），一种用于将多个 RLVR 训练专家合并为单一模型的光谱合并方法，无需重训练或增加推理成本。研究发现 RLVR 任务向量具有两个关键特性：低精度表示下的表观稀疏性，以及专家间更新能量的显著异质性；这使基于稀疏化的启发式方法不可靠，并导致现有光谱方法对交付能量进行不均匀的、由供给决定的分配。DESA 在保持共享光谱框架的同时显式重新分配专家级交付能量，通过受控的预算均衡和保留下限，防止对预算缩减敏感的专家分配不足。在语言和视觉-语言 RLVR 专家池上，DESA 在平均准确率和恢复率上均持续优于强基线。代码已发布于 https://github.com/bjzhb666/DESA。",
     "norm_url": "https://arxiv.org/abs/2612.39741"
+  },
+  {
+    "id": "20261229-the-geometry-of-action-induced-change-in-37b747",
+    "url": "https://arxiv.org/abs/2612.39633",
+    "title_en": "The Geometry of Action-Induced Change in World Models",
+    "title_zh": "世界模型中动作诱导变化的几何结构",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-23T18:02:25Z",
+    "fetched_at": "2026-12-29T00:38:57Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "world-models",
+      "visual-planning",
+      "low-rank",
+      "model-release",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper investigates the geometry of action-induced latent changes in world models (WMs) for visual planning, showing that immediate action responses are locally low-dimensional even when states are high-dimensional, and that dominant response subspaces rotate across physical configurations. Based on this, the authors introduce the Locally Linear WM (L$^2$WM), which preserves the full latent state via a residual connection while factoring each transition into a history-conditioned low-rank update subspace and an action-dependent coordinate mixer. This design enables parallel encoding of candidate actions without discarding recurrent state updates. Across four visual control benchmarks, L$^2$WM achieves 93.3% average planning success over three seeds, improving on LeWM by 10.0 percentage points while reducing mean planning latency by a factor of 9.66. Fixing the learned update subspace during a rollout lowers planning success by 5.9 percentage points and degrades multi-step action ranking.",
+    "summary_zh": "本文研究了视觉规划世界模型（WM）中动作诱导潜在变化的几何结构，发现即使状态是高维的，即时动作响应在局部仍是低维的，且主导响应子空间会随物理配置旋转。基于此，作者提出局部线性世界模型（L$^2$WM），通过残差连接保留完整潜在状态，同时将每次转移分解为历史条件低秩更新子空间和动作依赖的坐标混合器。这种分离使候选动作能够并行编码，而不丢弃循环状态更新。在四个视觉控制基准上，L$^2$WM在三个随机种子下达到93.3%的平均规划成功率，比LeWM提升10.0个百分点，同时将平均规划延迟降低至原来的1/9.66。在rollout过程中固定学习到的更新子空间会使规划成功率下降5.9个百分点，并降低多步动作排序质量。",
+    "norm_url": "https://arxiv.org/abs/2612.39633"
   },
   {
     "id": "20261224-agent-venus-advancing-the-capability-saf-9a367a",
@@ -372,6 +460,28 @@
     "summary_en": "The paper analyzes common pitfalls in differentiating through collision detection and contact solvers for first-order reinforcement learning (FORL). It proposes DashFORL, a training framework combining simulator, learning algorithm, and network architecture improvements. Its algorithm, BatchSHAC, extends Short-Horizon Actor-Critic (SHAC) with truncated batching to improve state coverage and incorporates modern RL architectures and training practices for stability. Ablations and benchmarks on MuJoCo Playground locomotion and manipulation tasks show a severalfold reduction in training time compared to previous zeroth-order and first-order RL algorithms.",
     "summary_zh": "本文分析了在接触密集型任务中通过碰撞检测和接触求解器进行微分时常见的陷阱。为此提出 DashFORL 训练框架，涵盖模拟器、学习算法和网络架构三方面的改进。其配套算法 BatchSHAC 在短视界演员-评论家（SHAC）基础上引入截断批处理（truncated batching）以提升状态覆盖，并采用现代强化学习架构与训练实践来稳定网络。在 MuJoCo Playground 的标准运动与操作任务上进行消融和基准测试，结果显示相比先前的零阶和一阶强化学习算法，训练时间缩短了数倍。",
     "norm_url": "https://arxiv.org/abs/2612.39249"
+  },
+  {
+    "id": "20261229-don-t-just-flag-errors-show-models-a-way-d4495c",
+    "url": "https://arxiv.org/abs/2612.39241",
+    "title_en": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "title_zh": "SteerGen：用数据-时序策略引导 LLM 智能体，而非仅标记错误",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-23T14:50:35Z",
+    "fetched_at": "2026-12-29T00:39:01Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "llm-agents",
+      "policy-language",
+      "guardrails",
+      "tool-use",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "SteerGen introduces a declarative policy language, write-once temporal data logic (WO-TDL), for specifying rules about action ordering and relationships between data values in LLM agent tasks. The authors prove that for every WO-TDL policy, it is decidable whether a proposed action preserves the possibility of a policy-compliant completion, and they precompute these checks for efficient online monitoring. When an action is rejected, the system generates actionable corrective feedback, including alternative arguments, short prerequisite action sequences, and explanations of when a desired action is impossible. The approach is extended to adversarial tool responses by deciding whether the agent can guarantee a compliant ending regardless of environment responses. Implemented in SteerGen and evaluated on τ²-bench and MANTRA with frontier GPT models and an open-weight model, it improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+    "summary_zh": "SteerGen 提出一种声明式策略语言——一次写入时序数据逻辑（WO-TDL），用于表达 LLM 智能体任务中动作顺序及数据值之间关系的规则。作者证明，对任意 WO-TDL 策略，均可判定某个提议动作是否仍保留完成合规任务的可能性，并预计算这些检查以实现在线高效监控。当动作被拒绝时，系统会生成可操作的纠正反馈，包括替代参数、简短的前置动作序列，以及目标动作何时无法完成的解释。该方法还扩展到对抗性工具响应场景，判定智能体能否无论环境如何响应都保证合规结束。SteerGen 在 τ²-bench 和 MANTRA 上使用前沿 GPT 模型及一个开放权重模型进行评估，任务完成准确率相比最强基线最高提升 18.4 个百分点。",
+    "norm_url": "https://arxiv.org/abs/2612.39241"
   },
   {
     "id": "20261227-dreamtamer-from-lucky-samples-to-reliabl-646e41",
@@ -638,6 +748,28 @@
     "norm_url": "https://arxiv.org/abs/2612.38017"
   },
   {
+    "id": "20261229-beyond-a-single-agent-information-flow-c-2bb450",
+    "url": "https://arxiv.org/abs/2612.37946",
+    "title_en": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "title_zh": "超越单智能体：多智能体LLM系统中对抗提示感染的流控制",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-22T21:24:51Z",
+    "fetched_at": "2026-12-29T00:39:06Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "multi-agent",
+      "prompt-injection",
+      "information-flow-control",
+      "benchmark",
+      "llm-security"
+    ],
+    "image": null,
+    "summary_en": "The paper addresses prompt infection in multi-agent LLM systems, where a single injected payload propagates through inter-agent messages by exploiting trust. Existing architecture-level defenses like FIDES and CaMeL enforce information-flow control (IFC) only within a single agent, which breaks down in multi-agent settings because untrusted data loses its label when passed between agents. The authors propose MASIF, which extends IFC to multi-agent systems via a global variable store for opaque references, global taint tracking with attribute-based access control, and trust-differentiated communication. They also introduce Massette, a benchmark that adapts AgentDojo to multi-agent settings with three suites, including a clinical decision-support suite and injection tasks spanning up to four agent boundaries. Across three open-weight models, MASIF reduces the attack-success rate to at most 0.6%, and to zero with an additional per-tool argument rule.",
+    "summary_zh": "本文研究多智能体LLM系统中的提示感染问题，即单个注入载荷通过智能体间消息传播并利用信任关系。现有架构级防御（如FIDES和CaMeL）仅在单智能体内实施信息流控制（IFC），在多智能体系统中会失效，因为不可信数据在智能体间传递时丢失标签。作者提出MASIF，通过全局变量存储（以不透明引用交换不可信内容）、基于属性的访问控制全局污点跟踪，以及信任差异化通信（可信智能体转发引用，不可信智能体仅通过模式强制边界交互）将IFC扩展到多智能体场景。同时引入Massette基准，将AgentDojo改造为多智能体设置，包含三个套件（含临床决策支持套件）及跨越最多四个智能体边界的注入任务。在三个开放权重模型上，MASIF将攻击成功率降至最多0.6%，附加每工具参数规则后可降至零。",
+    "norm_url": "https://arxiv.org/abs/2612.37946"
+  },
+  {
     "id": "20261222-how-sap-post-trained-amazon-nova-for-aba-9446e7",
     "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
     "title_en": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
@@ -726,6 +858,28 @@
     "norm_url": "https://arxiv.org/abs/2612.37545"
   },
   {
+    "id": "20261229-learning-what-to-remember-dedicated-memo-965e29",
+    "url": "https://arxiv.org/abs/2612.37536",
+    "title_en": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "title_zh": "MemoraX W1：面向长期AI智能体的专用记忆写入模型",
+    "source_name": "arXiv",
+    "published": "2026-12-22T17:26:59Z",
+    "fetched_at": "2026-12-29T00:38:38Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "model-release",
+      "memory",
+      "rl",
+      "llm",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "Researchers introduce MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, along with the EvalFramework evaluation framework and the private MemoraX-MemBench benchmark. The models use a unified five-field protocol to produce structured, traceable memories and are trained via a content-driven multi-route data pipeline with supervised fine-tuning followed by two sequential reinforcement learning phases sharing a reward that combines downstream answer quality and output-length penalty. The first RL phase yields Quality Writer, and the second yields Efficient Writer, which reduces total serialized memory tokens by 52.1% relative to Quality Writer while mean offline QA drops by 3.13 points on three internal monitoring sets. Across the private benchmark and eight public benchmarks, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Offline experiments show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes via a system prompt.",
+    "summary_zh": "研究者提出 MemoraX-Text-Writer-1.0（MemoraX W1），这是一系列基于 Qwen3.5-9B 的专用记忆写入模型，同时发布 EvalFramework 端到端评估框架和私有基准 MemoraX-MemBench。模型采用统一的五字段协议生成结构化、可追溯的记忆，并通过内容驱动的多路径数据管道提供监督，训练分为监督微调（SFT）和两个顺序强化学习阶段，两阶段共享结合下游答案质量与输出长度惩罚的奖励函数。第一阶段侧重答案质量得到 Quality Writer，第二阶段从 Quality Writer 继续并侧重输出长度控制得到 Efficient Writer；在三个内部监控集上，Efficient Writer 将有效输出的序列化记忆总 token 数相对 Quality Writer 减少 52.1%，同时平均离线 QA 下降 3.13 分。在私有基准和八个公开基准上，每个设置的最高分均由使用 Quality Writer 或 Efficient Writer 的 MemorySystem 实例取得。离线实验表明，方向性偏好优化后接双教师离线蒸馏，可使单个稠密模型通过系统提示在 Quality 与 Efficient 模式间切换。",
+    "norm_url": "https://arxiv.org/abs/2612.37536"
+  },
+  {
     "id": "20261223-inclusionai-uni-merge-qwen3-5-4b-general-09f3f2",
     "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1",
     "title_en": "inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1 model weights released on Hugging Face",
@@ -768,6 +922,28 @@
     "summary_en": "Mistral AI has launched Mistral Discovery, a research team of about a dozen domain scientists, AI researchers, and engineers focused on applying open, frontier AI to fundamental science. The team is developing physics-aware transformer architectures for quantum matter (arXiv:2612.08449, arXiv:2612.15105), ML-powered simulation tools, and scientific reasoning workflows. Mistral 5 Flash and Nano lead open-weight models on CritPt and RiemannBench, with Flash scoring a perfect 42/42 on IMO for under $1 versus $51 for Claude Fable 5, and Nano solving 11 of 12 Putnam problems. Partnerships with CNRS, INRIA, CERN, ASML, and Samsung support open datasets, specialized physical models, and industrial applications such as Crashtral for crash deformation prediction.",
     "summary_zh": "Mistral AI 成立 Mistral Discovery 研究团队，由约十余名领域科学家、AI 研究员和工程师组成，致力于将开放前沿 AI 应用于基础科学研究。团队正在开发面向量子物质的物理感知 Transformer 架构（arXiv:2612.08449、arXiv:2612.15105）、ML 驱动的模拟工具以及科学推理工作流。Mistral 5 Flash 和 Nano 在 CritPt 与 RiemannBench 上领先开放权重模型，其中 Flash 在 IMO 上以不到 1 美元的成本取得 42/42 满分（Claude Fable 5 为 51 美元），Nano 解出 Putnam 竞赛 12 题中的 11 题。团队还与 CNRS、INRIA、CERN、ASML 和三星合作，推动开放数据集、专用物理模型及工业应用（如预测车辆碰撞形变的 Crashtral）。",
     "norm_url": "https://mistral.ai/news/mistral-discovery"
+  },
+  {
+    "id": "20261229-experts-generalists-or-distillation-rein-6eccd0",
+    "url": "https://arxiv.org/abs/2612.36734",
+    "title_en": "Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning",
+    "title_zh": "专家、通才还是蒸馏？面向规划的强化学习后训练配方",
+    "source_name": "arXiv",
+    "published": "2026-12-22T10:33:44Z",
+    "fetched_at": "2026-12-29T00:38:42Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "post-training",
+      "distillation",
+      "planning",
+      "open-weight-models"
+    ],
+    "image": null,
+    "summary_en": "This paper empirically investigates three reinforcement learning (RL) post-training recipes for improving LLM planning capabilities using open-weight models. The recipes are: training expert models per domain, training a generalist model jointly across multiple domains, and multi-teacher on-policy distillation (MOPD), which first trains domain experts and then distills them into a single generalist. Experiments are conducted on IPC 2023 Learning Track domains with Gemma 4 E4B and Ministral 3 3B Reasoning. Results show that both generalist and distilled models outperform expert models across all tested comparisons, including when normalized for compute and number of training updates. MOPD offers a low-cost way to unify existing experts while preserving shorter reasoning traces, whereas joint RL post-training generalizes further, especially on larger tasks and fresh unseen domains.",
+    "summary_zh": "本文使用开放权重模型，实证研究了三种用于提升 LLM 规划能力的强化学习（RL）后训练配方：按领域训练专家模型、跨多领域联合训练通才模型，以及多教师同策略蒸馏（MOPD，先训练领域专家再蒸馏为单一通才模型）。实验在 IPC 2023 Learning Track 的领域上进行，采用 Gemma 4 E4B 和 Ministral 3 3B Reasoning 两个开放权重模型。结果显示，在所有测试比较中，通才模型和蒸馏模型均优于专家模型，即使按计算量和训练更新次数归一化后也是如此。MOPD 提供了一种低成本统一现有专家并保留更短推理轨迹的方法，而联合 RL 后训练泛化能力更强，尤其在大任务和全新未见领域上表现更佳。",
+    "norm_url": "https://arxiv.org/abs/2612.36734"
   },
   {
     "id": "20261223-medtrace-step-verifiable-data-and-reinfo-745b4e",
@@ -834,6 +1010,28 @@
     "summary_en": "This paper benchmarks multi-teacher on-policy distillation (MOPD) for large language model post-training, addressing the gap between industrial practice and academic research. The authors evaluate 10 representative methods across six domains and three model sizes, covering standard OPD baselines, single-teacher OPD methods applied to MOPD, and dedicated MOPD methods. The study spans 14 benchmarks and 450 checkpoint evaluations, totaling 12,915.4 recorded TPU-hours. Key findings show that basic MOPD with standard OPD objectives already approaches the teacher composite reference, similar final scores mask differences in convergence speed, training stability, and compute cost, and near-identical single-turn performance contrasts with sharp divergence and severe degradation on multi-turn agentic tasks. All code, specialist teacher models, and evaluation pipelines will be released.",
     "summary_zh": "本文对用于大语言模型后训练的多教师在线策略蒸馏（MOPD）进行了基准测试，以弥合工业实践与学术研究之间的差距。作者在六个领域和三种模型规模上评估了10种代表性方法，涵盖标准OPD基线、应用于MOPD的单教师OPD方法以及专用MOPD方法。研究覆盖14个基准和450次检查点评估，总计记录12,915.4 TPU小时。主要发现包括：采用标准OPD目标的基础MOPD已接近教师组合参考，相似最终分数掩盖了收敛速度、训练稳定性和多教师计算成本的差异，单轮性能几乎相同但在多轮智能体任务上出现显著分歧和严重退化。所有代码、专家教师模型和评估流程将公开发布。",
     "norm_url": "https://arxiv.org/abs/2612.36522"
+  },
+  {
+    "id": "20261229-same-rankings-different-learning-outcome-2437c6",
+    "url": "https://arxiv.org/abs/2612.36350",
+    "title_en": "Same Rankings, Different Learning Outcomes: Evaluating Visual Rewards for Robot Learning",
+    "title_zh": "相同排名，不同学习结果：评估用于机器人学习的视觉奖励",
+    "source_name": "arXiv",
+    "published": "2026-12-22T06:08:08Z",
+    "fetched_at": "2026-12-29T00:38:46Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "reward-model",
+      "robot-learning",
+      "reinforcement-learning",
+      "evaluation",
+      "visual-rewards"
+    ],
+    "image": null,
+    "summary_en": "This paper evaluates visual reward and value models for robot learning, challenging the common assumption that strong offline temporal correlation and trajectory-quality ranking scores indicate useful rewards for policy learning. Through reinforcement learning experiments in simulation and on real robots, the authors find that high offline scores do not consistently translate into learning gains, and adding highly scored rewards can even hinder learning. Controlled transformations reveal substantial differences in learning outcomes despite identical ranking scores, and stronger temporal correlation can favor less effective rewards. Selecting reward models by offline scores shows no clear advantage over uniform random selection, demonstrating that offline metric improvements do not establish improved learning utility and that claims of reward shaping benefits require direct RL evidence.",
+    "summary_zh": "本文评估了用于机器人学习的视觉奖励模型和价值模型，挑战了“离线时间相关性和轨迹质量排名得分高即代表奖励对策略学习有用”的常见假设。通过在仿真和真实机器人上的强化学习实验，作者发现高离线得分并不总能转化为学习增益，甚至添加高分奖励可能阻碍学习。受控变换显示，即使排名得分相同，学习结果也存在显著差异，而更强的时间相关性反而可能偏向效果较差的奖励。按离线得分选择奖励模型相比均匀随机选择并无明显优势，表明离线指标的提升并不能证明学习效用的提升，任何关于奖励塑造改善策略学习的主张都需要直接的强化学习证据。",
+    "norm_url": "https://arxiv.org/abs/2612.36350"
   },
   {
     "id": "20261223-sglang-release-v1-0-1-86ef5e",

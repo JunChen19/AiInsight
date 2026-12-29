@@ -1,0 +1,26 @@
+{
+  "id": "20261229-learning-what-to-remember-dedicated-memo-965e29",
+  "url": "https://arxiv.org/abs/2612.37536",
+  "title_en": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "title_zh": "MemoraX W1：面向长期AI智能体的专用记忆写入模型",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.37536",
+  "published": "2026-12-22T17:26:59Z",
+  "fetched_at": "2026-12-29T00:38:38Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "model-release",
+    "memory",
+    "rl",
+    "llm",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "Researchers introduce MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, along with the EvalFramework evaluation framework and the private MemoraX-MemBench benchmark. The models use a unified five-field protocol to produce structured, traceable memories and are trained via a content-driven multi-route data pipeline with supervised fine-tuning followed by two sequential reinforcement learning phases sharing a reward that combines downstream answer quality and output-length penalty. The first RL phase yields Quality Writer, and the second yields Efficient Writer, which reduces total serialized memory tokens by 52.1% relative to Quality Writer while mean offline QA drops by 3.13 points on three internal monitoring sets. Across the private benchmark and eight public benchmarks, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Offline experiments show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes via a system prompt.",
+  "summary_zh": "研究者提出 MemoraX-Text-Writer-1.0（MemoraX W1），这是一系列基于 Qwen3.5-9B 的专用记忆写入模型，同时发布 EvalFramework 端到端评估框架和私有基准 MemoraX-MemBench。模型采用统一的五字段协议生成结构化、可追溯的记忆，并通过内容驱动的多路径数据管道提供监督，训练分为监督微调（SFT）和两个顺序强化学习阶段，两阶段共享结合下游答案质量与输出长度惩罚的奖励函数。第一阶段侧重答案质量得到 Quality Writer，第二阶段从 Quality Writer 继续并侧重输出长度控制得到 Efficient Writer；在三个内部监控集上，Efficient Writer 将有效输出的序列化记忆总 token 数相对 Quality Writer 减少 52.1%，同时平均离线 QA 下降 3.13 分。在私有基准和八个公开基准上，每个设置的最高分均由使用 Quality Writer 或 Efficient Writer 的 MemorySystem 实例取得。离线实验表明，方向性偏好优化后接双教师离线蒸馏，可使单个稠密模型通过系统提示在 Quality 与 Efficient 模式间切换。",
+  "content_en": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+  "content_zh": "长期记忆系统依赖记忆写入器从交互历史中提取并组织重要信息，然而仅靠提示词引导的通用 LLM 难以同时控制信息完整性、结构一致性和输出成本。我们提出 MemoraX-Text-Writer-1.0（MemoraX W1），这是一系列基于 Qwen3.5-9B 构建的专用记忆写入模型，同时推出 EvalFramework 端到端评估框架和 MemoraX-MemBench 私有基准。我们的模型采用统一的五字段协议来生成结构化、可追溯的记忆。内容驱动的多路径数据流水线为两阶段训练提供监督。监督微调首先得到一个 SFT 模型，随后是两个连续的强化学习阶段，二者使用相同的奖励公式，将下游答案质量与输出长度惩罚相结合。第一阶段更侧重答案质量，得到 Quality Writer；第二阶段从 Quality Writer 继续，更侧重输出长度控制，得到 Efficient Writer。在三个内部监控集上，Efficient Writer 相对 Quality Writer 将有效输出中序列化记忆 token 的总数减少了 52.1%，而平均离线 QA 下降了 3.13 分。评估期间，我们保持答案模型和评判模型固定，并在私有基准和八个公开基准上评估性能。在私有和公开评估中，各设置下的最高分均由使用 Quality Writer 或 Efficient Writer 的 MemorySystem 实例取得。最后，关于质量与效率统一的离线实验表明，先进行方向性偏好优化、再进行双教师离线蒸馏，可使单个稠密模型通过系统提示在 Quality 和 Efficient 模式之间切换，为未来部署提供了方向。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

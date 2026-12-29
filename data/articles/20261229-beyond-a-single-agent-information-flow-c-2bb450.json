@@ -1,0 +1,26 @@
+{
+  "id": "20261229-beyond-a-single-agent-information-flow-c-2bb450",
+  "url": "https://arxiv.org/abs/2612.37946",
+  "title_en": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+  "title_zh": "超越单智能体：多智能体LLM系统中对抗提示感染的流控制",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.37946",
+  "published": "2026-12-22T21:24:51Z",
+  "fetched_at": "2026-12-29T00:39:06Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "multi-agent",
+    "prompt-injection",
+    "information-flow-control",
+    "benchmark",
+    "llm-security"
+  ],
+  "image": null,
+  "summary_en": "The paper addresses prompt infection in multi-agent LLM systems, where a single injected payload propagates through inter-agent messages by exploiting trust. Existing architecture-level defenses like FIDES and CaMeL enforce information-flow control (IFC) only within a single agent, which breaks down in multi-agent settings because untrusted data loses its label when passed between agents. The authors propose MASIF, which extends IFC to multi-agent systems via a global variable store for opaque references, global taint tracking with attribute-based access control, and trust-differentiated communication. They also introduce Massette, a benchmark that adapts AgentDojo to multi-agent settings with three suites, including a clinical decision-support suite and injection tasks spanning up to four agent boundaries. Across three open-weight models, MASIF reduces the attack-success rate to at most 0.6%, and to zero with an additional per-tool argument rule.",
+  "summary_zh": "本文研究多智能体LLM系统中的提示感染问题，即单个注入载荷通过智能体间消息传播并利用信任关系。现有架构级防御（如FIDES和CaMeL）仅在单智能体内实施信息流控制（IFC），在多智能体系统中会失效，因为不可信数据在智能体间传递时丢失标签。作者提出MASIF，通过全局变量存储（以不透明引用交换不可信内容）、基于属性的访问控制全局污点跟踪，以及信任差异化通信（可信智能体转发引用，不可信智能体仅通过模式强制边界交互）将IFC扩展到多智能体场景。同时引入Massette基准，将AgentDojo改造为多智能体设置，包含三个套件（含临床决策支持套件）及跨越最多四个智能体边界的注入任务。在三个开放权重模型上，MASIF将攻击成功率降至最多0.6%，附加每工具参数规则后可降至零。",
+  "content_en": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack succeeds across two agents because the data loses its untrusted label as it passes between them. Treating all inter-agent messages as untrusted, in contrast, blocks the attack at the expense of severely limiting legitimate agent collaboration. We resolve this dilemma with MASIF, which extends IFC from single-agent to multi-agent settings through (i) a global variable store that lets agents exchange untrusted content as opaque references, (ii) global taint tracking with attribute-based access control, and (iii) trust-differentiated communication, where trusted agents forward references and untrusted agents interact only through a schema-enforcing boundary. Together, these mechanisms prevent free-form attacker-controlled text from reaching the privileged context of any trusted agent, independent of the model. To evaluate defenses against prompt infection, we introduce Massette. This new benchmark transforms AgentDojo to support multi-agent settings with three suites, including a clinical decision-support suite and injection tasks that propagate across up to four agent boundaries. Across three open-weight models, MASIF reduces the attack-success rate to at most 0.6%, and to zero with an additional per-tool argument rule.",
+  "content_zh": "在基于 LLM 的多智能体系统中，已被充分研究的提示注入问题会进一步升级，因为单个注入载荷可以通过常规的智能体间消息传播。这一现象被称为提示感染。通过利用智能体间的信任，提示感染可导致数据外泄和未经授权的操作。迄今为止，FIDES 和 CaMeL 等架构级防御仅限于在单个智能体内实施信息流控制（IFC）。我们表明，这种单智能体 IFC 在多智能体系统中会失效。FIDES 能在单个智能体内阻止攻击，但同样的攻击在两个智能体之间却能成功，因为数据在二者之间传递时会丢失其不可信标签。相反，将所有智能体间消息都视为不可信虽能阻止攻击，却会严重限制合法的智能体协作。我们通过 MASIF 解决了这一困境，它通过以下方式将 IFC 从单智能体扩展到多智能体场景：(i) 全局变量存储，使智能体能够以不透明引用的形式交换不可信内容；(ii) 结合基于属性的访问控制的全局污点跟踪；以及 (iii) 信任差异化通信，其中可信智能体转发引用，不可信智能体仅通过强制模式的边界进行交互。这些机制共同阻止了攻击者控制的自由文本到达任何可信智能体的特权上下文，且与模型无关。为评估针对提示感染的防御措施，我们引入了 Massette。这一新基准将 AgentDojo 改造为支持多智能体设置，包含三个套件，其中包括一个临床决策支持套件，以及可跨越最多四个智能体边界传播的注入任务。在三个开放权重模型上，MASIF 将攻击成功率降至最多 0.6%，并在附加逐工具参数规则后降至零。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
