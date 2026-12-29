@@ -1,0 +1,26 @@
+{
+  "id": "20261229-rubrics-as-selectors-quality-aware-traje-764b4e",
+  "url": "https://arxiv.org/abs/2612.44752",
+  "title_en": "Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards",
+  "title_zh": "Rubrics as Selectors：面向可验证奖励强化学习的质量感知轨迹下采样",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.44752",
+  "published": "2026-12-28T12:24:49Z",
+  "fetched_at": "2026-12-29T23:56:17Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "rlvr",
+    "trajectory-downsampling",
+    "llm-judge",
+    "training-efficiency"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Rubrics as Selectors (RaS), an online trajectory downsampling framework for Reinforcement Learning with Verifiable Rewards (RLVR). RaS uses a strong external LLM judge and an explicit, domain-adaptable rubric to rank verifier-correct rollouts by process quality, retaining higher-scoring correct trajectories and matched incorrect trajectories to form a half-size update set. Rubric scores guide selection only, while binary verifier rewards remain unchanged. Across two base models on mathematical-reasoning and code-generation tasks, RaS generally outperforms full-update RLVR, maximum-variance downsampling, and random or low-rubric selection in domain while remaining competitive out of domain, improving both performance and end-to-end training efficiency.",
+  "summary_zh": "本文提出 Rubrics as Selectors（RaS），一种面向可验证奖励强化学习（RLVR）的在线轨迹下采样框架。RaS 使用强外部 LLM 评判器和显式、可适配领域的评分标准（rubric），按过程质量对验证器判定正确的 rollout 排序，保留高分正确轨迹及匹配的错误轨迹，构成半规模的更新集。评分标准仅用于选择，二元验证器奖励保持不变。在两个基座模型及数学推理和代码生成任务上，RaS 在域内通常优于全量更新 RLVR、最大方差下采样以及随机或低分选择，在域外也保持竞争力，同时提升了性能与端到端训练效率。",
+  "content_en": "Reinforcement Learning with Verifiable Rewards (RLVR) trains policies from automatically checked outcomes, yet answer correctness does not guarantee a sound solution process. Rigorous trajectories and those containing invalid intermediate steps, missing justification, or unnecessary detours can receive the same positive reward despite differing in training utility. This mismatch motivates selecting better trajectories for policy updates while preserving binary verification. We introduce Rubrics as Selectors (RaS), an online trajectory downsampling framework that uses a strong external LLM judge and an explicit, domain-adaptable rubric to rank verifier-correct rollouts by process quality. RaS retains higher-scoring correct trajectories and matched incorrect trajectories to form a half-size update set. Rubric scores guide selection only, while binary verifier rewards remain unchanged. Across two base models and mathematical-reasoning and code-generation tasks, RaS generally outperforms full-update RLVR, maximum-variance downsampling, and random or low-rubric selection in domain while remaining competitive out of domain. By retaining all rollouts but using quality-aware downsampling to halve trajectories for actor optimization, RaS improves both performance and end-to-end training efficiency across models and tasks.",
+  "content_zh": "带可验证奖励的强化学习（RLVR）从自动检查的结果中训练策略，但答案正确并不能保证求解过程合理。严谨的轨迹与包含无效中间步骤、缺少论证或不必要绕路的轨迹，尽管训练效用不同，却可能获得相同的正向奖励。这种不匹配促使我们在保留二元验证的同时，选择更优的轨迹用于策略更新。我们提出 Rubrics as Selectors（RaS），这是一个在线轨迹降采样框架，它使用强大的外部 LLM 评判器和显式、可适配领域的评分细则，按过程质量对验证器判定正确的 rollout 进行排序。RaS 保留得分较高的正确轨迹以及与之匹配的错误轨迹，构成规模减半的更新集。评分细则分数仅用于指导选择，而二元验证器奖励保持不变。在两个基础模型以及数学推理和代码生成任务上，RaS 在领域内总体优于全量更新 RLVR、最大方差降采样以及随机或低评分细则选择，同时在领域外保持竞争力。通过保留所有 rollout，但使用质量感知的降采样将用于 actor 优化的轨迹数量减半，RaS 在多个模型和任务上同时提升了性能与端到端训练效率。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

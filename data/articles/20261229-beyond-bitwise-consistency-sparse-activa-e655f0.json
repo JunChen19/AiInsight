@@ -1,0 +1,26 @@
+{
+  "id": "20261229-beyond-bitwise-consistency-sparse-activa-e655f0",
+  "url": "https://arxiv.org/abs/2612.44577",
+  "title_en": "Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training",
+  "title_zh": "超越逐位一致性：面向异构 LLM 训练的稀疏激活重放",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.44577",
+  "published": "2026-12-28T10:04:07Z",
+  "fetched_at": "2026-12-29T23:56:14Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "llm",
+    "training",
+    "gradient-consistency",
+    "quantization"
+  ],
+  "image": null,
+  "summary_en": "In RL for language models, a sampler and trainer can agree on every token probability yet produce different policy gradients because the same output gradient propagates through different intermediate states. The authors introduce sparse activation replay with straight-through estimation (Sparse A-STE), letting the trainer reuse selected sampler states as anchors without changing its kernels. On a 30B-parameter model, evenly spacing four interior anchors instead of clustering them cuts mean policy-gradient error relative to dense replay sixfold, from 10.78% to 1.79%, at identical loss and communication cost, and spacing lowers mean query-gradient error in all 28 comparisons across seven decoders. With INT3 rollouts, five compressed states per token are added to truncated importance sampling and router replay; at step 60, mean screened DAPO accuracy across three shuffles rises by 8.47 percentage points with spacing and 12.50 with clustering, showing spacing yields more faithful gradients while clustering leads at that checkpoint.",
+  "summary_zh": "在语言模型强化学习中，采样器与训练器即使对每个 token 概率达成一致，也可能因相同输出梯度经由不同中间状态传播而产生不同的策略梯度。作者提出带直通估计的稀疏激活重放（Sparse A-STE），使训练器无需改动内核即可复用选定的采样器状态作为锚点。在 30B 参数模型上，均匀间隔放置四个内部锚点而非聚集放置，可将相对稠密重放的平均策略梯度误差降低六倍，从 10.78% 降至 1.79%，且损失与通信开销相同；在七个解码器的全部 28 次比较中，间隔放置均降低了平均查询梯度误差。在 INT3 rollout 下，每 token 增加五个压缩状态并接入截断重要性采样与 router replay；在第 60 步，三种打乱下的平均筛选 DAPO 准确率在间隔放置时提升 8.47 个百分点，聚集放置时提升 12.50 个百分点，说明间隔放置梯度更忠实，但该检查点上聚集放置表现更优。",
+  "content_en": "In reinforcement learning for language models, a sampler and a trainer can agree on the probability of every token in a response yet produce different policy gradients. We show how this discrepancy arises when the same output gradient propagates through different intermediate states. We introduce sparse activation replay with straight-through estimation (Sparse A-STE), which lets the trainer reuse selected sampler states as anchors without changing its kernels. On a 30B-parameter model, evenly spacing four interior anchors rather than clustering them reduces mean policy-gradient error relative to dense replay sixfold, from 10.78% to 1.79%, at identical loss and communication cost. Spacing lowers mean query-gradient error in all 28 comparisons across seven decoders. With INT3 rollouts, we add five compressed states per token to truncated importance sampling and router replay. At step 60, mean screened DAPO accuracy across three shuffles rises by 8.47 percentage points with spacing and 12.50 with clustering. Spacing gives more faithful gradients, yet clustering leads at this checkpoint.",
+  "content_zh": "在语言模型的强化学习中，采样器和训练器可以对响应中每个 token 的概率达成一致，却产生不同的策略梯度。我们展示了当相同的输出梯度经由不同的中间状态传播时，这种差异是如何产生的。我们引入了带直通估计的稀疏激活重放（Sparse A-STE），它让训练器能够复用选定的采样器状态作为锚点，而无需更改其内核。在一个 30B 参数的模型上，均匀间隔四个内部锚点而非将其聚集，可将相对于稠密重放的平均策略梯度误差降低六倍，从 10.78% 降至 1.79%，且损失和通信成本相同。在七个解码器的全部 28 次比较中，间隔均降低了平均查询梯度误差。在 INT3 rollout 下，我们为截断重要性采样和路由器重放每个 token 增加五个压缩状态。在第 60 步时，三次打乱下的平均筛选后 DAPO 准确率在间隔设置下提升 8.47 个百分点，在聚集设置下提升 12.50 个百分点。间隔能给出更忠实的梯度，但在此检查点上聚集表现更优。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

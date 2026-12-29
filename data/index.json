@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261229-telegram-releases-tinyasr-a-34-mb-speech-94242d",
+    "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+    "title_en": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+    "title_zh": "Telegram 发布 TinyASR：34 MB 端侧语音识别模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-29T22:26:25Z",
+    "fetched_at": "2026-12-29T23:56:11Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "speech-recognition",
+      "on-device",
+      "model-release",
+      "quantization",
+      "benchmark"
+    ],
+    "image": "images/20261229-telegram-releases-tinyasr-a-34-mb-speech-94242d.jpg",
+    "summary_en": "Telegram has relicensed TinyASR, an on-device speech recognition library and model collection, under Apache 2.0. Each of its 38 language packs is 30–38 MiB with about 60M INT4-quantized parameters, using Zipformer or Zapformer encoders and a Rust runtime that runs offline on phone, laptop, server CPU, and browser via WebAssembly. Recognition uses two passes: fast greedy decoding for live text, then a beam-width-4 full-context pass for the final transcript with punctuation, capitalization, timestamps, and paragraph breaks; a 4 MiB tinylid model identifies 78 spoken languages. Telegram's self-reported benchmarks show TinyASR beating Whisper Small on 193 of 197 shared test sets and Google ML Kit on 74 of 80, while splitting 35–35 with Apple Speech; FLEURS WER ranges from 5.0% for Arabic to 34.8% for Kurmanji Kurdish. Independent tests partly agree, with 9.01% English WER on FLEURS versus Telegram's 7.77%, and Whisper Base narrowly winning on clean LibriSpeech.",
+    "summary_zh": "Telegram 已将端侧语音识别库与模型集合 TinyASR 以 Apache 2.0 协议重新发布。其 38 个语言包每个 30–38 MiB，约 6000 万参数并量化为 INT4，采用 Zipformer 或 Zapformer 编码器及 Rust 运行时，可在手机、笔记本、服务器 CPU 和浏览器（WebAssembly）上离线运行。识别分两遍：快速贪心解码输出实时文本，随后以 beam width 4 的全上下文解码生成带标点、大小写、词级时间戳和段落划分的最终转写；另有 4 MiB 的 tinylid 模型识别 78 种口语语言。Telegram 自报基准显示，TinyASR 在 197 个共享测试集上以 193 胜 Whisper Small，在 80 个测试集上以 74 胜 Google ML Kit，与 Apple Speech 战成 35 比 35；FLEURS 词错误率（WER）从阿拉伯语的 5.0% 到库尔曼吉库尔德语的 34.8% 不等。独立测试部分吻合：FLEURS 英语 WER 为 9.01%（Telegram 自报 7.77%），在干净 LibriSpeech 上 Whisper Base 以 5.10% 对 5.55% 略胜。",
+    "norm_url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition"
+  },
+  {
     "id": "20261229-trl-release-v1-21-0-70c489",
     "url": "https://github.com/huggingface/trl/releases/tag/v1.21.0",
     "title_en": "trl release v1.21.0",
@@ -88,6 +110,28 @@
     "norm_url": "https://arxiv.org/abs/2612.45062"
   },
   {
+    "id": "20261229-rubrics-as-selectors-quality-aware-traje-764b4e",
+    "url": "https://arxiv.org/abs/2612.44752",
+    "title_en": "Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards",
+    "title_zh": "Rubrics as Selectors：面向可验证奖励强化学习的质量感知轨迹下采样",
+    "source_name": "arXiv",
+    "published": "2026-12-28T12:24:49Z",
+    "fetched_at": "2026-12-29T23:56:17Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "rlvr",
+      "trajectory-downsampling",
+      "llm-judge",
+      "training-efficiency"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces Rubrics as Selectors (RaS), an online trajectory downsampling framework for Reinforcement Learning with Verifiable Rewards (RLVR). RaS uses a strong external LLM judge and an explicit, domain-adaptable rubric to rank verifier-correct rollouts by process quality, retaining higher-scoring correct trajectories and matched incorrect trajectories to form a half-size update set. Rubric scores guide selection only, while binary verifier rewards remain unchanged. Across two base models on mathematical-reasoning and code-generation tasks, RaS generally outperforms full-update RLVR, maximum-variance downsampling, and random or low-rubric selection in domain while remaining competitive out of domain, improving both performance and end-to-end training efficiency.",
+    "summary_zh": "本文提出 Rubrics as Selectors（RaS），一种面向可验证奖励强化学习（RLVR）的在线轨迹下采样框架。RaS 使用强外部 LLM 评判器和显式、可适配领域的评分标准（rubric），按过程质量对验证器判定正确的 rollout 排序，保留高分正确轨迹及匹配的错误轨迹，构成半规模的更新集。评分标准仅用于选择，二元验证器奖励保持不变。在两个基座模型及数学推理和代码生成任务上，RaS 在域内通常优于全量更新 RLVR、最大方差下采样以及随机或低分选择，在域外也保持竞争力，同时提升了性能与端到端训练效率。",
+    "norm_url": "https://arxiv.org/abs/2612.44752"
+  },
+  {
     "id": "20261229-shiftmind-dual-system-reinforcement-lear-2b3ef3",
     "url": "https://arxiv.org/abs/2612.44685",
     "title_en": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
@@ -130,6 +174,28 @@
     "summary_en": "GoodRUA is a practical post-training recipe for robot-use agents (RUAs) that addresses inefficiencies in online reinforcement learning with binary terminal rewards. It dynamically allocates rollout budgets toward layouts likely to yield informative learning signals, employs corrective on-policy distillation where a teacher corrects intermediate states of failed student trajectories to bootstrap exploration, and incorporates group-consistent visual augmentation for generalization. Compared to Fast-RUA under identical initialization and RL updates, GoodRUA raises the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37× speedup in rollout collection and a 2.42× speedup in overall online training. It reaches success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LIBERO-Plus, outperforming Fast-RUA by 6.50, 3.75, and 2.86 percentage points, respectively, and attains 92% on LIBERO 5.0× faster.",
     "summary_zh": "GoodRUA 是一种针对机器人使用智能体（RUA）的实用后训练配方，旨在解决二值终端奖励下在线强化学习效率低和泛化差的问题。它动态分配 rollout 预算给更可能产生有效学习信号的布局，采用纠正性同策略蒸馏（教师对失败学生轨迹的中间状态进行纠正以启动自主探索），并引入组一致视觉增强以提升泛化能力。在相同模型初始化和 RL 更新次数下，GoodRUA 将有效 rollout 组比例从 17.9% 提升至 51.0%，rollout 收集加速 3.37 倍，整体在线训练加速 2.42 倍。在 LIBERO、LIBERO-PRO 和 LIBERO-Plus 上分别达到 98.50%、88.12% 和 86.79% 的成功率，比 Fast-RUA 分别高出 6.50、3.75 和 2.86 个百分点，并在 LIBERO 上以 5.0 倍速度达到 92%。",
     "norm_url": "https://arxiv.org/abs/2612.44628"
+  },
+  {
+    "id": "20261229-beyond-bitwise-consistency-sparse-activa-e655f0",
+    "url": "https://arxiv.org/abs/2612.44577",
+    "title_en": "Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training",
+    "title_zh": "超越逐位一致性：面向异构 LLM 训练的稀疏激活重放",
+    "source_name": "arXiv",
+    "published": "2026-12-28T10:04:07Z",
+    "fetched_at": "2026-12-29T23:56:14Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "llm",
+      "training",
+      "gradient-consistency",
+      "quantization"
+    ],
+    "image": null,
+    "summary_en": "In RL for language models, a sampler and trainer can agree on every token probability yet produce different policy gradients because the same output gradient propagates through different intermediate states. The authors introduce sparse activation replay with straight-through estimation (Sparse A-STE), letting the trainer reuse selected sampler states as anchors without changing its kernels. On a 30B-parameter model, evenly spacing four interior anchors instead of clustering them cuts mean policy-gradient error relative to dense replay sixfold, from 10.78% to 1.79%, at identical loss and communication cost, and spacing lowers mean query-gradient error in all 28 comparisons across seven decoders. With INT3 rollouts, five compressed states per token are added to truncated importance sampling and router replay; at step 60, mean screened DAPO accuracy across three shuffles rises by 8.47 percentage points with spacing and 12.50 with clustering, showing spacing yields more faithful gradients while clustering leads at that checkpoint.",
+    "summary_zh": "在语言模型强化学习中，采样器与训练器即使对每个 token 概率达成一致，也可能因相同输出梯度经由不同中间状态传播而产生不同的策略梯度。作者提出带直通估计的稀疏激活重放（Sparse A-STE），使训练器无需改动内核即可复用选定的采样器状态作为锚点。在 30B 参数模型上，均匀间隔放置四个内部锚点而非聚集放置，可将相对稠密重放的平均策略梯度误差降低六倍，从 10.78% 降至 1.79%，且损失与通信开销相同；在七个解码器的全部 28 次比较中，间隔放置均降低了平均查询梯度误差。在 INT3 rollout 下，每 token 增加五个压缩状态并接入截断重要性采样与 router replay；在第 60 步，三种打乱下的平均筛选 DAPO 准确率在间隔放置时提升 8.47 个百分点，聚集放置时提升 12.50 个百分点，说明间隔放置梯度更忠实，但该检查点上聚集放置表现更优。",
+    "norm_url": "https://arxiv.org/abs/2612.44577"
   },
   {
     "id": "20261229-inclusionai-dt-ocr-1-0-model-weights-rel-a68279",
