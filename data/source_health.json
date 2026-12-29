@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T02:04:59Z",
+  "checked_at": "2026-12-29T04:56:00Z",
   "sources": {
     "OpenAI": {
       "in_window": 4,
@@ -67,13 +67,13 @@
     },
     "MarkTechPost": {
       "in_window": 10,
-      "latest_published": "2026-12-28T21:47:17Z",
-      "unchanged_since": "2026-12-29T00:37:40Z",
+      "latest_published": "2026-12-29T03:48:13Z",
+      "unchanged_since": "2026-12-29T04:56:00Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 7,
+        "去重": 8,
         "初筛": 0
       }
     },
@@ -81,11 +81,11 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 64,
+      "consecutive_errors": 65,
       "error": "HTTP 429",
       "alerts": [
-        "连续 64 次采集异常",
-        "20 天未发现更新"
+        "连续 65 次采集异常",
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -200,7 +200,9 @@
       "unchanged_since": "2026-12-22T04:11:34Z",
       "consecutive_errors": 0,
       "error": null,
-      "alerts": [],
+      "alerts": [
+        "7 天未发现更新"
+      ],
       "stages": {
         "去重": 0,
         "初筛": 0
@@ -213,7 +215,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "20 天未发现更新"
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -265,7 +267,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "20 天未发现更新"
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -279,7 +281,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "20 天未发现更新"
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -307,7 +309,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "20 天未发现更新"
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -321,7 +323,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "20 天未发现更新"
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -359,7 +361,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "20 天未发现更新"
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -387,7 +389,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "20 天未发现更新"
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -401,7 +403,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "20 天未发现更新"
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -415,7 +417,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "20 天未发现更新"
+        "21 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -435,27 +437,27 @@
       }
     },
     "arXiv": {
-      "in_window": 146,
-      "latest_published": "2026-12-25T09:11:00Z",
-      "unchanged_since": "2026-12-29T02:04:59Z",
+      "in_window": 162,
+      "latest_published": "2026-12-26T19:44:07Z",
+      "unchanged_since": "2026-12-29T04:56:00Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 118,
-        "初筛": 116
+        "去重": 136,
+        "初筛": 134
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 98,
-      "latest_published": "2026-12-24T18:59:56Z",
-      "unchanged_since": "2026-12-29T00:37:40Z",
+      "in_window": 100,
+      "latest_published": "2026-12-25T18:59:50Z",
+      "unchanged_since": "2026-12-29T04:56:00Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 77,
-        "初筛": 74
+        "去重": 79,
+        "初筛": 77
       }
     }
   }
