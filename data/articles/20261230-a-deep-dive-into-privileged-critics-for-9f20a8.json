@@ -1,0 +1,26 @@
+{
+  "id": "20261230-a-deep-dive-into-privileged-critics-for-9f20a8",
+  "url": "https://arxiv.org/abs/2612.46772",
+  "title_en": "A Deep Dive into Privileged Critics for Agentic RL",
+  "title_zh": "深入解析面向智能体强化学习的特权评论家（Privileged Critics）",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.46772",
+  "published": "2026-12-29T15:11:17Z",
+  "fetched_at": "2026-12-30T22:06:59Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "privileged-critic",
+    "ppo",
+    "llm-agent",
+    "sample-efficiency"
+  ],
+  "image": null,
+  "summary_en": "This work investigates whether providing evaluation criteria—such as grading rubrics, functional tests, and verification scripts—to the critic in PPO improves policy learning for LLM agents on long-horizon tasks. Privileged PPO adds each task's existing evaluation criteria to the critic's input while the actor sees only its interaction history, requiring no extra annotations, rollouts, or inference costs. Across five benchmarks (Work General, Code, Terminal), Privileged PPO outperforms Standard PPO by 0.76–3.37 points and reaches the same training reward targets with 10.4%–18.7% fewer rollouts. The privileged critic ranks trajectories from the same task more accurately by final reward, and controlled replay shows that shifts in each trajectory's mean advantage explain most of the change in raw advantages, with zero-reward trajectories contributing a larger share of batch gradient projection. These findings suggest privileged critics improve learning by placing greater relative weight on negative feedback from failed attempts.",
+  "summary_zh": "本文系统研究了在 PPO 中向评论家（critic）提供评估标准（如评分细则、功能测试和验证脚本）是否能提升 LLM 智能体在长时程任务上的策略学习效果。Privileged PPO 仅将每个任务已有的评估标准加入评论家输入，而演员（actor）仍只看到交互历史，无需额外标注、rollout 或推理成本。在 Work General、Code 和 Terminal 五个基准上，Privileged PPO 比标准 PPO 提升 0.76–3.37 分，并以少 10.4%–18.7% 的 rollout 达到相同训练奖励目标。特权评论家能更准确地按最终奖励对同一任务的轨迹排序；受控回放表明，各轨迹平均优势值的变化解释了原始优势值变化的大部分，且零奖励轨迹在批次梯度投影中占比更大。这些结果表明，特权评论家通过相对更重视失败尝试的负面反馈来抑制无效行为，从而改善策略学习。",
+  "content_en": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic must assess progress across interdependent decisions, yet interaction histories alone may not reveal how tasks are evaluated. Many training environments encode evaluation criteria in grading rubrics, functional tests, and verification scripts used to compute terminal rewards. Reference answers can improve policy learning when used as privileged critic inputs, but the benefits of evaluation criteria are less clear. We systematically investigate whether giving critics these criteria improves policy performance and sample efficiency. Across Work General, Code, and Terminal, Privileged PPO simply adds each task's existing evaluation criteria to the critic's input. The actor sees only its interaction history, and no additional annotations, rollouts, or inference costs are required. Privileged PPO outperforms Standard PPO by 0.76-3.37 points across five benchmarks and reaches the same training reward targets with 10.4%-18.7% fewer rollouts. The privileged critic more accurately ranks trajectories from the same task by final reward. Controlled replay shows that shifts in each trajectory's mean advantage explain most of the change in raw advantages. Zero-reward trajectories also account for a larger share of the batch gradient projection. These findings suggest that privileged critics may improve policy learning by placing greater relative weight on negative feedback from failed attempts, discouraging ineffective behaviors. Our results highlight the potential of existing evaluation criteria as a readily available source of privileged information for long-horizon agent RL.",
+  "content_zh": "大型语言模型（LLM）智能体需要准确的价值估计，才能在长时程任务上实现有效且样本高效的强化学习（RL）。近端策略优化（PPO）依赖评论家（critic）来估计期望回报并指导策略更新。在仅有终端奖励的情况下，评论家必须评估相互依赖的决策过程中的进展，然而仅凭交互历史可能无法揭示任务是如何被评估的。许多训练环境将评估标准编码在评分细则、功能测试和用于计算终端奖励的验证脚本中。参考答​​案作为特权评论家输入时可以改善策略学习，但评估标准带来的益处尚不明确。我们系统地研究了向评论家提供这些标准是否能提升策略性能和样本效率。在 Work General、Code 和 Terminal 上，Privileged PPO 只是将每个任务已有的评估标准添加到评论家的输入中。行动者（actor）仅能看到其交互历史，且不需要额外的标注、rollout 或推理成本。Privileged PPO 在五个基准上比 Standard PPO 高出 0.76-3.37 分，并以少 10.4%-18.7% 的 rollout 达到相同的训练奖励目标。特权评论家能更准确地按最终奖励对同一任务中的轨迹进行排序。受控回放表明，每条轨迹平均优势的变化解释了原始优势变化的大部分。零奖励轨迹在批次梯度投影中也占据了更大的份额。这些发现表明，特权评论家可能通过相对更重视失败尝试中的负面反馈、抑制无效行为来改善策略学习。我们的结果凸显了现有评估标准作为长时程智能体 RL 中 readily available 的特权信息来源的潜力。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

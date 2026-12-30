@@ -1,5 +1,49 @@
 [
   {
+    "id": "20261230-inclusionai-llada3-0-air-preview-model-w-773f09",
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "title_en": "inclusionAI/LLaDA3.0-Air-Preview model weights released on Hugging Face",
+    "title_zh": "inclusionAI 发布 LLaDA3.0-Air-Preview 模型权重",
+    "source_name": "HF inclusionAI",
+    "published": "2026-12-30T13:37:20Z",
+    "fetched_at": "2026-12-30T22:06:36Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "vision-language",
+      "moe",
+      "speculative-decoding",
+      "benchmark"
+    ],
+    "image": "images/20261230-inclusionai-llada3-0-air-preview-model-w-773f09.jpg",
+    "summary_en": "inclusionAI released the LLaDA3.0-Air-Preview vision-language model weights on Hugging Face under the MIT License. The model has over 100 billion parameters and is built on Ling-3.2-Air, a 124B-A5.5B MoE model with hybrid attention (KDA + Gated MLA), trained with joint next-token prediction and masked block reconstruction. Its self-speculative decoding (Self-Spec) uses block diffusion to draft tokens in parallel and a single autoregressive pass to verify them, requiring no separate draft model. Compared with AR decoding on the same BF16 model, Self-Spec delivers end-to-end speedups of 3.27× on general tasks, 2.44× on agentic tasks, and 2.58× on vision-language tasks. Benchmark scores include 93.33 on AIME 2026, 86.11 on GPQA Diamond, 90.82 on OmniDocBench 1.5, and 73.03 on Terminal-Bench 2.1.",
+    "summary_zh": "inclusionAI 在 Hugging Face 上以 MIT 许可证发布了 LLaDA3.0-Air-Preview 视觉语言模型权重。该模型参数量超过 1000 亿，基于 Ling-3.2-Air（124B-A5.5B MoE，采用 KDA + Gated MLA 混合注意力）继续训练，联合优化下一 token 预测与掩码块重建。其自推测解码（Self-Spec）利用块扩散并行起草 token，并通过单次自回归（AR）前向验证，无需独立草稿模型。与同一 BF16 模型的 AR 解码相比，Self-Spec 在通用任务上端到端加速 3.27×，智能体任务 2.44×，视觉语言任务 2.58×。基准成绩包括 AIME 2026 的 93.33、GPQA Diamond 的 86.11、OmniDocBench 1.5 的 90.82 以及 Terminal-Bench 2.1 的 73.03。",
+    "norm_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+  },
+  {
+    "id": "20261230-alibaba-qwen-releases-qwen-image-3-5-for-9596dc",
+    "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+    "title_en": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+    "title_zh": "Alibaba Qwen 发布 Qwen-Image-3.5，支持 100+ 轮图像编辑",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-30T10:43:15Z",
+    "fetched_at": "2026-12-30T22:06:47Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "image-editing",
+      "multimodal",
+      "benchmark",
+      "pricing"
+    ],
+    "image": "images/20261230-alibaba-qwen-releases-qwen-image-3-5-for-9596dc.jpg",
+    "summary_en": "Alibaba's Qwen team released Qwen-Image-3.5, a closed hosted image model for text-to-image, image-to-image, and multi-turn editing, available only via QwenCloud and Model Studio. It supports consistent editing across long chains (demos up to 500 edits), up to 10 reference images per request, native 4-channel RGBA output, and multilingual text rendering. On Arena's December 29, 2026 boards it scores 1,481 on single image edit (tied #3), 1,476 on multi image edit (#4), and 1,338 on text-to-image (#8 of 91). Pricing is $0.008 per input image and $0.012 per 1K output image ($0.024 for 2K), making 100 chained 1K edits cost about $2.00. The API adds `consistent_edit` (off by default) and `force_rgba` flags, which are mutually exclusive, and keeps no edit history, so callers must resubmit the previous output.",
+    "summary_zh": "阿里巴巴 Qwen 团队发布 Qwen-Image-3.5，这是一款闭源托管图像模型，支持文生图、图生图和多轮编辑，仅通过 QwenCloud 和 Model Studio 提供。它支持长链一致性编辑（演示最多 500 次编辑）、单次请求最多 10 张参考图、原生 4 通道 RGBA 输出以及多语言文本渲染。在 Arena 2026 年 12 月 29 日更新的榜单上，单图编辑得分 1,481（并列第 3），多图编辑 1,476（第 4），文生图 1,338（91 个模型中第 8）。定价为每张输入图 $0.008、每 1K 输出图 $0.012（2K 为 $0.024），100 轮 1K 链式编辑约需 $2.00。API 新增默认关闭的 `consistent_edit` 和 `force_rgba` 两个互斥参数，且不保存编辑历史，调用方需将上一轮输出作为下一轮参考图重新提交。",
+    "norm_url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model"
+  },
+  {
     "id": "20261229-telegram-releases-tinyasr-a-34-mb-speech-94242d",
     "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
     "title_en": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
@@ -22,6 +66,50 @@
     "norm_url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition"
   },
   {
+    "id": "20261230-a-deep-dive-into-privileged-critics-for-9f20a8",
+    "url": "https://arxiv.org/abs/2612.46772",
+    "title_en": "A Deep Dive into Privileged Critics for Agentic RL",
+    "title_zh": "深入解析面向智能体强化学习的特权评论家（Privileged Critics）",
+    "source_name": "arXiv",
+    "published": "2026-12-29T15:11:17Z",
+    "fetched_at": "2026-12-30T22:06:59Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "privileged-critic",
+      "ppo",
+      "llm-agent",
+      "sample-efficiency"
+    ],
+    "image": null,
+    "summary_en": "This work investigates whether providing evaluation criteria—such as grading rubrics, functional tests, and verification scripts—to the critic in PPO improves policy learning for LLM agents on long-horizon tasks. Privileged PPO adds each task's existing evaluation criteria to the critic's input while the actor sees only its interaction history, requiring no extra annotations, rollouts, or inference costs. Across five benchmarks (Work General, Code, Terminal), Privileged PPO outperforms Standard PPO by 0.76–3.37 points and reaches the same training reward targets with 10.4%–18.7% fewer rollouts. The privileged critic ranks trajectories from the same task more accurately by final reward, and controlled replay shows that shifts in each trajectory's mean advantage explain most of the change in raw advantages, with zero-reward trajectories contributing a larger share of batch gradient projection. These findings suggest privileged critics improve learning by placing greater relative weight on negative feedback from failed attempts.",
+    "summary_zh": "本文系统研究了在 PPO 中向评论家（critic）提供评估标准（如评分细则、功能测试和验证脚本）是否能提升 LLM 智能体在长时程任务上的策略学习效果。Privileged PPO 仅将每个任务已有的评估标准加入评论家输入，而演员（actor）仍只看到交互历史，无需额外标注、rollout 或推理成本。在 Work General、Code 和 Terminal 五个基准上，Privileged PPO 比标准 PPO 提升 0.76–3.37 分，并以少 10.4%–18.7% 的 rollout 达到相同训练奖励目标。特权评论家能更准确地按最终奖励对同一任务的轨迹排序；受控回放表明，各轨迹平均优势值的变化解释了原始优势值变化的大部分，且零奖励轨迹在批次梯度投影中占比更大。这些结果表明，特权评论家通过相对更重视失败尝试的负面反馈来抑制无效行为，从而改善策略学习。",
+    "norm_url": "https://arxiv.org/abs/2612.46772"
+  },
+  {
+    "id": "20261230-robota-pd-compressing-reasoning-and-acce-8228a1",
+    "url": "https://arxiv.org/abs/2612.46308",
+    "title_en": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+    "title_zh": "Robota-PD：通过特权蒸馏压缩机器人使用智能体的推理并加速训练",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-29T09:52:21Z",
+    "fetched_at": "2026-12-30T22:06:51Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "distillation",
+      "robot-use-agents",
+      "vlm",
+      "reasoning"
+    ],
+    "image": null,
+    "summary_en": "Robota-PD is a privileged distillation method that reduces both reasoning cost and RL training expense for robot-use agents within pure reinforcement learning. A student and a frozen teacher from the same VLM family start from the same state; the teacher holds a privilege (higher reasoning effort or simulator ground truth) and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent, raising low-effort success from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent via an explicit perception harness, reaching 72.7% on LIBERO three-suite in 4k+ GPU-hours (vs. 73.6% in 13k+ for PEAR) and 71.3% on all four suites in 6k+ (vs. 74.4% in 20k+). It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm while preserving the base model's general capabilities.",
+    "summary_zh": "Robota-PD 是一种特权蒸馏方法，可在纯强化学习（RL）框架内同时降低机器人使用智能体的推理成本与训练开销。同一 VLM 家族的学生模型与冻结教师模型从相同状态出发，教师持有特权（更高推理强度或模拟器真值），仅通过奖励与优势影响学生。Robota-PD-Fast 缩短现有智能体的推理链：低推理强度下，LIBERO 成功率从 13.3% 升至 46.3%，零样本 RoboDojo 从 17.7% 升至 29.3%，每轮思考 token 数减少 2.5-2.7 倍。Robota-PD-Lite 通过显式感知框架训练新智能体，仅用 RGB 输入在 4k+ GPU 小时内达到 LIBERO 三套件 72.7%（PEAR 为 13k+ 小时 73.6%），四套件 6k+ 小时达 71.3%（PEAR 为 20k+ 小时 74.4%）。它还将 PEAR 在真实图像上的 3D 定位误差从 3.30 cm 降至 2.85 cm，并保留基座模型的通用能力。",
+    "norm_url": "https://arxiv.org/abs/2612.46308"
+  },
+  {
     "id": "20261229-trl-release-v1-21-0-70c489",
     "url": "https://github.com/huggingface/trl/releases/tag/v1.21.0",
     "title_en": "trl release v1.21.0",
@@ -42,6 +130,50 @@
     "summary_en": "TRL v1.21.0 introduces tree attention for AsyncGRPO that reads each sample's path through a packed tree once, cutting a 127-turn agent rollout's forward+backward time from 48.8 ms to 25.3 ms and peak memory from 22.8 GiB to 11.8 GiB on a 16k-token row. Online trainers now sync weights to vLLM under checkpoint names and layouts, fixing models like Gemma 3, and can sync only LoRA adapters to reduce peak reserved memory on Qwen3-8B from 25.6 to 17.9 GiB. Distillation teachers are prepared with FSDP, and FSDP2 reference models are sharded layer by layer, cutting Qwen3-4B reference forward peak memory from +15.26 GiB to +1.83 GiB on 2 GPUs. AsyncGRPO also gains concurrent environment reward grading (3.10 to 0.52 s for 48 rollouts), 128k-token row support for Qwen4 and Qwen3.8-Flash-Next, and tensor-parallel-aware sampling. The release removes the experimental Online DPO trainer and trl.create_reference_model, and fixes several correctness issues including torch_compile loss bugs and Blackwell GPU crashes.",
     "summary_zh": "TRL v1.21.0 为 AsyncGRPO 引入树注意力，对打包树中每个样本的路径只读取一次注意力，使 127 轮 agent rollout 在 16k token 行上的前向+反向时间从 48.8 ms 降至 25.3 ms，峰值内存从 22.8 GiB 降至 11.8 GiB。在线训练器现在按 checkpoint 名称和布局向 vLLM 同步权重，修复了 Gemma 3 等模型的问题，并支持仅同步 LoRA 适配器，使 Qwen3-8B 的峰值预留内存从 25.6 GiB 降至 17.9 GiB。蒸馏教师模型改用 FSDP 准备，FSDP2 参考模型逐层分片，使 Qwen3-4B 参考模型在 2 张 GPU 上的前向峰值内存从 +15.26 GiB 降至 +1.83 GiB。AsyncGRPO 还支持并发环境奖励评分（48 个 rollout 从 3.10 s 降至 0.52 s）、Qwen4 与 Qwen3.8-Flash-Next 的 128k token 行，以及张量并行感知采样。该版本移除了实验性 Online DPO 训练器和 trl.create_reference_model，并修复了 torch_compile 损失错误、Blackwell GPU 崩溃等多项正确性问题。",
     "norm_url": "https://github.com/huggingface/trl/releases/tag/v1.21.0"
+  },
+  {
+    "id": "20261230-reflection-conditioned-teacher-student-t-2c7cf4",
+    "url": "https://arxiv.org/abs/2612.46050",
+    "title_en": "Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning",
+    "title_zh": "反思条件化的师生测试时强化学习",
+    "source_name": "arXiv",
+    "published": "2026-12-29T06:47:45Z",
+    "fetched_at": "2026-12-30T22:07:02Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "test-time-adaptation",
+      "teacher-student",
+      "llm",
+      "grpo"
+    ],
+    "image": null,
+    "summary_en": "The paper proposes RCTS, a reflection-conditioned teacher-student framework for label-free test-time reinforcement learning that adapts large language models on unlabeled queries using self-generated reasoning trajectories. RCTS uses a single policy snapshot in two contextual roles: query-only student rollouts reveal initial behavior, while reflection-conditioned teacher rollouts provide a structured reference. From teacher rollouts, it constructs a teacher-weighted answer distribution to assign soft consistency scores to student trajectories, and introduces Cross-Group Token Divergence to select student tokens that most differ from the teacher distribution. The final update applies mask-selective GRPO only to selected query-only student tokens, regularized by a KL anchor to the base policy. Experiments on mathematical reasoning and knowledge-intensive QA show consistent improvements over frozen models and competitiveness with representative label-free test-time adaptation baselines.",
+    "summary_zh": "本文提出 RCTS，一种用于无标签测试时强化学习的反思条件化师生框架，仅利用自生成推理轨迹在无标注查询上适配大语言模型。RCTS 将同一策略快照用于两种上下文角色：仅查询的学生 rollout 揭示模型初始行为，反思条件的教师 rollout 提供结构化参考。基于教师 rollout，RCTS 构建教师加权答案分布，为学生轨迹分配软一致性分数，并引入跨组 token 散度（Cross-Group Token Divergence）选择与教师分布差异最大的学生 token。最终更新仅对选定的仅查询学生 token 应用掩码选择性 GRPO，并以 KL 锚点正则化至基础策略。在数学推理和知识密集型问答上的实验表明，RCTS 持续提升冻结模型，并与代表性无标签测试时适配基线具有竞争力。",
+    "norm_url": "https://arxiv.org/abs/2612.46050"
+  },
+  {
+    "id": "20261230-steering-embeddings-tilting-tokens-reinf-4ea37d",
+    "url": "https://arxiv.org/abs/2612.45930",
+    "title_en": "Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models",
+    "title_zh": "引导嵌入，倾斜Token：连续扩散语言模型的强化学习",
+    "source_name": "arXiv",
+    "published": "2026-12-29T04:44:34Z",
+    "fetched_at": "2026-12-30T22:06:55Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "diffusion-language-model",
+      "post-training",
+      "denoising",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces reward-weighted denoising, a forward-process reinforcement learning method for continuous diffusion language models (CDLMs) that trains the denoiser directly on freshly corrupted rollouts weighted by group-relative rewards. It requires only completed responses and works with any sampler, avoiding critics, stored trajectories, backpropagation through sampling, and intractable sequence likelihoods. The same reward can train either token logits via cross-entropy or mean embeddings via squared error, and both weighted losses share the same optimal denoising field under nonnegative weights while inducing distinct local geometries. On Sigma-3B, all four objectives (including Logit NFT and Embedding NFT derived by extending DiffusionNFT) raise GSM8K accuracy from 84.1% to 90-91% and HumanEval pass@1 from 55.7% to 69-74%. At 8 guided steps per block, they surpass the 64-step base model on GSM8K, KodCode, HumanEval, and HumanEval+, with token-logit training outperforming mean-embedding training on code transfer and few-step unguided sampling under default normalization.",
+    "summary_zh": "本文提出奖励加权去噪（reward-weighted denoising），一种用于连续扩散语言模型（CDLM）的前向过程强化学习方法，直接以按组相对奖励加权的新鲜加噪 rollout 训练去噪器。该方法仅需完整响应，适用于任意采样器，无需 critic、存储轨迹、通过采样反向传播或难以处理的序列似然。同一奖励可通过交叉熵训练 token logits，或通过平方误差训练均值嵌入；在非负权重下，两种加权损失共享相同的最优去噪场，但诱导出不同的局部几何。在 Sigma-3B 上，包括通过扩展 DiffusionNFT 得到的 Logit NFT 和 Embedding NFT 在内的四种目标，将 GSM8K 准确率从 84.1% 提升至 90-91%，HumanEval pass@1 从 55.7% 提升至 69-74%。在每块 8 个引导步下，它们在 GSM8K、KodCode、HumanEval 和 HumanEval+ 上均超越 64 步基础模型；默认归一化下，训练 token logits 在代码迁移和少步无引导采样上优于训练均值嵌入。",
+    "norm_url": "https://arxiv.org/abs/2612.45930"
   },
   {
     "id": "20261229-omnivia-technical-report-360a57",

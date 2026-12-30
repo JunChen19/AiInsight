@@ -1,0 +1,26 @@
+{
+  "id": "20261230-robota-pd-compressing-reasoning-and-acce-8228a1",
+  "url": "https://arxiv.org/abs/2612.46308",
+  "title_en": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+  "title_zh": "Robota-PD：通过特权蒸馏压缩机器人使用智能体的推理并加速训练",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.46308",
+  "published": "2026-12-29T09:52:21Z",
+  "fetched_at": "2026-12-30T22:06:51Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "distillation",
+    "robot-use-agents",
+    "vlm",
+    "reasoning"
+  ],
+  "image": null,
+  "summary_en": "Robota-PD is a privileged distillation method that reduces both reasoning cost and RL training expense for robot-use agents within pure reinforcement learning. A student and a frozen teacher from the same VLM family start from the same state; the teacher holds a privilege (higher reasoning effort or simulator ground truth) and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent, raising low-effort success from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent via an explicit perception harness, reaching 72.7% on LIBERO three-suite in 4k+ GPU-hours (vs. 73.6% in 13k+ for PEAR) and 71.3% on all four suites in 6k+ (vs. 74.4% in 20k+). It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm while preserving the base model's general capabilities.",
+  "summary_zh": "Robota-PD 是一种特权蒸馏方法，可在纯强化学习（RL）框架内同时降低机器人使用智能体的推理成本与训练开销。同一 VLM 家族的学生模型与冻结教师模型从相同状态出发，教师持有特权（更高推理强度或模拟器真值），仅通过奖励与优势影响学生。Robota-PD-Fast 缩短现有智能体的推理链：低推理强度下，LIBERO 成功率从 13.3% 升至 46.3%，零样本 RoboDojo 从 17.7% 升至 29.3%，每轮思考 token 数减少 2.5-2.7 倍。Robota-PD-Lite 通过显式感知框架训练新智能体，仅用 RGB 输入在 4k+ GPU 小时内达到 LIBERO 三套件 72.7%（PEAR 为 13k+ 小时 73.6%），四套件 6k+ 小时达 71.3%（PEAR 为 20k+ 小时 74.4%）。它还将 PEAR 在真实图像上的 3D 定位误差从 3.30 cm 降至 2.85 cm，并保留基座模型的通用能力。",
+  "content_en": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR. On all four suites, it reaches 71.3% in 6k+, compared with 74.4% in 20k+. It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.",
+  "content_zh": "机器人使用智能体将视觉语言模型（VLM）置于控制回路中，其中长思维链会拖慢每一步，且强化学习（RL）成本高昂。我们提出 Robota-PD，一种特权蒸馏方法，可在纯 RL 中同时降低这两项成本。学生模型与来自同一 VLM 家族的冻结教师模型从相同状态出发。教师模型持有某种特权，即更高的推理投入或模拟器真值，并仅通过奖励和优势影响学生模型。Robota-PD-Fast 缩短现有智能体的推理过程：低投入成功率在 LIBERO 上从 13.3% 提升至 46.3%，在零样本 RoboDojo 上从 17.7% 提升至 29.3%，同时每轮思考 token 数减少 2.5-2.7 倍。Robota-PD-Lite 通过显式感知框架训练新智能体。仅凭 RGB 输入，它在 4k+ GPU 小时内于 LIBERO 三套件上达到 72.7%，而 RL 训练的智能体 PEAR 在 13k+ GPU 小时内达到 73.6%。在全部四套件上，它在 6k+ 内达到 71.3%，而对比方法在 20k+ 内达到 74.4%。它还将 PEAR 在真实图像上的 3D 定位误差从 3.30 cm 降低至 2.85 cm，并保留了基础模型的通用能力。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

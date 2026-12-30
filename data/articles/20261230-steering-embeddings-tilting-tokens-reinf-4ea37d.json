@@ -1,0 +1,26 @@
+{
+  "id": "20261230-steering-embeddings-tilting-tokens-reinf-4ea37d",
+  "url": "https://arxiv.org/abs/2612.45930",
+  "title_en": "Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models",
+  "title_zh": "引导嵌入，倾斜Token：连续扩散语言模型的强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.45930",
+  "published": "2026-12-29T04:44:34Z",
+  "fetched_at": "2026-12-30T22:06:55Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "diffusion-language-model",
+    "post-training",
+    "denoising",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces reward-weighted denoising, a forward-process reinforcement learning method for continuous diffusion language models (CDLMs) that trains the denoiser directly on freshly corrupted rollouts weighted by group-relative rewards. It requires only completed responses and works with any sampler, avoiding critics, stored trajectories, backpropagation through sampling, and intractable sequence likelihoods. The same reward can train either token logits via cross-entropy or mean embeddings via squared error, and both weighted losses share the same optimal denoising field under nonnegative weights while inducing distinct local geometries. On Sigma-3B, all four objectives (including Logit NFT and Embedding NFT derived by extending DiffusionNFT) raise GSM8K accuracy from 84.1% to 90-91% and HumanEval pass@1 from 55.7% to 69-74%. At 8 guided steps per block, they surpass the 64-step base model on GSM8K, KodCode, HumanEval, and HumanEval+, with token-logit training outperforming mean-embedding training on code transfer and few-step unguided sampling under default normalization.",
+  "summary_zh": "本文提出奖励加权去噪（reward-weighted denoising），一种用于连续扩散语言模型（CDLM）的前向过程强化学习方法，直接以按组相对奖励加权的新鲜加噪 rollout 训练去噪器。该方法仅需完整响应，适用于任意采样器，无需 critic、存储轨迹、通过采样反向传播或难以处理的序列似然。同一奖励可通过交叉熵训练 token logits，或通过平方误差训练均值嵌入；在非负权重下，两种加权损失共享相同的最优去噪场，但诱导出不同的局部几何。在 Sigma-3B 上，包括通过扩展 DiffusionNFT 得到的 Logit NFT 和 Embedding NFT 在内的四种目标，将 GSM8K 准确率从 84.1% 提升至 90-91%，HumanEval pass@1 从 55.7% 提升至 69-74%。在每块 8 个引导步下，它们在 GSM8K、KodCode、HumanEval 和 HumanEval+ 上均超越 64 步基础模型；默认归一化下，训练 token logits 在代码迁移和少步无引导采样上优于训练均值嵌入。",
+  "content_en": "Continuous diffusion language models (CDLMs) now rival discrete diffusion and have scaled to billions of parameters, yet reinforcement learning (RL) post-training remains largely unexplored. We introduce reward-weighted denoising for CDLMs, a forward-process RL method that trains the denoiser directly on freshly corrupted rollouts weighted by group-relative rewards. It works with any sampler and requires only completed responses, avoiding critics, stored trajectories, backpropagation through sampling, and intractable sequence likelihoods. Because many CDLMs decode text from token probabilities while driving denoising with their mean embedding, the same reward can train either output: token logits via cross-entropy or mean embeddings via squared error. We show that both weighted losses share the same optimal denoising field under nonnegative weights while inducing distinct local geometries. Squared error can attenuate logit gradients when competing tokens have nearby embeddings, whereas cross-entropy gradients depend only on token probabilities. We further derive Logit NFT and Embedding NFT by extending DiffusionNFT to both outputs. On Sigma-3B, all four objectives raise GSM8K accuracy from 84.1% to 90-91% and HumanEval pass@1 from 55.7% to 69-74%. At 8 guided steps per block, they surpass the 64-step base model on GSM8K, KodCode, HumanEval, and HumanEval+. Under default normalization, training token logits outperforms training mean embeddings on code transfer and in few-step unguided sampling. Equidistant targets and self-normalization each largely close the code-transfer gap.",
+  "content_zh": "连续扩散语言模型（CDLM）如今已可与离散扩散相媲美，并已扩展到数十亿参数规模，然而强化学习（RL）后训练在很大程度上仍未被探索。我们为 CDLM 引入奖励加权去噪，这是一种前向过程 RL 方法，它直接在新近加噪的 rollout 上训练去噪器，并以组相对奖励进行加权。它适用于任何采样器，且仅需完整响应，避免了评论家模型、存储轨迹、通过采样进行反向传播以及难以处理的序列似然。由于许多 CDLM 从 token 概率解码文本，同时用其均值嵌入驱动去噪，因此同一奖励可以训练任一输出：通过交叉熵训练 token logits，或通过平方误差训练均值嵌入。我们表明，在非负权重下，两种加权损失共享相同的最优去噪场，同时诱导出不同的局部几何结构。当竞争 token 具有相近嵌入时，平方误差会削弱 logit 梯度，而交叉熵梯度仅取决于 token 概率。我们进一步通过将 DiffusionNFT 扩展到两种输出，推导出 Logit NFT 和 Embedding NFT。在 Sigma-3B 上，全部四种目标都将 GSM8K 准确率从 84.1% 提升至 90-91%，并将 HumanEval pass@1 从 55.7% 提升至 69-74%。在每个块 8 个引导步下，它们在 GSM8K、KodCode、HumanEval 和 HumanEval+ 上均超越了 64 步基础模型。在默认归一化下，训练 token logits 在代码迁移和少步无引导采样中优于训练均值嵌入。等距目标和自归一化各自都能在很大程度上弥合代码迁移差距。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

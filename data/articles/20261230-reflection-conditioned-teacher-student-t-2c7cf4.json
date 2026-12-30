@@ -1,0 +1,26 @@
+{
+  "id": "20261230-reflection-conditioned-teacher-student-t-2c7cf4",
+  "url": "https://arxiv.org/abs/2612.46050",
+  "title_en": "Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning",
+  "title_zh": "反思条件化的师生测试时强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.46050",
+  "published": "2026-12-29T06:47:45Z",
+  "fetched_at": "2026-12-30T22:07:02Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "test-time-adaptation",
+    "teacher-student",
+    "llm",
+    "grpo"
+  ],
+  "image": null,
+  "summary_en": "The paper proposes RCTS, a reflection-conditioned teacher-student framework for label-free test-time reinforcement learning that adapts large language models on unlabeled queries using self-generated reasoning trajectories. RCTS uses a single policy snapshot in two contextual roles: query-only student rollouts reveal initial behavior, while reflection-conditioned teacher rollouts provide a structured reference. From teacher rollouts, it constructs a teacher-weighted answer distribution to assign soft consistency scores to student trajectories, and introduces Cross-Group Token Divergence to select student tokens that most differ from the teacher distribution. The final update applies mask-selective GRPO only to selected query-only student tokens, regularized by a KL anchor to the base policy. Experiments on mathematical reasoning and knowledge-intensive QA show consistent improvements over frozen models and competitiveness with representative label-free test-time adaptation baselines.",
+  "summary_zh": "本文提出 RCTS，一种用于无标签测试时强化学习的反思条件化师生框架，仅利用自生成推理轨迹在无标注查询上适配大语言模型。RCTS 将同一策略快照用于两种上下文角色：仅查询的学生 rollout 揭示模型初始行为，反思条件的教师 rollout 提供结构化参考。基于教师 rollout，RCTS 构建教师加权答案分布，为学生轨迹分配软一致性分数，并引入跨组 token 散度（Cross-Group Token Divergence）选择与教师分布差异最大的学生 token。最终更新仅对选定的仅查询学生 token 应用掩码选择性 GRPO，并以 KL 锚点正则化至基础策略。在数学推理和知识密集型问答上的实验表明，RCTS 持续提升冻结模型，并与代表性无标签测试时适配基线具有竞争力。",
+  "content_en": "Test-time reinforcement learning aims to adapt large language models on unlabeled queries using only self-generated reasoning trajectories. This setting is attractive when ground-truth labels, executable verifiers, or trusted reward models are unavailable, but it also makes the learning signal fragile. Existing self-consistency-based objectives often use the same query-only rollouts both to define pseudo-rewards and to receive updates, which can turn unreliable agreement into overconfident supervision. Moreover, standard policy-gradient objectives apply a trajectory-level advantage to all tokens, despite the fact that only a subset of tokens is likely to determine the final answer. We propose RCTS, a reflection-conditioned teacher-student framework for label-free test-time reasoning adaptation. RCTS uses a single policy snapshot in two contextual roles: query-only student rollouts reveal the model's initial behavior, while reflection-conditioned teacher rollouts provide a structured reference. From the teacher rollouts, RCTS constructs a teacher-weighted answer distribution that assigns soft consistency scores to student trajectories. It further introduces Cross-Group Token Divergence to select student tokens that most differ from the reflection-conditioned teacher distribution. The final update applies mask-selective GRPO only to selected query-only student tokens, regularized by a KL anchor to the base policy. Experiments across mathematical reasoning and knowledge-intensive QA show that RCTS consistently improves the frozen models and is competitive with representative label-free test-time adaptation baselines.",
+  "content_zh": "测试时强化学习旨在仅利用自生成的推理轨迹，在无标注查询上适配大语言模型。当地面真值标签、可执行验证器或可信奖励模型不可用时，这一设定颇具吸引力，但它也使学习信号变得脆弱。现有的基于自一致性的目标函数往往将同一批仅基于查询的 rollout 既用于定义伪奖励，又用于接收更新，这会把不可靠的一致性转变为过度自信的监督。此外，标准策略梯度目标函数将轨迹级优势应用于所有 token，尽管实际上只有一部分 token 可能决定最终答案。我们提出 RCTS，一种用于无标签测试时推理适配的反射条件化师生框架。RCTS 以两种上下文角色使用单个策略快照：仅基于查询的学生 rollout 揭示模型的初始行为，而反射条件化的教师 rollout 提供结构化参考。基于教师 rollout，RCTS 构建教师加权的答案分布，为学生轨迹分配软一致性分数。它进一步引入跨组 token 散度，以选出与反射条件化教师分布差异最大的学生 token。最终更新仅对选定的仅基于查询的学生 token 应用掩码选择性 GRPO，并以指向基础策略的 KL 锚进行正则化。在数学推理和知识密集型问答上的实验表明，RCTS 持续改进冻结模型，并与代表性的无标签测试时适配基线具有竞争力。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
