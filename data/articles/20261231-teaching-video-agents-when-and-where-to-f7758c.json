@@ -1,0 +1,26 @@
+{
+  "id": "20261231-teaching-video-agents-when-and-where-to-f7758c",
+  "url": "https://arxiv.org/abs/2612.48290",
+  "title_en": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+  "title_zh": "用反事实信息增益教视频智能体何时何地看",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.48290",
+  "published": "2026-12-30T11:44:56Z",
+  "fetched_at": "2026-12-31T21:53:27Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "video-agents",
+    "tool-use",
+    "counterfactual",
+    "llm"
+  ],
+  "image": null,
+  "summary_en": "The paper proposes Counterfactual Information Gain Policy Optimization (CIGO), a reinforcement learning framework for training video agents to decide when to retrieve additional visual evidence and which segment to retrieve. From the same reasoning prefix, CIGO samples counterfactual rollouts where the agent either answers directly or makes a single retrieval tool call before answering, and rewards each continuation by its counterfactual information gain—the log-probability of the ground-truth answer compared to other continuations from the same prefix. Using only 4.8K training samples and no supervised fine-tuning, CIGO achieves the highest performance on four of six benchmarks among compared open-source methods. CIGO-trained agents make 1.3–4.4x more tool calls when the video overview is insufficient to answer than when it is sufficient, while existing agents show similar tool-calling rates across both groups. The code is available at https://github.com/Jamesding000/CIGO.",
+  "summary_zh": "该论文提出反事实信息增益策略优化（CIGO），一种用于训练视频智能体决定何时检索额外视觉证据以及检索哪个视频片段的强化学习框架。CIGO 从同一推理前缀出发采样反事实轨迹：智能体要么直接推理作答，要么在作答前发起一次检索工具调用；随后根据反事实信息增益奖励每个续写，即比较真实答案相对于同一前缀下其他续写的对数概率。CIGO 仅使用 4.8K 训练样本且无需监督微调，在六个基准中的四个上取得对比开源方法中的最高性能。经 CIGO 训练的智能体在视频概览不足以回答问题时发起的工具调用次数是足够回答时的 1.3–4.4 倍，而现有智能体在两组间的工具调用率相近。代码已开源于 https://github.com/Jamesding000/CIGO。",
+  "content_en": "Video agents that actively retrieve fine-grained visual evidence during reasoning have shown strong potential for long video understanding. However, frame retrieval can incur high context token costs, and irrelevant retrieval can introduce noise that reduces model performance. An efficient agent must decide when to look (whether to retrieve more evidence or answer directly) and where to look (which video segment to retrieve). Existing methods for training video agents typically reward tool calls based on answer correctness, annotation matching, or judge scores; these rewards do not directly capture the marginal benefit of an additional tool call over answering directly, given what the agent already knows. We propose Counterfactual Information Gain Policy Optimization (CIGO), a reinforcement learning framework that teaches video agents when and where to look. From the same reasoning prefix, we sample counterfactual rollouts in which the agent either (1) reasons and answers directly or (2) issues a single retrieval tool call before answering. CIGO rewards each continuation based on its counterfactual information gain, measured by comparing the log-probability of the ground-truth answer relative to the other continuations from the same prefix. CIGO achieves the highest performance on four of six benchmarks among compared open-source methods, using only 4.8K training samples and no supervised fine-tuning. Agents trained with CIGO adapt their tool use to the available visual evidence, making 1.3-4.4x more tool calls when the video overview is insufficient to answer the question than when it is sufficient, whereas existing agents show similar tool-calling rates across both groups. CIGO also retrieves evidence that improves answer correctness more and demonstrates competitive performance-cost trade-offs compared to open-weight baselines. Our code is at https://github.com/Jamesding000/CIGO.",
+  "content_zh": "在推理过程中主动检索细粒度视觉证据的视频智能体，已展现出在长视频理解方面的强大潜力。然而，帧检索可能带来高昂的上下文 token 成本，且无关检索会引入噪声，从而降低模型性能。一个高效的智能体必须决定何时查看（是检索更多证据还是直接作答）以及在哪里查看（检索哪个视频片段）。现有的视频智能体训练方法通常根据答案正确性、标注匹配或评判分数来奖励工具调用；在智能体已知信息的前提下，这些奖励无法直接刻画额外一次工具调用相对于直接作答的边际收益。我们提出反事实信息增益策略优化（CIGO），这是一个教会视频智能体何时查看以及在哪里查看的强化学习框架。从相同的推理前缀出发，我们采样反事实 rollout，其中智能体要么 (1) 直接推理并作答，要么 (2) 在作答前发起一次检索工具调用。CIGO 根据每个续写的反事实信息增益对其进行奖励，该增益通过比较真实答案相对于同一前缀下其他续写的对数概率来衡量。在对比的开源方法中，CIGO 在六个基准中的四个上取得了最高性能，仅使用 4.8K 训练样本且未进行监督微调。经 CIGO 训练的智能体会根据可用的视觉证据调整其工具使用：当视频概览不足以回答问题时，其工具调用次数是概览足以回答问题时的 1.3-4.4 倍，而现有智能体在这两组中的工具调用率相近。CIGO 检索到的证据还能更大程度地提升答案正确性，并且与开放权重基线相比展现出有竞争力的性能-成本权衡。我们的代码位于 https://github.com/Jamesding000/CIGO。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

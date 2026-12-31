@@ -1,5 +1,49 @@
 [
   {
+    "id": "20261231-cmu-s-latent-space-programming-lifts-min-d88657",
+    "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+    "title_en": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+    "title_zh": "CMU 提出 Latent Space Programming，将 MiniMax-H3 在 Physics-IQ 上提升至 64.9%",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-31T17:58:14Z",
+    "fetched_at": "2026-12-31T21:53:19Z",
+    "type": "blog",
+    "category": "technique",
+    "tags": [
+      "latent-space-programming",
+      "video-generation",
+      "llm",
+      "physics-benchmark",
+      "training-free"
+    ],
+    "image": "images/20261231-cmu-s-latent-space-programming-lifts-min-d88657.jpg",
+    "summary_en": "Carnegie Mellon University researchers introduced Latent Space Programming (LSP), a training-free method in which a frontier LLM writes code to modify a frozen generative model's internal states during generation. For video models, programs can shift encoder features, refine noisy latents, and steer attention patterns, with an LLM iteratively revising code based on outputs. Applied to the 33B dense open-weight MiniMax-H3, LSP raises Physics-IQ Verified image-to-video accuracy from 39.8% to 64.9% and video-to-video from 47.9% to 72.2%, beating prior bests of 55.1% and 66.1% respectively. The team also reports gains in audio, protein folding, cell imaging, and robot policies, though robot cup pickup only reaches 14.25%. Results are self-reported, code is not yet public, and rival baselines used best-of-8 sampling, so comparisons are not like-for-like.",
+    "summary_zh": "卡内基梅隆大学（CMU）研究人员提出 Latent Space Programming（LSP），一种无需训练的方法：由前沿 LLM 编写代码，在生成过程中修改冻结生成模型的内部状态。对视频模型而言，程序可偏移编码器特征、精修噪声潜变量并引导注意力模式，LLM 根据输出迭代修改代码。将该方法用于 33B 稠密参数的开放权重 MiniMax-H3 后，Physics-IQ Verified 图生视频准确率从 39.8% 升至 64.9%，视频生视频从 47.9% 升至 72.2%，分别超过此前最佳的 55.1% 和 66.1%。团队还在音频、蛋白质折叠、细胞成像和机器人策略上报告了提升，但机器人抓杯成功率仅达 14.25%。这些结果均为自报，代码尚未公开，且对比基线采用 8 次采样取最优，因此并非同条件比较。",
+    "norm_url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3"
+  },
+  {
+    "id": "20261231-alibaba-qwen-releases-qwen-audio-4-live-254d15",
+    "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+    "title_en": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+    "title_zh": "Alibaba Qwen 发布 Qwen-Audio-4 系列：Live、ASR 与 TTS 语音模型",
+    "source_name": "MarkTechPost",
+    "published": "2026-12-31T08:32:43Z",
+    "fetched_at": "2026-12-31T21:53:06Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "speech",
+      "tts",
+      "asr",
+      "llm"
+    ],
+    "image": "images/20261231-alibaba-qwen-releases-qwen-audio-4-live-254d15.jpg",
+    "summary_en": "Alibaba's Qwen team released Qwen-Audio-4, a family of three hosted speech models: Qwen-Audio-4-Live for real-time full-duplex conversation, Qwen-Audio-4-ASR for transcription across 153 languages, and Qwen-Audio-4-TTS for speech generation in 138 languages and 24 dialects. Live pairs a foreground speech model with a background reasoning model and supports three delegation modes (none, responses, client), with a Standby mode halving the session rate during idle periods. TTS ranks first on two Artificial Analysis boards with 1,370 Elo on Provider Voice and 1,274 Elo on Controlled Voice cloning, while Live's 5-of-6 full-duplex benchmark lead is self-reported by Alibaba. ASR reports a 42.2% lower average error rate across 16 major languages versus its previous generation. All models are API-only with no downloadable weights; Live costs $0.039 per active minute and $0.0195 per standby minute.",
+    "summary_zh": "阿里巴巴 Qwen 团队发布 Qwen-Audio-4 系列，包含三款托管语音模型：支持实时全双工对话的 Qwen-Audio-4-Live、覆盖 153 种语言的 Qwen-Audio-4-ASR，以及支持 138 种语言和 24 种方言的 Qwen-Audio-4-TTS。Live 采用前台语音模型加后台推理模型的架构，提供 none、responses、client 三种委派模式，Standby 模式可在空闲时将会话费率减半。TTS 在 Artificial Analysis 两个榜单排名第一，Provider Voice 得分 1,370 Elo，Controlled Voice 克隆得分 1,274 Elo；Live 在 6 项全双工指标中 5 项第一的结果为阿里自报。ASR 在 16 种主要语言上的平均错误率较上一代降低 42.2%。三款模型仅通过 API 提供，无公开可下载权重；Live 活跃会话每分钟 0.039 美元，待机每分钟 0.0195 美元。",
+    "norm_url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts"
+  },
+  {
     "id": "20261230-inclusionai-llada3-0-air-preview-model-w-773f09",
     "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
     "title_en": "inclusionAI/LLaDA3.0-Air-Preview model weights released on Hugging Face",
@@ -22,6 +66,50 @@
     "norm_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
   },
   {
+    "id": "20261231-can-deliberative-thinking-replace-ground-267857",
+    "url": "https://arxiv.org/abs/2612.48423",
+    "title_en": "Can Deliberative Thinking Replace Ground-Truth Verifiers? Compiling Verification Compute into Weights for Zero-Label Self-Evolution",
+    "title_zh": "C2W：将验证计算编译进权重，实现零标签自进化",
+    "source_name": "arXiv",
+    "published": "2026-12-30T13:16:12Z",
+    "fetched_at": "2026-12-31T21:53:23Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "self-evolution",
+      "verification",
+      "llm",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces Compute-to-Weights (C2W), an online self-evolution framework for reinforcement learning without ground-truth verifiers. It observes that deliberative thinking allows the same policy weights to verify and repair candidate derivations 9.6 to 11.1 points more accurately than majority voting on Qwen3-4B and Qwen3-8B (89.1%-89.3% overall), and can solve up to 22.6% of prompts where all fast rollouts fail. C2W combines a unanimity-gated blind deliberative self-audit that skips mastered unanimous prompts and shuffles candidates on ambiguous prompts, with same-weight Self-LUFFY consolidation and KL-free DAPO. Across eight math, code, and GPQA-Diamond benchmarks, C2W outperforms label-free RLIF and self-distillation baselines, adding 3.3 to 5.8 points on competition math and expanding Pass@N by 5.8 to 7.3 points, while surpassing supervised Oracle GRPO-GT by 2.2 points and ranking first on 8B GPQA-Diamond (50.51%).",
+    "summary_zh": "本文提出 Compute-to-Weights（C2W）在线自进化框架，用于无需真值验证器的强化学习。研究发现，在审慎思考模式下，同一策略权重对候选推导的验证与修复准确率比多数投票高 9.6 至 11.1 个百分点（Qwen3-4B 与 Qwen3-8B 上整体达 89.1%-89.3%），并能解决高达 22.6% 所有快速采样均失败的提示。C2W 包含一致性门控的盲审慎自审计（跳过已掌握的一致提示，在模糊提示上打乱候选并去除票数）以及同权重 Self-LUFFY 整合，配合无 KL 的 DAPO。在八个数学、代码和 GPQA-Diamond 基准上，C2W 优于所有无标签 RLIF 与自蒸馏基线，竞赛数学提升 3.3 至 5.8 分，Pass@N 扩展 5.8 至 7.3 分，并比监督 Oracle GRPO-GT 高 2.2 分，在 8B GPQA-Diamond 上以 50.51% 排名第一。",
+    "norm_url": "https://arxiv.org/abs/2612.48423"
+  },
+  {
+    "id": "20261231-teaching-video-agents-when-and-where-to-f7758c",
+    "url": "https://arxiv.org/abs/2612.48290",
+    "title_en": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+    "title_zh": "用反事实信息增益教视频智能体何时何地看",
+    "source_name": "arXiv",
+    "published": "2026-12-30T11:44:56Z",
+    "fetched_at": "2026-12-31T21:53:27Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "video-agents",
+      "tool-use",
+      "counterfactual",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "The paper proposes Counterfactual Information Gain Policy Optimization (CIGO), a reinforcement learning framework for training video agents to decide when to retrieve additional visual evidence and which segment to retrieve. From the same reasoning prefix, CIGO samples counterfactual rollouts where the agent either answers directly or makes a single retrieval tool call before answering, and rewards each continuation by its counterfactual information gain—the log-probability of the ground-truth answer compared to other continuations from the same prefix. Using only 4.8K training samples and no supervised fine-tuning, CIGO achieves the highest performance on four of six benchmarks among compared open-source methods. CIGO-trained agents make 1.3–4.4x more tool calls when the video overview is insufficient to answer than when it is sufficient, while existing agents show similar tool-calling rates across both groups. The code is available at https://github.com/Jamesding000/CIGO.",
+    "summary_zh": "该论文提出反事实信息增益策略优化（CIGO），一种用于训练视频智能体决定何时检索额外视觉证据以及检索哪个视频片段的强化学习框架。CIGO 从同一推理前缀出发采样反事实轨迹：智能体要么直接推理作答，要么在作答前发起一次检索工具调用；随后根据反事实信息增益奖励每个续写，即比较真实答案相对于同一前缀下其他续写的对数概率。CIGO 仅使用 4.8K 训练样本且无需监督微调，在六个基准中的四个上取得对比开源方法中的最高性能。经 CIGO 训练的智能体在视频概览不足以回答问题时发起的工具调用次数是足够回答时的 1.3–4.4 倍，而现有智能体在两组间的工具调用率相近。代码已开源于 https://github.com/Jamesding000/CIGO。",
+    "norm_url": "https://arxiv.org/abs/2612.48290"
+  },
+  {
     "id": "20261230-alibaba-qwen-releases-qwen-image-3-5-for-9596dc",
     "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
     "title_en": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
@@ -42,6 +130,50 @@
     "summary_en": "Alibaba's Qwen team released Qwen-Image-3.5, a closed hosted image model for text-to-image, image-to-image, and multi-turn editing, available only via QwenCloud and Model Studio. It supports consistent editing across long chains (demos up to 500 edits), up to 10 reference images per request, native 4-channel RGBA output, and multilingual text rendering. On Arena's December 29, 2026 boards it scores 1,481 on single image edit (tied #3), 1,476 on multi image edit (#4), and 1,338 on text-to-image (#8 of 91). Pricing is $0.008 per input image and $0.012 per 1K output image ($0.024 for 2K), making 100 chained 1K edits cost about $2.00. The API adds `consistent_edit` (off by default) and `force_rgba` flags, which are mutually exclusive, and keeps no edit history, so callers must resubmit the previous output.",
     "summary_zh": "阿里巴巴 Qwen 团队发布 Qwen-Image-3.5，这是一款闭源托管图像模型，支持文生图、图生图和多轮编辑，仅通过 QwenCloud 和 Model Studio 提供。它支持长链一致性编辑（演示最多 500 次编辑）、单次请求最多 10 张参考图、原生 4 通道 RGBA 输出以及多语言文本渲染。在 Arena 2026 年 12 月 29 日更新的榜单上，单图编辑得分 1,481（并列第 3），多图编辑 1,476（第 4），文生图 1,338（91 个模型中第 8）。定价为每张输入图 $0.008、每 1K 输出图 $0.012（2K 为 $0.024），100 轮 1K 链式编辑约需 $2.00。API 新增默认关闭的 `consistent_edit` 和 `force_rgba` 两个互斥参数，且不保存编辑历史，调用方需将上一轮输出作为下一轮参考图重新提交。",
     "norm_url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model"
+  },
+  {
+    "id": "20261231-multi-turn-flowbalance-outcome-grounded-45486d",
+    "url": "https://arxiv.org/abs/2612.48151",
+    "title_en": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+    "title_zh": "Multi-Turn FlowBalance：面向交互式智能体的结果驱动自我改进",
+    "source_name": "arXiv",
+    "published": "2026-12-30T10:08:37Z",
+    "fetched_at": "2026-12-31T21:53:31Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "multi-turn",
+      "agent",
+      "self-improvement",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces Multi-Turn FlowBalance and Multi-Turn FlowRL, methods for outcome-grounded self-improvement in multi-turn reasoning agents. Both score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments via fixed group offsets and action-token weights. FlowRL uses terminal outcomes alone, while FlowBalance adds guidance held fixed during each update. The authors prove an exact improvement identity for the ideal outcome-only target on finite interaction trees, bound outcome degradation quadratically in residual guidance misalignment, and quantify episode segmentation effects. Across eight ALFWorld and AppWorld model-environment settings with matched training budgets, a flow method leads every comparison; FlowRL improves task success over GRPO by up to 4.69 percentage points on ALFWorld and 5.91 points on AppWorld, and FlowBalance also improves over GRPO where competing baselines collapse.",
+    "summary_zh": "本文提出 Multi-Turn FlowBalance 和 Multi-Turn FlowRL，用于多轮推理智能体的结果驱动自我改进。两种方法仅对策略动作相对于冻结参考模型进行评分，从同一任务的完整回合构建目标，并通过固定组偏移和动作 token 权重将这些目标带入训练片段。FlowRL 仅使用终端结果，FlowBalance 则额外加入在每次更新中保持固定的引导。作者在有限交互树上证明了理想仅结果目标的精确改进恒等式，将结果退化界定为残差引导失配的二次函数，并量化了回合分割的影响。在八个 ALFWorld 和 AppWorld 模型-环境设置中，匹配训练预算下流方法在所有比较中领先；FlowRL 相比 GRPO 在 ALFWorld 上任务成功率最高提升 4.69 个百分点，在 AppWorld 上提升 5.91 个百分点，FlowBalance 也在竞争基线崩溃的 AppWorld 设置中优于 GRPO。",
+    "norm_url": "https://arxiv.org/abs/2612.48151"
+  },
+  {
+    "id": "20261231-page-progress-aware-reinforcement-learni-385764",
+    "url": "https://arxiv.org/abs/2612.48089",
+    "title_en": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+    "title_zh": "PAGE：面向长时程 GUI 智能体的进度感知分层优势强化学习",
+    "source_name": "arXiv",
+    "published": "2026-12-30T09:31:40Z",
+    "fetched_at": "2026-12-31T21:53:34Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "gui-agents",
+      "small-vlm",
+      "reward-model",
+      "long-horizon"
+    ],
+    "image": null,
+    "summary_en": "PAGE is a reinforcement learning training method for small vision-language models (SVLMs) on long-horizon GUI tasks, addressing GRPO's lack of intermediate progress signals and semantically-blind credit assignment. It automatically constructs progress rewards by iteratively extracting structured evaluation criteria from successful trajectories and aggregating them over multiple rounds, and computes hierarchical advantages that combine progress-based inter-rollout advantages with intra-rollout subtask-level advantages derived from LVLM-driven segmentation and completion verification. Across three long-horizon GUI scenarios, an 8B SVLM trained with PAGE reaches a 79.3% average success rate, a 16.0 percentage point gain over the GRPO baseline, and competitive performance against evaluated closed-source LVLMs.",
+    "summary_zh": "PAGE 是一种面向长时程 GUI 任务的小型视觉语言模型（SVLM）强化学习训练方法，旨在解决 GRPO 缺乏中间进度信号以及优势分配语义盲区的问题。该方法通过从成功轨迹中迭代提取结构化评估标准并进行多轮聚合，自动构建稳定的连续进度奖励；同时计算分层优势，将基于进度的 rollout 间优势与由 LVLM 驱动的子任务分割及完成度验证所得到的 rollout 内子任务级优势相结合。在三个长时程 GUI 场景中，使用 PAGE 训练的 8B SVLM 取得 79.3% 的平均成功率，较 GRPO 基线提升 16.0 个百分点，并与所评估的闭源 LVLM 表现相当。",
+    "norm_url": "https://arxiv.org/abs/2612.48089"
   },
   {
     "id": "20261231-inclusionai-uni-merge-qwen3-5-9b-embodie-2842bf",

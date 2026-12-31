@@ -1,0 +1,26 @@
+{
+  "id": "20261231-multi-turn-flowbalance-outcome-grounded-45486d",
+  "url": "https://arxiv.org/abs/2612.48151",
+  "title_en": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+  "title_zh": "Multi-Turn FlowBalance：面向交互式智能体的结果驱动自我改进",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.48151",
+  "published": "2026-12-30T10:08:37Z",
+  "fetched_at": "2026-12-31T21:53:31Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "multi-turn",
+    "agent",
+    "self-improvement",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Multi-Turn FlowBalance and Multi-Turn FlowRL, methods for outcome-grounded self-improvement in multi-turn reasoning agents. Both score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments via fixed group offsets and action-token weights. FlowRL uses terminal outcomes alone, while FlowBalance adds guidance held fixed during each update. The authors prove an exact improvement identity for the ideal outcome-only target on finite interaction trees, bound outcome degradation quadratically in residual guidance misalignment, and quantify episode segmentation effects. Across eight ALFWorld and AppWorld model-environment settings with matched training budgets, a flow method leads every comparison; FlowRL improves task success over GRPO by up to 4.69 percentage points on ALFWorld and 5.91 points on AppWorld, and FlowBalance also improves over GRPO where competing baselines collapse.",
+  "summary_zh": "本文提出 Multi-Turn FlowBalance 和 Multi-Turn FlowRL，用于多轮推理智能体的结果驱动自我改进。两种方法仅对策略动作相对于冻结参考模型进行评分，从同一任务的完整回合构建目标，并通过固定组偏移和动作 token 权重将这些目标带入训练片段。FlowRL 仅使用终端结果，FlowBalance 则额外加入在每次更新中保持固定的引导。作者在有限交互树上证明了理想仅结果目标的精确改进恒等式，将结果退化界定为残差引导失配的二次函数，并量化了回合分割的影响。在八个 ALFWorld 和 AppWorld 模型-环境设置中，匹配训练预算下流方法在所有比较中领先；FlowRL 相比 GRPO 在 ALFWorld 上任务成功率最高提升 4.69 个百分点，在 AppWorld 上提升 5.91 个百分点，FlowBalance 也在竞争基线崩溃的 AppWorld 设置中优于 GRPO。",
+  "content_en": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce \\textbf{Multi-Turn FlowBalance} and \\textbf{Multi-Turn FlowRL} for outcome-grounded self-improvement. Both methods score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments through fixed group offsets and action-token weights. FlowRL uses terminal outcomes alone; FlowBalance adds guidance held fixed during each update. On finite interaction trees with fixed dynamics and terminal scores, we prove an exact improvement identity for the ideal outcome-only target, bound outcome degradation quadratically in residual guidance misalignment, and quantify the effects of episode segmentation. Across eight ALFWorld and AppWorld model--environment settings, a flow method leads every comparison with matched training budgets. FlowRL improves task success over group relative policy optimization (GRPO) by up to \\textbf{4.69 percentage points on ALFWorld} and \\textbf{5.91 points on AppWorld}. FlowBalance also improves on GRPO in AppWorld settings where competing baselines collapse. Focused behavioral studies show fewer state revisits with action-score normalization, successful completion of workflows left unfinished by baselines, and lower interaction cost. Together, these results support learning complete reasoning and execution strategies from agents' own outcomes.",
+  "content_zh": "多轮推理智能体必须协调信息收集与动作执行以完成任务。从自身交互中学习，需要在混合了策略动作与环境观测的长历史中保留回合级反馈。我们提出 \\textbf{Multi-Turn FlowBalance} 和 \\textbf{Multi-Turn FlowRL}，用于基于结果的自改进。两种方法都仅针对冻结的参考模型对策略动作打分，从同一任务的完整回合中构造目标，并通过固定的组偏移和动作 token 权重将这些目标带入训练分段。FlowRL 仅使用终端结果；FlowBalance 则加入在每次更新期间保持固定的引导。在具有固定动态和终端分数的有限交互树上，我们证明了理想纯结果目标的精确改进恒等式，将结果退化界定为与残余引导失配呈二次关系，并量化了回合分段的影响。在八个 ALFWorld 和 AppWorld 模型–环境设置中，在匹配的训练预算下，一种流方法在每项比较中均领先。FlowRL 相比组相对策略优化（GRPO）将任务成功率最多提升 \\textbf{4.69 个百分点（ALFWorld）} 和 \\textbf{5.91 个百分点（AppWorld）}。在竞争基线崩溃的 AppWorld 设置中，FlowBalance 也优于 GRPO。针对性的行为研究表明，动作分数归一化减少了状态重访，成功完成了基线未完成的工作流，并降低了交互成本。综上，这些结果支持从智能体自身结果中学习完整的推理与执行策略。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

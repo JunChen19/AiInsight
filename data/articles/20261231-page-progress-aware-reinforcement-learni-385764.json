@@ -1,0 +1,26 @@
+{
+  "id": "20261231-page-progress-aware-reinforcement-learni-385764",
+  "url": "https://arxiv.org/abs/2612.48089",
+  "title_en": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+  "title_zh": "PAGE：面向长时程 GUI 智能体的进度感知分层优势强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.48089",
+  "published": "2026-12-30T09:31:40Z",
+  "fetched_at": "2026-12-31T21:53:34Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "gui-agents",
+    "small-vlm",
+    "reward-model",
+    "long-horizon"
+  ],
+  "image": null,
+  "summary_en": "PAGE is a reinforcement learning training method for small vision-language models (SVLMs) on long-horizon GUI tasks, addressing GRPO's lack of intermediate progress signals and semantically-blind credit assignment. It automatically constructs progress rewards by iteratively extracting structured evaluation criteria from successful trajectories and aggregating them over multiple rounds, and computes hierarchical advantages that combine progress-based inter-rollout advantages with intra-rollout subtask-level advantages derived from LVLM-driven segmentation and completion verification. Across three long-horizon GUI scenarios, an 8B SVLM trained with PAGE reaches a 79.3% average success rate, a 16.0 percentage point gain over the GRPO baseline, and competitive performance against evaluated closed-source LVLMs.",
+  "summary_zh": "PAGE 是一种面向长时程 GUI 任务的小型视觉语言模型（SVLM）强化学习训练方法，旨在解决 GRPO 缺乏中间进度信号以及优势分配语义盲区的问题。该方法通过从成功轨迹中迭代提取结构化评估标准并进行多轮聚合，自动构建稳定的连续进度奖励；同时计算分层优势，将基于进度的 rollout 间优势与由 LVLM 驱动的子任务分割及完成度验证所得到的 rollout 内子任务级优势相结合。在三个长时程 GUI 场景中，使用 PAGE 训练的 8B SVLM 取得 79.3% 的平均成功率，较 GRPO 基线提升 16.0 个百分点，并与所评估的闭源 LVLM 表现相当。",
+  "content_en": "Large vision-language models (LVLMs) perform well on long-horizon GUI tasks, but their high inference costs make small VLMs (SVLMs) attractive for cost-effective local deployment despite a substantial capability gap. Group Relative Policy Optimization (GRPO) is a widely used RL algorithm for improving SVLMs, yet its binary outcome rewards provide no intermediate progress signal across trajectories and its uniform advantages lead to semantically-blind credit assignment within each trajectory. We propose PAGE, an RL training method built on automatic progress reward construction and hierarchical advantage computation. The former derives structured evaluation criteria from successful trajectories through iterative extraction and produces stable continuous progress rewards through multi-round aggregation, while the latter combines progress-based inter-rollout advantages with intra-rollout subtask-level advantages obtained through LVLM-driven segmentation and completion verification. Across three long-horizon GUI scenarios, PAGE achieves a 79.3% average success rate with an 8B SVLM, a 16.0 pp gain over the GRPO baseline, and competitive performance against the evaluated closed-source LVLMs.",
+  "content_zh": "大型视觉语言模型（LVLMs）在长程 GUI 任务上表现良好，但其高昂的推理成本使得小型 VLM（SVLM）尽管存在显著的能力差距，仍对经济高效的本地部署颇具吸引力。组相对策略优化（GRPO）是一种广泛用于提升 SVLM 的 RL 算法，然而其二元结果奖励无法提供跨轨迹的中间进度信号，且其统一的优势导致每条轨迹内语义盲目的信用分配。我们提出 PAGE，一种基于自动进度奖励构建与分层优势计算的 RL 训练方法。前者通过迭代提取从成功轨迹中导出结构化评估标准，并通过多轮聚合产生稳定的连续进度奖励；后者将基于进度的 rollout 间优势与通过 LVLM 驱动的分割和完成验证获得的 rollout 内子任务级优势相结合。在三个长程 GUI 场景中，PAGE 使用 8B SVLM 达到 79.3% 的平均成功率，较 GRPO 基线提升 16.0 pp，并与所评估的闭源 LVLM 相比具有竞争力。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
