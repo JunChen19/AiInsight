@@ -44,6 +44,28 @@
     "norm_url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model"
   },
   {
+    "id": "20261231-inclusionai-uni-merge-qwen3-5-9b-embodie-2842bf",
+    "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+    "title_en": "inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1 model weights released on Hugging Face",
+    "title_zh": "inclusionAI 发布 Uni-Merge-Qwen3.5-9B-Embodied-9in1 模型权重",
+    "source_name": "HF inclusionAI",
+    "published": "2026-12-30T08:21:42Z",
+    "fetched_at": "2026-12-31T00:03:08Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "model-merging",
+      "multimodal",
+      "embodied-ai",
+      "gguf"
+    ],
+    "image": "images/20261231-inclusionai-uni-merge-qwen3-5-9b-embodie-2842bf.jpg",
+    "summary_en": "inclusionAI released Uni-Merge-Qwen3.5-9B-Embodied-9in1 on Hugging Face, a bfloat16 model that merges nine screened open-source multimodal perception specialists (4 core embodied and 5 external perception, 8 full BF16 and 1 PEFT LoRA) built on Qwen/Qwen3.5-9B. The fusion uses CalibFlow (λ_gen=1.0, with-vision, exclude_text_only) with zero retraining and zero inference overhead. Across 18 unified benchmarks, overall accuracy rises from 65.90% to 71.92% (+6.03 pp) with 102.87% general benchmark retention; headline gains include RefSpatial-Bench 47.3→66.4 (+19.1), MMSI-Bench 25.9→43.1 (+17.2), RoboSpatial-Home 53.8→66.1 (+12.2), EmbSpatial 70.5→81.3 (+10.8), ScreenSpot-Pro 41.4→49.7 (+8.3), and BLINK 62.9→69.2 (+6.3). The repo also provides official imatrix GGUF quantizations (Q8_0 at 9.12 GiB and Q4_K_M at 6.14 GiB) with an unquantized mmproj-F16.gguf vision tower; held-out perplexity increases by only 0.09% for Q8_0 and 1.05% for Q4_K_M versus BF16. The model is released under Apache-2.0.",
+    "summary_zh": "inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen3.5-9B-Embodied-9in1，这是一个基于 Qwen/Qwen3.5-9B、融合 9 个经筛选开源多模态感知专家（4 个核心具身专家 + 5 个外部感知专家，其中 8 个完整 BF16、1 个 PEFT LoRA）的 bfloat16 模型。融合采用 CalibFlow（λ_gen=1.0、with-vision、exclude_text_only），无需重训练且无推理开销。在 18 个统一基准上，整体准确率从 65.90% 提升至 71.92%（+6.03 个百分点），通用基准保持率为 102.87%；主要提升包括 RefSpatial-Bench 47.3→66.4（+19.1）、MMSI-Bench 25.9→43.1（+17.2）、RoboSpatial-Home 53.8→66.1（+12.2）、EmbSpatial 70.5→81.3（+10.8）、ScreenSpot-Pro 41.4→49.7（+8.3）和 BLINK 62.9→69.2（+6.3）。仓库同时提供官方 imatrix GGUF 量化版本（Q8_0 为 9.12 GiB，Q4_K_M 为 6.14 GiB）及未量化的 mmproj-F16.gguf 视觉塔；在严格留出集上，Q8_0 和 Q4_K_M 的困惑度相对 BF16 仅分别增加 0.09% 和 1.05%。模型以 Apache-2.0 许可发布。",
+    "norm_url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1"
+  },
+  {
     "id": "20261229-telegram-releases-tinyasr-a-34-mb-speech-94242d",
     "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
     "title_en": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
@@ -66,6 +88,28 @@
     "norm_url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition"
   },
   {
+    "id": "20261231-think-long-read-once-reasoning-models-st-163b7b",
+    "url": "https://arxiv.org/abs/2612.46915",
+    "title_en": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+    "title_zh": "推理模型仍受输入规模拖累：长思考、单次读取的代价",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-29T16:44:55Z",
+    "fetched_at": "2026-12-31T00:03:16Z",
+    "type": "paper",
+    "category": "performance",
+    "tags": [
+      "llm",
+      "reasoning",
+      "kv-cache",
+      "attention",
+      "multi-hop"
+    ],
+    "image": null,
+    "summary_en": "The paper analyzes why reasoning models, despite long chains of thought, freeze their key-value cache after prefill and read the prompt only once. Across four reasoning models, adding candidate facts reduces multi-hop accuracy by 10.4–24.0 percentage points; length- and position-matched controls recover 9.4–15.9 points, indicating the drop stems from candidate count rather than sequence length. Attention attribution and a Gaussian scaling law trace the decay to cumulative background dilution from ordinary distractors outweighing the worst rival, and once a distractor leads, uniform sharpening provably fails. Refreshing all-layer keys and values for just the 0.23% of rows mentioned mid-trace realigns queries and keys across layers, repairing 86.6% of misreads with zero cache growth, versus 3.1% for in-place overwrites without suffix replay. The findings extend to Wikipedia prose and non-templated MuSiQue, where frozen retrieval heads route sparse paragraph repair without entity matching; a training-free online probe shows trigger lag and replay cost limit external patching, motivating native in-loop refresh during decoding.",
+    "summary_zh": "该研究分析了推理模型尽管进行长链思考，却在预填充（prefill）后冻结键值缓存、仅读取一次输入的问题。在四个推理模型上，增加候选事实使多跳准确率下降10.4–24.0个百分点；匹配长度和目标位置的控制实验恢复了9.4–15.9个百分点的汇总准确率，表明性能下降源于候选数量而非序列长度。注意力归因和高斯缩放定律将这种衰减归因于大量普通干扰项造成的累积背景稀释压过了最强竞争者，且一旦干扰项领先，均匀锐化被证明会失效。仅对推理轨迹中途提及的0.23%行刷新所有层的键和值，即可跨层重新对齐查询与键，在零缓存增长下修复86.6%的误读，而无后缀重放的原地覆盖仅修复3.1%。冻结缓存稀释和有状态刷新同样适用于维基百科文本及非模板化MuSiQue数据集，其中冻结的检索头无需实体匹配即可路由稀疏段落修复；一个免训练的在线探针表明触发延迟和重放成本限制了外部修补，从而推动在解码过程中进行原生循环内刷新。",
+    "norm_url": "https://arxiv.org/abs/2612.46915"
+  },
+  {
     "id": "20261230-a-deep-dive-into-privileged-critics-for-9f20a8",
     "url": "https://arxiv.org/abs/2612.46772",
     "title_en": "A Deep Dive into Privileged Critics for Agentic RL",
@@ -86,6 +130,28 @@
     "summary_en": "This work investigates whether providing evaluation criteria—such as grading rubrics, functional tests, and verification scripts—to the critic in PPO improves policy learning for LLM agents on long-horizon tasks. Privileged PPO adds each task's existing evaluation criteria to the critic's input while the actor sees only its interaction history, requiring no extra annotations, rollouts, or inference costs. Across five benchmarks (Work General, Code, Terminal), Privileged PPO outperforms Standard PPO by 0.76–3.37 points and reaches the same training reward targets with 10.4%–18.7% fewer rollouts. The privileged critic ranks trajectories from the same task more accurately by final reward, and controlled replay shows that shifts in each trajectory's mean advantage explain most of the change in raw advantages, with zero-reward trajectories contributing a larger share of batch gradient projection. These findings suggest privileged critics improve learning by placing greater relative weight on negative feedback from failed attempts.",
     "summary_zh": "本文系统研究了在 PPO 中向评论家（critic）提供评估标准（如评分细则、功能测试和验证脚本）是否能提升 LLM 智能体在长时程任务上的策略学习效果。Privileged PPO 仅将每个任务已有的评估标准加入评论家输入，而演员（actor）仍只看到交互历史，无需额外标注、rollout 或推理成本。在 Work General、Code 和 Terminal 五个基准上，Privileged PPO 比标准 PPO 提升 0.76–3.37 分，并以少 10.4%–18.7% 的 rollout 达到相同训练奖励目标。特权评论家能更准确地按最终奖励对同一任务的轨迹排序；受控回放表明，各轨迹平均优势值的变化解释了原始优势值变化的大部分，且零奖励轨迹在批次梯度投影中占比更大。这些结果表明，特权评论家通过相对更重视失败尝试的负面反馈来抑制无效行为，从而改善策略学习。",
     "norm_url": "https://arxiv.org/abs/2612.46772"
+  },
+  {
+    "id": "20261231-lossslice-decoupling-context-access-from-d36ab4",
+    "url": "https://arxiv.org/abs/2612.46746",
+    "title_en": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+    "title_zh": "LossSlice：在共享KV Transformer中解耦上下文访问与Token更新",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-29T14:58:07Z",
+    "fetched_at": "2026-12-31T00:03:12Z",
+    "type": "paper",
+    "category": "technique",
+    "tags": [
+      "training-efficiency",
+      "shared-kv",
+      "transformer",
+      "fine-tuning",
+      "grpo"
+    ],
+    "image": null,
+    "summary_en": "LossSlice is a training method for Shared-KV Transformers that decouples context access from token updates. It traces dependencies from supervised positions and distributes remaining work across GPUs; when upper layers read context solely through shared KV, it preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, it speeds up three epochs of fine-tuning by 1.47x on search and 1.37x on coding over full training, and accelerates online GRPO policy updates by 1.20x. When upper layers also exchange local states, sensitivity to distant context persists; on DeepSeek-V4.1-Flash, replaying one window removes 94% of post-tool prediction divergence caused by omitting local history and speeds up 32K LoRA updates by 1.54x over full training.",
+    "summary_zh": "LossSlice 是一种针对共享KV Transformer的训练方法，将上下文访问与Token更新解耦。它从监督位置追踪依赖关系，并将剩余工作分配到多个GPU；当上层仅通过共享KV读取上下文时，LossSlice 在保留所有参数梯度的同时，仅更新这些层中的监督位置。在 Gemma-4-E4B 上，该方法使三个epoch的微调在搜索任务上比全量训练加速1.47倍，在编码任务上加速1.37倍，并将在线GRPO策略更新加速1.20倍。当上层还交换局部状态时，对远距离上下文的敏感性依然存在；在 DeepSeek-V4.1-Flash 上，重放一个窗口可消除因省略局部历史导致的94%的工具后预测分歧，并使32K LoRA更新比全量训练加速1.54倍。",
+    "norm_url": "https://arxiv.org/abs/2612.46746"
   },
   {
     "id": "20261230-robota-pd-compressing-reasoning-and-acce-8228a1",

@@ -1,0 +1,26 @@
+{
+  "id": "20261231-think-long-read-once-reasoning-models-st-163b7b",
+  "url": "https://arxiv.org/abs/2612.46915",
+  "title_en": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+  "title_zh": "推理模型仍受输入规模拖累：长思考、单次读取的代价",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.46915",
+  "published": "2026-12-29T16:44:55Z",
+  "fetched_at": "2026-12-31T00:03:16Z",
+  "type": "paper",
+  "category": "performance",
+  "tags": [
+    "llm",
+    "reasoning",
+    "kv-cache",
+    "attention",
+    "multi-hop"
+  ],
+  "image": null,
+  "summary_en": "The paper analyzes why reasoning models, despite long chains of thought, freeze their key-value cache after prefill and read the prompt only once. Across four reasoning models, adding candidate facts reduces multi-hop accuracy by 10.4–24.0 percentage points; length- and position-matched controls recover 9.4–15.9 points, indicating the drop stems from candidate count rather than sequence length. Attention attribution and a Gaussian scaling law trace the decay to cumulative background dilution from ordinary distractors outweighing the worst rival, and once a distractor leads, uniform sharpening provably fails. Refreshing all-layer keys and values for just the 0.23% of rows mentioned mid-trace realigns queries and keys across layers, repairing 86.6% of misreads with zero cache growth, versus 3.1% for in-place overwrites without suffix replay. The findings extend to Wikipedia prose and non-templated MuSiQue, where frozen retrieval heads route sparse paragraph repair without entity matching; a training-free online probe shows trigger lag and replay cost limit external patching, motivating native in-loop refresh during decoding.",
+  "summary_zh": "该研究分析了推理模型尽管进行长链思考，却在预填充（prefill）后冻结键值缓存、仅读取一次输入的问题。在四个推理模型上，增加候选事实使多跳准确率下降10.4–24.0个百分点；匹配长度和目标位置的控制实验恢复了9.4–15.9个百分点的汇总准确率，表明性能下降源于候选数量而非序列长度。注意力归因和高斯缩放定律将这种衰减归因于大量普通干扰项造成的累积背景稀释压过了最强竞争者，且一旦干扰项领先，均匀锐化被证明会失效。仅对推理轨迹中途提及的0.23%行刷新所有层的键和值，即可跨层重新对齐查询与键，在零缓存增长下修复86.6%的误读，而无后缀重放的原地覆盖仅修复3.1%。冻结缓存稀释和有状态刷新同样适用于维基百科文本及非模板化MuSiQue数据集，其中冻结的检索头无需实体匹配即可路由稀疏段落修复；一个免训练的在线探针表明触发延迟和重放成本限制了外部修补，从而推动在解码过程中进行原生循环内刷新。",
+  "content_en": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length. Attention attribution and a Gaussian scaling law trace this decay to cumulative background dilution from many ordinary distractors outweighing the worst rival; once a distractor leads, uniform sharpening provably fails. Refreshing all-layer keys and values on just the 0.23% of rows mentioned mid-trace realigns queries and keys across layers and repairs 86.6% of misreads at zero cache growth, versus only 3.1% for in-place overwrites without suffix replay. Frozen-cache dilution and stateful refresh extend to Wikipedia prose; on non-templated MuSiQue, frozen retrieval heads route sparse paragraph repair without entity matching. A training-free online probe shows that trigger lag and replay cost cap external patching, motivating native in-loop refresh during decoding.",
+  "content_zh": "推理模型在长思维链上消耗大量计算，却在预填充后将输入键值缓存冻结，仅读取一次提示。在四个推理模型上，加入候选事实使多跳准确率下降 10.4-24.0 个百分点。匹配长度和目标位置的对照实验恢复了 9.4-15.9 个百分点的汇总准确率，表明下降源于候选数量而非长度。注意力归因和高斯缩放定律将这种衰减追溯到大量普通干扰项累积的背景稀释超过了最强的竞争项；一旦某个干扰项领先，均匀锐化可证明会失效。仅在思维链中途提及的 0.23% 的行上刷新所有层的键和值，可在各层之间重新对齐查询与键，并在缓存零增长的情况下修复 86.6% 的误读，而不带后缀重放的原地覆写仅修复 3.1%。冻结缓存稀释与有状态刷新可扩展到 Wikipedia 散文；在非模板化的 MuSiQue 上，冻结的检索头无需实体匹配即可引导稀疏段落修复。一种免训练的在线探针表明，触发延迟和重放成本限制了外部修补，这促使在解码期间进行原生的循环内刷新。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20261231-lossslice-decoupling-context-access-from-d36ab4",
+  "url": "https://arxiv.org/abs/2612.46746",
+  "title_en": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+  "title_zh": "LossSlice：在共享KV Transformer中解耦上下文访问与Token更新",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.46746",
+  "published": "2026-12-29T14:58:07Z",
+  "fetched_at": "2026-12-31T00:03:12Z",
+  "type": "paper",
+  "category": "technique",
+  "tags": [
+    "training-efficiency",
+    "shared-kv",
+    "transformer",
+    "fine-tuning",
+    "grpo"
+  ],
+  "image": null,
+  "summary_en": "LossSlice is a training method for Shared-KV Transformers that decouples context access from token updates. It traces dependencies from supervised positions and distributes remaining work across GPUs; when upper layers read context solely through shared KV, it preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, it speeds up three epochs of fine-tuning by 1.47x on search and 1.37x on coding over full training, and accelerates online GRPO policy updates by 1.20x. When upper layers also exchange local states, sensitivity to distant context persists; on DeepSeek-V4.1-Flash, replaying one window removes 94% of post-tool prediction divergence caused by omitting local history and speeds up 32K LoRA updates by 1.54x over full training.",
+  "summary_zh": "LossSlice 是一种针对共享KV Transformer的训练方法，将上下文访问与Token更新解耦。它从监督位置追踪依赖关系，并将剩余工作分配到多个GPU；当上层仅通过共享KV读取上下文时，LossSlice 在保留所有参数梯度的同时，仅更新这些层中的监督位置。在 Gemma-4-E4B 上，该方法使三个epoch的微调在搜索任务上比全量训练加速1.47倍，在编码任务上加速1.37倍，并将在线GRPO策略更新加速1.20倍。当上层还交换局部状态时，对远距离上下文的敏感性依然存在；在 DeepSeek-V4.1-Flash 上，重放一个窗口可消除因省略局部历史导致的94%的工具后预测分歧，并使32K LoRA更新比全量训练加速1.54倍。",
+  "content_en": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV, LossSlice preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, this speeds up three epochs of fine-tuning by $1.47\\times$ on search and $1.37\\times$ on coding over full training. It also accelerates online GRPO policy updates by $1.20\\times$. When upper layers also exchange local states, sensitivity to distant context persists even as the influence of local connections decays with distance. On DeepSeek-V4.1-Flash, replaying one window removes 94% of the post-tool prediction divergence caused by omitting local history and speeds up 32K LoRA updates by $1.54\\times$ over full training. Our results suggest that looped Transformers can add depth at low training cost by repeating read-only layers under sparse supervision.",
+  "content_zh": "在多轮智能体训练中，短动作与长工具输出交替出现。在两个智能体语料库中，只有 9--15% 的位置对损失有贡献，但后续预测可能依赖整个前文上下文。我们表明，保留对该上下文的访问并不需要在每一层的每个位置都进行更新。在 Shared-KV Transformers 中，上层可以读取下层计算出的键和值（KV）。我们提出 LossSlice，它从监督位置追踪依赖关系，并将剩余工作分配到各 GPU 上。当上层仅通过共享 KV 读取上下文时，LossSlice 在仅更新这些层中监督位置的同时，保留所有参数梯度。在 Gemma-4-E4B 上，与完整训练相比，这将三个 epoch 的微调在搜索任务上加速 $1.47\\times$，在编码任务上加速 $1.37\\times$。它还将在线 GRPO 策略更新加速 $1.20\\times$。当上层还交换局部状态时，即使局部连接的影响随距离衰减，对远距离上下文的敏感性仍然存在。在 DeepSeek-V4.1-Flash 上，重放一个窗口消除了因省略局部历史而导致的 94% 的工具调用后预测分歧，并将 32K LoRA 更新相比完整训练加速 $1.54\\times$。我们的结果表明，循环 Transformer 可以通过在稀疏监督下重复只读层，以较低的训练成本增加深度。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

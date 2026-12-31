@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T22:05:50Z",
+  "checked_at": "2026-12-31T00:00:35Z",
   "sources": {
     "OpenAI": {
       "in_window": 0,
@@ -42,7 +42,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -78,7 +78,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -91,28 +91,28 @@
     },
     "MarkTechPost": {
       "in_window": 10,
-      "latest_published": "2026-12-30T18:15:29Z",
-      "unchanged_since": "2026-12-30T22:05:50Z",
+      "latest_published": "2026-12-30T22:40:23Z",
+      "unchanged_since": "2026-12-31T00:00:35Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
         "去重": 8,
-        "初筛": 1,
-        "送审": 1,
-        "通过精筛": 1,
-        "入选": 1,
-        "入库": 1
+        "初筛": 0,
+        "送审": 0,
+        "通过精筛": 0,
+        "入选": 0,
+        "入库": 0
       }
     },
     "VentureBeat AI": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 69,
+      "consecutive_errors": 70,
       "error": "HTTP 429",
       "alerts": [
-        "连续 69 次采集异常",
+        "连续 70 次采集异常",
         "22 天未发现更新"
       ],
       "stages": {
@@ -157,15 +157,15 @@
       }
     },
     "Simon Willison": {
-      "in_window": 13,
+      "in_window": 12,
       "latest_published": "2026-12-30T12:44:22Z",
       "unchanged_since": "2026-12-30T22:05:50Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 13,
-        "初筛": 8,
+        "去重": 12,
+        "初筛": 7,
         "送审": 2,
         "通过精筛": 0,
         "入选": 0,
@@ -228,15 +228,15 @@
     },
     "AWS Machine Learning": {
       "in_window": 10,
-      "latest_published": "2026-12-30T19:26:23Z",
-      "unchanged_since": "2026-12-30T22:05:50Z",
+      "latest_published": "2026-12-30T23:30:18Z",
+      "unchanged_since": "2026-12-31T00:00:35Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
         "去重": 10,
         "初筛": 10,
-        "送审": 5,
+        "送审": 6,
         "通过精筛": 0,
         "入选": 0,
         "入库": 0
@@ -249,7 +249,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "8 天未发现更新"
+        "9 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -460,9 +460,9 @@
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 2,
-        "初筛": 2,
-        "送审": 2,
+        "去重": 1,
+        "初筛": 1,
+        "送审": 1,
         "通过精筛": 1,
         "入选": 1,
         "入库": 1
@@ -575,35 +575,35 @@
       }
     },
     "arXiv": {
-      "in_window": 201,
+      "in_window": 0,
       "latest_published": "2026-12-29T17:50:29Z",
       "unchanged_since": "2026-12-30T22:05:50Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [],
       "stages": {
-        "去重": 186,
-        "初筛": 185,
-        "送审": 10,
-        "通过精筛": 7,
-        "入选": 3,
-        "入库": 3
+        "去重": 0,
+        "初筛": 0,
+        "送审": 0,
+        "通过精筛": 0,
+        "入选": 0,
+        "入库": 0
       }
     },
     "Hugging Face Daily Papers": {
       "in_window": 88,
       "latest_published": "2026-12-29T18:44:12Z",
       "unchanged_since": "2026-12-30T22:05:50Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [],
       "stages": {
-        "去重": 74,
-        "初筛": 73,
-        "送审": 10,
-        "通过精筛": 3,
-        "入选": 1,
-        "入库": 1
+        "去重": 84,
+        "初筛": 83,
+        "送审": 11,
+        "通过精筛": 4,
+        "入选": 2,
+        "入库": 2
       }
     }
   }
