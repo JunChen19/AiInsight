@@ -1,0 +1,26 @@
+{
+  "id": "20261231-visioncoder-reinforcing-physical-underst-d780a0",
+  "url": "https://arxiv.org/abs/2612.48731",
+  "title_en": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+  "title_zh": "VisionCoder：通过将世界重建为可执行代码来强化物理理解",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.48731",
+  "published": "2026-12-30T16:04:31Z",
+  "fetched_at": "2026-12-31T23:54:06Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "mllm",
+    "rl",
+    "3d-reconstruction",
+    "robotics",
+    "model-release"
+  ],
+  "image": null,
+  "summary_en": "VisionCoder introduces 'Code as Generator,' a paradigm where a multimodal LLM reconstructs an interactive 3D object from video as an executable simulation program, verified in a physics engine for feasibility, appearance, and dynamics without human labels, reference code, or robot trajectories. The authors build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped SFT and agentic RL with frozen vision encoder and projector. Trained only on single-object reconstruction, it transfers zero-shot to three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; improving spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and boosting robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points with up to 43% fewer reasoning tokens. Ablations confirm physics-grounded interaction drives scalable physical understanding.",
+  "summary_zh": "VisionCoder 提出“Code as Generator”范式：多模态大模型从视频中将交互式 3D 物体重建为可执行仿真程序，并在物理引擎中执行以验证可行性、外观与动力学，无需人工标注、参考代码或机器人轨迹。作者构建了包含 1,309 个类别、6,311 个交互式物体的 VisionCoder-Sim 数据集，并以 Qwen4-35B-A3B 为基础，通过自举监督微调（SFT）与智能体强化学习（RL）训练 VisionCoder，同时冻结视觉编码器与投影器。仅用单物体重建训练，模型即可零样本迁移至三个未见领域：在 3DHarnessBench 上将 Chamfer 距离降低 37%、SigLIP2 提升至 0.922；在 VSI-Bench 与 MMSI-Bench 上空间问答分别提升 3.4 和 2.5 个百分点；在 RoboTwin 2.0、RoboDojo 与 RoboCasa365 上机器人操作最高提升 5.2 分，推理 token 最多减少 43%。消融实验证实，基于物理的交互是驱动可扩展物理理解的关键。",
+  "content_en": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories. We build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped supervised fine-tuning (SFT) and agentic reinforcement learning (RL), keeping the vision encoder and projector frozen. Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens. Ablations over training stages and rewards confirm that physics-grounded interaction drives scalable physical understanding.",
+  "content_zh": "当前，增强多模态大语言模型（MLLM）物理理解的方法主要有两条路线：物理问答（QA）训练和智能体机器人训练。前者易于扩展，但缺乏物理交互；后者能够实现物理交互，却将监督信号与特定具身形态、场景和任务绑定，限制了泛化能力和可扩展性。我们通过 Code as Generator 弥合这一差距，该范式让 MLLM 从视频中重建可交互的 3D 物体，并将其表示为可执行的仿真程序。在物理引擎中执行该程序可验证其可行性、外观和动力学特性，从而增强模型对物理空间以及真实世界物体在交互下行为的理解。这一方法仅依赖 3D 资产即可扩展，无需人工标注、参考代码或机器人轨迹。我们构建了 VisionCoder-Sim（涵盖 1,309 个类别的 6,311 个可交互物体），并通过自举监督微调（SFT）和智能体强化学习（RL）从 Qwen4-35B-A3B 训练得到 VisionCoder，同时保持视觉编码器和投影器冻结。仅基于单物体重建训练，VisionCoder 即可零样本迁移至三个未见领域：将 3DHarnessBench 的 Chamfer 距离降低 37%，并将 SigLIP2 提升至 0.922；在 VSI-Bench 和 MMSI-Bench 上的空间问答分别提升 3.4 和 2.5 个百分点；在 RoboTwin 2.0、RoboDojo 和 RoboCasa365 上的机器人操作性能最高提升 5.2 分，同时推理 token 数最多减少 43%。针对训练阶段和奖励的消融实验证实，基于物理的交互能够驱动可扩展的物理理解。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

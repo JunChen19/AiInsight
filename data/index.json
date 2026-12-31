@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261231-grok-5-and-river-1-base-d1e01d",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "title_en": "Grok 5 and River-1-Base",
+    "title_zh": "Grok 5 与 River-1-Base 同日发布",
+    "source_name": "Simon Willison",
+    "published": "2026-12-31T23:33:36Z",
+    "fetched_at": "2026-12-31T23:53:58Z",
+    "type": "blog",
+    "category": "model-release",
+    "tags": [
+      "model-release",
+      "open-weight",
+      "llm",
+      "training-compute",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "On December 31, 2026, SpaceX Super Intelligence announced Grok 5, a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens using 220,000 NVIDIA GPUs over 11 days. The model is in closed beta and scores 60 on Artificial Analysis, 25 points above Grok 4.7, with median rack power at 86% of rated capacity. Separately, River released River-1-Base, a 2.66T-parameter open-weight model with 52.8B active parameters and 1M context, built by a team of 4 in about 60 days using roughly 1.38M GB300 GPU-hours, costing about $7.5M at market rates. Both releases provide unusual transparency about training compute.",
+    "summary_zh": "2026年12月31日，SpaceX Super Intelligence 发布 Grok 5，这是一个 1.8 万亿参数的循环 Transformer 模型，使用 22 万块 NVIDIA GPU 训练 11 天，训练数据量 100 万亿 token。该模型目前处于封闭测试，Artificial Analysis 评分为 60，比 Grok 4.7 高 25 分，训练期间机架中位功耗达到额定功率的 86%。同日，River 发布 River-1-Base，这是一个 2.66 万亿参数的开源权重模型，激活参数 52.8B，上下文长度 1M，由 4 人团队在约 60 天内使用 NVIDIA GB300 GPU 完成，总消耗约 138 万 GB300 GPU 小时，按市场价计算成本约 750 万美元。两家实验室都罕见地公开了训练算力细节。",
+    "norm_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1"
+  },
+  {
     "id": "20261231-cmu-s-latent-space-programming-lifts-min-d88657",
     "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
     "title_en": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
@@ -42,6 +64,50 @@
     "summary_en": "Alibaba's Qwen team released Qwen-Audio-4, a family of three hosted speech models: Qwen-Audio-4-Live for real-time full-duplex conversation, Qwen-Audio-4-ASR for transcription across 153 languages, and Qwen-Audio-4-TTS for speech generation in 138 languages and 24 dialects. Live pairs a foreground speech model with a background reasoning model and supports three delegation modes (none, responses, client), with a Standby mode halving the session rate during idle periods. TTS ranks first on two Artificial Analysis boards with 1,370 Elo on Provider Voice and 1,274 Elo on Controlled Voice cloning, while Live's 5-of-6 full-duplex benchmark lead is self-reported by Alibaba. ASR reports a 42.2% lower average error rate across 16 major languages versus its previous generation. All models are API-only with no downloadable weights; Live costs $0.039 per active minute and $0.0195 per standby minute.",
     "summary_zh": "阿里巴巴 Qwen 团队发布 Qwen-Audio-4 系列，包含三款托管语音模型：支持实时全双工对话的 Qwen-Audio-4-Live、覆盖 153 种语言的 Qwen-Audio-4-ASR，以及支持 138 种语言和 24 种方言的 Qwen-Audio-4-TTS。Live 采用前台语音模型加后台推理模型的架构，提供 none、responses、client 三种委派模式，Standby 模式可在空闲时将会话费率减半。TTS 在 Artificial Analysis 两个榜单排名第一，Provider Voice 得分 1,370 Elo，Controlled Voice 克隆得分 1,274 Elo；Live 在 6 项全双工指标中 5 项第一的结果为阿里自报。ASR 在 16 种主要语言上的平均错误率较上一代降低 42.2%。三款模型仅通过 API 提供，无公开可下载权重；Live 活跃会话每分钟 0.039 美元，待机每分钟 0.0195 美元。",
     "norm_url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts"
+  },
+  {
+    "id": "20261231-meta-rubrics-learning-to-discover-rubric-7cffa4",
+    "url": "https://arxiv.org/abs/2612.49083",
+    "title_en": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+    "title_zh": "Meta-Rubrics：在部署时学习发现评分标准以实现高效任务适应",
+    "source_name": "arXiv",
+    "published": "2026-12-30T18:41:28Z",
+    "fetched_at": "2026-12-31T23:54:02Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "reward-model",
+      "llm",
+      "rubric",
+      "task-adaptation"
+    ],
+    "image": null,
+    "summary_en": "Meta-Rubrics is a framework for reward discovery in open-ended LLM agent tasks where no task-specific evaluator exists. It infers a reward function as a natural-language rubric using a rubric generator and an LLM judge, which are jointly optimized with RL over branched rollouts so induced scores recover oracle reward orderings on held-out trajectories. At deployment, the inferred reward ranks candidate responses or supplies a signal for lightweight policy optimization. Evaluated on Human-LM user simulation and data curation for an unseen task under a fixed fine-tuning budget, it outperforms non-oracle baselines including in-context learning, evolutionary search, and rubric-based fine-tuning.",
+    "summary_zh": "Meta-Rubrics 是一个面向开放式 LLM 智能体任务的奖励发现框架，适用于任务目标不明确且没有任务专用评估器的场景。该框架通过评分标准生成器（rubric generator）和 LLM 评判器（judge）推断以自然语言评分标准表示的奖励函数，二者在分支 rollout 上通过强化学习（RL）联合优化，使诱导分数在留出轨迹上恢复 oracle 奖励排序。部署时，推断出的奖励可用于对候选响应排序，或为轻量级策略优化提供信号。在 Human-LM 用户模拟和固定微调预算下的未见任务数据筛选两个设置中，Meta-Rubrics 均优于上下文学习、进化搜索和基于评分标准的微调等非 oracle 适应基线。",
+    "norm_url": "https://arxiv.org/abs/2612.49083"
+  },
+  {
+    "id": "20261231-visioncoder-reinforcing-physical-underst-d780a0",
+    "url": "https://arxiv.org/abs/2612.48731",
+    "title_en": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "title_zh": "VisionCoder：通过将世界重建为可执行代码来强化物理理解",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-30T16:04:31Z",
+    "fetched_at": "2026-12-31T23:54:06Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "mllm",
+      "rl",
+      "3d-reconstruction",
+      "robotics",
+      "model-release"
+    ],
+    "image": null,
+    "summary_en": "VisionCoder introduces 'Code as Generator,' a paradigm where a multimodal LLM reconstructs an interactive 3D object from video as an executable simulation program, verified in a physics engine for feasibility, appearance, and dynamics without human labels, reference code, or robot trajectories. The authors build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped SFT and agentic RL with frozen vision encoder and projector. Trained only on single-object reconstruction, it transfers zero-shot to three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; improving spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and boosting robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points with up to 43% fewer reasoning tokens. Ablations confirm physics-grounded interaction drives scalable physical understanding.",
+    "summary_zh": "VisionCoder 提出“Code as Generator”范式：多模态大模型从视频中将交互式 3D 物体重建为可执行仿真程序，并在物理引擎中执行以验证可行性、外观与动力学，无需人工标注、参考代码或机器人轨迹。作者构建了包含 1,309 个类别、6,311 个交互式物体的 VisionCoder-Sim 数据集，并以 Qwen4-35B-A3B 为基础，通过自举监督微调（SFT）与智能体强化学习（RL）训练 VisionCoder，同时冻结视觉编码器与投影器。仅用单物体重建训练，模型即可零样本迁移至三个未见领域：在 3DHarnessBench 上将 Chamfer 距离降低 37%、SigLIP2 提升至 0.922；在 VSI-Bench 与 MMSI-Bench 上空间问答分别提升 3.4 和 2.5 个百分点；在 RoboTwin 2.0、RoboDojo 与 RoboCasa365 上机器人操作最高提升 5.2 分，推理 token 最多减少 43%。消融实验证实，基于物理的交互是驱动可扩展物理理解的关键。",
+    "norm_url": "https://arxiv.org/abs/2612.48731"
   },
   {
     "id": "20261230-inclusionai-llada3-0-air-preview-model-w-773f09",

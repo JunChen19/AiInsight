@@ -1,0 +1,26 @@
+{
+  "id": "20261231-meta-rubrics-learning-to-discover-rubric-7cffa4",
+  "url": "https://arxiv.org/abs/2612.49083",
+  "title_en": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+  "title_zh": "Meta-Rubrics：在部署时学习发现评分标准以实现高效任务适应",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.49083",
+  "published": "2026-12-30T18:41:28Z",
+  "fetched_at": "2026-12-31T23:54:02Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "reward-model",
+    "llm",
+    "rubric",
+    "task-adaptation"
+  ],
+  "image": null,
+  "summary_en": "Meta-Rubrics is a framework for reward discovery in open-ended LLM agent tasks where no task-specific evaluator exists. It infers a reward function as a natural-language rubric using a rubric generator and an LLM judge, which are jointly optimized with RL over branched rollouts so induced scores recover oracle reward orderings on held-out trajectories. At deployment, the inferred reward ranks candidate responses or supplies a signal for lightweight policy optimization. Evaluated on Human-LM user simulation and data curation for an unseen task under a fixed fine-tuning budget, it outperforms non-oracle baselines including in-context learning, evolutionary search, and rubric-based fine-tuning.",
+  "summary_zh": "Meta-Rubrics 是一个面向开放式 LLM 智能体任务的奖励发现框架，适用于任务目标不明确且没有任务专用评估器的场景。该框架通过评分标准生成器（rubric generator）和 LLM 评判器（judge）推断以自然语言评分标准表示的奖励函数，二者在分支 rollout 上通过强化学习（RL）联合优化，使诱导分数在留出轨迹上恢复 oracle 奖励排序。部署时，推断出的奖励可用于对候选响应排序，或为轻量级策略优化提供信号。在 Human-LM 用户模拟和固定微调预算下的未见任务数据筛选两个设置中，Meta-Rubrics 均优于上下文学习、进化搜索和基于评分标准的微调等非 oracle 适应基线。",
+  "content_en": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimized with RL over branched rollouts so that induced scores recover oracle reward orderings on held-out trajectories. At deployment time, this inferred reward can rank candidate responses or supply a signal for lightweight policy optimization with RL. We evaluate Meta-Rubrics on user simulation in Human-LM and curating data for a language model for an unseen task with a fixed fine-tuning budget. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
+  "content_zh": "大型语言模型（LLM）智能体正越来越多地部署在开放式环境中，这些环境中的任务目标定义不充分，且没有针对特定任务的评估器。强化学习（RL）和推理时搜索已在数学和编程等可验证领域带来了显著提升，但这些提升依赖于验证-生成（VG）差距：检查一个解比生成一个解更容易。然而，在开放式任务中，这一差距无法被假定存在，因为验证器必须首先推断什么才算成功。这引出了一个核心问题：智能体能否在部署时通过少量环境交互构建或扩大这样的差距，并利用这一差距来辅助策略适应？我们将此表述为奖励发现设定，并提出一个框架 Meta-Rubrics，它推断出一个以自然语言评分标准表示的奖励函数，该函数能够在部署时准确分配信用以指导策略行为。在该框架中，评分标准生成器推断任务特定的评估标准，LLM 评判器应用这些标准为候选轨迹生成标量分数和标准级反馈。生成器和评判器通过基于分支展开的 RL 进行联合优化，使得诱导出的分数能够在留出轨迹上恢复 oracle 奖励排序。在部署时，这一推断出的奖励可以对候选响应进行排序，或为基于 RL 的轻量级策略优化提供信号。我们在 Human-LM 中的用户模拟以及为未见任务在固定微调预算下整理语言模型数据这两个场景中评估了 Meta-Rubrics。在这两种设定下，Meta-Rubrics 均优于最高的非 oracle 适应方法，如上下文学习、进化搜索和基于评分标准的微调基线。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
