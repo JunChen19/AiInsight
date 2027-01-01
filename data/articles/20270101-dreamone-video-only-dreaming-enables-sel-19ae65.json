@@ -1,0 +1,26 @@
+{
+  "id": "20270101-dreamone-video-only-dreaming-enables-sel-19ae65",
+  "url": "https://arxiv.org/abs/2612.51192",
+  "title_en": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+  "title_zh": "DreamOne：仅视频 dreaming 实现自改进的统一世界-动作模型",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.51192",
+  "published": "2026-12-31T18:58:47Z",
+  "fetched_at": "2027-01-01T22:16:03Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "world-action-model",
+    "video-generation",
+    "self-improvement",
+    "robotic-manipulation",
+    "test-time-adaptation"
+  ],
+  "image": null,
+  "summary_en": "DreamOne is a test-time self-improvement framework for unified world-action models (WAMs) that leverages video generation and understanding for self-rewarded video dreaming. It generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts, which are then incorporated into test-time finetuning without additional action demonstrations or physical interactions. Experiments in simulation and real-world Franka manipulation show substantial improvements in generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. The work also shows that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels.",
+  "summary_zh": "DreamOne 是一个面向统一世界-动作模型（WAM）的测试时自改进框架，利用视频生成与理解能力进行自奖励的视频 dreaming。它针对未见任务生成想象的未来轨迹，并通过视频理解评估和筛选成功的 rollout，随后将这些视频纳入测试时微调，无需额外动作演示或物理交互。在仿真和真实 Franka 操作实验表明，DreamOne 在保留现有能力的同时显著提升了对未见任务的泛化能力，迭代自改进可带来进一步提升。研究还表明，仅视频训练展现出良好的扩展行为，并能在无动作标签的情况下实现高效适配。",
+  "content_en": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+  "content_zh": "我们旨在充分释放世界-动作模型（WAMs）的潜力，将其丰富的物理交互视频知识与语言基础迁移至机器人动作，尤其是泛化到未见任务。我们的方法基于两点洞见：(1) 使 WAMs 适应于想象成功的视频未来，也能改进其动作预测；(2) 想象视频的正确性比动作的正确性更容易评估，因为它可以通过多模态理解直接评估，而无需物理执行。基于这些洞见，我们提出 DreamOne，一个测试时自我改进框架，利用统一 WAMs 的视频生成与理解能力进行自奖励视频 dreaming。具体而言，DreamOne 为未见任务生成想象的未来轨迹，并使用视频理解来评估和选择成功的 rollout。这些被选中的视频随后被纳入测试时微调，无需额外的动作示范或物理交互。在仿真和真实世界 Franka 操作中的大量实验表明，DreamOne 显著提升了对未见任务的泛化能力，同时保留了现有能力，并且通过迭代自我改进获得进一步提升。我们进一步表明，仅视频训练展现出有利的缩放行为，并支持无需动作标签的高效适应，这为训练超越 WAMs 的通用多模态模型指明了一个有前景的方向。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

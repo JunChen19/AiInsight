@@ -1,0 +1,26 @@
+{
+  "id": "20270101-teaching-llms-to-know-what-they-don-t-kn-f3d496",
+  "url": "https://arxiv.org/abs/2612.50123",
+  "title_en": "Teaching LLMs to Know What They Don't Know Before They Try",
+  "title_zh": "RLCC：让LLM在作答前先评估自身置信度",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.50123",
+  "published": "2026-12-31T09:30:22Z",
+  "fetched_at": "2027-01-01T22:16:18Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "confidence-calibration",
+    "llm",
+    "reasoning",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces Reinforcement Learning with Confidence Calibration (RLCC), a training framework that teaches LLMs to output well-calibrated confidence scores alongside their reasoning. The key insight is that LLMs can learn to assess their likelihood of solving a problem before generating any solution, mirroring human intuitive judgment. A group-level L1 confidence reward is introduced and proven to be a proper scoring rule, ensuring truthful confidence reporting is optimal. Experiments across two model families (1.5B–32B parameters) and six reasoning benchmarks show RLCC improves both reasoning and calibration, reducing Expected Calibration Error by up to 65% relative to base models and 51% relative to standard RL baselines, while before-answer confidence enables more efficient inference in routing and cascading scenarios.",
+  "summary_zh": "本文提出强化学习与置信度校准（RLCC）训练框架，使大语言模型在推理过程中同时输出校准良好的置信度分数。其核心洞察是模型可在生成解答前评估自己解决该问题的可能性，类似人类初读问题时的直觉判断。作者引入组级L1置信度奖励并证明其为恰当评分规则，保证如实报告置信度是最优策略。在1.5B至32B参数的两个模型家族和六个推理基准上的实验表明，RLCC同时提升推理能力与校准质量，相比基座模型将期望校准误差（ECE）最多降低65%，相比标准RL基线降低51%；且作答前置信度在路由与级联场景中可实现更高效推理。",
+  "content_en": "Large language models (LLMs) frequently produce confident yet incorrect answers, particularly after reinforcement learning (RL) post-training. Existing confidence calibration methods either require costly repeated sampling or couple confidence estimation with answer generation, limiting their practical applicability. In this paper, we propose Reinforcement Learning with Confidence Calibration (RLCC), a training framework that teaches LLMs to produce well-calibrated confidence scores alongside their reasoning. Our key insight is that LLMs can learn to assess their likelihood of solving a problem before generating any solution---mirroring the human ability to form an intuitive judgment upon first reading a question. We introduce a group-level L1 confidence reward and prove it is a proper scoring rule, guaranteeing that truthful confidence reporting is optimal. Through a systematic study of confidence placement---before versus after the answer---we show that before-answer confidence achieves calibration quality competitive with after-answer confidence while enabling more efficient inference in routing and cascading scenarios. Extensive experiments across two model families (1.5B--32B parameters) and six reasoning benchmarks demonstrate that RLCC simultaneously improves reasoning ability and calibration, reducing Expected Calibration Error by up to 65% relative to base models (51% relative to standard RL baselines).",
+  "content_zh": "大型语言模型（LLMs）经常给出自信但错误的答案，尤其是在强化学习（RL）后训练之后。现有的置信度校准方法要么需要昂贵的重复采样，要么将置信度估计与答案生成耦合在一起，限制了其实际适用性。在本文中，我们提出了带置信度校准的强化学习（RLCC），这是一个训练框架，教会 LLMs 在推理的同时给出校准良好的置信度分数。我们的关键洞见是，LLMs 可以学会在生成任何解答之前评估自己解决某个问题的可能性——这模仿了人类在初次阅读问题时形成直觉判断的能力。我们引入了一种组级 L1 置信度奖励，并证明它是一种恰当评分规则，从而保证如实报告置信度是最优的。通过对置信度放置位置——答案之前与答案之后——的系统研究，我们表明，答案前置信度所达到的校准质量可与答案后置信度相媲美，同时在路由和级联场景中实现更高效的推理。在两个模型家族（1.5B--32B 参数）和六个推理基准上的大量实验表明，RLCC 同时提升了推理能力和校准效果，相对于基础模型将期望校准误差最多降低 65%（相对于标准 RL 基线降低 51%）。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -22,6 +22,94 @@
     "norm_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1"
   },
   {
+    "id": "20270101-dreamone-video-only-dreaming-enables-sel-19ae65",
+    "url": "https://arxiv.org/abs/2612.51192",
+    "title_en": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "title_zh": "DreamOne：仅视频 dreaming 实现自改进的统一世界-动作模型",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-31T18:58:47Z",
+    "fetched_at": "2027-01-01T22:16:03Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "world-action-model",
+      "video-generation",
+      "self-improvement",
+      "robotic-manipulation",
+      "test-time-adaptation"
+    ],
+    "image": null,
+    "summary_en": "DreamOne is a test-time self-improvement framework for unified world-action models (WAMs) that leverages video generation and understanding for self-rewarded video dreaming. It generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts, which are then incorporated into test-time finetuning without additional action demonstrations or physical interactions. Experiments in simulation and real-world Franka manipulation show substantial improvements in generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. The work also shows that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels.",
+    "summary_zh": "DreamOne 是一个面向统一世界-动作模型（WAM）的测试时自改进框架，利用视频生成与理解能力进行自奖励的视频 dreaming。它针对未见任务生成想象的未来轨迹，并通过视频理解评估和筛选成功的 rollout，随后将这些视频纳入测试时微调，无需额外动作演示或物理交互。在仿真和真实 Franka 操作实验表明，DreamOne 在保留现有能力的同时显著提升了对未见任务的泛化能力，迭代自改进可带来进一步提升。研究还表明，仅视频训练展现出良好的扩展行为，并能在无动作标签的情况下实现高效适配。",
+    "norm_url": "https://arxiv.org/abs/2612.51192"
+  },
+  {
+    "id": "20270101-it-takes-two-learning-from-replayed-robo-d9eb24",
+    "url": "https://arxiv.org/abs/2612.51119",
+    "title_en": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "title_zh": "RoboITT：通过主动与被动接管从重放机器人失败中学习",
+    "source_name": "Hugging Face Daily Papers",
+    "published": "2026-12-31T18:41:57Z",
+    "fetched_at": "2027-01-01T22:16:07Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "vla",
+      "robot-learning",
+      "post-training",
+      "failure-replay",
+      "manipulation"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces RoboITT, a post-training method for vision-language-action (VLA) policies that learns from failed robot trials by replaying each failure at two points: a proactive takeover teaches prevention before the first visible error, and a reactive takeover teaches recovery at error onset. The system resets and replays to the selected state, where a frozen policy or program supplies new actions in simulation, or the policy or a human takes over on hardware. Replayed actions and local defects are masked, and training uses the remaining segments alongside demonstrations and earlier corrections, iterating with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise π0.5 success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random; on five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+    "summary_zh": "本文提出 RoboITT，一种针对视觉-语言-动作（VLA）策略的后训练方法，通过在两处重放失败试验来学习：主动接管在首次可见错误前教授预防，被动接管在错误发生时教授恢复。系统重置并重放到选定状态，仿真中由冻结策略或程序提供新动作，硬件上由策略或人类接管。方法屏蔽重放动作和局部缺陷，利用剩余片段连同演示和早期修正进行训练，并用更新后的策略迭代。在 50 个 RoboTwin 2.0 任务上，两轮训练将 π0.5 的成功率在 Clean 上从 70.68% 提升至 83.28%，在 Random 上从 43.74% 提升至 57.14%；在五个物理任务上，平均成功率从 14% 提升至第一轮的 67% 和第二轮的 84%。",
+    "norm_url": "https://arxiv.org/abs/2612.51119"
+  },
+  {
+    "id": "20270101-sign-symmetric-perturbation-credit-for-r-28b35d",
+    "url": "https://arxiv.org/abs/2612.51113",
+    "title_en": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+    "title_zh": "Sign-Symmetric Perturbation Credit：无需 CoT 评分的 RLVR 奖励无关中立性与冲突推理",
+    "source_name": "arXiv",
+    "published": "2026-12-31T18:39:34Z",
+    "fetched_at": "2027-01-01T22:16:11Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "rlvr",
+      "credit-assignment",
+      "llm",
+      "reasoning"
+    ],
+    "image": null,
+    "summary_en": "The paper addresses uniform credit assignment failures in outcome-supervised RLVR under perturbed premises, where prompt-coupled steps are conflated with boilerplate and negative-sample entropy explodes, while CoT grading risks obfuscation. It proves the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and yields zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two model families. The authors introduce sign-symmetric frozen-reference perturbation credit, instantiated as Premise-Lift RLVR, which uses one frozen-reference pass on an unlabelled edit with zero CoT grading, rollouts, or extra weights. Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO, beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B and Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp), while semantic flips and frozen anchoring add directional gains.",
+    "summary_zh": "本文针对结果监督的可验证奖励强化学习（RLVR）在扰动前提下均匀信用分配失效的问题展开研究：该方法将提示耦合步骤与模板化步骤混为一谈，并引发负样本熵爆炸，而思维链（CoT）评分又存在混淆风险。作者证明了零奖励无关偏差定理：在结果无关奖励下，符号对称性是条件优势中立性的充要条件，并给出零期望优化器前同策略梯度（离策略 PPO 裁剪会破坏该性质），同时在两个模型家族上暴露出 150 倍/158 倍的非对称噪声 KL 爆炸。作者提出符号对称的冻结参考扰动信用方法，并以 Premise-Lift RLVR 实例化，仅需对无标签编辑做一次冻结参考前向，无需 CoT 评分、rollout 或额外权重。在四个 4B-8B 模型上的 44 次运行中，Premise-Lift 在 Qwen3-8B 上复现了 +6.4 个百分点的增益（对比 Dr.GRPO，并优于 GRPO 及所有对照），在 Qwen3-4B 上对比 Dr.GRPO 获得 +13.4 个百分点的强增益（对比 GRPO 为方向性增益），在 Llama-3.1-8B 和 Qwen2.5-7B 上增益温和。即使保持语义不变的编辑也能捕获大部分增益（+7.4 个百分点），而语义翻转与冻结锚定则带来方向性增益。",
+    "norm_url": "https://arxiv.org/abs/2612.51113"
+  },
+  {
+    "id": "20270101-scaffolding-compression-not-latent-compo-514e3f",
+    "url": "https://arxiv.org/abs/2612.51096",
+    "title_en": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+    "title_zh": "Scaffolding Compression, Not Latent Composition: 可变循环 Transformer 上的受控 GRPO Token 压缩",
+    "source_name": "arXiv",
+    "published": "2026-12-31T18:32:32Z",
+    "fetched_at": "2027-01-01T22:16:23Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "grpo",
+      "transformer",
+      "reasoning",
+      "token-compression"
+    ],
+    "image": null,
+    "summary_en": "The study tests whether length-penalized GRPO can push a variable-loop transformer (TML-d24-varloop-research, a 26.4B MoE model with 12 looped core layers) to shift sequential reasoning from text into hidden loops. On procedurally generated d-hop pointer chasing, a budget-squeezed L=3 model (R2) uses 30-37% fewer tokens than an identically squeezed L=1 model (R1) while maintaining 95.8-100% accuracy under a 320-token cap where the unconstrained L=3 baseline (R0) truncates. Reducing R2 from L=3 to L=1 at test time re-expands CoT by +63.0%, and extrapolating to L in {5,7} lifts unseen d=16 accuracy from 95.8% to 100.0%. However, transcripts and dual-layer per-loop linear probes rule out latent multi-hop composition: squeezing boosts prompt-end decodability of the start node s0 by +21 pp (letter) and +16 pp (digit) in Loop 2, while future hops s1...s6 remain at chance in every loop. R2 still prints every hop verbally, using extra loops for scaffolding compression (~5 vs. ~9 tokens/hop); despite a ~2.45x per-token decode cost, it runs 3.14x faster than R0 at d=12 but still trails squeezed R1 in wall-clock latency.",
+    "summary_zh": "该研究测试长度惩罚的 GRPO 能否促使可变循环 Transformer（TML-d24-varloop-research，26.4B MoE 模型，含 12 个循环核心层）将顺序推理从文本转移到隐藏循环中。在程序生成的 d 跳指针追踪任务上，预算压缩的 L=3 模型（R2）比同等压缩的 L=1 模型（R1）少用 30-37% 的 token，同时在 320 token 上限下保持 95.8-100% 准确率，而无约束 L=3 基线（R0）会截断。测试时将 R2 从 L=3 降至 L=1 会使 CoT 重新膨胀 +63.0%，而外推到 L∈{5,7} 可将未见过的 d=16 准确率从 95.8% 提升至 100.0%。然而，转录文本和双层逐循环线性探针排除了潜在多跳组合：压缩使 Loop 2 中起始节点 s0 的提示末端可解码性在字母上提升 +21 个百分点、数字上提升 +16 个百分点，而未来跳 s1...s6 在所有循环中均处于随机水平。R2 仍逐跳口头输出，利用额外循环进行脚手架压缩（约 5 vs. 约 9 token/跳）；尽管每 token 解码成本约 2.45 倍，在 d=12 时它比 R0 快 3.14 倍，但在实际耗时延迟上仍落后于压缩的 R1。",
+    "norm_url": "https://arxiv.org/abs/2612.51096"
+  },
+  {
     "id": "20261231-cmu-s-latent-space-programming-lifts-min-d88657",
     "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
     "title_en": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
@@ -42,6 +130,50 @@
     "summary_en": "Carnegie Mellon University researchers introduced Latent Space Programming (LSP), a training-free method in which a frontier LLM writes code to modify a frozen generative model's internal states during generation. For video models, programs can shift encoder features, refine noisy latents, and steer attention patterns, with an LLM iteratively revising code based on outputs. Applied to the 33B dense open-weight MiniMax-H3, LSP raises Physics-IQ Verified image-to-video accuracy from 39.8% to 64.9% and video-to-video from 47.9% to 72.2%, beating prior bests of 55.1% and 66.1% respectively. The team also reports gains in audio, protein folding, cell imaging, and robot policies, though robot cup pickup only reaches 14.25%. Results are self-reported, code is not yet public, and rival baselines used best-of-8 sampling, so comparisons are not like-for-like.",
     "summary_zh": "卡内基梅隆大学（CMU）研究人员提出 Latent Space Programming（LSP），一种无需训练的方法：由前沿 LLM 编写代码，在生成过程中修改冻结生成模型的内部状态。对视频模型而言，程序可偏移编码器特征、精修噪声潜变量并引导注意力模式，LLM 根据输出迭代修改代码。将该方法用于 33B 稠密参数的开放权重 MiniMax-H3 后，Physics-IQ Verified 图生视频准确率从 39.8% 升至 64.9%，视频生视频从 47.9% 升至 72.2%，分别超过此前最佳的 55.1% 和 66.1%。团队还在音频、蛋白质折叠、细胞成像和机器人策略上报告了提升，但机器人抓杯成功率仅达 14.25%。这些结果均为自报，代码尚未公开，且对比基线采用 8 次采样取最优，因此并非同条件比较。",
     "norm_url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3"
+  },
+  {
+    "id": "20270101-credit-assignment-when-rollouts-share-a-3d8bbb",
+    "url": "https://arxiv.org/abs/2612.50673",
+    "title_en": "Credit Assignment When Rollouts Share a Prefix",
+    "title_zh": "当 Rollout 共享前缀时的信用分配",
+    "source_name": "arXiv",
+    "published": "2026-12-31T15:15:46Z",
+    "fetched_at": "2027-01-01T22:16:15Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "grpo",
+      "credit-assignment",
+      "policy-optimization",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "This paper studies group relative policy optimization (GRPO) on fixed rollout trees where multiple endings share a common prefix. It shows that after subtracting the group mean, a draw shared by n of G answers retains only (G-n)/(G-1) of its expected credit under independent sampling, and excluding its descendants from the baseline restores the missing credit if other answers remain. Dividing by the group standard deviation complicates the issue: even with binary rewards, the corrected update need not be a gradient. The authors derive an objective that preserves standardized credit on every unshared token. In a frozen language model, reweighting two starts moves a projected update from 0.424 to 0.584 of the independent reference, close to the predicted 3/7 and 4/7; in training, the correction changes policy movement without establishing an accuracy gain.",
+    "summary_zh": "本文研究固定 rollout 树上的组相对策略优化（GRPO），其中多个回答共享同一前缀。研究表明，减去组均值后，在 G 个回答中被 n 个共享的抽样仅保留独立采样下期望信用的 (G-n)/(G-1)；若从基线中排除其后代且仍有其他回答，则可恢复缺失的信用。除以组标准差会使问题复杂化：即使奖励为二值，修正后的更新也未必是梯度。作者推导出一个目标函数，在每个未共享 token 上保留标准化信用。在冻结语言模型中，仅改变两个起点的权重即可将投影更新从独立参考的 0.424 移至 0.584，接近预测值 3/7 和 4/7；在训练中，该修正改变了策略移动幅度，但未确立准确率提升。",
+    "norm_url": "https://arxiv.org/abs/2612.50673"
+  },
+  {
+    "id": "20270101-teaching-llms-to-know-what-they-don-t-kn-f3d496",
+    "url": "https://arxiv.org/abs/2612.50123",
+    "title_en": "Teaching LLMs to Know What They Don't Know Before They Try",
+    "title_zh": "RLCC：让LLM在作答前先评估自身置信度",
+    "source_name": "arXiv",
+    "published": "2026-12-31T09:30:22Z",
+    "fetched_at": "2027-01-01T22:16:18Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "confidence-calibration",
+      "llm",
+      "reasoning",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "The paper introduces Reinforcement Learning with Confidence Calibration (RLCC), a training framework that teaches LLMs to output well-calibrated confidence scores alongside their reasoning. The key insight is that LLMs can learn to assess their likelihood of solving a problem before generating any solution, mirroring human intuitive judgment. A group-level L1 confidence reward is introduced and proven to be a proper scoring rule, ensuring truthful confidence reporting is optimal. Experiments across two model families (1.5B–32B parameters) and six reasoning benchmarks show RLCC improves both reasoning and calibration, reducing Expected Calibration Error by up to 65% relative to base models and 51% relative to standard RL baselines, while before-answer confidence enables more efficient inference in routing and cascading scenarios.",
+    "summary_zh": "本文提出强化学习与置信度校准（RLCC）训练框架，使大语言模型在推理过程中同时输出校准良好的置信度分数。其核心洞察是模型可在生成解答前评估自己解决该问题的可能性，类似人类初读问题时的直觉判断。作者引入组级L1置信度奖励并证明其为恰当评分规则，保证如实报告置信度是最优策略。在1.5B至32B参数的两个模型家族和六个推理基准上的实验表明，RLCC同时提升推理能力与校准质量，相比基座模型将期望校准误差（ECE）最多降低65%，相比标准RL基线降低51%；且作答前置信度在路由与级联场景中可实现更高效推理。",
+    "norm_url": "https://arxiv.org/abs/2612.50123"
   },
   {
     "id": "20261231-alibaba-qwen-releases-qwen-audio-4-live-254d15",

@@ -1,0 +1,26 @@
+{
+  "id": "20270101-scaffolding-compression-not-latent-compo-514e3f",
+  "url": "https://arxiv.org/abs/2612.51096",
+  "title_en": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+  "title_zh": "Scaffolding Compression, Not Latent Composition: 可变循环 Transformer 上的受控 GRPO Token 压缩",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.51096",
+  "published": "2026-12-31T18:32:32Z",
+  "fetched_at": "2027-01-01T22:16:23Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "grpo",
+    "transformer",
+    "reasoning",
+    "token-compression"
+  ],
+  "image": null,
+  "summary_en": "The study tests whether length-penalized GRPO can push a variable-loop transformer (TML-d24-varloop-research, a 26.4B MoE model with 12 looped core layers) to shift sequential reasoning from text into hidden loops. On procedurally generated d-hop pointer chasing, a budget-squeezed L=3 model (R2) uses 30-37% fewer tokens than an identically squeezed L=1 model (R1) while maintaining 95.8-100% accuracy under a 320-token cap where the unconstrained L=3 baseline (R0) truncates. Reducing R2 from L=3 to L=1 at test time re-expands CoT by +63.0%, and extrapolating to L in {5,7} lifts unseen d=16 accuracy from 95.8% to 100.0%. However, transcripts and dual-layer per-loop linear probes rule out latent multi-hop composition: squeezing boosts prompt-end decodability of the start node s0 by +21 pp (letter) and +16 pp (digit) in Loop 2, while future hops s1...s6 remain at chance in every loop. R2 still prints every hop verbally, using extra loops for scaffolding compression (~5 vs. ~9 tokens/hop); despite a ~2.45x per-token decode cost, it runs 3.14x faster than R0 at d=12 but still trails squeezed R1 in wall-clock latency.",
+  "summary_zh": "该研究测试长度惩罚的 GRPO 能否促使可变循环 Transformer（TML-d24-varloop-research，26.4B MoE 模型，含 12 个循环核心层）将顺序推理从文本转移到隐藏循环中。在程序生成的 d 跳指针追踪任务上，预算压缩的 L=3 模型（R2）比同等压缩的 L=1 模型（R1）少用 30-37% 的 token，同时在 320 token 上限下保持 95.8-100% 准确率，而无约束 L=3 基线（R0）会截断。测试时将 R2 从 L=3 降至 L=1 会使 CoT 重新膨胀 +63.0%，而外推到 L∈{5,7} 可将未见过的 d=16 准确率从 95.8% 提升至 100.0%。然而，转录文本和双层逐循环线性探针排除了潜在多跳组合：压缩使 Loop 2 中起始节点 s0 的提示末端可解码性在字母上提升 +21 个百分点、数字上提升 +16 个百分点，而未来跳 s1...s6 在所有循环中均处于随机水平。R2 仍逐跳口头输出，利用额外循环进行脚手架压缩（约 5 vs. 约 9 token/跳）；尽管每 token 解码成本约 2.45 倍，在 d=12 时它比 R0 快 3.14 倍，但在实际耗时延迟上仍落后于压缩的 R1。",
+  "content_en": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16}). Comparing unconstrained L=3 (R0), budget-squeezed L=1 (R1), and identically squeezed L=3 (R2), R2 uses 30-37% fewer tokens than R1 across depths (93.9 vs. 148.5 at d=12; 129.8 vs. 185.5 at unseen d=16) while holding 95.8-100% accuracy under a 320-token cap where R0 truncates (12.5% at d=12, 0% at d=16). Reducing R2 from L=3 to L=1 at test time re-expands CoT by +63.0% (93.9 to 153.1 tokens at d=12), while extrapolating to L in {5,7} holds d=12 steady and lifts unseen d=16 from 95.8% to 100.0%. Yet transcripts and dual-layer per-loop factored linear probes (400 unseen d=6 prompts; Layers 11 and 17) rule out latent multi-hop composition: squeezing boosts prompt-end decodability of start node s0 by +21 pp letter and +16 pp digit in Loop 2 vs. R0, while future hops s1...s6 stay at chance in every loop. R2 still prints every hop verbally, using extra loops for scaffolding compression (~5 vs. ~9 tokens/hop). Because R2 cuts a constant share of scaffolding while paying ~2.45x per-token decode cost (71.7 vs. 29.3 ms/tok on an A100-40GB), it runs 3.14x faster than R0 (21.12 s to 6.73 s at d=12) and leads on KV-cache footprint, yet still trails squeezed R1 in wall-clock latency (4.35 s vs. 6.73 s).",
+  "content_zh": "可变循环 Transformer 通过在每个 token 上重复一个循环层块 L 次来纵向消耗测试时计算，而非通过更长的思维链（CoT）轨迹横向消耗。人们可能会预期，带长度惩罚的强化学习（RL）会推动多循环模型（L>1）将顺序推理从文本转移到隐藏循环中。我通过在 TML-d24-varloop-research（Thinking Machines Lab 的 26.4B MoE 模型，含 12 个循环核心层）上进行受控 GRPO 来检验这一点，在程序生成的 d 跳有向指针追踪任务（d ∈ {2,4,6,8,12,16}）上固定基础权重、提示、LoRA 布局和随机种子。比较无约束的 L=3（R0）、预算压缩的 L=1（R1）以及同样压缩的 L=3（R2）：在各深度上，R2 使用的 token 数比 R1 少 30-37%（d=12 时为 93.9 对 148.5；未见过的 d=16 时为 129.8 对 185.5），同时在 320 token 上限下保持 95.8-100% 的准确率，而 R0 在该上限下会被截断（d=12 时为 12.5%，d=16 时为 0%）。在测试时将 R2 从 L=3 降至 L=1 会使 CoT 重新扩展 +63.0%（d=12 时从 93.9 增至 153.1 token），而外推到 L ∈ {5,7} 时 d=12 保持稳定，并将未见过的 d=16 从 95.8% 提升至 100.0%。然而，转录文本和双层逐循环分解线性探针（400 条未见过的 d=6 提示；第 11 层和第 17 层）排除了潜在多跳组合：与 R0 相比，压缩使 Loop 2 中起始节点 s0 的提示末端可解码性在字母上提升 +21 pp、在数字上提升 +16 pp，而未来跳 s1...s6 在每个循环中均处于随机水平。R2 仍然逐跳口头输出每一步，利用额外的循环进行脚手架压缩（约 5 对约 9 token/跳）。由于 R2 削减了固定比例的脚手架，同时支付约 2.45 倍的每 token 解码成本（在 A100-40GB 上为 71.7 对 29.3 ms/tok），它比 R0 快 3.14 倍（d=12 时从 21.12 s 降至 6.73 s），并在 KV 缓存占用上领先，但在挂钟延迟上仍落后于压缩后的 R1（4.35 s 对 6.73 s）。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

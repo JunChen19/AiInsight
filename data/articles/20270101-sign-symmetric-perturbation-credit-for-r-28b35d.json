@@ -1,0 +1,26 @@
+{
+  "id": "20270101-sign-symmetric-perturbation-credit-for-r-28b35d",
+  "url": "https://arxiv.org/abs/2612.51113",
+  "title_en": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+  "title_zh": "Sign-Symmetric Perturbation Credit：无需 CoT 评分的 RLVR 奖励无关中立性与冲突推理",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.51113",
+  "published": "2026-12-31T18:39:34Z",
+  "fetched_at": "2027-01-01T22:16:11Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "rlvr",
+    "credit-assignment",
+    "llm",
+    "reasoning"
+  ],
+  "image": null,
+  "summary_en": "The paper addresses uniform credit assignment failures in outcome-supervised RLVR under perturbed premises, where prompt-coupled steps are conflated with boilerplate and negative-sample entropy explodes, while CoT grading risks obfuscation. It proves the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and yields zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two model families. The authors introduce sign-symmetric frozen-reference perturbation credit, instantiated as Premise-Lift RLVR, which uses one frozen-reference pass on an unlabelled edit with zero CoT grading, rollouts, or extra weights. Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO, beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B and Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp), while semantic flips and frozen anchoring add directional gains.",
+  "summary_zh": "本文针对结果监督的可验证奖励强化学习（RLVR）在扰动前提下均匀信用分配失效的问题展开研究：该方法将提示耦合步骤与模板化步骤混为一谈，并引发负样本熵爆炸，而思维链（CoT）评分又存在混淆风险。作者证明了零奖励无关偏差定理：在结果无关奖励下，符号对称性是条件优势中立性的充要条件，并给出零期望优化器前同策略梯度（离策略 PPO 裁剪会破坏该性质），同时在两个模型家族上暴露出 150 倍/158 倍的非对称噪声 KL 爆炸。作者提出符号对称的冻结参考扰动信用方法，并以 Premise-Lift RLVR 实例化，仅需对无标签编辑做一次冻结参考前向，无需 CoT 评分、rollout 或额外权重。在四个 4B-8B 模型上的 44 次运行中，Premise-Lift 在 Qwen3-8B 上复现了 +6.4 个百分点的增益（对比 Dr.GRPO，并优于 GRPO 及所有对照），在 Qwen3-4B 上对比 Dr.GRPO 获得 +13.4 个百分点的强增益（对比 GRPO 为方向性增益），在 Llama-3.1-8B 和 Qwen2.5-7B 上增益温和。即使保持语义不变的编辑也能捕获大部分增益（+7.4 个百分点），而语义翻转与冻结锚定则带来方向性增益。",
+  "content_en": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO; beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B/Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
+  "content_zh": "采用可验证奖励的结果监督强化学习（RLVR）无需评论家即可提升推理能力，但均匀信用分配在前提受扰动时会失效：它将与提示耦合的步骤与样板内容混为一谈，并引发负样本熵爆炸，而对思维链（CoT）进行评分则存在混淆风险。我们做出两项相互交织的贡献。第一，我们证明了零奖励无偏定理：在结果无关奖励下，符号对称性是条件优势中性的必要且充分条件，并给出优化器前在策略梯度的期望为零（离策略 PPO 裁剪会破坏该性质），同时在两个模型族上暴露出 150x/158x 的非对称噪声 KL 爆炸。第二，我们引入符号对称的冻结参考扰动信用（以前提编辑实例化为 Premise-Lift RLVR），通过对未标注编辑执行一次冻结参考前向传播实现（无需 CoT 评分、rollout 或额外权重）。在四个 4B-8B 模型上的 44 次运行中，Premise-Lift 在 Qwen3-8B 上取得可复现的提升（相较 Dr.GRPO +6.4 pp；优于 GRPO 及所有对照），在 Qwen3-4B 上相较 Dr.GRPO 取得显著提升（+13.4 pp；相较 GRPO 为方向性提升），在 Llama-3.1-8B/Qwen2.5-7B 上取得适度提升。即使保持语义不变的编辑也能捕获大部分增益（+7.4 pp）；语义翻转与冻结锚定则带来方向性增益。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

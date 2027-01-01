@@ -1,0 +1,26 @@
+{
+  "id": "20270101-it-takes-two-learning-from-replayed-robo-d9eb24",
+  "url": "https://arxiv.org/abs/2612.51119",
+  "title_en": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+  "title_zh": "RoboITT：通过主动与被动接管从重放机器人失败中学习",
+  "source_name": "Hugging Face Daily Papers",
+  "source_url": "https://arxiv.org/abs/2612.51119",
+  "published": "2026-12-31T18:41:57Z",
+  "fetched_at": "2027-01-01T22:16:07Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "vla",
+    "robot-learning",
+    "post-training",
+    "failure-replay",
+    "manipulation"
+  ],
+  "image": null,
+  "summary_en": "The paper introduces RoboITT, a post-training method for vision-language-action (VLA) policies that learns from failed robot trials by replaying each failure at two points: a proactive takeover teaches prevention before the first visible error, and a reactive takeover teaches recovery at error onset. The system resets and replays to the selected state, where a frozen policy or program supplies new actions in simulation, or the policy or a human takes over on hardware. Replayed actions and local defects are masked, and training uses the remaining segments alongside demonstrations and earlier corrections, iterating with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise π0.5 success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random; on five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+  "summary_zh": "本文提出 RoboITT，一种针对视觉-语言-动作（VLA）策略的后训练方法，通过在两处重放失败试验来学习：主动接管在首次可见错误前教授预防，被动接管在错误发生时教授恢复。系统重置并重放到选定状态，仿真中由冻结策略或程序提供新动作，硬件上由策略或人类接管。方法屏蔽重放动作和局部缺陷，利用剩余片段连同演示和早期修正进行训练，并用更新后的策略迭代。在 50 个 RoboTwin 2.0 任务上，两轮训练将 π0.5 的成功率在 Clean 上从 70.68% 提升至 83.28%，在 Random 上从 43.74% 提升至 57.14%；在五个物理任务上，平均成功率从 14% 提升至第一轮的 67% 和第二轮的 84%。",
+  "content_en": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise $π_{0.5}$ success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+  "content_zh": "一次失败的试验揭示了视觉-语言-动作（VLA）策略的薄弱之处，但并未提供更优动作的示例。我们提出 RoboITT，一种在两个时间点重放失败试验的后训练方法。主动接管在首个可见错误出现之前教授预防；被动接管在错误发生时教授恢复。我们重置并重放到所选状态。在仿真中，由冻结策略或程序提供新动作；在硬件上，由策略或人类接管。我们屏蔽重放的动作和局部缺陷，在剩余片段上结合示范与先前的纠正进行训练，并用更新后的策略重复该过程。在 50 个 RoboTwin 2.0 任务上，两轮训练将 $π_{0.5}$ 的成功率在 Clean 上从 70.68% 提升至 83.28%，在 Random 上从 43.74% 提升至 57.14%。在五个物理任务上，平均成功率从 14% 提升至第 1 轮的 67% 和第 2 轮的 84%。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}
