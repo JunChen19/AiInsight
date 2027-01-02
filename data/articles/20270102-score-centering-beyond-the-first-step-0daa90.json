@@ -1,0 +1,26 @@
+{
+  "id": "20270102-score-centering-beyond-the-first-step-0daa90",
+  "url": "https://arxiv.org/abs/2612.50712",
+  "title_en": "Score Centering Beyond The First Step",
+  "title_zh": "Score Centering 的超越第一步：多步最小二乘回归优化",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.50712",
+  "published": "2026-12-31T15:35:03Z",
+  "fetched_at": "2027-01-02T00:09:29Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "score-centering",
+    "least-squares",
+    "optimization",
+    "llm"
+  ],
+  "image": null,
+  "summary_en": "The paper recovers Score Centering (SC) as the gradient of the unregularized limit of a token-level objective that uses an arbitrary fixed sampler, requires no importance sampling, and shares its maximizer with the classical KL-regularized reward objective. The authors reformulate this objective as a least-squares regression problem and perform multi-step optimization on the same batch. The first step recovers KL-regularized SC, while subsequent steps incorporate second-order information omitted by the first-order surrogate. Over 800 updates on INTELLECT-2 Math, the multi-step regression method improves peak and mean accuracy by 4.30 and 5.46 percentage points over the best GRPO results, and by 2.05 and 5.25 percentage points over single-step Score Centering, respectively, at the same rollout budget.",
+  "summary_zh": "该论文将 Score Centering（SC）恢复为某个 token 级目标函数无正则化极限的梯度，该目标使用任意固定采样器、无需重要性采样，并与经典 KL 正则化奖励目标共享最大化器。作者进一步将该目标重构为最小二乘回归问题，并在同一批次上进行多步优化。第一步恢复 KL 正则化的 SC，后续步骤则引入一阶代理所忽略的二阶信息。在 INTELLECT-2 Math 上经过 800 次更新后，该多步回归方法在相同 rollout 预算下，峰值准确率和平均准确率分别比最佳 GRPO 结果提升 4.30 和 5.46 个百分点，比单步 Score Centering 分别提升 2.05 和 5.25 个百分点。",
+  "content_en": "We recover Score Centering (SC) as gradient of the unregularized limit of a token-level objective, which (1) uses arbitrary fixed sampler, (2) requires no importance sampling, and (3) shares maximizer with the classical KL-regularized reward objective. Then we reformulate our objective as a least-squares regression problem and perform multi-steps optimization on the same batch. The first step recovers KL-regularized SC, while subsequent steps incorporate second-order information that are omitted by the first-order surrogate. Over 800 updates on INTELLECT-2 Math, our multi-step regression method improves peak and mean accuracy by 4.30 and 5.46 percentage points over the best GRPO results, and by 2.05 and 5.25 percentage points over single-step Score Centering, respectively, at the same rollout budget.",
+  "content_zh": "我们将 Score Centering（SC）恢复为 token 级目标函数在无正则化极限下的梯度，该目标函数 (1) 使用任意固定采样器，(2) 无需重要性采样，(3) 与经典 KL 正则化奖励目标函数共享最大化点。随后，我们将目标函数重新表述为最小二乘回归问题，并在同一批次上进行多步优化。第一步恢复 KL 正则化的 SC，而后续步骤则纳入一阶代理所忽略的二阶信息。在 INTELLECT-2 Math 上进行超过 800 次更新后，在相同 rollout 预算下，我们的多步回归方法相比最佳 GRPO 结果将峰值准确率和平均准确率分别提升了 4.30 和 5.46 个百分点，相比单步 Score Centering 分别提升了 2.05 和 5.25 个百分点。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

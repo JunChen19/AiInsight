@@ -1,0 +1,26 @@
+{
+  "id": "20270102-the-materials-scientist-agent-reinforcem-6297a4",
+  "url": "https://arxiv.org/abs/2612.50434",
+  "title_en": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+  "title_zh": "材料科学家智能体：面向晶体发现的强化学习",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.50434",
+  "published": "2026-12-31T13:05:57Z",
+  "fetched_at": "2027-01-02T00:09:36Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "agent",
+    "materials-discovery",
+    "llm",
+    "model-release"
+  ],
+  "image": null,
+  "summary_en": "Researchers developed an LLM-based agent and trained a 4B model for targeted inorganic crystal discovery, framing the task as a multi-turn search problem. The agent uses computational tools to propose candidates in a Wyckoff representation, check novelty, and evaluate stability and properties, with group-level scoring that splits credit among repeated structures to prevent resubmission of the same material. Evaluated on in-domain MP-20 compositions, out-of-domain WBM compositions, and band-gap targets using held-out MLIPs, reinforcement learning nearly doubles the rate of stable, unique, and novel (S.U.N.) structures over supervised fine-tuning. The 4B agent outperforms GLM-5.3 Flash and nearly matches its teacher Gemini 3.1 Pro, finds up to 7x more S.U.N. wide-gap materials than a state-of-the-art crystal-generation language model, and surpasses Gemini 3.1 Pro on composition-conditioned tasks when trained with Gemini 4 Argon as teacher; the work also demonstrates lead-free perovskite search for solar cells.",
+  "summary_zh": "研究者开发了基于 LLM 的智能体并训练了一个 4B 模型，用于定向无机晶体发现，将任务建模为多轮搜索问题。该智能体借助计算工具以 Wyckoff 表示提出候选结构、检查新颖性，并评估稳定性与性质；通过组级打分并在重复结构间分摊信用，避免反复提交同一优质材料。在 MP-20 域内成分、WBM 域外成分及带隙目标上，使用留出 MLIP 评估，强化学习相比监督微调将稳定、唯一且新颖（S.U.N.）结构比例提升近一倍。该 4B 智能体优于 GLM-5.3 Flash，接近其教师模型 Gemini 3.1 Pro；在带隙目标上找到的 S.U.N. 宽带隙材料最多为最先进晶体生成语言模型的 7 倍；以 Gemini 4 Argon 为教师时，同一模型在成分条件任务上超过 Gemini 3.1 Pro。研究还展示了该智能体在太阳能电池无铅钙钛矿搜索中的应用。",
+  "content_en": "Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targeted materials search. We give the model computational tools, have it propose candidates in a Wyckoff representation, check their novelty, and evaluate their stability and properties over multiple turns. To stop the agent from resubmitting one good material, we score a group of attempts together and split credit between repeated structures. We evaluate on in-domain compositions from MP-20, out-of-domain from WBM, and band-gap targets, judging every structure with held-out MLIPs. Reinforcement learning nearly doubles the rate of stable, unique, and novel (S.U.N.) structures over supervised fine-tuning, on known and unknown compositions, and the resulting 4B agent outperforms GLM-5.3 Flash and nearly matches Gemini 3.1 Pro, the teacher model. For band-gap targets, it finds up to $7\\times$ more S.U.N. wide-gap materials than a state-of-the-art language model for crystal generation. With Gemini 4 Argon as the teacher, the same model surpasses Gemini 3.1 Pro on composition-conditioned tasks. We also show how the agent can be used to search for lead-free perovskites for solar cells.",
+  "content_zh": "发现新的无机晶体可以被视为一个搜索问题，其中评估只能揭示候选材料是否稳定，却无法说明如何改进它。为此，我们开发了一个基于 LLM 的智能体，并训练了一个 4B 模型来进行有针对性的材料搜索。我们为模型提供计算工具，让它以 Wyckoff 表示法提出候选材料，检查其新颖性，并在多轮交互中评估其稳定性和性质。为防止智能体反复提交同一种优质材料，我们对一组尝试进行联合评分，并在重复结构之间分摊得分。我们在 MP-20 的域内成分、WBM 的域外成分以及带隙目标上进行评估，并使用留出的 MLIP 对每个结构进行判定。强化学习使稳定、独特且新颖（S.U.N.）结构的比例相比监督微调提高了近一倍，无论是在已知成分还是未知成分上；由此得到的 4B 智能体优于 GLM-5.3 Flash，并几乎与教师模型 Gemini 3.1 Pro 持平。对于带隙目标，它找到的 S.U.N. 宽带隙材料数量最多可达最先进晶体生成语言模型的 $7\\times$。以 Gemini 4 Argon 作为教师模型时，同一模型在成分条件任务上超越了 Gemini 3.1 Pro。我们还展示了如何利用该智能体搜索用于太阳能电池的无铅钙钛矿。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20270102-omniplex-rl-context-compaction-for-nativ-73a97d",
+  "url": "https://arxiv.org/abs/2612.50992",
+  "title_en": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+  "title_zh": "OmniPlex-RL：面向原生全模态智能体强化学习的上下文压缩",
+  "source_name": "arXiv",
+  "source_url": "https://arxiv.org/abs/2612.50992",
+  "published": "2026-12-31T17:49:27Z",
+  "fetched_at": "2027-01-02T00:09:32Z",
+  "type": "paper",
+  "category": "rl",
+  "tags": [
+    "rl",
+    "omni-modal",
+    "agent",
+    "context-compaction",
+    "benchmark"
+  ],
+  "image": null,
+  "summary_en": "OmniPlex-RL is a native omni-modal agent trained with single-rollout reinforcement learning to handle text, knowledge bases, long documents, and audio-video streams. It introduces segments that compact context before the window fills, stores observations in an omni-modal hypergraph memory with calls to reopen raw media, and trains each segment as its own sample using a per-modality moving batch baseline. Across twelve text, multimodal, and omni-modal benchmarks, five held out from training, it achieves 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. The software and data are publicly available.",
+  "summary_zh": "OmniPlex-RL 是一种通过单次 rollout 强化学习训练的原生全模态智能体，可原生处理文本、知识库、长文档及音视频流。它引入分段机制在上下文窗口填满前压缩上下文，将每次观测存入全模态超图记忆并保留可重新打开原始媒体的调用，同时以按模态移动的批次基线将每个分段作为独立样本训练。在十二个文本、多模态和全模态基准（其中五个为训练留出）上，OmniPlex-RL 全部领先，平均 F1 为 27.0，比八个基线中最强的高出 4.5 个 F1 点。软件与数据已公开。",
+  "content_en": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.",
+  "content_zh": "全模态智能体从文本语料库、知识库、长文档和音视频流中回答问题，以像素、页面、帧和声音的形式原生读取其证据。现有方法通过主动感知和强化学习（RL）改进此类智能体所看的内容，并通过上下文压缩改进其所保留的内容，但仍面临以下挑战：在调用预算耗尽之前上下文窗口就已饱和、证据因压缩而丢失，以及跨折叠的信用分配问题。为解决这些挑战，我们提出 OmniPlex-RL，一种通过单次 rollout RL 训练的原生全模态智能体。它引入了在上下文窗口填满之前对上下文进行压缩的分段机制，将每个观测存储在带有可重新打开其原始媒体的调用的全模态超图记忆中，并在按模态移动的批次基线之下将每个分段作为独立样本进行训练。在十二个文本、多模态和全模态基准上（其中五个未参与训练），OmniPlex-RL 在全部十二个基准上均领先，平均 F1 为 27.0，比八个基线中最强的一个高出 4.5 个 F1 点。我们的软件和数据公开于 https://github.com/LHRLAB/OmniPlex-RL。",
+  "content_note": "arxiv_abstract",
+  "translation_failed": false
+}

@@ -132,6 +132,50 @@
     "norm_url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3"
   },
   {
+    "id": "20270102-omniplex-rl-context-compaction-for-nativ-73a97d",
+    "url": "https://arxiv.org/abs/2612.50992",
+    "title_en": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+    "title_zh": "OmniPlex-RL：面向原生全模态智能体强化学习的上下文压缩",
+    "source_name": "arXiv",
+    "published": "2026-12-31T17:49:27Z",
+    "fetched_at": "2027-01-02T00:09:32Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "omni-modal",
+      "agent",
+      "context-compaction",
+      "benchmark"
+    ],
+    "image": null,
+    "summary_en": "OmniPlex-RL is a native omni-modal agent trained with single-rollout reinforcement learning to handle text, knowledge bases, long documents, and audio-video streams. It introduces segments that compact context before the window fills, stores observations in an omni-modal hypergraph memory with calls to reopen raw media, and trains each segment as its own sample using a per-modality moving batch baseline. Across twelve text, multimodal, and omni-modal benchmarks, five held out from training, it achieves 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. The software and data are publicly available.",
+    "summary_zh": "OmniPlex-RL 是一种通过单次 rollout 强化学习训练的原生全模态智能体，可原生处理文本、知识库、长文档及音视频流。它引入分段机制在上下文窗口填满前压缩上下文，将每次观测存入全模态超图记忆并保留可重新打开原始媒体的调用，同时以按模态移动的批次基线将每个分段作为独立样本训练。在十二个文本、多模态和全模态基准（其中五个为训练留出）上，OmniPlex-RL 全部领先，平均 F1 为 27.0，比八个基线中最强的高出 4.5 个 F1 点。软件与数据已公开。",
+    "norm_url": "https://arxiv.org/abs/2612.50992"
+  },
+  {
+    "id": "20270102-score-centering-beyond-the-first-step-0daa90",
+    "url": "https://arxiv.org/abs/2612.50712",
+    "title_en": "Score Centering Beyond The First Step",
+    "title_zh": "Score Centering 的超越第一步：多步最小二乘回归优化",
+    "source_name": "arXiv",
+    "published": "2026-12-31T15:35:03Z",
+    "fetched_at": "2027-01-02T00:09:29Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "score-centering",
+      "least-squares",
+      "optimization",
+      "llm"
+    ],
+    "image": null,
+    "summary_en": "The paper recovers Score Centering (SC) as the gradient of the unregularized limit of a token-level objective that uses an arbitrary fixed sampler, requires no importance sampling, and shares its maximizer with the classical KL-regularized reward objective. The authors reformulate this objective as a least-squares regression problem and perform multi-step optimization on the same batch. The first step recovers KL-regularized SC, while subsequent steps incorporate second-order information omitted by the first-order surrogate. Over 800 updates on INTELLECT-2 Math, the multi-step regression method improves peak and mean accuracy by 4.30 and 5.46 percentage points over the best GRPO results, and by 2.05 and 5.25 percentage points over single-step Score Centering, respectively, at the same rollout budget.",
+    "summary_zh": "该论文将 Score Centering（SC）恢复为某个 token 级目标函数无正则化极限的梯度，该目标使用任意固定采样器、无需重要性采样，并与经典 KL 正则化奖励目标共享最大化器。作者进一步将该目标重构为最小二乘回归问题，并在同一批次上进行多步优化。第一步恢复 KL 正则化的 SC，后续步骤则引入一阶代理所忽略的二阶信息。在 INTELLECT-2 Math 上经过 800 次更新后，该多步回归方法在相同 rollout 预算下，峰值准确率和平均准确率分别比最佳 GRPO 结果提升 4.30 和 5.46 个百分点，比单步 Score Centering 分别提升 2.05 和 5.25 个百分点。",
+    "norm_url": "https://arxiv.org/abs/2612.50712"
+  },
+  {
     "id": "20270101-credit-assignment-when-rollouts-share-a-3d8bbb",
     "url": "https://arxiv.org/abs/2612.50673",
     "title_en": "Credit Assignment When Rollouts Share a Prefix",
@@ -152,6 +196,28 @@
     "summary_en": "This paper studies group relative policy optimization (GRPO) on fixed rollout trees where multiple endings share a common prefix. It shows that after subtracting the group mean, a draw shared by n of G answers retains only (G-n)/(G-1) of its expected credit under independent sampling, and excluding its descendants from the baseline restores the missing credit if other answers remain. Dividing by the group standard deviation complicates the issue: even with binary rewards, the corrected update need not be a gradient. The authors derive an objective that preserves standardized credit on every unshared token. In a frozen language model, reweighting two starts moves a projected update from 0.424 to 0.584 of the independent reference, close to the predicted 3/7 and 4/7; in training, the correction changes policy movement without establishing an accuracy gain.",
     "summary_zh": "本文研究固定 rollout 树上的组相对策略优化（GRPO），其中多个回答共享同一前缀。研究表明，减去组均值后，在 G 个回答中被 n 个共享的抽样仅保留独立采样下期望信用的 (G-n)/(G-1)；若从基线中排除其后代且仍有其他回答，则可恢复缺失的信用。除以组标准差会使问题复杂化：即使奖励为二值，修正后的更新也未必是梯度。作者推导出一个目标函数，在每个未共享 token 上保留标准化信用。在冻结语言模型中，仅改变两个起点的权重即可将投影更新从独立参考的 0.424 移至 0.584，接近预测值 3/7 和 4/7；在训练中，该修正改变了策略移动幅度，但未确立准确率提升。",
     "norm_url": "https://arxiv.org/abs/2612.50673"
+  },
+  {
+    "id": "20270102-the-materials-scientist-agent-reinforcem-6297a4",
+    "url": "https://arxiv.org/abs/2612.50434",
+    "title_en": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+    "title_zh": "材料科学家智能体：面向晶体发现的强化学习",
+    "source_name": "arXiv",
+    "published": "2026-12-31T13:05:57Z",
+    "fetched_at": "2027-01-02T00:09:36Z",
+    "type": "paper",
+    "category": "rl",
+    "tags": [
+      "rl",
+      "agent",
+      "materials-discovery",
+      "llm",
+      "model-release"
+    ],
+    "image": null,
+    "summary_en": "Researchers developed an LLM-based agent and trained a 4B model for targeted inorganic crystal discovery, framing the task as a multi-turn search problem. The agent uses computational tools to propose candidates in a Wyckoff representation, check novelty, and evaluate stability and properties, with group-level scoring that splits credit among repeated structures to prevent resubmission of the same material. Evaluated on in-domain MP-20 compositions, out-of-domain WBM compositions, and band-gap targets using held-out MLIPs, reinforcement learning nearly doubles the rate of stable, unique, and novel (S.U.N.) structures over supervised fine-tuning. The 4B agent outperforms GLM-5.3 Flash and nearly matches its teacher Gemini 3.1 Pro, finds up to 7x more S.U.N. wide-gap materials than a state-of-the-art crystal-generation language model, and surpasses Gemini 3.1 Pro on composition-conditioned tasks when trained with Gemini 4 Argon as teacher; the work also demonstrates lead-free perovskite search for solar cells.",
+    "summary_zh": "研究者开发了基于 LLM 的智能体并训练了一个 4B 模型，用于定向无机晶体发现，将任务建模为多轮搜索问题。该智能体借助计算工具以 Wyckoff 表示提出候选结构、检查新颖性，并评估稳定性与性质；通过组级打分并在重复结构间分摊信用，避免反复提交同一优质材料。在 MP-20 域内成分、WBM 域外成分及带隙目标上，使用留出 MLIP 评估，强化学习相比监督微调将稳定、唯一且新颖（S.U.N.）结构比例提升近一倍。该 4B 智能体优于 GLM-5.3 Flash，接近其教师模型 Gemini 3.1 Pro；在带隙目标上找到的 S.U.N. 宽带隙材料最多为最先进晶体生成语言模型的 7 倍；以 Gemini 4 Argon 为教师时，同一模型在成分条件任务上超过 Gemini 3.1 Pro。研究还展示了该智能体在太阳能电池无铅钙钛矿搜索中的应用。",
+    "norm_url": "https://arxiv.org/abs/2612.50434"
   },
   {
     "id": "20270101-teaching-llms-to-know-what-they-don-t-kn-f3d496",

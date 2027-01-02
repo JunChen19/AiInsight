@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T22:15:28Z",
+  "checked_at": "2027-01-02T00:09:02Z",
   "sources": {
     "OpenAI": {
       "in_window": 0,
@@ -45,7 +45,7 @@
       "stages": {
         "去重": 1,
         "初筛": 1,
-        "送审": 1,
+        "送审": 0,
         "通过精筛": 0,
         "入选": 0,
         "入库": 0
@@ -76,7 +76,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "10 天未发现更新"
+        "11 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -107,10 +107,10 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 75,
+      "consecutive_errors": 76,
       "error": "HTTP 429",
       "alerts": [
-        "连续 75 次采集异常",
+        "连续 76 次采集异常",
         "24 天未发现更新"
       ],
       "stages": {
@@ -236,7 +236,7 @@
       "stages": {
         "去重": 10,
         "初筛": 10,
-        "送审": 2,
+        "送审": 1,
         "通过精筛": 0,
         "入选": 0,
         "入库": 0
@@ -249,7 +249,7 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "10 天未发现更新"
+        "11 天未发现更新"
       ],
       "stages": {
         "去重": 0,
@@ -370,8 +370,8 @@
       "in_window": 0,
       "latest_published": "2026-12-03T15:29:30Z",
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "24 天未发现更新"
       ],
@@ -388,8 +388,8 @@
       "in_window": 0,
       "latest_published": "2026-12-14T06:05:13Z",
       "unchanged_since": "2026-12-15T12:41:01Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "17 天未发现更新"
       ],
@@ -406,8 +406,8 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "24 天未发现更新"
       ],
@@ -424,8 +424,8 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "24 天未发现更新"
       ],
@@ -442,8 +442,8 @@
       "in_window": 0,
       "latest_published": "2026-12-23T15:45:48Z",
       "unchanged_since": "2026-12-24T21:18:41Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "8 天未发现更新"
       ],
@@ -457,15 +457,15 @@
       }
     },
     "HF inclusionAI": {
-      "in_window": 6,
+      "in_window": 0,
       "latest_published": "2026-12-31T14:35:17Z",
       "unchanged_since": "2027-01-01T04:00:08Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [],
       "stages": {
-        "去重": 2,
-        "初筛": 2,
+        "去重": 0,
+        "初筛": 0,
         "送审": 0,
         "通过精筛": 0,
         "入选": 0,
@@ -476,8 +476,8 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "24 天未发现更新"
       ],
@@ -494,8 +494,8 @@
       "in_window": 0,
       "latest_published": "2026-12-17T16:29:36Z",
       "unchanged_since": "2026-12-17T20:34:29Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "15 天未发现更新"
       ],
@@ -512,8 +512,8 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "24 天未发现更新"
       ],
@@ -530,8 +530,8 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "24 天未发现更新"
       ],
@@ -548,8 +548,8 @@
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [
         "24 天未发现更新"
       ],
@@ -563,15 +563,15 @@
       }
     },
     "HF nvidia": {
-      "in_window": 1,
+      "in_window": 0,
       "latest_published": "2026-12-28T19:18:10Z",
       "unchanged_since": "2026-12-29T00:37:40Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [],
       "stages": {
-        "去重": 1,
-        "初筛": 1,
+        "去重": 0,
+        "初筛": 0,
         "送审": 0,
         "通过精筛": 0,
         "入选": 0,
@@ -586,28 +586,28 @@
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 211,
-        "初筛": 211,
-        "送审": 17,
-        "通过精筛": 11,
-        "入选": 4,
-        "入库": 4
+        "去重": 207,
+        "初筛": 207,
+        "送审": 22,
+        "通过精筛": 13,
+        "入选": 3,
+        "入库": 3
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 108,
+      "in_window": 0,
       "latest_published": "2026-12-31T18:58:47Z",
       "unchanged_since": "2027-01-01T22:15:28Z",
-      "consecutive_errors": 0,
-      "error": null,
+      "consecutive_errors": 1,
+      "error": "HTTP 429",
       "alerts": [],
       "stages": {
-        "去重": 91,
-        "初筛": 88,
-        "送审": 4,
-        "通过精筛": 2,
-        "入选": 2,
-        "入库": 2
+        "去重": 0,
+        "初筛": 0,
+        "送审": 0,
+        "通过精筛": 0,
+        "入选": 0,
+        "入库": 0
       }
     }
   }
