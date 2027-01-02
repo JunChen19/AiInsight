@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T00:09:02Z",
+  "checked_at": "2027-01-02T03:40:57Z",
   "sources": {
     "OpenAI": {
       "in_window": 0,
@@ -12,11 +12,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "Google DeepMind": {
@@ -28,11 +24,7 @@
       "alerts": [],
       "stages": {
         "去重": 1,
-        "初筛": 1,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 1
       }
     },
     "Hugging Face": {
@@ -44,11 +36,7 @@
       "alerts": [],
       "stages": {
         "去重": 1,
-        "初筛": 1,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 1
       }
     },
     "Google Research": {
@@ -62,11 +50,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "Meta Newsroom": {
@@ -80,11 +64,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "MarkTechPost": {
@@ -96,30 +76,22 @@
       "alerts": [],
       "stages": {
         "去重": 6,
-        "初筛": 1,
-        "送审": 1,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 1
       }
     },
     "VentureBeat AI": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 76,
+      "consecutive_errors": 77,
       "error": "HTTP 429",
       "alerts": [
-        "连续 76 次采集异常",
-        "24 天未发现更新"
+        "连续 77 次采集异常",
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "The Verge AI": {
@@ -131,11 +103,7 @@
       "alerts": [],
       "stages": {
         "去重": 10,
-        "初筛": 4,
-        "送审": 1,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 4
       }
     },
     "MIT Tech Review AI": {
@@ -149,27 +117,19 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "Simon Willison": {
-      "in_window": 11,
-      "latest_published": "2027-01-01T01:39:12Z",
-      "unchanged_since": "2027-01-01T04:00:08Z",
+      "in_window": 12,
+      "latest_published": "2027-01-01T23:58:18Z",
+      "unchanged_since": "2027-01-02T03:40:57Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 10,
-        "初筛": 5,
-        "送审": 1,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "去重": 11,
+        "初筛": 5
       }
     },
     "Mistral": {
@@ -183,11 +143,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "NVIDIA Developer": {
@@ -201,11 +157,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "Microsoft Research": {
@@ -219,11 +171,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "AWS Machine Learning": {
@@ -235,11 +183,7 @@
       "alerts": [],
       "stages": {
         "去重": 10,
-        "初筛": 10,
-        "送审": 1,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 10
       }
     },
     "Anthropic": {
@@ -253,11 +197,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "Kimi": {
@@ -271,11 +211,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "DeepSeek": {
@@ -285,15 +221,11 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "24 天未发现更新"
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "vllm-project/vllm releases": {
@@ -307,11 +239,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "sgl-project/sglang releases": {
@@ -325,11 +253,7 @@
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "huggingface/trl releases": {
@@ -341,11 +265,7 @@
       "alerts": [],
       "stages": {
         "去重": 1,
-        "初筛": 1,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 1
       }
     },
     "verl-project/verl releases": {
@@ -355,259 +275,199 @@
       "consecutive_errors": 0,
       "error": null,
       "alerts": [
-        "24 天未发现更新"
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF Qwen": {
       "in_window": 0,
       "latest_published": "2026-12-03T15:29:30Z",
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
-        "24 天未发现更新"
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF deepseek-ai": {
       "in_window": 0,
       "latest_published": "2026-12-14T06:05:13Z",
       "unchanged_since": "2026-12-15T12:41:01Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
         "17 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF moonshotai": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
-        "24 天未发现更新"
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF MiniMaxAI": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
-        "24 天未发现更新"
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF zai-org": {
       "in_window": 0,
       "latest_published": "2026-12-23T15:45:48Z",
       "unchanged_since": "2026-12-24T21:18:41Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
         "8 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF inclusionAI": {
-      "in_window": 0,
+      "in_window": 6,
       "latest_published": "2026-12-31T14:35:17Z",
       "unchanged_since": "2027-01-01T04:00:08Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [],
       "stages": {
-        "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "去重": 2,
+        "初筛": 2
       }
     },
     "HF ByteDance-Seed": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
-        "24 天未发现更新"
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF mistralai": {
       "in_window": 0,
       "latest_published": "2026-12-17T16:29:36Z",
       "unchanged_since": "2026-12-17T20:34:29Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
         "15 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF meta-llama": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
-        "24 天未发现更新"
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF google": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
-        "24 天未发现更新"
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF openai": {
       "in_window": 0,
       "latest_published": null,
       "unchanged_since": "2026-12-08T02:15:21Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [
-        "24 天未发现更新"
+        "25 天未发现更新"
       ],
       "stages": {
         "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "初筛": 0
       }
     },
     "HF nvidia": {
-      "in_window": 0,
+      "in_window": 1,
       "latest_published": "2026-12-28T19:18:10Z",
       "unchanged_since": "2026-12-29T00:37:40Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [],
       "stages": {
-        "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "去重": 1,
+        "初筛": 1
       }
     },
     "arXiv": {
-      "in_window": 226,
+      "in_window": 225,
       "latest_published": "2026-12-31T18:39:34Z",
       "unchanged_since": "2027-01-01T22:15:28Z",
       "consecutive_errors": 0,
       "error": null,
       "alerts": [],
       "stages": {
-        "去重": 207,
-        "初筛": 207,
-        "送审": 22,
-        "通过精筛": 13,
-        "入选": 3,
-        "入库": 3
+        "去重": 203,
+        "初筛": 203
       }
     },
     "Hugging Face Daily Papers": {
-      "in_window": 0,
+      "in_window": 108,
       "latest_published": "2026-12-31T18:58:47Z",
       "unchanged_since": "2027-01-01T22:15:28Z",
-      "consecutive_errors": 1,
-      "error": "HTTP 429",
+      "consecutive_errors": 0,
+      "error": null,
       "alerts": [],
       "stages": {
-        "去重": 0,
-        "初筛": 0,
-        "送审": 0,
-        "通过精筛": 0,
-        "入选": 0,
-        "入库": 0
+        "去重": 89,
+        "初筛": 86
       }
     }
   }
